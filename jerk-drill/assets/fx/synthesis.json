@@ -1,0 +1,11 @@
+{
+  "engine": "synth",
+  "sounds": [
+    {"id":"birch","role":"tick","seed":151},
+    {"id":"shale","role":"tick","seed":497},
+    {"id":"fabric","role":"air","seed":503},
+    {"id":"steam","role":"air","seed":390},
+    {"id":"bell","role":"ring","seed":607},
+    {"id":"rim","role":"ring","seed":806}
+  ]
+}

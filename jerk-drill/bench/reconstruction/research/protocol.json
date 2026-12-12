@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "task": "reference-conditioned low-end reconstruction",
+  "units": ["song", "performer for external kit validation"],
+  "suites": {"release-reconstruction": "18 complete archived first reconstructions", "current-vpop": "six currently published V-pop revisions, repeated songs reported separately"},
+  "catalogue_split": "Use the existing source-artist split without moving songs.",
+  "calibration": {"training_drummers":[1,2,3,4,5], "validation_drummers":[6,7], "test_drummers":[8,9,10], "maximum_per_drummer":4, "tolerances_ms":[20,50]},
+  "selector": {"excerpt_length_s":10,"evidence_excerpts":3,"full_mix_actions":[0.0,0.62,1.0],"max_candidate_renders":2,"minimum_improvement_db":0.15,"strong_promotion_margin_db":0.09,"upper_guard_db":0.28,"seeds":[17,43,79],"published_run_seed":17},
+  "held_out_windows": "Odd numbered complete 10 s blocks, zero indexed. Three nonoverlapping even blocks are selected with each evidence seed. The score may use the release timeline by design. The selector only reads scouting evidence.",
+  "primary": "paired absolute attack-to-tail contrast error in dB in held-out windows on the decoded output, equal weight per song",
+  "secondary": ["low-spectrum envelope error","legacy low F1 at 50 ms","GMD-calibrated kick-like F1 at 20 and 50 ms","surplus and missed measured hits","high-band guard"],
+  "end_state_pass": {"minimum_heldout_contrast_improvement_db":0.10, "max_increase_in_low_spectral_error_db":0.20, "max_upper_error_increase_db":0.28},
+  "control_types":["no change","constant gain","high band only","shift low band by 80ms","shift low band by 160ms"],
+  "uncertainty": "10000 paired song-level bootstrap replicates, seed 912. Report group sizes and per-song results. No population claim for the four-song catalogue holdout.",
+  "listening": "Hidden A/B orientation with named release. Separate judgments of low-end pocket and vocal masking, permit ties. Hidden identical pair and delayed-low foil calibrate the listener. Votes stay local."
+}

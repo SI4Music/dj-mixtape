@@ -1,0 +1,98 @@
+{
+  "model": "dff02a81799bc8fd9f2ed39f349a4012ca1c08afa0f07c1df434899f8ef70126",
+  "selection": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+  "decision": "hold",
+  "listener_votes": 0,
+  "mode": "diagnostic",
+  "gaps": {
+    "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8": [],
+    "6212d16dbfbcdc9cb8dc812fc9ff84c1f4568de99da24b1cafc3dcd15a62b779": []
+  },
+  "shifts": [
+    -1.5,
+    0,
+    1.5
+  ],
+  "scope": "one passage with shifted boundaries",
+  "challenges": {
+    "6212d16dbfbcdc9cb8dc812fc9ff84c1f4568de99da24b1cafc3dcd15a62b779": {
+      "passages": [
+        {
+          "centre": 243.6,
+          "flags": [],
+          "view": [
+            {
+              "music": 0.0340364,
+              "sound": 0.0136988,
+              "parts": {
+                "rhythm": -0.017632,
+                "pitch": -0.0058072,
+                "texture": 0.0574755
+              },
+              "cue": "timbre_turn",
+              "coherence": 0.99852,
+              "span_db": 0.125,
+              "repeat": 0.13682,
+              "lag": 2.08825,
+              "flags": []
+            },
+            {
+              "music": 0.0098768,
+              "sound": 0.0214635,
+              "parts": {
+                "rhythm": -0.0400856,
+                "pitch": -0.0049198,
+                "texture": 0.0548821
+              },
+              "cue": "timbre_turn",
+              "coherence": 0.99884,
+              "span_db": 0.095,
+              "repeat": 0.16815,
+              "lag": 2.16042,
+              "flags": []
+            },
+            {
+              "music": 0.0485454,
+              "sound": 0.0656388,
+              "parts": {
+                "rhythm": 0.0021362,
+                "pitch": -0.0056464,
+                "texture": 0.0520556
+              },
+              "cue": "timbre_turn",
+              "coherence": 0.99897,
+              "span_db": 0.087,
+              "repeat": 0.14529,
+              "lag": 1.60225,
+              "flags": []
+            }
+          ],
+          "voice_db": 0.0,
+          "sign_change": false,
+          "disagree": false,
+          "parts": {
+            "rhythm": -0.0185271,
+            "pitch": -0.0054578,
+            "texture": 0.0548044
+          },
+          "focus": "texture",
+          "question": "One kick differs at 243.600 s. Does the attack help the line or spoil the deliberate gap before the bass?",
+          "music": 0.0308195,
+          "sound": 0.0336004
+        }
+      ],
+      "usable": true,
+      "shift_margins": [
+        0.0340364,
+        0.0098768,
+        0.0485454
+      ],
+      "shift_flip": false,
+      "music": 0.0308195,
+      "sound": 0.0336004,
+      "focus": 243.6,
+      "question": "One kick differs at 243.600 s. Does the attack help the line or spoil the deliberate gap before the bass?",
+      "kick_seconds": 243.6
+    }
+  }
+}

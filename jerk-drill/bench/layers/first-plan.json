@@ -1,0 +1,326 @@
+{
+  "schema": "performance-layers-1",
+  "inputs": {
+    "composition": "a4857ac5488d137d5e30e38b13c369d66ec45ec8fadbc358105f4a1641da6d0a",
+    "master": "605811ab45cdfd2b248dce70b95a9ab3b62fbf82997244152dbceda0b91a0d30",
+    "brief": "045cbe85f9653a6a982b13b5660b84e5fb123c1443d2c1456eb41ca136c3e908",
+    "lead": "3c83daf87837ca311a5919ac564fcbc6fbdea8b998e7ead0611881ba8e138264",
+    "effects": null,
+    "previous": "455a46012a05cee391a003f846cfda4cb71ee518c43c6e8790bc6b39d855f3be"
+  },
+  "duck_db": {
+    "double": 1.5,
+    "echo": 10,
+    "bloom": 8,
+    "glass": 5,
+    "room": 2,
+    "brush": 4,
+    "grit": 0
+  },
+  "trim_db": {
+    "motion": 0,
+    "focus": 0,
+    "double": 0,
+    "echo": 0,
+    "bloom": 0,
+    "glass": 0,
+    "room": 0,
+    "brush": 0,
+    "grit": 0
+  },
+  "events": [
+    {
+      "bus": "focus",
+      "source": "bed",
+      "start": 0.0,
+      "end": 302.11564,
+      "db": -2.8,
+      "why": "Make space in the accompaniment during the words.",
+      "seed": 1200
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 37.665,
+      "end": 38.35,
+      "db": -8,
+      "why": "Repeat the tail into the rest.",
+      "seed": 1201,
+      "source_at": 37.454,
+      "take": 0.197,
+      "pan": 0.58
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 152.455,
+      "end": 153.04,
+      "db": -8,
+      "why": "Repeat the tail into the rest.",
+      "seed": 1202,
+      "source_at": 152.114,
+      "take": 0.197,
+      "pan": -0.58
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 193.315,
+      "end": 194.14,
+      "db": -8,
+      "why": "Repeat the tail into the rest.",
+      "seed": 1203,
+      "source_at": 193.064,
+      "take": 0.197,
+      "pan": 0.58
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 226.885,
+      "end": 227.44,
+      "db": -8,
+      "why": "Repeat the tail into the rest.",
+      "seed": 1204,
+      "source_at": 226.544,
+      "take": 0.197,
+      "pan": -0.58
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 256.005,
+      "end": 257.23,
+      "db": -8,
+      "why": "Repeat the tail into the rest.",
+      "seed": 1205,
+      "source_at": 255.664,
+      "take": 0.197,
+      "pan": 0.58
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 286.125,
+      "end": 287.03,
+      "db": -8,
+      "why": "Repeat the tail into the rest.",
+      "seed": 1206,
+      "source_at": 285.784,
+      "take": 0.197,
+      "pan": -0.58
+    },
+    {
+      "bus": "bloom",
+      "source": "lead",
+      "start": 61.197,
+      "end": 62.085,
+      "db": -8,
+      "why": "Anticipate the entrance with its own vowel.",
+      "seed": 1207,
+      "source_at": 62.389,
+      "take": 0.18
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 60.771,
+      "end": 62.12,
+      "db": -4,
+      "why": "Narrow the approach.",
+      "seed": 1208
+    },
+    {
+      "bus": "motion",
+      "source": "kick",
+      "start": 62.08,
+      "end": 64.9245,
+      "db": -12,
+      "why": "Leave bass in front on first entry.",
+      "seed": 1209
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 64.28085,
+      "end": 65.66535,
+      "db": -14,
+      "why": "Singular word accent. Keep the answering line single.",
+      "seed": 1210
+    },
+    {
+      "bus": "bloom",
+      "source": "lead",
+      "start": 152.99,
+      "end": 153.865,
+      "db": -8,
+      "why": "Anticipate the entrance with its own vowel.",
+      "seed": 1211,
+      "source_at": 154.239,
+      "take": 0.18
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 152.57,
+      "end": 153.9,
+      "db": -4,
+      "why": "Narrow the approach.",
+      "seed": 1212
+    },
+    {
+      "bus": "glass",
+      "source": "bed",
+      "start": 153.9,
+      "end": 156.35,
+      "db": -11,
+      "why": "Stretch the opening colour into a changing layer.",
+      "seed": 1213,
+      "source_at": 153.973,
+      "take": 0.206
+    },
+    {
+      "bus": "room",
+      "source": "snare",
+      "start": 153.9,
+      "end": 165.18,
+      "db": -9,
+      "why": "Let the backbeat open up.",
+      "seed": 1214
+    },
+    {
+      "bus": "brush",
+      "source": "snare",
+      "start": 153.3995,
+      "end": 153.873,
+      "db": -8,
+      "why": "Answer with a pitched snare pickup.",
+      "seed": 1215,
+      "source_at": 154.2752,
+      "take": 0.18
+    },
+    {
+      "bus": "grit",
+      "source": "sub",
+      "start": 153.9,
+      "end": 165.18,
+      "db": -10,
+      "why": "Carry the bass rhythm into small speakers.",
+      "seed": 1216
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 156.1545,
+      "end": 157.5195,
+      "db": -14,
+      "why": "Singular word accent. Keep the answering line single.",
+      "seed": 1217
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 211.831,
+      "end": 213.18,
+      "db": -4,
+      "why": "Narrow the approach.",
+      "seed": 1218
+    },
+    {
+      "bus": "room",
+      "source": "snare",
+      "start": 213.18,
+      "end": 224.48,
+      "db": -9,
+      "why": "Let the backbeat open up.",
+      "seed": 1219
+    },
+    {
+      "bus": "brush",
+      "source": "snare",
+      "start": 212.67235,
+      "end": 213.153,
+      "db": -8,
+      "why": "Answer with a pitched snare pickup.",
+      "seed": 1220,
+      "source_at": 213.55945,
+      "take": 0.18
+    },
+    {
+      "bus": "grit",
+      "source": "sub",
+      "start": 213.18,
+      "end": 224.48,
+      "db": -10,
+      "why": "Carry the bass rhythm into small speakers.",
+      "seed": 1221
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 214.31085,
+      "end": 215.69535,
+      "db": -14,
+      "why": "Singular word accent. Keep the answering line single.",
+      "seed": 1222
+    },
+    {
+      "bus": "bloom",
+      "source": "lead",
+      "start": 257.437,
+      "end": 258.325,
+      "db": -8,
+      "why": "Anticipate the entrance with its own vowel.",
+      "seed": 1223,
+      "source_at": 258.639,
+      "take": 0.18
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 257.011,
+      "end": 258.36,
+      "db": -4,
+      "why": "Narrow the approach.",
+      "seed": 1224
+    },
+    {
+      "bus": "room",
+      "source": "snare",
+      "start": 258.36,
+      "end": 269.66,
+      "db": -9,
+      "why": "Let the backbeat open up.",
+      "seed": 1225
+    },
+    {
+      "bus": "brush",
+      "source": "snare",
+      "start": 257.85235,
+      "end": 258.333,
+      "db": -8,
+      "why": "Answer with a pitched snare pickup.",
+      "seed": 1226,
+      "source_at": 258.73993,
+      "take": 0.18
+    },
+    {
+      "bus": "grit",
+      "source": "sub",
+      "start": 258.36,
+      "end": 269.66,
+      "db": -10,
+      "why": "Carry the bass rhythm into small speakers.",
+      "seed": 1227
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 259.55085,
+      "end": 260.93535,
+      "db": -14,
+      "why": "Singular word accent. Keep the answering line single.",
+      "seed": 1228
+    }
+  ]
+}

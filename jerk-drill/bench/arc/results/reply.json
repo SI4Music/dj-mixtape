@@ -1,0 +1,128 @@
+{
+  "centre": 270.045,
+  "tests": {
+    "written": {
+      "sha256": "f3a7d0a312e7622752abdeda9e66b9901ee6872fb35d80387741ce762b6587ba",
+      "observations": [
+        {
+          "offset": 0,
+          "CE": 7.422888,
+          "CU": 7.553209,
+          "PC": 7.125327,
+          "PQ": 8.087594,
+          "Coherence": 3.465085,
+          "Musicality": 3.212445,
+          "Memorability": 3.45961,
+          "Clarity": 3.276779,
+          "Naturalness": 3.177992
+        },
+        {
+          "offset": -1.5,
+          "CE": 7.431931,
+          "CU": 7.545014,
+          "PC": 7.141423,
+          "PQ": 8.209638,
+          "Coherence": 3.577795,
+          "Musicality": 3.33428,
+          "Memorability": 3.580221,
+          "Clarity": 3.377732,
+          "Naturalness": 3.284024
+        },
+        {
+          "offset": 1.5,
+          "CE": 7.427285,
+          "CU": 7.556006,
+          "PC": 7.10827,
+          "PQ": 8.059017,
+          "Coherence": 3.3642,
+          "Musicality": 3.085979,
+          "Memorability": 3.311208,
+          "Clarity": 3.154901,
+          "Naturalness": 3.06426
+        }
+      ]
+    },
+    "swapped": {
+      "sha256": "e4ae62ba31c8827de45ddf03edec517cdab05bcdbfc163dba9a37a8353b3ebaf",
+      "observations": [
+        {
+          "offset": 0,
+          "CE": 7.419328,
+          "CU": 7.556193,
+          "PC": 7.122817,
+          "PQ": 8.082099,
+          "Coherence": 3.455637,
+          "Musicality": 3.201549,
+          "Memorability": 3.446864,
+          "Clarity": 3.266434,
+          "Naturalness": 3.167788
+        },
+        {
+          "offset": -1.5,
+          "CE": 7.429144,
+          "CU": 7.549178,
+          "PC": 7.139995,
+          "PQ": 8.209851,
+          "Coherence": 3.579075,
+          "Musicality": 3.335637,
+          "Memorability": 3.582222,
+          "Clarity": 3.378573,
+          "Naturalness": 3.285249
+        },
+        {
+          "offset": 1.5,
+          "CE": 7.425024,
+          "CU": 7.559838,
+          "PC": 7.107222,
+          "PQ": 8.056173,
+          "Coherence": 3.343798,
+          "Musicality": 3.06322,
+          "Memorability": 3.284201,
+          "Clarity": 3.133507,
+          "Naturalness": 3.04417
+        }
+      ]
+    },
+    "absent": {
+      "sha256": "1f05d1e5ad575af055691a013a8f043912b480c0fe865f39b2cd1fbb450136e4",
+      "observations": [
+        {
+          "offset": 0,
+          "CE": 7.416939,
+          "CU": 7.547586,
+          "PC": 7.124073,
+          "PQ": 8.074754,
+          "Coherence": 3.466203,
+          "Musicality": 3.214352,
+          "Memorability": 3.461442,
+          "Clarity": 3.27816,
+          "Naturalness": 3.179777
+        },
+        {
+          "offset": -1.5,
+          "CE": 7.426541,
+          "CU": 7.538578,
+          "PC": 7.139985,
+          "PQ": 8.202147,
+          "Coherence": 3.571073,
+          "Musicality": 3.326829,
+          "Memorability": 3.572774,
+          "Clarity": 3.3714,
+          "Naturalness": 3.277875
+        },
+        {
+          "offset": 1.5,
+          "CE": 7.42892,
+          "CU": 7.554115,
+          "PC": 7.108524,
+          "PQ": 8.05116,
+          "Coherence": 3.365789,
+          "Musicality": 3.087938,
+          "Memorability": 3.314316,
+          "Clarity": 3.156668,
+          "Naturalness": 3.066054
+        }
+      ]
+    }
+  }
+}

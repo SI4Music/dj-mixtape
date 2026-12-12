@@ -1,0 +1,245 @@
+{
+  "case_id": "db-731eb26433",
+  "label": "release",
+  "seconds": 201.55113,
+  "frame_s": 0.024988662131519273,
+  "window_s": 0.049977324263038546,
+  "anchor_p90_dbfs": -27.194,
+  "candidate_count": 26,
+  "gaps": [
+    {
+      "start_s": 0.012,
+      "end_s": 2.436,
+      "usable_after_s": 0.062,
+      "usable_before_s": 2.386,
+      "min_vocal_rel90_db": -67.3,
+      "preceded_by_voice": false,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 2.961,
+      "end_s": 3.286,
+      "usable_after_s": 3.011,
+      "usable_before_s": 3.236,
+      "min_vocal_rel90_db": -23.25,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 4.76,
+      "end_s": 5.185,
+      "usable_after_s": 4.81,
+      "usable_before_s": 5.135,
+      "min_vocal_rel90_db": -27.6,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 5.985,
+      "end_s": 6.41,
+      "usable_after_s": 6.035,
+      "usable_before_s": 6.36,
+      "min_vocal_rel90_db": -31.79,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 10.083,
+      "end_s": 11.182,
+      "usable_after_s": 10.133,
+      "usable_before_s": 11.132,
+      "min_vocal_rel90_db": -45.81,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 13.606,
+      "end_s": 13.906,
+      "usable_after_s": 13.656,
+      "usable_before_s": 13.856,
+      "min_vocal_rel90_db": -26.94,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 14.706,
+      "end_s": 15.181,
+      "usable_after_s": 14.756,
+      "usable_before_s": 15.131,
+      "min_vocal_rel90_db": -37.25,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 26.6,
+      "end_s": 27.025,
+      "usable_after_s": 26.65,
+      "usable_before_s": 26.975,
+      "min_vocal_rel90_db": -32.86,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 28.0,
+      "end_s": 28.35,
+      "usable_after_s": 28.05,
+      "usable_before_s": 28.3,
+      "min_vocal_rel90_db": -29.17,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 35.596,
+      "end_s": 35.871,
+      "usable_after_s": 35.646,
+      "usable_before_s": 35.821,
+      "min_vocal_rel90_db": -23.75,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 39.57,
+      "end_s": 40.044,
+      "usable_after_s": 39.62,
+      "usable_before_s": 39.994,
+      "min_vocal_rel90_db": -34.9,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 57.162,
+      "end_s": 57.511,
+      "usable_after_s": 57.212,
+      "usable_before_s": 57.461,
+      "min_vocal_rel90_db": -26.26,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 61.535,
+      "end_s": 61.884,
+      "usable_after_s": 61.585,
+      "usable_before_s": 61.834,
+      "min_vocal_rel90_db": -27.19,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 71.655,
+      "end_s": 109.113,
+      "usable_after_s": 71.705,
+      "usable_before_s": 109.063,
+      "min_vocal_rel90_db": -70.99,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 116.06,
+      "end_s": 116.485,
+      "usable_after_s": 116.11,
+      "usable_before_s": 116.435,
+      "min_vocal_rel90_db": -33.48,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 117.459,
+      "end_s": 117.784,
+      "usable_after_s": 117.509,
+      "usable_before_s": 117.734,
+      "min_vocal_rel90_db": -29.25,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 125.031,
+      "end_s": 125.456,
+      "usable_after_s": 125.081,
+      "usable_before_s": 125.406,
+      "min_vocal_rel90_db": -32.3,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 129.029,
+      "end_s": 129.504,
+      "usable_after_s": 129.079,
+      "usable_before_s": 129.454,
+      "min_vocal_rel90_db": -33.93,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 146.621,
+      "end_s": 146.971,
+      "usable_after_s": 146.671,
+      "usable_before_s": 146.921,
+      "min_vocal_rel90_db": -26.14,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 150.994,
+      "end_s": 151.344,
+      "usable_after_s": 151.044,
+      "usable_before_s": 151.294,
+      "min_vocal_rel90_db": -25.97,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 163.888,
+      "end_s": 164.413,
+      "usable_after_s": 163.938,
+      "usable_before_s": 164.363,
+      "min_vocal_rel90_db": -39.97,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 168.511,
+      "end_s": 168.786,
+      "usable_after_s": 168.561,
+      "usable_before_s": 168.736,
+      "min_vocal_rel90_db": -28.06,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 181.53,
+      "end_s": 181.88,
+      "usable_after_s": 181.58,
+      "usable_before_s": 181.83,
+      "min_vocal_rel90_db": -26.48,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 185.903,
+      "end_s": 186.253,
+      "usable_after_s": 185.953,
+      "usable_before_s": 186.203,
+      "min_vocal_rel90_db": -26.75,
+      "preceded_by_voice": true,
+      "followed_by_voice": true
+    },
+    {
+      "start_s": 196.898,
+      "end_s": 199.322,
+      "usable_after_s": 196.948,
+      "usable_before_s": 199.272,
+      "min_vocal_rel90_db": -66.03,
+      "preceded_by_voice": false,
+      "followed_by_voice": false
+    },
+    {
+      "start_s": 199.372,
+      "end_s": 199.722,
+      "usable_after_s": 199.422,
+      "usable_before_s": 199.672,
+      "min_vocal_rel90_db": -64.96,
+      "preceded_by_voice": false,
+      "followed_by_voice": false
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "S001": {
+    "gaps": [],
+    "seconds": 91.3,
+    "estimates": {
+      "CE": 7.7016,
+      "PQ": 8.3905,
+      "Musicality": 4.161,
+      "Naturalness": 3.9166
+    }
+  },
+  "S002": {
+    "gaps": [],
+    "seconds": 157.7,
+    "estimates": {
+      "CE": 7.9843,
+      "PQ": 8.5849,
+      "Musicality": 3.8438,
+      "Naturalness": 3.6797
+    }
+  },
+  "S003": {
+    "gaps": [],
+    "seconds": 77.8,
+    "estimates": {
+      "CE": 7.8368,
+      "PQ": 8.2731,
+      "Musicality": 3.4466,
+      "Naturalness": 3.3859
+    }
+  },
+  "S004": {
+    "gaps": [
+      [
+        80.7,
+        85.3
+      ]
+    ],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.8347,
+      "PQ": 8.2863,
+      "Musicality": 3.6974,
+      "Naturalness": 3.4998
+    }
+  },
+  "S005": {
+    "gaps": [],
+    "seconds": 53.7,
+    "estimates": {
+      "CE": 7.4495,
+      "PQ": 8.2142,
+      "Musicality": 3.6454,
+      "Naturalness": 3.466
+    }
+  },
+  "S006": {
+    "gaps": [],
+    "seconds": 178.8,
+    "estimates": {
+      "CE": 7.5795,
+      "PQ": 7.8746,
+      "Musicality": 2.1052,
+      "Naturalness": 2.0789
+    }
+  },
+  "S007": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 6.4982,
+      "PQ": 7.2511,
+      "Musicality": 2.8355,
+      "Naturalness": 2.8206
+    }
+  },
+  "S008": {
+    "gaps": [],
+    "seconds": 180.1,
+    "estimates": {
+      "CE": 7.7084,
+      "PQ": 8.1953,
+      "Musicality": 3.9198,
+      "Naturalness": 3.736
+    }
+  },
+  "S009": {
+    "gaps": [],
+    "seconds": 89.5,
+    "estimates": {
+      "CE": 7.6463,
+      "PQ": 8.3775,
+      "Musicality": 4.1047,
+      "Naturalness": 3.9148
+    }
+  },
+  "S010": {
+    "gaps": [],
+    "seconds": 50.2,
+    "estimates": {
+      "CE": 7.8193,
+      "PQ": 8.4188,
+      "Musicality": 3.9735,
+      "Naturalness": 3.784
+    }
+  },
+  "S011": {
+    "gaps": [],
+    "seconds": 175.7,
+    "estimates": {
+      "CE": 7.7973,
+      "PQ": 8.3686,
+      "Musicality": 3.3172,
+      "Naturalness": 3.2198
+    }
+  },
+  "S012": {
+    "gaps": [],
+    "seconds": 180.5,
+    "estimates": {
+      "CE": 7.6266,
+      "PQ": 7.8459,
+      "Musicality": 2.2436,
+      "Naturalness": 2.2312
+    }
+  },
+  "S013": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.7364,
+      "PQ": 8.4752,
+      "Musicality": 3.7974,
+      "Naturalness": 3.6664
+    }
+  },
+  "S014": {
+    "gaps": [],
+    "seconds": 134.1,
+    "estimates": {
+      "CE": 7.3152,
+      "PQ": 8.0107,
+      "Musicality": 3.4972,
+      "Naturalness": 3.421
+    }
+  },
+  "S015": {
+    "gaps": [],
+    "seconds": 96.3,
+    "estimates": {
+      "CE": 7.4501,
+      "PQ": 8.2744,
+      "Musicality": 4.3637,
+      "Naturalness": 4.1801
+    }
+  },
+  "S016": {
+    "gaps": [],
+    "seconds": 147.2,
+    "estimates": {
+      "CE": 7.3952,
+      "PQ": 7.385,
+      "Musicality": 1.9977,
+      "Naturalness": 1.9818
+    }
+  },
+  "S017": {
+    "gaps": [],
+    "seconds": 43.1,
+    "estimates": {
+      "CE": 7.4549,
+      "PQ": 8.131,
+      "Musicality": 3.9057,
+      "Naturalness": 3.6884
+    }
+  },
+  "S018": {
+    "gaps": [],
+    "seconds": 195.9,
+    "estimates": {
+      "CE": 7.8338,
+      "PQ": 8.1239,
+      "Musicality": 3.2183,
+      "Naturalness": 3.1299
+    }
+  },
+  "S019": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.6678,
+      "PQ": 8.219,
+      "Musicality": 2.8362,
+      "Naturalness": 2.8063
+    }
+  },
+  "S020": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.1729,
+      "PQ": 8.1963,
+      "Musicality": 3.4999,
+      "Naturalness": 3.3814
+    }
+  },
+  "S021": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.6214,
+      "PQ": 8.3283,
+      "Musicality": 3.7417,
+      "Naturalness": 3.6478
+    }
+  },
+  "S022": {
+    "gaps": [],
+    "seconds": 69.5,
+    "estimates": {
+      "CE": 7.2628,
+      "PQ": 8.4084,
+      "Musicality": 4.6437,
+      "Naturalness": 4.4383
+    }
+  },
+  "S023": {
+    "gaps": [],
+    "seconds": 79.8,
+    "estimates": {
+      "CE": 7.3887,
+      "PQ": 8.33,
+      "Musicality": 4.2165,
+      "Naturalness": 4.0187
+    }
+  },
+  "S024": {
+    "gaps": [],
+    "seconds": 118.4,
+    "estimates": {
+      "CE": 7.3949,
+      "PQ": 8.071,
+      "Musicality": 3.9371,
+      "Naturalness": 3.6915
+    }
+  },
+  "S025": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.3424,
+      "PQ": 8.0963,
+      "Musicality": 3.1151,
+      "Naturalness": 3.0449
+    }
+  },
+  "S026": {
+    "gaps": [],
+    "seconds": 164.8,
+    "estimates": {
+      "CE": 7.7292,
+      "PQ": 8.0799,
+      "Musicality": 2.2622,
+      "Naturalness": 2.2664
+    }
+  },
+  "S027": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.6184,
+      "PQ": 7.8971,
+      "Musicality": 2.3151,
+      "Naturalness": 2.3066
+    }
+  },
+  "S028": {
+    "gaps": [],
+    "seconds": 174.4,
+    "estimates": {
+      "CE": 7.7214,
+      "PQ": 8.1619,
+      "Musicality": 4.4171,
+      "Naturalness": 4.1408
+    }
+  },
+  "S029": {
+    "gaps": [],
+    "seconds": 74.9,
+    "estimates": {
+      "CE": 7.743,
+      "PQ": 8.3707,
+      "Musicality": 3.576,
+      "Naturalness": 3.485
+    }
+  },
+  "S030": {
+    "gaps": [],
+    "seconds": 161.6,
+    "estimates": {
+      "CE": 7.4799,
+      "PQ": 8.1553,
+      "Musicality": 3.074,
+      "Naturalness": 3.0491
+    }
+  },
+  "S031": {
+    "gaps": [],
+    "seconds": 37.6,
+    "estimates": {
+      "CE": 7.5183,
+      "PQ": 8.2627,
+      "Musicality": 3.7337,
+      "Naturalness": 3.5273
+    }
+  },
+  "S032": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.268,
+      "PQ": 7.1201,
+      "Musicality": 2.1796,
+      "Naturalness": 2.1839
+    }
+  },
+  "S033": {
+    "gaps": [],
+    "seconds": 120.0,
+    "estimates": {
+      "CE": 7.1989,
+      "PQ": 6.8689,
+      "Musicality": 1.9627,
+      "Naturalness": 1.9309
+    }
+  },
+  "S034": {
+    "gaps": [],
+    "seconds": 61.9,
+    "estimates": {
+      "CE": 6.7312,
+      "PQ": 8.133,
+      "Musicality": 4.5196,
+      "Naturalness": 4.3167
+    }
+  }
+}

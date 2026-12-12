@@ -1,0 +1,169 @@
+{
+  "day": "2026-12-12",
+  "works": 131,
+  "queries": 274,
+  "indexed_hits": 5169,
+  "uploads": 376,
+  "valid_rates": 338,
+  "reviewed_rows": 307,
+  "explicit_groups": 177,
+  "coverage": {
+    "selected_hits": 110,
+    "artist_or_review": 101,
+    "groups": 81,
+    "explicit_groups": 47,
+    "count_ready": 42,
+    "audio_editions": 7
+  },
+  "measured_audio": 23,
+  "audio_checked_youtube": 0,
+  "credited_genres": 11,
+  "comparisons": {
+    "all": {
+      "works": 81,
+      "pairs": 299,
+      "directional_works": 72,
+      "directional_pairs": 250,
+      "song_mean_reversal": 0.5954,
+      "median_song_rate_fold": 1.712,
+      "median_song_reach_fold": 30.167
+    },
+    "credit": {
+      "works": 47,
+      "pairs": 136,
+      "directional_works": 42,
+      "directional_pairs": 129,
+      "song_mean_reversal": 0.6881,
+      "median_song_rate_fold": 1.712,
+      "median_song_reach_fold": 33.289
+    },
+    "observed": {
+      "works": 42,
+      "pairs": 129,
+      "directional_works": 42,
+      "directional_pairs": 129,
+      "song_mean_reversal": 0.6881,
+      "median_song_rate_fold": 1.712,
+      "median_song_reach_fold": 33.289
+    },
+    "matched": {
+      "works": 3,
+      "pairs": 4,
+      "directional_works": 3,
+      "directional_pairs": 4,
+      "song_mean_reversal": 0.5,
+      "median_song_rate_fold": 2.499,
+      "median_song_reach_fold": 5.154
+    },
+    "matched_channel": {
+      "works": 1,
+      "pairs": 1,
+      "directional_works": 1,
+      "directional_pairs": 1,
+      "song_mean_reversal": 0,
+      "median_song_rate_fold": 1.117,
+      "median_song_reach_fold": 2.802
+    },
+    "matched_20": {
+      "works": 3,
+      "pairs": 4,
+      "directional_works": 3,
+      "directional_pairs": 4,
+      "song_mean_reversal": 0.5,
+      "median_song_rate_fold": 2.499,
+      "median_song_reach_fold": 5.154
+    },
+    "matched_no_anchor": {
+      "works": 3,
+      "pairs": 4,
+      "directional_works": 3,
+      "directional_pairs": 4,
+      "song_mean_reversal": 0.5,
+      "median_song_rate_fold": 2.499,
+      "median_song_reach_fold": 5.154
+    },
+    "matched_jerk": {
+      "works": 1,
+      "pairs": 2,
+      "directional_works": 1,
+      "directional_pairs": 2,
+      "song_mean_reversal": 0.5,
+      "median_song_rate_fold": 1.225,
+      "median_song_reach_fold": 71.782
+    }
+  },
+  "repost_controls": {
+    "all": {
+      "works": 30,
+      "pairs": 46,
+      "directional_works": 28,
+      "directional_pairs": 41,
+      "song_mean_reversal": 0.506,
+      "median_song_rate_fold": 1.604,
+      "median_song_reach_fold": 58.056
+    },
+    "credit": {
+      "works": 26,
+      "pairs": 41,
+      "directional_works": 24,
+      "directional_pairs": 37,
+      "song_mean_reversal": 0.5069,
+      "median_song_rate_fold": 1.477,
+      "median_song_reach_fold": 58.056
+    },
+    "observed": {
+      "works": 24,
+      "pairs": 37,
+      "directional_works": 24,
+      "directional_pairs": 37,
+      "song_mean_reversal": 0.5069,
+      "median_song_rate_fold": 1.477,
+      "median_song_reach_fold": 58.056
+    },
+    "matched": {
+      "works": 8,
+      "pairs": 8,
+      "directional_works": 8,
+      "directional_pairs": 8,
+      "song_mean_reversal": 0.375,
+      "median_song_rate_fold": 1.261,
+      "median_song_reach_fold": 31.26
+    },
+    "matched_channel": {
+      "works": 0,
+      "pairs": 0,
+      "directional_works": 0,
+      "directional_pairs": 0,
+      "song_mean_reversal": null,
+      "median_song_rate_fold": null,
+      "median_song_reach_fold": null
+    },
+    "matched_20": {
+      "works": 7,
+      "pairs": 7,
+      "directional_works": 7,
+      "directional_pairs": 7,
+      "song_mean_reversal": 0.4286,
+      "median_song_rate_fold": 1.261,
+      "median_song_reach_fold": 46.711
+    },
+    "matched_no_anchor": {
+      "works": 2,
+      "pairs": 2,
+      "directional_works": 2,
+      "directional_pairs": 2,
+      "song_mean_reversal": 0.5,
+      "median_song_rate_fold": 2.569,
+      "median_song_reach_fold": 6.09
+    },
+    "matched_jerk": {
+      "works": 0,
+      "pairs": 0,
+      "directional_works": 0,
+      "directional_pairs": 0,
+      "song_mean_reversal": null,
+      "median_song_rate_fold": null,
+      "median_song_reach_fold": null
+    }
+  }
+}

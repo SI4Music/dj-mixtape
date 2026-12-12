@@ -1,0 +1,251 @@
+{
+  "schema": "context-study-1",
+  "title": "Thành Đô",
+  "histories": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "clips": [
+    [
+      205.98,
+      206.92381
+    ],
+    [
+      218.27844,
+      219.22225
+    ],
+    [
+      256.35625,
+      257.30006
+    ]
+  ],
+  "cues": [
+    206.12,
+    218.418438
+  ],
+  "target": 256.49625,
+  "seconds": 261,
+  "short_start": 248,
+  "fade": 0.035,
+  "cue_labels": [
+    "C5 E5 F5",
+    "C5 F5 E5"
+  ],
+  "end_labels": [
+    "C5 E5 F5",
+    "C5 F5 E5",
+    "Space"
+  ],
+  "prints": [
+    {
+      "tag": "cue0-reply0",
+      "score": "95ac8feac8f1d952bbae2559a26d7e010053e728679555d50276083803521a18",
+      "audio": "10d63f3705f79a15375eb09c70063a49abfc5f818a99abe13a391e1078993d81",
+      "lufs": -15.0,
+      "peak": -4.5,
+      "positive": 12,
+      "checked": 12,
+      "minimum": 0.07435
+    },
+    {
+      "tag": "cue0-reply1",
+      "score": "173364693713a9566e9d159dc936defbbe7d827582f2447784a927dd8bbd47a0",
+      "audio": "61be0d45c87cf46fcea55126ee9b18ff9718cfecb3b399939d1db86c70f28472",
+      "lufs": -15.0,
+      "peak": -4.5,
+      "positive": 12,
+      "checked": 12,
+      "minimum": 0.07435
+    },
+    {
+      "tag": "cue1-reply0",
+      "score": "a4857ac5488d137d5e30e38b13c369d66ec45ec8fadbc358105f4a1641da6d0a",
+      "audio": "605811ab45cdfd2b248dce70b95a9ab3b62fbf82997244152dbceda0b91a0d30",
+      "lufs": -15.0,
+      "peak": -4.5,
+      "positive": 12,
+      "checked": 12,
+      "minimum": 0.07804
+    },
+    {
+      "tag": "cue1-reply1",
+      "score": "5f05a8e9f4bb4cede56b4e545fd5876b29ecbce72703366d48bdc39425aca4dd",
+      "audio": "810f115f7e2f5ff0446cc6413459eaacef49af791ddcab6f4a2a10ff9e5841a3",
+      "lufs": -15.0,
+      "peak": -4.5,
+      "positive": 12,
+      "checked": 12,
+      "minimum": 0.07804
+    },
+    {
+      "tag": "space",
+      "score": "def1a784fe990a9d943e5068ff62e18cd9c9a4e4b4ed2de1283128243d25e0b5",
+      "audio": "e39db68f6e51a33b869a0c1a0cc523022772fcc0d9e8d53d8f53c55d74287551",
+      "lufs": -15.0,
+      "peak": -4.5
+    }
+  ],
+  "trace": {
+    "mixed_order": {
+      "histories": [
+        "AB",
+        "BA"
+      ],
+      "bits": [
+        [
+          9.4176,
+          9.42511
+        ],
+        [
+          9.4176,
+          9.42511
+        ]
+      ],
+      "order_effect": 0.0
+    },
+    "conditions": [
+      {
+        "cue": 0,
+        "reply": 0,
+        "previous_statements": 9,
+        "bar": 181,
+        "last_cue_s": 218.418438,
+        "cadence": 77
+      },
+      {
+        "cue": 0,
+        "reply": 1,
+        "previous_statements": 9,
+        "bar": 181,
+        "last_cue_s": 218.418438,
+        "cadence": 76
+      },
+      {
+        "cue": 1,
+        "reply": 0,
+        "previous_statements": 9,
+        "bar": 181,
+        "last_cue_s": 218.418438,
+        "cadence": 77
+      },
+      {
+        "cue": 1,
+        "reply": 1,
+        "previous_statements": 9,
+        "bar": 181,
+        "last_cue_s": 218.418438,
+        "cadence": 76
+      }
+    ],
+    "windows": {
+      "prior": {
+        "bits": [
+          [
+            9.89835,
+            11.18297
+          ],
+          [
+            9.89835,
+            11.18297
+          ]
+        ],
+        "mismatch_cost": -0.0
+      },
+      "last_eight_bars": {
+        "bits": [
+          [
+            9.89835,
+            11.18297
+          ],
+          [
+            9.89835,
+            11.18297
+          ]
+        ],
+        "mismatch_cost": -0.0
+      },
+      "all_statements": {
+        "bits": [
+          [
+            8.41184,
+            11.08884
+          ],
+          [
+            11.68199,
+            8.47845
+          ]
+        ],
+        "mismatch_cost": 2.94028
+      },
+      "without_cues": {
+        "bits": [
+          [
+            11.3236,
+            10.73045
+          ],
+          [
+            11.3236,
+            10.73045
+          ]
+        ],
+        "mismatch_cost": -0.0
+      },
+      "cue_only": {
+        "bits": [
+          [
+            7.42973,
+            11.67346
+          ],
+          [
+            10.38885,
+            7.94159
+          ]
+        ],
+        "mismatch_cost": 3.3455
+      }
+    },
+    "judgment": null
+  },
+  "dimensions": [
+    "fit",
+    "recognition",
+    "surprise",
+    "release",
+    "enjoyment"
+  ],
+  "gain": -4.0,
+  "base_levels": {
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  "base_hash": "8d856a4685033e56b85742703b43f25b2240eaee6469692512ba1913ecf0a1cf",
+  "patch_hashes": [
+    [
+      "fbbb3902d0c80923fb3036c3af1dd9d76392ba9f93b2c8f636bd86b91e6c9bcd"
+    ],
+    [
+      "018314167d855bb33b2e49561e83265c0a9737635afc385066de55c94331b677"
+    ],
+    [
+      "df6b1560d11bf41870a585c46d922344a65d89e3e336c9e110bf8dc09b20f862",
+      "509003a96f53dce3500f2892c8d94069d42de1d7d610816c82ed849a7f8c3d15"
+    ]
+  ],
+  "study": "f33788ed673611e40db70fad332030297a7ba9c14c23f71683ab480c2172e1ef"
+}

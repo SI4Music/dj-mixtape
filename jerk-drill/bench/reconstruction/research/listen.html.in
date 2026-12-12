@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#151a1c"><title>Kick and 808 · Drill Bench</title>
+<link rel="stylesheet" href="../listen.css"><link rel="stylesheet" href="research.css"></head><body><main>
+<header><a href="../index.html">Drill Bench</a> <span>/ Kick and 808</span></header>
+<h1>Kick and 808</h1><p>Follow a low hit from its attack into the next sung phrase. Compare the released drill mix with the earlier and revised reconstructions at matched playback loudness.</p>
+<label for="song">Recording</label><select id="song"></select>
+<div class="row modes"><button id="excerpt" type="button">Excerpt</button><button id="full" type="button">Full song</button><button id="blind" type="button">Blind listening</button></div>
+<section class="deck" aria-label="Playback comparison"><p id="edition"></p><div class="row" id="versions"></div>
+<div id="transport"><div class="row line"><button type="button" id="play">Play</button>
+<label class="inline"><input id="loop" type="checkbox" checked> Loop excerpt</label><output id="clock">0:00</output></div>
+<input type="range" id="seek" min="0" max="12" step=".01" value="0" aria-label="Position in excerpt"></div>
+<audio controls id="audio" preload="none" hidden></audio><p class="small" id="status" role="status"></p></section>
+<section id="ballot" hidden><h2 id="trial-heading"></h2><p>Compare both versions with the published release. Listen for at least two seconds per version before voting.</p>
+<label for="pocket">Which version places the low accents closer to the release?</label><select id="pocket"></select>
+<label for="vocal">Which version makes the vocal easier to follow?</label><select id="vocal"></select>
+<details><summary>Listening notes</summary><label for="device">Playback system</label><select id="device"><option>Unspecified</option><option>Headphones</option><option>Stereo speakers</option><option>Phone speaker</option><option>Other</option></select>
+<label for="note">What did you hear?</label><textarea id="note" rows="2" maxlength="500"></textarea></details>
+<button id="vote" disabled type="button">Save and continue</button></section><div role="status" id="outcome"></div>
+<section id="study"><h2>At this passage</h2><p id="case-note"></p><div id="component" class="row"></div>
+<p class="links"><a id="score">Download this edit score</a><a id="old-room">Original and release comparison</a><a id="release" target="_blank" rel="noopener">Published release</a></p></section>
+<footer><p class="links"><a href="report.html">Study results</a><a href="evidence.html">Research review</a><a href="research-packet.zip" download>Research data and scores</a><a href="../jerk-drill.zip" download>English production skill</a></p>
+<button id="export" type="button" hidden>Export listening responses</button></footer>
+<script id="research-data" type="application/json">__DATA__</script><script src="../recordings.js"></script><script src="player.js"></script>
+</main></body></html>

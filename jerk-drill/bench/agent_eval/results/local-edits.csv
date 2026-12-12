@@ -1,0 +1,31 @@
+card,case_id,action,metric,before_cue_s,after_cue_s,local_change_db
+P303AD5,db-1890ef317b,bed,bed under active vocal,3.94,3.94,-1.793
+P303AD5,db-1890ef317b,bed,bed under active vocal,5.62,5.62,-1.799
+P9E2F54,db-731eb26433,bed,bed under active vocal,0.88,0.88,-1.8
+P9E2F54,db-731eb26433,bed,bed under active vocal,9.76,9.76,-1.8
+P16F468,db-6bbc63b179,bass_short,bass tail at vocal entry,6.88,6.88,-23.919
+P16F468,db-6bbc63b179,bass_short,bass tail at vocal entry,9.332,9.332,-21.793
+PF369F1,db-2b648888e9,bass_short,bass tail at vocal entry,1.281,1.281,-22.54
+PF369F1,db-2b648888e9,bass_short,bass tail at vocal entry,2.846,2.846,-13.251
+P64E278,db-61abc16f7e,kick,vocal energy at moved kick,0.709,0.811,-11.208
+P64E278,db-61abc16f7e,kick,vocal energy at moved kick,8.412,8.514,-18.168
+P64E278,db-61abc16f7e,kick,vocal energy at moved kick,12.264,12.365,-14.299
+P697296,db-6aee8c1604,bed,bed under active vocal,7.6,7.6,-1.644
+P697296,db-6aee8c1604,bed,bed under active vocal,10.84,10.84,-1.588
+PA22856,db-fc0c1b56c2,bed,bed under active vocal,3.64,3.64,-1.8
+PA22856,db-fc0c1b56c2,bed,bed under active vocal,5.2,5.2,-1.8
+PCB51CB,db-1fbd46bad3,kick,vocal energy at moved kick,1.926,2.027,-7.389
+PCB51CB,db-1fbd46bad3,kick,vocal energy at moved kick,3.953,4.054,-11.958
+PCB51CB,db-1fbd46bad3,kick,vocal energy at moved kick,5.777,5.878,-11.162
+P74CB56,db-f58f8e536c,bass_short,bass tail at vocal entry,5.25,5.25,-14.713
+P74CB56,db-f58f8e536c,bass_short,bass tail at vocal entry,11.736,11.736,-16.339
+P67FF13,db-d399d76e90,bed,bed under active vocal,5.5,5.5,-1.8
+P67FF13,db-d399d76e90,bed,bed under active vocal,6.76,6.76,-1.8
+P8AB7B6,db-7ad0d0b392,kick,vocal energy at moved kick,1.014,0.912,-10.157
+P8AB7B6,db-7ad0d0b392,kick,vocal energy at moved kick,2.534,2.635,-7.506
+P8AB7B6,db-7ad0d0b392,kick,vocal energy at moved kick,8.412,8.514,-7.057
+P73786D,db-962efe2efd,bed,bed under active vocal,6.28,6.28,-1.701
+P73786D,db-962efe2efd,bed,bed under active vocal,8.44,8.44,-1.8
+PF26884,db-4a3f970fcc,kick,vocal energy at moved kick,4.257,4.155,-24.557
+PF26884,db-4a3f970fcc,kick,vocal energy at moved kick,7.5,7.399,-9.496
+PF26884,db-4a3f970fcc,kick,vocal energy at moved kick,12.264,12.162,-14.439

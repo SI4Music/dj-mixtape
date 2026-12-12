@@ -1,0 +1,721 @@
+{
+  "schema": "performance-layers-1",
+  "inputs": {
+    "composition": "a4857ac5488d137d5e30e38b13c369d66ec45ec8fadbc358105f4a1641da6d0a",
+    "master": "605811ab45cdfd2b248dce70b95a9ab3b62fbf82997244152dbceda0b91a0d30",
+    "brief": "045cbe85f9653a6a982b13b5660b84e5fb123c1443d2c1456eb41ca136c3e908",
+    "lead": "3c83daf87837ca311a5919ac564fcbc6fbdea8b998e7ead0611881ba8e138264",
+    "effects": null,
+    "previous": "455a46012a05cee391a003f846cfda4cb71ee518c43c6e8790bc6b39d855f3be"
+  },
+  "duck_db": {
+    "double": 1.4,
+    "echo": 11.5,
+    "bloom": 8.1,
+    "glass": 4.5,
+    "room": 6.4,
+    "brush": 6,
+    "grit": 0
+  },
+  "trim_db": {
+    "motion": 0,
+    "focus": 0,
+    "double": 0.3,
+    "echo": 0,
+    "bloom": 0,
+    "glass": 0,
+    "room": -0.5,
+    "brush": 0,
+    "grit": -1.2
+  },
+  "events": [
+    {
+      "bus": "motion",
+      "source": "image",
+      "start": 5.8,
+      "end": 293.0,
+      "db": -4.7,
+      "why": "Pull back only strong side excursions. Leave the centre alone.",
+      "seed": 9000
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 8.0,
+      "end": 23.9,
+      "db": -1.57,
+      "why": "Start close, leave room for the singer to enter.",
+      "seed": 6001
+    },
+    {
+      "bus": "glass",
+      "source": "bed",
+      "start": 16.92,
+      "end": 19.69,
+      "db": -8,
+      "why": "Hold the instrumental chord over the last small pickup.",
+      "seed": 6002,
+      "source_at": 17.03,
+      "take": 0.216
+    },
+    {
+      "bus": "focus",
+      "source": "bed",
+      "start": 22.0,
+      "end": 294.0,
+      "db": -3.65,
+      "why": "Key the backing midrange to vocal articulation. Keep direct vocal fixed.",
+      "seed": 6000
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 37.673,
+      "end": 38.28,
+      "db": -6.2,
+      "why": "One question in the first long breath.",
+      "seed": 6003,
+      "source_at": 37.455,
+      "take": 0.204,
+      "pan": 0.58
+    },
+    {
+      "bus": "motion",
+      "source": "drums",
+      "start": 45.15,
+      "end": 46.55,
+      "db": -9,
+      "why": "Keep the lead-in open.",
+      "seed": 6005
+    },
+    {
+      "bus": "bloom",
+      "source": "lead",
+      "start": 45.26,
+      "end": 46.545,
+      "db": -6.0,
+      "why": "Reveal the first held vowel backwards before the full voice enters.",
+      "seed": 6004,
+      "source_at": 47.08,
+      "take": 0.19
+    },
+    {
+      "bus": "motion",
+      "source": "body",
+      "start": 46.5,
+      "end": 283.7,
+      "db": -1.24,
+      "why": "Clear a little low midrange on the backing, leaving the vocal body intact.",
+      "seed": 9001
+    },
+    {
+      "bus": "motion",
+      "source": "air",
+      "start": 46.5,
+      "end": 59.16,
+      "db": 1.9,
+      "why": "Bring back a little of the original top between sung lines.",
+      "seed": 9002
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 49.27,
+      "end": 51.03,
+      "db": -13,
+      "why": "Widen only the last part of the response.",
+      "seed": 6006
+    },
+    {
+      "bus": "motion",
+      "source": "top",
+      "start": 59.25,
+      "end": 62.1,
+      "db": -5,
+      "why": "Move the hats behind the inhale.",
+      "seed": 6008
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 59.27,
+      "end": 62.11,
+      "db": -2.24,
+      "why": "Collapse the approach to the first hook gently.",
+      "seed": 6007
+    },
+    {
+      "bus": "bloom",
+      "source": "lead",
+      "start": 60.91,
+      "end": 62.084,
+      "db": -5.5,
+      "why": "Swell into the first hook, stop before the first syllable.",
+      "seed": 6009,
+      "source_at": 62.35,
+      "take": 0.19
+    },
+    {
+      "bus": "motion",
+      "source": "air",
+      "start": 62.11,
+      "end": 112.87,
+      "db": 2.75,
+      "why": "Let the backing breathe on hook one. Yield under consonants.",
+      "seed": 9003
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 64.13,
+      "end": 65.71,
+      "db": -11.7,
+      "why": "Mark the first hook line.",
+      "seed": 6010
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 67.08,
+      "end": 68.61,
+      "db": -13.4,
+      "why": "A softer repeat, then thin out.",
+      "seed": 6011
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 70.53,
+      "end": 76.23,
+      "db": -1.68,
+      "why": "Close the sides during the lighter line.",
+      "seed": 6014
+    },
+    {
+      "bus": "motion",
+      "source": "drums",
+      "start": 70.545,
+      "end": 76.24,
+      "db": -6.0,
+      "why": "The first statement belongs to the singer.",
+      "seed": 6013
+    },
+    {
+      "bus": "motion",
+      "source": "kick",
+      "start": 70.55,
+      "end": 76.23,
+      "db": -20,
+      "why": "Let the bass lead the first four bars with the pulse still moving.",
+      "seed": 6012
+    },
+    {
+      "bus": "glass",
+      "source": "bed",
+      "start": 70.57,
+      "end": 73.31,
+      "db": -9.1,
+      "why": "Harmonic shadow on the first F, dissolving before the G.",
+      "seed": 6015,
+      "source_at": 70.782,
+      "take": 0.216
+    },
+    {
+      "bus": "motion",
+      "source": "top",
+      "start": 76.24,
+      "end": 84.68,
+      "db": 3.1,
+      "why": "Restore brightness when the kick comes back.",
+      "seed": 6016
+    },
+    {
+      "bus": "room",
+      "source": "snare",
+      "start": 79.035,
+      "end": 84.66,
+      "db": -8.5,
+      "why": "Let the snare find a short room halfway through.",
+      "seed": 6017
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 88.44,
+      "end": 89.98,
+      "db": -13,
+      "why": "Release the double before the three-note answer.",
+      "seed": 6018
+    },
+    {
+      "bus": "grit",
+      "source": "sub",
+      "start": 95.96,
+      "end": 101.62,
+      "db": -9.0,
+      "why": "Reveal glides on the small speaker for one line.",
+      "seed": 6019
+    },
+    {
+      "bus": "motion",
+      "source": "bed",
+      "start": 107.21,
+      "end": 112.9,
+      "db": -1.15,
+      "why": "Make room for the five string notes.",
+      "seed": 6020
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 112.49,
+      "end": 113.78,
+      "db": -8,
+      "why": "Allow the last held vowel to ring into the instrumental.",
+      "seed": 6021,
+      "source_at": 112.03,
+      "take": 0.204,
+      "pan": -0.6
+    },
+    {
+      "bus": "motion",
+      "source": "kick",
+      "start": 112.92,
+      "end": 118.52,
+      "db": -10,
+      "why": "A half-lit instrumental opening.",
+      "seed": 6022
+    },
+    {
+      "bus": "glass",
+      "source": "bed",
+      "start": 124.19,
+      "end": 126.98,
+      "db": -8.4,
+      "why": "Hold just one chord from the instrumental.",
+      "seed": 6023,
+      "source_at": 124.32,
+      "take": 0.216
+    },
+    {
+      "bus": "motion",
+      "source": "air",
+      "start": 129.78,
+      "end": 151.0,
+      "db": 1.8,
+      "why": "Lift the instrumental after the turnaround.",
+      "seed": 9004
+    },
+    {
+      "bus": "room",
+      "source": "snare",
+      "start": 129.81,
+      "end": 135.43,
+      "db": -8,
+      "why": "Pull the snare closer before the next verse.",
+      "seed": 6024
+    },
+    {
+      "bus": "bloom",
+      "source": "lead",
+      "start": 137.0,
+      "end": 138.33,
+      "db": -6.3,
+      "why": "Preview the vowel that opens the second verse.",
+      "seed": 6025,
+      "source_at": 138.655,
+      "take": 0.19
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 145.87,
+      "end": 147.34,
+      "db": -13.2,
+      "why": "A brief change of distance in the verse.",
+      "seed": 6026
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 150.99,
+      "end": 153.85,
+      "db": -2.8,
+      "why": "Frame the second entrance in a narrower field.",
+      "seed": 6027
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 152.468,
+      "end": 152.998,
+      "db": -6,
+      "why": "A short call in the rest. No overlap with the pickup.",
+      "seed": 6028,
+      "source_at": 152.245,
+      "take": 0.204,
+      "pan": 0.56
+    },
+    {
+      "bus": "brush",
+      "source": "snare",
+      "start": 153.26,
+      "end": 153.866,
+      "db": -4.8,
+      "why": "Turn the next backbeat into a reverse pickup and three flams.",
+      "seed": 6029,
+      "source_at": 154.2752,
+      "take": 0.195
+    },
+    {
+      "bus": "room",
+      "source": "snare",
+      "start": 153.85,
+      "end": 169.37,
+      "db": -7.55,
+      "why": "Bring back the room early this time.",
+      "seed": 6030
+    },
+    {
+      "bus": "motion",
+      "source": "air",
+      "start": 153.88,
+      "end": 205.85,
+      "db": 3.15,
+      "why": "Give the heavier return more top without lifting the vocal esses.",
+      "seed": 9005
+    },
+    {
+      "bus": "motion",
+      "source": "top",
+      "start": 153.9,
+      "end": 169.32,
+      "db": 3.1,
+      "why": "Brighter hats for the second statement.",
+      "seed": 6033
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 154.01,
+      "end": 155.12,
+      "db": -12,
+      "why": "Catch only the first vowel of the answer.",
+      "seed": 6031
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 157.24,
+      "end": 158.64,
+      "db": -13,
+      "why": "Accent the high point without making a permanent chorus.",
+      "seed": 6032
+    },
+    {
+      "bus": "motion",
+      "source": "kick",
+      "start": 160.88,
+      "end": 169.39,
+      "db": 1.6,
+      "why": "Let the kick through where the first statement held it back.",
+      "seed": 6034
+    },
+    {
+      "bus": "grit",
+      "source": "sub",
+      "start": 160.89,
+      "end": 172.23,
+      "db": -6.9,
+      "why": "Answer the earlier chord haze with audible bass harmonics.",
+      "seed": 6035
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 160.975,
+      "end": 162.51,
+      "db": -12.5,
+      "why": "Double the matching line the second time only.",
+      "seed": 6036
+    },
+    {
+      "bus": "brush",
+      "source": "snare",
+      "start": 174.52,
+      "end": 175.005,
+      "db": -6.3,
+      "why": "An abbreviated pickup after the heavy line.",
+      "seed": 6037,
+      "source_at": 179.6529,
+      "take": 0.195
+    },
+    {
+      "bus": "motion",
+      "source": "drums",
+      "start": 180.655,
+      "end": 182.06,
+      "db": -7,
+      "why": "Short break in the heavy groove.",
+      "seed": 6038
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 193.338,
+      "end": 194.14,
+      "db": -6.9,
+      "why": "Throw the end into the open half second.",
+      "seed": 6039,
+      "source_at": 192.979,
+      "take": 0.204,
+      "pan": -0.62
+    },
+    {
+      "bus": "motion",
+      "source": "bed",
+      "start": 205.88,
+      "end": 206.935,
+      "db": -1.6,
+      "why": "Set the backing behind the first reversed motif.",
+      "seed": 6040
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 210.342,
+      "end": 213.13,
+      "db": -1.96,
+      "why": "Narrow the approach. No drum fill on this entrance.",
+      "seed": 6041
+    },
+    {
+      "bus": "bloom",
+      "source": "lead",
+      "start": 211.62,
+      "end": 213.145,
+      "db": -5.3,
+      "why": "A longer reverse vowel on the third hook.",
+      "seed": 6042,
+      "source_at": 213.19,
+      "take": 0.19
+    },
+    {
+      "bus": "grit",
+      "source": "sub",
+      "start": 213.12,
+      "end": 218.31,
+      "db": -8.25,
+      "why": "Keep some bass colour under the new harmony.",
+      "seed": 6043
+    },
+    {
+      "bus": "motion",
+      "source": "top",
+      "start": 213.15,
+      "end": 224.43,
+      "db": 3.1,
+      "why": "Reintroduce the upper cymbals.",
+      "seed": 6045
+    },
+    {
+      "bus": "motion",
+      "source": "air",
+      "start": 213.15,
+      "end": 248.28,
+      "db": 2.45,
+      "why": "Keep the central passage light above the room.",
+      "seed": 9006
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 214.2,
+      "end": 215.73,
+      "db": -12.8,
+      "why": "Double only the answer.",
+      "seed": 6044
+    },
+    {
+      "bus": "motion",
+      "source": "bed",
+      "start": 218.3,
+      "end": 219.17,
+      "db": -1.6,
+      "why": "Keep the second motif audible.",
+      "seed": 6046
+    },
+    {
+      "bus": "room",
+      "source": "snare",
+      "start": 220.175,
+      "end": 224.42,
+      "db": -8.5,
+      "why": "Place the room on the exit instead of the entrance.",
+      "seed": 6047
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 226.897,
+      "end": 227.406,
+      "db": -7.4,
+      "why": "A single short answer across a breath.",
+      "seed": 6048,
+      "source_at": 226.535,
+      "take": 0.204,
+      "pan": 0.53
+    },
+    {
+      "bus": "glass",
+      "source": "bed",
+      "start": 237.17,
+      "end": 239.86,
+      "db": -9.55,
+      "why": "Let the A minor backing hang behind the verse.",
+      "seed": 6049,
+      "source_at": 237.245,
+      "take": 0.216
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 245.145,
+      "end": 246.46,
+      "db": -13.8,
+      "why": "Widen the line before the last pullback.",
+      "seed": 6050
+    },
+    {
+      "bus": "motion",
+      "source": "drums",
+      "start": 248.42,
+      "end": 254.055,
+      "db": -2.55,
+      "why": "Reduce the last verse without muting the pulse.",
+      "seed": 6051
+    },
+    {
+      "bus": "motion",
+      "source": "sides",
+      "start": 254.09,
+      "end": 256.886,
+      "db": -1.68,
+      "why": "Keep the motif central. No throw into this gap.",
+      "seed": 6053
+    },
+    {
+      "bus": "motion",
+      "source": "bed",
+      "start": 255.52,
+      "end": 256.885,
+      "db": -2.3,
+      "why": "Reserve the sung gap for the changed pluck order.",
+      "seed": 6052
+    },
+    {
+      "bus": "brush",
+      "source": "snare",
+      "start": 257.785,
+      "end": 258.317,
+      "db": -5.3,
+      "why": "Wait until both halves of the pluck reply have finished.",
+      "seed": 6054,
+      "source_at": 258.74,
+      "take": 0.195
+    },
+    {
+      "bus": "grit",
+      "source": "sub",
+      "start": 258.31,
+      "end": 269.57,
+      "db": -7.65,
+      "why": "Final bass colour alongside the backbeat.",
+      "seed": 6056
+    },
+    {
+      "bus": "motion",
+      "source": "air",
+      "start": 258.33,
+      "end": 282.01,
+      "db": 3,
+      "why": "A final bright opening. Let the outro darken.",
+      "seed": 9007
+    },
+    {
+      "bus": "room",
+      "source": "snare",
+      "start": 258.335,
+      "end": 269.63,
+      "db": -7.4,
+      "why": "Reopen the short room on the final hook.",
+      "seed": 6055
+    },
+    {
+      "bus": "motion",
+      "source": "top",
+      "start": 258.335,
+      "end": 269.64,
+      "db": 3.1,
+      "why": "Open the hats with the last room.",
+      "seed": 6057
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 258.545,
+      "end": 260.31,
+      "db": -11.8,
+      "why": "A single wide answer after the last drop.",
+      "seed": 6058
+    },
+    {
+      "bus": "double",
+      "source": "lead",
+      "start": 264.08,
+      "end": 266.03,
+      "db": -12.55,
+      "why": "Final double before the singer returns to centre.",
+      "seed": 6059
+    },
+    {
+      "bus": "motion",
+      "source": "drums",
+      "start": 276.665,
+      "end": 280.72,
+      "db": -4,
+      "why": "Start the exit by lowering drums.",
+      "seed": 6060
+    },
+    {
+      "bus": "echo",
+      "source": "lead",
+      "start": 286.142,
+      "end": 286.93,
+      "db": -8.4,
+      "why": "A last off-centre reflection.",
+      "seed": 6061,
+      "source_at": 285.6,
+      "take": 0.204,
+      "pan": -0.52
+    },
+    {
+      "bus": "glass",
+      "source": "bed",
+      "start": 295.63,
+      "end": 298.97,
+      "db": -10.8,
+      "why": "Let the backing dissolve after the last vocal.",
+      "seed": 6062,
+      "source_at": 295.735,
+      "take": 0.216
+    }
+  ],
+  "withheld": [
+    {
+      "bus": "echo",
+      "start": 256.005,
+      "reason": "The composed pluck already answers here."
+    }
+  ]
+}

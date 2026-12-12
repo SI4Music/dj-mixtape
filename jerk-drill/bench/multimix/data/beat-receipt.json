@@ -1,0 +1,192 @@
+{
+  "model": "Beat This! small0",
+  "checkpoint_sha256": "6074be2c4d490c5f6101fcc374a1ec72ae93456e23bb6019783b849f5dc7d47b",
+  "upstream": "https://github.com/CPJKU/beat_this",
+  "runtime": "2.8.0+cpu",
+  "tracks": {
+    "0S3ukBfTyE4y": {
+      "samples": 8511210,
+      "source_sha256": "6ff647e375e3013219d00d250d8d2a60c5cf33b31301c99f1ee9859cffa67fe9",
+      "beat_count": 369,
+      "downbeat_count": 87,
+      "median_interval_s": 0.48,
+      "median_interval_bpm": 125.0
+    },
+    "5ktqK6lp3AUY": {
+      "samples": 5749905,
+      "source_sha256": "cc065b815ec271ca8f82f25a2c129e9bb7a89042dc2c2e0342f4fb1e60307d75",
+      "beat_count": 183,
+      "downbeat_count": 45,
+      "median_interval_s": 0.8,
+      "median_interval_bpm": 75.0
+    },
+    "7H6pHKQozV67": {
+      "samples": 6882750,
+      "source_sha256": "c42b1e642aab4633cf84ff9ad37a4b30378fd06a3e76121d48fda74210a4de44",
+      "beat_count": 334,
+      "downbeat_count": 87,
+      "median_interval_s": 0.4,
+      "median_interval_bpm": 150.0
+    },
+    "7bfjwItqRxz2": {
+      "samples": 8056307,
+      "source_sha256": "5327fbcfd3ac5cdf2002729609b1d52fa84ba49ef370b3446956a4e7b322d999",
+      "beat_count": 389,
+      "downbeat_count": 97,
+      "median_interval_s": 0.46,
+      "median_interval_bpm": 130.43
+    },
+    "DuK1WQuAteF1": {
+      "samples": 7573115,
+      "source_sha256": "bcc9f9d668b7377fecd2481a52f534874b6230fcb35d73c44b9a72fcd2c1de07",
+      "beat_count": 183,
+      "downbeat_count": 46,
+      "median_interval_s": 0.92,
+      "median_interval_bpm": 65.22
+    },
+    "FOQ37jAAgqnH": {
+      "samples": 7235778,
+      "source_sha256": "3494e18aa1e337f60f67a84bdd284e2c355090fb9947781a09d69ff0d1944b47",
+      "beat_count": 247,
+      "downbeat_count": 69,
+      "median_interval_s": 0.8,
+      "median_interval_bpm": 75.0
+    },
+    "KUUziOWCX5m8": {
+      "samples": 8888405,
+      "source_sha256": "1cb576d0ad2e499ad1c3aa4ba789176d8dcec33c7eecb9f6ad332bf3311dc3b7",
+      "beat_count": 362,
+      "downbeat_count": 91,
+      "median_interval_s": 0.54,
+      "median_interval_bpm": 111.11
+    },
+    "MG6UCRpNSqJs": {
+      "samples": 8239401,
+      "source_sha256": "7eb48e3603f32ce2408118f0d48533ce2125e4eeaf74354c397335e899946d83",
+      "beat_count": 331,
+      "downbeat_count": 83,
+      "median_interval_s": 0.56,
+      "median_interval_bpm": 107.14
+    },
+    "QOw2rkO0yMYF": {
+      "samples": 11529761,
+      "source_sha256": "02c86f4aa8ca9bd03df89ff1770c5b8a1a673fe1827f985f7dde5f72cd2ab179",
+      "beat_count": 322,
+      "downbeat_count": 87,
+      "median_interval_s": 0.8,
+      "median_interval_bpm": 75.0
+    },
+    "W2NHaWRvlTbM": {
+      "samples": 8255393,
+      "source_sha256": "0ae39d648bd4a21d48b17999702ffe8aaed59be255208dce2ea0d82e1723c2dc",
+      "beat_count": 314,
+      "downbeat_count": 85,
+      "median_interval_s": 0.46,
+      "median_interval_bpm": 130.43
+    },
+    "XJTfVthWOhH6": {
+      "samples": 8710319,
+      "source_sha256": "bd32d0ae39f5349e7a5fe2d1ce0070f6a3fa54959dbcbe9a3b6956bb6dc1de7d",
+      "beat_count": 361,
+      "downbeat_count": 93,
+      "median_interval_s": 0.42,
+      "median_interval_bpm": 142.86
+    },
+    "XRJ55RUgVtim": {
+      "samples": 7573115,
+      "source_sha256": "12f0add662c0640a3a8e7619ef5da452ac50b2346e4102a498b32c9ba4ca22b6",
+      "beat_count": 183,
+      "downbeat_count": 45,
+      "median_interval_s": 0.92,
+      "median_interval_bpm": 65.22
+    },
+    "cO4eXehhMJzq": {
+      "samples": 8469671,
+      "source_sha256": "f5cd303bc09a0c34a99198debde0c3273eb83946386031f75320644ac979c228",
+      "beat_count": 227,
+      "downbeat_count": 61,
+      "median_interval_s": 0.82,
+      "median_interval_bpm": 73.17
+    },
+    "cuembI6VO5wk": {
+      "samples": 8093864,
+      "source_sha256": "db5254de2a302c11b7cabc5ff78906f0c1760fd186f7f985ddac8b7878911da8",
+      "beat_count": 215,
+      "downbeat_count": 54,
+      "median_interval_s": 0.84,
+      "median_interval_bpm": 71.43
+    },
+    "d1POkzzXOg3W": {
+      "samples": 6895616,
+      "source_sha256": "4851b9345d54ffbba6fe68d72359e1d7fc9b8ea57aa03087b68dd1a144cecf4e",
+      "beat_count": 219,
+      "downbeat_count": 59,
+      "median_interval_s": 0.88,
+      "median_interval_bpm": 68.18
+    },
+    "d3cQDIgy7pfG": {
+      "samples": 6616044,
+      "source_sha256": "7dd69a9b965ebc42f0a5ff107dacc276f9df4de7caca561eef3b2b16330ae553",
+      "beat_count": 329,
+      "downbeat_count": 71,
+      "median_interval_s": 0.46,
+      "median_interval_bpm": 130.43
+    },
+    "eKRyC8JYZzdd": {
+      "samples": 7971075,
+      "source_sha256": "e75bfddef8711d1db7a1d02b3dc843b44c9d8e8550641e4ebf3312d0d272f800",
+      "beat_count": 243,
+      "downbeat_count": 70,
+      "median_interval_s": 0.92,
+      "median_interval_bpm": 65.22
+    },
+    "j4xJMwrTEiKd": {
+      "samples": 8394207,
+      "source_sha256": "99668618a3abc7e758bdd8b9332a324554528e2c009ff2e5cd8d06ee30d85429",
+      "beat_count": 368,
+      "downbeat_count": 102,
+      "median_interval_s": 0.42,
+      "median_interval_bpm": 142.86
+    },
+    "mRBFQBsmyqGQ": {
+      "samples": 7083767,
+      "source_sha256": "146f2804065619ee125e9d5c2bccb9c78c050e4116a846c091eefb5aff8201c6",
+      "beat_count": 207,
+      "downbeat_count": 63,
+      "median_interval_s": 0.88,
+      "median_interval_bpm": 68.18
+    },
+    "oQDCoPKDNaEy": {
+      "samples": 8045494,
+      "source_sha256": "17a672d5103fc08b796fbbbaccf547abd32a97fc72df92cdac2f2332f4197486",
+      "beat_count": 233,
+      "downbeat_count": 59,
+      "median_interval_s": 0.92,
+      "median_interval_bpm": 65.22
+    },
+    "pRilpYRzxFAS": {
+      "samples": 6808769,
+      "source_sha256": "37b468148c12d3cbd1de6d9764abc55d82c53858191435e85afd2dc733efea49",
+      "beat_count": 269,
+      "downbeat_count": 68,
+      "median_interval_s": 0.54,
+      "median_interval_bpm": 111.11
+    },
+    "vkmSAZsUSWYH": {
+      "samples": 6488000,
+      "source_sha256": "693249abff9c8470836d865fd362e7ae59aa2516205983346579bd680be5138e",
+      "beat_count": 184,
+      "downbeat_count": 55,
+      "median_interval_s": 0.92,
+      "median_interval_bpm": 65.22
+    },
+    "zoVNmcKw20rX": {
+      "samples": 7399098,
+      "source_sha256": "022b82a5396a1e7f18ed9c680ed5a1e4a06a302bf9e4954fdbf6adea89e29dc8",
+      "beat_count": 338,
+      "downbeat_count": 85,
+      "median_interval_s": 0.48,
+      "median_interval_bpm": 125.0
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "unique_patterns": {
+    "before_median": 23.0,
+    "after_median": 48.0,
+    "increased": 9,
+    "decreased": 0
+  },
+  "bass_seconds": {
+    "before_median": 106.119,
+    "after_median": 151.858,
+    "increased": 9,
+    "decreased": 0
+  },
+  "long_slides": {
+    "before_median": 6.0,
+    "after_median": 0.0,
+    "increased": 0,
+    "decreased": 6
+  },
+  "glides": {
+    "before_median": 80.0,
+    "after_median": 31.0,
+    "increased": 0,
+    "decreased": 8
+  },
+  "crowded_hits": {
+    "before_median": 4.0,
+    "after_median": 0.0,
+    "increased": 0,
+    "decreased": 6
+  },
+  "bass_motion": {
+    "before_median": 3.78329,
+    "after_median": 3.14548,
+    "increased": 1,
+    "decreased": 8
+  },
+  "top_motion": {
+    "before_median": 3.86322,
+    "after_median": 3.92969,
+    "increased": 7,
+    "decreased": 2
+  }
+}

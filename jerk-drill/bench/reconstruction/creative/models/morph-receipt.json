@@ -1,0 +1,78 @@
+{
+  "model": "m-a-p/YuE2-Vae",
+  "revision": "152733a19ad43aa67e367f9b5503ef8075bb5126",
+  "weights_sha256": "807ce9d5149fa27c5ad3e6582058469852e908f6c5acc8c8aa338e7ab7751346",
+  "implementation": "1116bea76032bee5668e5f097294d082fa0b84f0",
+  "torch": "2.10.0+cpu",
+  "mode": "CPU, FP32, posterior means; no text or 3B song checkpoint",
+  "rate": 48000,
+  "files": {
+    "endpoint-glass": {
+      "dominant_body_hz": 440.19,
+      "spectral_centroid_body_hz": 636.7,
+      "tail_to_attack_db": -77.24,
+      "peak_dbfs": -3.2,
+      "sha256": "49e022e04d77dac14c8edba75639edbc5ade0deb88ac428593a9d0f88a6e6da2"
+    },
+    "endpoint-bow": {
+      "dominant_body_hz": 439.45,
+      "spectral_centroid_body_hz": 1349.7,
+      "tail_to_attack_db": -16.76,
+      "peak_dbfs": -7.79,
+      "sha256": "c27dc88a243e112831518285a5c305d452588773dc03d99e713b2199645f7c87"
+    },
+    "latent-045": {
+      "dominant_body_hz": 440.19,
+      "spectral_centroid_body_hz": 748.6,
+      "tail_to_attack_db": -58.28,
+      "peak_dbfs": -3.67,
+      "sha256": "863a2d31a788f33030cd2683064043f21c7b74dceb5ed664a048f179fc4abab5"
+    },
+    "latent-085": {
+      "dominant_body_hz": 440.19,
+      "spectral_centroid_body_hz": 950.9,
+      "tail_to_attack_db": -30.27,
+      "peak_dbfs": -4.21,
+      "sha256": "b63fbe22591b699beccac40cf955a0f86bd34b909bcef7fa1dc4506cd95b639a"
+    },
+    "wave-crossfade-085": {
+      "dominant_body_hz": 440.19,
+      "spectral_centroid_body_hz": 1229.7,
+      "tail_to_attack_db": -23.63,
+      "peak_dbfs": -3.66,
+      "sha256": "0a2e39d3f2574f8fe37d96c674ad40ae8a678679fde927ba3c636db63f5c8ff0"
+    }
+  },
+  "input_onsets": "5 ms RMS, 12% of its own peak",
+  "preroll_s": 0.16,
+  "wet_start_s": 0.045,
+  "wet_ramp_s": 0.14,
+  "latent_frames": 24,
+  "sources": [
+    {
+      "file": "glass-a4.wav",
+      "sha256": "307fbd2a7d1421e65aca20b93ae07eb629c80ae027faa30db107b04c0a947b39",
+      "onset_s": 0.0,
+      "gain": 1.529835260573485
+    },
+    {
+      "file": "rave-bow-a4.wav",
+      "sha256": "a8a7d51d1773cb66d63761fe69dbd046d2e909bb826c9689efcb625b74275750",
+      "onset_s": 0.01885416666666667,
+      "gain": 0.6736173520283313
+    }
+  ],
+  "control": "Sample-domain interpolation of each independently decoded endpoint using the same continuous curve",
+  "checks": {
+    "strong_vs_wave_relative_rms_db": -18.547,
+    "strong_vs_wave_correlation": 0.993,
+    "neutral_latent_max_delta_vs_a": 0.0
+  },
+  "independent_process_replay_pcm24": {
+    "endpoint-bow.wav": true,
+    "endpoint-glass.wav": true,
+    "latent-045.wav": true,
+    "latent-085.wav": true,
+    "wave-crossfade-085.wav": true
+  }
+}

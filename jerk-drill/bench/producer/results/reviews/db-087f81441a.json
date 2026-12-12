@@ -1,0 +1,32 @@
+{
+  "technical_issues": [],
+  "clock_and_arrangement_flags": [
+    "check missing beats or meter changes"
+  ],
+  "hook_residual": 0.49865,
+  "vocal_weighted_upper_drums_delta_db": -0.2031,
+  "unresolved_roots": 3,
+  "returns": [
+    {
+      "second": 70.06,
+      "two_bar_rms_change_db": 6.626
+    },
+    {
+      "second": 139.62,
+      "two_bar_rms_change_db": 4.829
+    },
+    {
+      "second": 195.28,
+      "two_bar_rms_change_db": 5.26
+    }
+  ],
+  "listen": [
+    {
+      "second": 240.5,
+      "section": "tail",
+      "review": "Check side cancellation on a mono speaker"
+    }
+  ],
+  "status": "review cues",
+  "listener_preference": "unmeasured"
+}

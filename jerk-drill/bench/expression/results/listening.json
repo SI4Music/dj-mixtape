@@ -1,0 +1,381 @@
+{
+  "title": "The singer and the pulse",
+  "pairs": [
+    {
+      "id": "p0",
+      "artist": "GUrbane",
+      "song": "Thành Đô",
+      "start": 197,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Original automatic score",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.36,
+          "lra_lu": 0.9,
+          "sha256": "4df7b16412aca6228a37d85e473c76e09fc81e728cb85ce529660b0e84f66e2b"
+        },
+        {
+          "label": "Performance change",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.25,
+          "lra_lu": 1.0,
+          "sha256": "a6fec8a3453c440da87fbf7719374f888cb218233e350488c28076b9fb69d771"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p1",
+      "artist": "GUrbane",
+      "song": "Thành Đô",
+      "start": 104,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Original automatic score",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.29,
+          "lra_lu": 6.1,
+          "sha256": "56db83d1a1ac18b29c8d61c670ed49710daca9fd3ae8b267475a3b51e2d4e770"
+        },
+        {
+          "label": "Writing change",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -5.26,
+          "lra_lu": 8.4,
+          "sha256": "83bdc2ea630bffceb052626770d31b3b245016395da6ab634afc10f2390c69b7"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p2",
+      "artist": "GUrbane",
+      "song": "Thành Đô",
+      "start": 104,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Original automatic score",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.29,
+          "lra_lu": 6.1,
+          "sha256": "56db83d1a1ac18b29c8d61c670ed49710daca9fd3ae8b267475a3b51e2d4e770"
+        },
+        {
+          "label": "Writing and performance",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -5.43,
+          "lra_lu": 8.3,
+          "sha256": "39c7d49acc8d224b7ae5edd2656cc72ee116c5841804b86346b560a2850e5e1b"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p3",
+      "artist": "GUrbane",
+      "song": "Thành Đô",
+      "start": 197,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Writing change",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.35,
+          "lra_lu": 0.9,
+          "sha256": "ff4eb0cb85721d2e6ae94b216d4a04438792189e670c13a3b1ae359f4c531bc3"
+        },
+        {
+          "label": "Writing and performance",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -8.23,
+          "lra_lu": 0.9,
+          "sha256": "026f8c78d20313a293bcf756214f208e93be56c9b4a8f116e20416468a292831"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p4",
+      "artist": "GUrbane",
+      "song": "Thành Đô",
+      "start": 56,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Writing and performance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.11,
+          "lra_lu": 3.0,
+          "sha256": "574710894ab0d3feae18814cf74fea1b64230c5e1121d807db7f954e23ea98c4"
+        },
+        {
+          "label": "Earlier entry",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -7.69,
+          "lra_lu": 2.7,
+          "sha256": "35a69230b2ff1870834d97ff23edc1358fe2c22f345e332346a7331c0ce79482"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p5",
+      "artist": "GUrbane",
+      "song": "Thành Đô",
+      "start": 197,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Earlier entry",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -8.41,
+          "lra_lu": 0.9,
+          "sha256": "328be545687583eb135741f1caa5f0c375f33b144777efdad4fc5e900d95d1b6"
+        },
+        {
+          "label": "Build",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.67,
+          "lra_lu": 0.8,
+          "sha256": "5ecc4f8bffee1145650c2447b6d689616c1eee9abe90d5e329926981eef00598"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p6",
+      "artist": "GUrbane",
+      "song": "Thành Đô",
+      "start": 18,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Build",
+          "lufs_i": -18.11,
+          "true_peak_dbtp": -2.57,
+          "lra_lu": 8.1,
+          "sha256": "3400ea8040c21edadd4e69d8019272e6fd20fca30dff61e0a1a4cad86c4e9c81"
+        },
+        {
+          "label": "Flow",
+          "lufs_i": -18.12,
+          "true_peak_dbtp": -4.49,
+          "lra_lu": 5.1,
+          "sha256": "80165e148895d0780ff54d1fb7b3d80a1bb83c6eda6ebb41e5d85c9ab2ba9c75"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p7",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 165,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Original automatic score",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -8.3,
+          "lra_lu": 2.0,
+          "sha256": "0697df759eff515f1185fa66a353c4f1c2768c07af73bd85716ba2b4b2393100"
+        },
+        {
+          "label": "Performance change",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -8.02,
+          "lra_lu": 1.8,
+          "sha256": "867ccce8aae691fd278b709655dee31705335dc71fbca846497c0a489f42fb28"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.02
+    },
+    {
+      "id": "p8",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 207,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Original automatic score",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.5,
+          "lra_lu": 1.8,
+          "sha256": "c07401ec4764f848c172bb32e8acb8da9b92f69960b2cfd937aced18d22b0e94"
+        },
+        {
+          "label": "Writing change",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.84,
+          "lra_lu": 3.7,
+          "sha256": "ab85b69cb46b3b55448beb8c76892cb619390c3ad3dd8127ecc2e78896b4b554"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p9",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 207,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Original automatic score",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.5,
+          "lra_lu": 1.8,
+          "sha256": "c07401ec4764f848c172bb32e8acb8da9b92f69960b2cfd937aced18d22b0e94"
+        },
+        {
+          "label": "Writing and performance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.85,
+          "lra_lu": 3.7,
+          "sha256": "f839183f418972e5543cff5fa571f76f9facb87c504ae999799d2df8de644ffc"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p10",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 165,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Writing change",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.34,
+          "lra_lu": 2.2,
+          "sha256": "8eb2c29742db6de3ad75161e991e53f34a8741bd9a8399437785d6b2731e3070"
+        },
+        {
+          "label": "Writing and performance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.24,
+          "lra_lu": 2.1,
+          "sha256": "38400848bf81ee3c3d1ab094ab59824768503fb63beaff3381fa6caf9a671890"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p11",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 30,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Writing and performance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.73,
+          "lra_lu": 2.2,
+          "sha256": "055a49daa94a935970972de21a5638adce2a72dbc2dfc1002b5635e6d6709b4f"
+        },
+        {
+          "label": "Earlier entry",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -5.81,
+          "lra_lu": 2.3,
+          "sha256": "6947b8d6a1f98c2412b01a7c635c7d13227ad494f9232d2cc613b54f20c064c2"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p12",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 165,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Earlier entry",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.43,
+          "lra_lu": 2.2,
+          "sha256": "254efa0e5e852442d5a886c331de69bb30fcea87c7a329d2a6b8bfe175ec71f5"
+        },
+        {
+          "label": "Build",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.61,
+          "lra_lu": 2.5,
+          "sha256": "ad6cccc44c11f1144bcbf9c7b7d309493427feb37a150d596e76266c7d059623"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p13",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 205,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Build",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.31,
+          "lra_lu": 5.8,
+          "sha256": "be69251bcc5b062f6d53b1a14d2e728cf64fe0e2f3c0332ff5b76734abdd6faa"
+        },
+        {
+          "label": "Flow",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.94,
+          "lra_lu": 3.9,
+          "sha256": "b730b7b67107425e438c81195b0ef92ac1d13cf2e6d3db191bcd457410b683a1"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p14",
+      "artist": "GUrbane",
+      "song": "Thành Đô",
+      "start": 135,
+      "seconds": 10,
+      "sides": [
+        {
+          "label": "Writing and performance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -5.75,
+          "lra_lu": 3.9,
+          "sha256": "57af4887488c534d5b68cd2cff2cbb5df4e24c7fbe84791b45efc3686f8def8e"
+        },
+        {
+          "label": "Writing and performance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -5.75,
+          "lra_lu": 3.9,
+          "sha256": "57af4887488c534d5b68cd2cff2cbb5df4e24c7fbe84791b45efc3686f8def8e"
+        }
+      ],
+      "identity": true,
+      "spread_lu": 0.0
+    }
+  ],
+  "study": "c7a780afc3fa62db29b3b1e2f6861d370974a36cf7da35cbb92a4b1deefe01cd"
+}

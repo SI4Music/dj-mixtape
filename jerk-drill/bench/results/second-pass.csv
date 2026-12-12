@@ -1,0 +1,6 @@
+case_id,song,source_start_s,source_duration_s,reference_start_s,reference_duration_s,pitch_offset_semitones,reference_to_source_duration_ratio,chroma_correlation,margin_over_shuffled_query,cue_status
+db-f6e00ff6f5,Zeehale Muskin,247.1852,14.4112,27.446,10.0879,0,0.7,0.236,-0.0113,needs manual cue
+db-a4d0beb9ad,Kya Khoob Lagti Ho,133.7637,14.3643,2.6471,9.6959,1,0.675,0.2517,0.0169,needs manual cue
+db-1259d668a3,Silsila Ye Chahat Ka,181.7735,13.6874,108.7158,13.3452,0,0.975,0.5548,0.2821,proposed
+db-71a98d569c,Bad Habit,129.2792,11.4072,12.1673,11.6924,3,1.025,0.2736,0.0898,needs manual cue
+db-6aee8c1604,"Có Công Mài ""Sắc""",122.3045,18.6624,86.982,13.0636,0,0.7,0.4653,0.3008,proposed

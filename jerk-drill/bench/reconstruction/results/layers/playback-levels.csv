@@ -1,0 +1,166 @@
+case_id,song,source_genre,catalogue_split,passage,start_s,version,spread_lu,lufs_i,true_peak_dbtp,lra_lu
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-1,144.0,target,0.01,-21.12,-9.49,1.8
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-1,144.0,earlier,0.01,-21.12,-2.23,1.9
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-1,144.0,space,0.01,-21.12,-1.71,2.1
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-1,144.0,layers,0.01,-21.11,-2.32,1.8
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-1,144.0,combined,0.01,-21.12,-1.94,2.1
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-1,144.0,edited,0.01,-21.12,-5.14,1.9
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-2,66.63,target,0.02,-18.63,-8.95,4.2
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-2,66.63,earlier,0.02,-18.63,-2.23,6.2
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-2,66.63,space,0.02,-18.64,-2.28,6.1
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-2,66.63,layers,0.02,-18.62,-2.4,6.1
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-2,66.63,combined,0.02,-18.63,-2.38,6.1
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,cue-2,66.63,edited,0.02,-18.63,-4.8,6.2
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,full,0,target,0.01,-19.26,-9.05,4.7
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,full,0,earlier,0.01,-19.26,-1.98,6.0
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,full,0,revised,0.01,-19.27,-2.08,5.9
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,cue-1,45.3,target,0.0,-18.37,-9.33,1.1
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,cue-1,45.3,earlier,0.0,-18.37,-1.89,2.4
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,cue-1,45.3,space,0.0,-18.37,-1.92,2.3
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,cue-1,45.3,layers,0.0,-18.37,-1.9,2.3
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,cue-1,45.3,combined,0.0,-18.37,-1.92,2.3
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,cue-1,45.3,edited,0.0,-18.37,-1.9,2.3
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,cue-1,87.17,target,0.06,-21.21,-11.21,17.4
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,cue-1,87.17,earlier,0.06,-21.16,-2.38,20.0
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,cue-1,87.17,space,0.06,-21.15,-1.91,19.9
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,cue-1,87.17,layers,0.06,-21.18,-1.96,20.0
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,cue-1,87.17,combined,0.06,-21.2,-1.72,20.0
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,cue-1,87.17,edited,0.06,-21.19,-2.55,19.9
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,cue-1,128.68,target,0.02,-18.84,-10.88,2.3
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,cue-1,128.68,earlier,0.02,-18.84,-1.82,21.7
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,cue-1,128.68,space,0.02,-18.85,-1.87,21.6
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,cue-1,128.68,layers,0.02,-18.85,-1.8,21.7
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,cue-1,128.68,combined,0.02,-18.84,-1.87,21.6
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,cue-1,128.68,edited,0.02,-18.83,-2.68,21.5
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,cue-1,94.27,target,0.06,-16.75,-7.41,5.0
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,cue-1,94.27,earlier,0.06,-16.77,-2.14,5.4
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,cue-1,94.27,space,0.06,-16.72,-1.52,5.4
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,cue-1,94.27,layers,0.06,-16.75,-2.06,5.4
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,cue-1,94.27,combined,0.06,-16.71,-1.52,5.4
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,cue-1,94.27,edited,0.06,-16.74,-1.95,5.4
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,cue-1,131.54,target,0.03,-16.9,-7.96,1.6
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,cue-1,131.54,earlier,0.03,-16.92,-1.83,1.0
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,cue-1,131.54,space,0.03,-16.92,-1.85,1.0
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,cue-1,131.54,layers,0.03,-16.92,-1.83,1.0
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,cue-1,131.54,combined,0.03,-16.92,-1.85,1.0
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,cue-1,131.54,edited,0.03,-16.93,-3.67,1.0
+db-66d51033bd,Cookie,K-pop,development,cue-1,210.73,target,0.01,-28.07,-11.03,4.0
+db-66d51033bd,Cookie,K-pop,development,cue-1,210.73,earlier,0.01,-28.08,-3.52,3.5
+db-66d51033bd,Cookie,K-pop,development,cue-1,210.73,space,0.01,-28.07,-2.14,3.4
+db-66d51033bd,Cookie,K-pop,development,cue-1,210.73,layers,0.01,-28.07,-3.52,3.5
+db-66d51033bd,Cookie,K-pop,development,cue-1,210.73,combined,0.01,-28.07,-1.94,3.4
+db-66d51033bd,Cookie,K-pop,development,cue-1,210.73,edited,0.01,-28.07,-6.42,5.8
+db-ffa1258ccd,Ditto,K-pop,development,cue-1,179.38,target,0.02,-18.73,-6.23,3.0
+db-ffa1258ccd,Ditto,K-pop,development,cue-1,179.38,earlier,0.02,-18.74,-1.94,3.4
+db-ffa1258ccd,Ditto,K-pop,development,cue-1,179.38,space,0.02,-18.73,-1.67,3.6
+db-ffa1258ccd,Ditto,K-pop,development,cue-1,179.38,layers,0.02,-18.72,-2.08,3.3
+db-ffa1258ccd,Ditto,K-pop,development,cue-1,179.38,combined,0.02,-18.73,-1.65,3.5
+db-ffa1258ccd,Ditto,K-pop,development,cue-1,179.38,edited,0.02,-18.73,-1.73,3.5
+db-db5b70aaac,Shape of You,Pop,holdout,cue-1,2.98,target,0.02,-25.61,-6.72,9.3
+db-db5b70aaac,Shape of You,Pop,holdout,cue-1,2.98,earlier,0.02,-25.6,-1.9,10.6
+db-db5b70aaac,Shape of You,Pop,holdout,cue-1,2.98,space,0.02,-25.6,-1.97,9.1
+db-db5b70aaac,Shape of You,Pop,holdout,cue-1,2.98,layers,0.02,-25.61,-1.87,10.4
+db-db5b70aaac,Shape of You,Pop,holdout,cue-1,2.98,combined,0.02,-25.61,-1.9,9.1
+db-db5b70aaac,Shape of You,Pop,holdout,cue-1,2.98,edited,0.02,-25.62,-4.2,8.3
+db-8a898b96c9,Poker Face,Pop,development,cue-1,35.96,target,0.03,-22.39,-12.18,5.9
+db-8a898b96c9,Poker Face,Pop,development,cue-1,35.96,earlier,0.03,-22.36,-1.96,6.5
+db-8a898b96c9,Poker Face,Pop,development,cue-1,35.96,space,0.03,-22.39,-1.95,6.5
+db-8a898b96c9,Poker Face,Pop,development,cue-1,35.96,layers,0.03,-22.37,-2.05,6.5
+db-8a898b96c9,Poker Face,Pop,development,cue-1,35.96,combined,0.03,-22.39,-2.02,6.5
+db-8a898b96c9,Poker Face,Pop,development,cue-1,35.96,edited,0.03,-22.38,-2.07,6.4
+db-1a50f776e2,Closer,R&B / soul / funk,development,cue-1,142.82,target,0.02,-19.99,-6.69,3.9
+db-1a50f776e2,Closer,R&B / soul / funk,development,cue-1,142.82,earlier,0.02,-19.99,-1.86,4.3
+db-1a50f776e2,Closer,R&B / soul / funk,development,cue-1,142.82,space,0.02,-20.01,-2.3,3.6
+db-1a50f776e2,Closer,R&B / soul / funk,development,cue-1,142.82,layers,0.02,-20.01,-1.65,4.3
+db-1a50f776e2,Closer,R&B / soul / funk,development,cue-1,142.82,combined,0.02,-20.0,-1.3,3.6
+db-1a50f776e2,Closer,R&B / soul / funk,development,cue-1,142.82,edited,0.02,-20.01,-2.26,3.9
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,cue-1,40.81,target,0.05,-19.72,-9.52,3.7
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,cue-1,40.81,earlier,0.05,-19.69,-1.96,3.9
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,cue-1,40.81,space,0.05,-19.7,-1.99,3.9
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,cue-1,40.81,layers,0.05,-19.7,-1.91,3.8
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,cue-1,40.81,combined,0.05,-19.7,-1.93,3.8
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,cue-1,40.81,edited,0.05,-19.67,-1.89,4.0
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,cue-1,76.0,target,0.03,-24.79,-14.17,7.4
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,cue-1,76.0,earlier,0.03,-24.79,-1.95,8.7
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,cue-1,76.0,space,0.03,-24.8,-1.58,8.8
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,cue-1,76.0,layers,0.03,-24.78,-1.99,8.7
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,cue-1,76.0,combined,0.03,-24.77,-1.64,8.8
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,cue-1,76.0,edited,0.03,-24.79,-2.77,8.2
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-1,189.55,target,0.03,-16.54,-5.98,7.9
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-1,189.55,earlier,0.03,-16.57,-2.79,9.0
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-1,189.55,space,0.03,-16.56,-2.27,9.1
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-1,189.55,layers,0.03,-16.56,-2.74,9.0
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-1,189.55,combined,0.03,-16.55,-2.27,9.1
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-1,189.55,edited,0.03,-16.56,-2.24,9.1
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-2,103.54,target,0.01,-17.18,-5.68,6.3
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-2,103.54,earlier,0.01,-17.19,-2.39,7.0
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-2,103.54,space,0.01,-17.19,-2.28,6.9
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-2,103.54,layers,0.01,-17.19,-2.41,6.9
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-2,103.54,combined,0.01,-17.19,-2.44,6.8
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,cue-2,103.54,edited,0.01,-17.18,-2.42,7.4
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,full,0,target,0.01,-20.48,-9.01,7.4
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,full,0,earlier,0.01,-20.49,-1.69,8.4
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,full,0,revised,0.01,-20.49,-1.78,8.4
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-1,1.74,target,0.01,-19.08,-2.01,17.4
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-1,1.74,earlier,0.01,-19.08,-1.92,18.8
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-1,1.74,space,0.01,-19.08,-2.06,17.9
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-1,1.74,layers,0.01,-19.08,-1.92,18.8
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-1,1.74,combined,0.01,-19.08,-2.06,18.0
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-1,1.74,edited,0.01,-19.07,-2.0,17.9
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-2,33.47,target,0.04,-24.36,-11.4,6.3
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-2,33.47,earlier,0.04,-24.37,-2.56,6.2
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-2,33.47,space,0.04,-24.35,-1.98,6.1
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-2,33.47,layers,0.04,-24.37,-2.56,6.2
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-2,33.47,combined,0.04,-24.34,-1.98,6.1
+db-ef80c14546,Thành Đô,V-pop,holdout,cue-2,33.47,edited,0.04,-24.38,-2.54,6.6
+db-ef80c14546,Thành Đô,V-pop,holdout,full,0,target,0.0,-21.44,-10.98,7.3
+db-ef80c14546,Thành Đô,V-pop,holdout,full,0,earlier,0.0,-21.44,-1.82,6.6
+db-ef80c14546,Thành Đô,V-pop,holdout,full,0,revised,0.0,-21.44,-1.23,6.6
+db-ef80c14546,Thành Đô,V-pop,holdout,vocal,98.32,send,0.01,-20.47,-2.06,1.4
+db-ef80c14546,Thành Đô,V-pop,holdout,vocal,98.32,target,0.01,-20.48,-11.11,1.6
+db-ef80c14546,Thành Đô,V-pop,holdout,vocal,98.32,revised,0.01,-20.47,-2.06,1.4
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-1,47.23,target,0.03,-16.5,-6.73,2.9
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-1,47.23,earlier,0.03,-16.5,-2.53,2.5
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-1,47.23,space,0.03,-16.52,-2.59,2.6
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-1,47.23,layers,0.03,-16.49,-2.66,2.6
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-1,47.23,combined,0.03,-16.5,-2.65,2.5
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-1,47.23,edited,0.03,-16.51,-2.65,2.5
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-2,100.21,target,0.01,-17.36,-7.37,2.7
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-2,100.21,earlier,0.01,-17.37,-1.36,2.4
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-2,100.21,space,0.01,-17.36,-1.93,2.4
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-2,100.21,layers,0.01,-17.37,-1.36,2.4
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-2,100.21,combined,0.01,-17.37,-1.8,2.4
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,cue-2,100.21,edited,0.01,-17.37,-2.14,2.4
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,full,0,target,0.0,-18.69,-7.68,5.8
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,full,0,earlier,0.0,-18.69,-1.97,6.4
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,full,0,revised,0.0,-18.69,-2.15,6.2
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-1,131.66,target,0.01,-18.54,-7.26,5.0
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-1,131.66,earlier,0.01,-18.55,-2.18,4.9
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-1,131.66,space,0.01,-18.54,-1.89,4.9
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-1,131.66,layers,0.01,-18.55,-2.2,4.9
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-1,131.66,combined,0.01,-18.55,-1.84,4.9
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-1,131.66,edited,0.01,-18.54,-2.18,5.0
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-2,40.2,target,0.02,-21.04,-10.76,0.7
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-2,40.2,earlier,0.02,-21.06,-2.44,1.3
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-2,40.2,space,0.02,-21.05,-2.58,1.3
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-2,40.2,layers,0.02,-21.05,-1.96,1.3
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-2,40.2,combined,0.02,-21.04,-1.73,1.3
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,cue-2,40.2,edited,0.02,-21.04,-5.78,1.3
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,full,0,target,0.0,-26.24,-15.64,3.8
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,full,0,earlier,0.0,-26.24,-1.8,4.9
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,full,0,revised,0.0,-26.24,-2.02,5.0
+db-61abc16f7e,LAVIEM,V-pop,development,cue-1,178.34,target,0.02,-16.5,-5.77,2.5
+db-61abc16f7e,LAVIEM,V-pop,development,cue-1,178.34,earlier,0.02,-16.51,-2.7,3.2
+db-61abc16f7e,LAVIEM,V-pop,development,cue-1,178.34,space,0.02,-16.5,-2.71,3.2
+db-61abc16f7e,LAVIEM,V-pop,development,cue-1,178.34,layers,0.02,-16.5,-2.55,3.2
+db-61abc16f7e,LAVIEM,V-pop,development,cue-1,178.34,combined,0.02,-16.49,-2.62,3.2
+db-61abc16f7e,LAVIEM,V-pop,development,cue-1,178.34,edited,0.02,-16.49,-2.59,3.2
+db-61abc16f7e,LAVIEM,V-pop,development,cue-2,134.45,target,0.01,-18.45,-6.4,4.3
+db-61abc16f7e,LAVIEM,V-pop,development,cue-2,134.45,earlier,0.01,-18.44,-1.9,4.0
+db-61abc16f7e,LAVIEM,V-pop,development,cue-2,134.45,space,0.01,-18.45,-2.4,4.0
+db-61abc16f7e,LAVIEM,V-pop,development,cue-2,134.45,layers,0.01,-18.45,-1.77,4.0
+db-61abc16f7e,LAVIEM,V-pop,development,cue-2,134.45,combined,0.01,-18.45,-2.42,4.0
+db-61abc16f7e,LAVIEM,V-pop,development,cue-2,134.45,edited,0.01,-18.45,-3.13,3.9
+db-61abc16f7e,LAVIEM,V-pop,development,full,0,target,0.01,-22.99,-9.56,5.7
+db-61abc16f7e,LAVIEM,V-pop,development,full,0,earlier,0.01,-22.99,-1.91,6.1
+db-61abc16f7e,LAVIEM,V-pop,development,full,0,revised,0.01,-23.0,-2.02,6.0

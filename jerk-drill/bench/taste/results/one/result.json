@@ -1,0 +1,33 @@
+{
+  "status": {
+    "status": "hold",
+    "selected": "late",
+    "candidate": "late",
+    "listener_votes": 0
+  },
+  "event": {
+    "lane": "kick",
+    "bar": 168,
+    "slot": 0.0,
+    "time": 243.6,
+    "duration": 0.0,
+    "gain": 1.05342,
+    "pan": 0.0
+  },
+  "arrivals": {
+    "late": {
+      "match": 0.24962,
+      "error_ms": -75.125,
+      "detected": false
+    },
+    "restored": {
+      "match": 0.75647,
+      "error_ms": 0.0,
+      "detected": true
+    }
+  },
+  "unchanged": 2176,
+  "added": 1,
+  "source": "4efad6fc0cfa1b29a1bca2654d38134b724b9a593e788e7ed8e337baf29b9c47",
+  "proposal": "94d1dc97e0045d9f72fa9a76bc542c711e248c12963d6eff771d635f48707d2b"
+}

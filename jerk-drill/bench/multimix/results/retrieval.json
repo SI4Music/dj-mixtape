@@ -1,0 +1,19 @@
+{
+  "gallery_sha256": {
+    "db-731eb26433": "2de06c9788f87d16745a3ad262f4ac44cc95cabcdf970252e37a14e42fbbce8e",
+    "db-ef80c14546": "6d5d9f3961216ea71968ea3bb2bbfae46a7f43f52db35a22467fb2e5aeced8d6",
+    "db-9d0201ae31": "ff25d5e28618ad4f291f31f476e19011e3740d4bf0994c79b63f212b5f396883",
+    "db-24c38e8e70": "b4b62cf0cde5f4f78c74fa4770639b618ac215211472b347155ec6fc602ee1a0",
+    "db-6bbc63b179": "f39b71e9ed7026e8f219d966d642042fad8e3efa7d1f27541976a0b755e142a7",
+    "db-6aee8c1604": "14fe7ced822eed6c78478561957ad9f9f067514b287ffd0245f7ae9b44323c1e",
+    "db-2b648888e9": "85ec34e28ab2ce5bbffcf5a879c680afc0758b4d04667d55b7650499a7195dfa",
+    "db-61abc16f7e": "5cb7fb1bf11c953c4f396f1c2bec412e9ee57f500f48bc51a0a957b04757720a"
+  },
+  "closed_set_queries": 15,
+  "works": 6,
+  "top1": 13,
+  "macro_top1": 0.86111,
+  "macro_mrr": 0.91667,
+  "macro_shuffled_top1": 0.18889,
+  "chance": 0.125
+}

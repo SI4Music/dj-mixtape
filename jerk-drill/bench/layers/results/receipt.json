@@ -1,0 +1,175 @@
+{
+  "schema": "layer-print-1",
+  "inputs": {
+    "composition": "a4857ac5488d137d5e30e38b13c369d66ec45ec8fadbc358105f4a1641da6d0a",
+    "master": "605811ab45cdfd2b248dce70b95a9ab3b62fbf82997244152dbceda0b91a0d30",
+    "brief": "045cbe85f9653a6a982b13b5660b84e5fb123c1443d2c1456eb41ca136c3e908",
+    "lead": "3c83daf87837ca311a5919ac564fcbc6fbdea8b998e7ead0611881ba8e138264",
+    "effects": null,
+    "previous": "455a46012a05cee391a003f846cfda4cb71ee518c43c6e8790bc6b39d855f3be"
+  },
+  "score": "f38f64e16e30748a23dac64ba01eacee23cf4afde446a64a9f6d40df0a8fe19b",
+  "frames": 13323388,
+  "checks": {
+    "edit": {
+      "residual_db": -124.314,
+      "gain": 1.0
+    },
+    "parent": {
+      "residual_db": -122.412,
+      "gain": 0.7762471
+    }
+  },
+  "muted": [],
+  "buses": {
+    "motion": {
+      "peak": 0.421007,
+      "quiet_donors": []
+    },
+    "focus": {
+      "peak": 0.067649,
+      "quiet_donors": []
+    },
+    "double": {
+      "peak": 0.100715,
+      "quiet_donors": []
+    },
+    "echo": {
+      "peak": 0.091561,
+      "quiet_donors": []
+    },
+    "bloom": {
+      "peak": 0.213036,
+      "quiet_donors": []
+    },
+    "glass": {
+      "peak": 0.175167,
+      "quiet_donors": []
+    },
+    "room": {
+      "peak": 0.165368,
+      "quiet_donors": []
+    },
+    "brush": {
+      "peak": 0.178539,
+      "quiet_donors": []
+    },
+    "grit": {
+      "peak": 0.173162,
+      "quiet_donors": []
+    }
+  },
+  "levels": {
+    "before": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.5,
+      "lra_lu": 10.8,
+      "sha256": "605811ab45cdfd2b248dce70b95a9ab3b62fbf82997244152dbceda0b91a0d30",
+      "gain_db": 0.0
+    },
+    "mix": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -3.9,
+      "lra_lu": 11.2,
+      "sha256": "6f06db18a2acc62b2342c6418c4e281b251861de3a81bbbc22a9bc0e019c87b8",
+      "gain_db": -1.6
+    },
+    "space": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -3.9,
+      "lra_lu": 11.2,
+      "sha256": "dc71d878e1b8815e15711dceb5197dab70bfa3e4cd04dff12380be117c90247b",
+      "gain_db": -1.6
+    },
+    "returns": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.6,
+      "lra_lu": 10.8,
+      "sha256": "d317667f66f40f4184725d51b449d9f11f608a5c09ce3aa0b6a30715dc6c172a",
+      "gain_db": -2.3
+    }
+  },
+  "listener_status": "unrated",
+  "diagnostics": {
+    "window_s": 0.04,
+    "direct_active_s": 151.64,
+    "returns_above_minus50_s": 63.32,
+    "together_s": 39.52,
+    "returns_near_direct_s": 1.8,
+    "inspect_s": [
+      260.88,
+      169.08,
+      153.52,
+      154.96,
+      79.48,
+      83.72,
+      264.44,
+      169.16,
+      83.68,
+      169.12,
+      164.16,
+      80.16
+    ],
+    "returns_to_direct_db": [
+      -57.808,
+      -16.516,
+      -8.627
+    ],
+    "conditions": {
+      "parent": {
+        "margin_db": [
+          -5.928,
+          2.167,
+          11.131
+        ],
+        "with_fx_margin_db": [
+          -6.213,
+          1.559,
+          9.173
+        ],
+        "fold_db": -0.87
+      },
+      "space": {
+        "margin_db": [
+          -3.802,
+          5.157,
+          13.978
+        ],
+        "with_fx_margin_db": [
+          -4.152,
+          4.521,
+          12.253
+        ],
+        "fold_db": -0.424
+      },
+      "returns": {
+        "margin_db": [
+          -5.997,
+          2.106,
+          10.884
+        ],
+        "with_fx_margin_db": [
+          -6.353,
+          1.314,
+          8.454
+        ],
+        "fold_db": -0.872
+      },
+      "mix": {
+        "margin_db": [
+          -3.886,
+          4.964,
+          13.714
+        ],
+        "with_fx_margin_db": [
+          -4.527,
+          4.107,
+          10.792
+        ],
+        "fold_db": -0.428
+      }
+    }
+  },
+  "packed_format": "WAV FLOAT stereo 44100",
+  "summing": "parent + (motion + focus) + sum(remaining returns) before master and mix gain"
+}

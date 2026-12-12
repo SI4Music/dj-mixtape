@@ -1,0 +1,49 @@
+suite,case_id,song,split,phase,eligible_pairs,correct_pairs,relative_accent_agreement
+release-reconstruction,db-6bbc63b179,Chúc Phúc Cho Em,development,earlier,1,1,1.0
+release-reconstruction,db-6bbc63b179,Chúc Phúc Cho Em,development,policy,1,1,1.0
+current-vpop,db-6bbc63b179,Chúc Phúc Cho Em,development,earlier,1,1,1.0
+current-vpop,db-6bbc63b179,Chúc Phúc Cho Em,development,policy,1,1,1.0
+release-reconstruction,db-1890ef317b,The Perfect Pair,development,earlier,0,0,
+release-reconstruction,db-1890ef317b,The Perfect Pair,development,policy,0,0,
+release-reconstruction,db-453c4a5c03,Mr. Saxobeat,development,earlier,17,17,1.0
+release-reconstruction,db-453c4a5c03,Mr. Saxobeat,development,policy,17,17,1.0
+release-reconstruction,db-f6e00ff6f5,Zeehale Muskin,development,earlier,1,1,1.0
+release-reconstruction,db-f6e00ff6f5,Zeehale Muskin,development,policy,1,1,1.0
+release-reconstruction,db-a4d0beb9ad,Kya Khoob Lagti Ho,development,earlier,8,6,0.75
+release-reconstruction,db-a4d0beb9ad,Kya Khoob Lagti Ho,development,policy,8,6,0.75
+release-reconstruction,db-1259d668a3,Silsila Ye Chahat Ka,development,earlier,0,0,
+release-reconstruction,db-1259d668a3,Silsila Ye Chahat Ka,development,policy,0,0,
+release-reconstruction,db-66d51033bd,Cookie,development,earlier,0,0,
+release-reconstruction,db-66d51033bd,Cookie,development,policy,0,0,
+release-reconstruction,db-ffa1258ccd,Ditto,development,earlier,0,0,
+release-reconstruction,db-ffa1258ccd,Ditto,development,policy,0,0,
+release-reconstruction,db-db5b70aaac,Shape of You,holdout,earlier,0,0,
+release-reconstruction,db-db5b70aaac,Shape of You,holdout,policy,0,0,
+release-reconstruction,db-8a898b96c9,Poker Face,development,earlier,4,4,1.0
+release-reconstruction,db-8a898b96c9,Poker Face,development,policy,4,3,0.75
+release-reconstruction,db-1a50f776e2,Closer,development,earlier,4,4,1.0
+release-reconstruction,db-1a50f776e2,Closer,development,policy,4,4,1.0
+release-reconstruction,db-71a98d569c,Bad Habit,development,earlier,1,1,1.0
+release-reconstruction,db-71a98d569c,Bad Habit,development,policy,1,1,1.0
+release-reconstruction,db-087f81441a,Viva La Vida,holdout,earlier,10,10,1.0
+release-reconstruction,db-087f81441a,Viva La Vida,holdout,policy,10,10,1.0
+release-reconstruction,db-731eb26433,Thương Nhau Đến Thế,holdout,earlier,0,0,
+release-reconstruction,db-731eb26433,Thương Nhau Đến Thế,holdout,policy,0,0,
+current-vpop,db-731eb26433,Thương Nhau Đến Thế,holdout,earlier,0,0,
+current-vpop,db-731eb26433,Thương Nhau Đến Thế,holdout,policy,0,0,
+release-reconstruction,db-ef80c14546,Thành Đô,holdout,earlier,1,1,1.0
+release-reconstruction,db-ef80c14546,Thành Đô,holdout,policy,1,1,1.0
+current-vpop,db-ef80c14546,Thành Đô,holdout,earlier,1,1,1.0
+current-vpop,db-ef80c14546,Thành Đô,holdout,policy,1,1,1.0
+release-reconstruction,db-6aee8c1604,"Có Công Mài ""Sắc""",development,earlier,4,4,1.0
+release-reconstruction,db-6aee8c1604,"Có Công Mài ""Sắc""",development,policy,4,4,1.0
+current-vpop,db-6aee8c1604,"Có Công Mài ""Sắc""",development,earlier,4,4,1.0
+current-vpop,db-6aee8c1604,"Có Công Mài ""Sắc""",development,policy,4,4,1.0
+release-reconstruction,db-2b648888e9,Lo Người Ướt Áo,development,earlier,1,1,1.0
+release-reconstruction,db-2b648888e9,Lo Người Ướt Áo,development,policy,1,1,1.0
+current-vpop,db-2b648888e9,Lo Người Ướt Áo,development,earlier,1,1,1.0
+current-vpop,db-2b648888e9,Lo Người Ướt Áo,development,policy,1,1,1.0
+release-reconstruction,db-61abc16f7e,LAVIEM,development,earlier,0,0,
+release-reconstruction,db-61abc16f7e,LAVIEM,development,policy,0,0,
+current-vpop,db-61abc16f7e,LAVIEM,development,earlier,0,0,
+current-vpop,db-61abc16f7e,LAVIEM,development,policy,0,0,

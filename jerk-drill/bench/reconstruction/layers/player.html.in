@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151a1c"><title>Arrangement and effects · Drill Bench</title>
+<link rel="stylesheet" href="../listen.css"><link rel="stylesheet" href="layers.css"></head>
+<body><main><header><a href="../index.html">Drill Bench</a> <span>/ Arrangement and effects</span></header>
+<h1>Arrangement and effects</h1>
+<p>Compare the published drill mix, the earlier reconstruction and the revision. Listen for the bright percussion around a vocal pickup and the space it leaves before the next phrase.</p>
+<label for="song">Recording</label><select id="song"></select>
+<div class="row picks"><div><label for="passage">Passage</label><select id="passage"></select></div><button type="button" id="blind" aria-pressed="false">Blind comparison</button></div>
+<section class="deck" aria-label="Comparison player"><p class="small" id="edition"></p><div id="versions" class="row"></div>
+<div id="short"><div class="row transport"><button id="play" type="button">Play</button>
+<label class="loop"><input type="checkbox" id="loop" checked> Loop excerpt</label><output id="position">0:00</output></div>
+<input id="seek" type="range" min="0" max="12" step="0.01" value="0" aria-label="Playback position"></div>
+<audio id="full-player" controls preload="none" hidden></audio>
+<p id="status" class="small" role="status"></p>
+<div id="ballot" hidden><h2>Which follows the release more closely?</h2><p>Focus on where each accent lands and how its tail meets the next syllable.</p>
+<div class="row"><button data-choice="A">A</button><button data-choice="B">B</button><button data-choice="tie">Too close to call</button></div>
+<details><summary>Listening note</summary><label for="comment">What did you hear?</label><textarea id="comment" rows="2" maxlength="500"></textarea>
+<label for="device">Playback system</label><select id="device"><option value="">Unspecified</option><option>Headphones</option><option>Stereo speakers</option><option>Phone speaker</option><option>Other</option></select></details>
+<p id="answer" aria-live="polite"></p></div></section>
+<div id="notes"></div>
+<p class="links"><a id="source" target="_blank" rel="noopener">Original recording</a><a id="release" target="_blank" rel="noopener">Published drill mix</a><a id="previous">Earlier full-track comparison</a></p>
+<details id="detail"><summary>Layer score and measured differences</summary><p id="summary"></p><div class="table-scroll"><table>
+<thead><tr><th scope="col">Measure</th><th scope="col" id="left-head">Earlier</th><th scope="col" id="right-head">Revised</th></tr></thead><tbody id="values"></tbody></table></div>
+<a id="score">Download the layers and mix controls</a></details>
+<footer><p class="links">__RESEARCH_LINK__<a href="report.html">Results across the 18 recordings</a><a href="controls.csv">Known-edit controls</a><a href="../jerk-drill.zip" download>English production skill</a></p>
+<button type="button" id="export" hidden>Export my listening choices</button></footer>
+<script id="entries" type="application/json">__DATA__</script><script src="../recordings.js"></script><script src="player.js"></script></main></body></html>

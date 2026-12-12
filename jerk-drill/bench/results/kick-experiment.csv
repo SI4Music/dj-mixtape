@@ -1,0 +1,7 @@
+case_id,song,bar,original_beat_in_bar,revision_beat_in_bar,original_time_s,revision_time_s,voice_change_at_kick_db
+db-6bbc63b179,Chúc Phúc Cho Em,3,1.75,2.0,3.953,4.054,-13.14
+db-6bbc63b179,Chúc Phúc Cho Em,5,1.75,2.0,7.196,7.297,-13.16
+db-6bbc63b179,Chúc Phúc Cho Em,8,2.25,2.5,12.264,12.365,-3.29
+db-731eb26433,Thương Nhau Đến Thế,1,1.75,2.0,0.709,0.811,-5.83
+db-731eb26433,Thương Nhau Đến Thế,2,2.25,2.5,2.534,2.635,-5.51
+db-731eb26433,Thương Nhau Đến Thế,6,2.25,2.5,9.02,9.122,-7.25

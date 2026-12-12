@@ -1,0 +1,37 @@
+{
+  "edition": "drill-bench-agent-2",
+  "case_lock_sha256": "0eceed9a4178aac3883a90c37150c212bb18ca458fa8958a46acb5f1f265b5d2",
+  "seed": 24061,
+  "recall": {
+    "conditions": ["clean", "voice quiet", "bass loud", "kick displaced", "voice loud", "bass quiet", "two faders", "unsupported vocal filtering"],
+    "replicates_per_song": 2,
+    "replicate_offset": 3,
+    "guides": ["aligned stereo sum at unknown gain", "aligned mono guide with 4 kHz bandwidth, noise and unknown gain"],
+    "allowed_controls": ["vocal gain", "bass gain", "kick timing"],
+    "maximum_commits": 2,
+    "maximum_gain_per_commit_db": 4.5,
+    "fader_tolerance_db": 1.0,
+    "kick_tolerance_ms": 5.0,
+    "maximum_final_stereo_residual_db": -24,
+    "mismatch_abstention_threshold_db": -32,
+    "no_edit_deadband_db": 0.35
+  },
+  "decomposition": {
+    "hash_selected_cases_per_split": 12,
+    "onset_tolerance_ms": 50,
+    "minimum_events_for_interval_statistics": 3,
+    "vocal_margin_equivalence_db": 2.0,
+    "event_exclusion_at_edges_s": 0.1
+  },
+  "creative": {
+    "selection": "All seven edition-1 provisionally paired source passages plus seven source-only controls distributed across the two splits",
+    "agent_view": "Opaque case ID, measurements of the original-derived baseline stems and local edit opportunities. No title, target audio, split, previous scores or reference features.",
+    "choice": ["keep", "kick", "bed", "bass_short"],
+    "maximum_edits_per_excerpt": 1,
+    "verify": "Preserve vocal shape and timing, duration, finite output and a -1.2 dBTP ceiling. Revert an edit that fails verification.",
+    "primary_comparisons": ["absolute change in 25–120 Hz energy-share error (percentage points)", "absolute change in presence-band vocal-margin error (dB)", "absolute change in 300 Hz–5 kHz mid/side width error (dB)"],
+    "human_vote": "Song-level blinded preference, with a corresponding lyric and optional tie or unable to judge",
+    "reference_access": "Reference audio and metrics first opened by the grader after committing the anonymous decisions and candidate export"
+  },
+  "uncertainty": "2000 paired source-artist bootstrap draws for the held-out controlled success-rate difference. Seven creative references receive per-song results."
+}

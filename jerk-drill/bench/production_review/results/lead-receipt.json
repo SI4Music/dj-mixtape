@@ -1,0 +1,14 @@
+{
+  "source": "ig9XfYA8riLc.mp3",
+  "source_sha256": "2de06c9788f87d16745a3ad262f4ac44cc95cabcdf970252e37a14e42fbbce8e",
+  "model": "UVR-MDX-NET-Voc_FT",
+  "model_sha256": "534b2070fcc7df514b13ef660dc8cbb328679c2374d04354a5c42bb14ecce111",
+  "runtime": "1.23.2",
+  "output": "original-vocals.wav",
+  "output_sha256": "dab5eabebf66530add828b856e71bdd48f73402eb4db5a012c43cb7ca60d8255",
+  "sample_rate": 44100,
+  "start_seconds": 0,
+  "samples": 14708965,
+  "seconds": 333.53662,
+  "wall_seconds": 451.254
+}

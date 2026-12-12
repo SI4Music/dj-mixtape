@@ -1,0 +1,3 @@
+version,time_aligned_log_mel_mae_db,low_attack_f1_50ms,low_attack_count,reference_low_attack_count,two_second_level_correlation
+original-only,5.597,0.6936,252,218,0.9885
+automatic-tones,5.435,0.6966,250,218,0.9889

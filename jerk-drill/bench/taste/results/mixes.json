@@ -1,0 +1,2189 @@
+{
+  "folds": 48,
+  "panels": 647,
+  "pairs": 20221,
+  "methods": {
+    "previous": {
+      "pair": {
+        "mean": 0.587904,
+        "blocks": 16,
+        "interval": [
+          0.541407,
+          0.639965
+        ]
+      },
+      "value": {
+        "mean": 0.626168,
+        "blocks": 16,
+        "interval": [
+          0.527182,
+          0.73264
+        ]
+      },
+      "regret": {
+        "mean": 0.214153,
+        "blocks": 16,
+        "interval": [
+          0.144132,
+          0.274142
+        ]
+      },
+      "below": {
+        "mean": 0.312427,
+        "blocks": 16,
+        "interval": [
+          0.191638,
+          0.422109
+        ]
+      },
+      "hit": {
+        "mean": 0.301958,
+        "blocks": 16,
+        "interval": [
+          0.183107,
+          0.461995
+        ]
+      },
+      "pair_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "value_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "regret_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "below_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hit_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "trained_mix": {
+      "pair": {
+        "mean": 0.589647,
+        "blocks": 16,
+        "interval": [
+          0.543111,
+          0.641643
+        ]
+      },
+      "value": {
+        "mean": 0.585006,
+        "blocks": 16,
+        "interval": [
+          0.500348,
+          0.680349
+        ]
+      },
+      "regret": {
+        "mean": 0.244535,
+        "blocks": 16,
+        "interval": [
+          0.178567,
+          0.296803
+        ]
+      },
+      "below": {
+        "mean": 0.353047,
+        "blocks": 16,
+        "interval": [
+          0.242121,
+          0.457157
+        ]
+      },
+      "hit": {
+        "mean": 0.234013,
+        "blocks": 16,
+        "interval": [
+          0.136043,
+          0.369348
+        ]
+      },
+      "pair_change": {
+        "mean": 0.001743,
+        "blocks": 16,
+        "interval": [
+          -0.040572,
+          0.043589
+        ]
+      },
+      "value_change": {
+        "mean": -0.041162,
+        "blocks": 16,
+        "interval": [
+          -0.148467,
+          0.04372
+        ]
+      },
+      "regret_change": {
+        "mean": 0.030382,
+        "blocks": 16,
+        "interval": [
+          -0.021127,
+          0.088468
+        ]
+      },
+      "below_change": {
+        "mean": 0.04062,
+        "blocks": 16,
+        "interval": [
+          -0.064371,
+          0.171175
+        ]
+      },
+      "hit_change": {
+        "mean": -0.067945,
+        "blocks": 16,
+        "interval": [
+          -0.189912,
+          0.008891
+        ]
+      }
+    },
+    "content": {
+      "pair": {
+        "mean": 0.575174,
+        "blocks": 16,
+        "interval": [
+          0.539135,
+          0.61696
+        ]
+      },
+      "value": {
+        "mean": 0.59064,
+        "blocks": 16,
+        "interval": [
+          0.509444,
+          0.691594
+        ]
+      },
+      "regret": {
+        "mean": 0.21848,
+        "blocks": 16,
+        "interval": [
+          0.147982,
+          0.272906
+        ]
+      },
+      "below": {
+        "mean": 0.346192,
+        "blocks": 16,
+        "interval": [
+          0.232419,
+          0.441341
+        ]
+      },
+      "hit": {
+        "mean": 0.253582,
+        "blocks": 16,
+        "interval": [
+          0.151117,
+          0.400171
+        ]
+      },
+      "pair_change": {
+        "mean": -0.012729,
+        "blocks": 16,
+        "interval": [
+          -0.069144,
+          0.045297
+        ]
+      },
+      "value_change": {
+        "mean": -0.035528,
+        "blocks": 16,
+        "interval": [
+          -0.159028,
+          0.090328
+        ]
+      },
+      "regret_change": {
+        "mean": 0.004327,
+        "blocks": 16,
+        "interval": [
+          -0.057013,
+          0.061217
+        ]
+      },
+      "below_change": {
+        "mean": 0.033764,
+        "blocks": 16,
+        "interval": [
+          -0.133436,
+          0.183987
+        ]
+      },
+      "hit_change": {
+        "mean": -0.048376,
+        "blocks": 16,
+        "interval": [
+          -0.156877,
+          0.039468
+        ]
+      }
+    },
+    "musicality": {
+      "pair": {
+        "mean": 0.566834,
+        "blocks": 16,
+        "interval": [
+          0.512038,
+          0.608169
+        ]
+      },
+      "value": {
+        "mean": 0.534209,
+        "blocks": 16,
+        "interval": [
+          0.43654,
+          0.617793
+        ]
+      },
+      "regret": {
+        "mean": 0.247225,
+        "blocks": 16,
+        "interval": [
+          0.195495,
+          0.306413
+        ]
+      },
+      "below": {
+        "mean": 0.417403,
+        "blocks": 16,
+        "interval": [
+          0.315144,
+          0.543519
+        ]
+      },
+      "hit": {
+        "mean": 0.185404,
+        "blocks": 16,
+        "interval": [
+          0.097908,
+          0.291268
+        ]
+      },
+      "pair_change": {
+        "mean": -0.02107,
+        "blocks": 16,
+        "interval": [
+          -0.10062,
+          0.037022
+        ]
+      },
+      "value_change": {
+        "mean": -0.091959,
+        "blocks": 16,
+        "interval": [
+          -0.248063,
+          0.03157
+        ]
+      },
+      "regret_change": {
+        "mean": 0.033072,
+        "blocks": 16,
+        "interval": [
+          -0.04024,
+          0.12177
+        ]
+      },
+      "below_change": {
+        "mean": 0.104975,
+        "blocks": 16,
+        "interval": [
+          -0.056977,
+          0.301624
+        ]
+      },
+      "hit_change": {
+        "mean": -0.116554,
+        "blocks": 16,
+        "interval": [
+          -0.286524,
+          0.006994
+        ]
+      }
+    },
+    "random": {
+      "pair": {
+        "mean": 0.5,
+        "blocks": 16,
+        "interval": [
+          0.5,
+          0.5
+        ]
+      },
+      "value": {
+        "mean": 0.5,
+        "blocks": 16,
+        "interval": [
+          0.5,
+          0.5
+        ]
+      },
+      "regret": {
+        "mean": 0.280092,
+        "blocks": 16,
+        "interval": [
+          0.238106,
+          0.311474
+        ]
+      },
+      "below": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hit": {
+        "mean": 0.155573,
+        "blocks": 16,
+        "interval": [
+          0.132465,
+          0.185365
+        ]
+      },
+      "pair_change": {
+        "mean": -0.087904,
+        "blocks": 16,
+        "interval": [
+          -0.139965,
+          -0.041407
+        ]
+      },
+      "value_change": {
+        "mean": -0.126168,
+        "blocks": 16,
+        "interval": [
+          -0.23264,
+          -0.027182
+        ]
+      },
+      "regret_change": {
+        "mean": 0.065939,
+        "blocks": 16,
+        "interval": [
+          0.016011,
+          0.120923
+        ]
+      },
+      "below_change": {
+        "mean": -0.312427,
+        "blocks": 16,
+        "interval": [
+          -0.422109,
+          -0.191638
+        ]
+      },
+      "hit_change": {
+        "mean": -0.146384,
+        "blocks": 16,
+        "interval": [
+          -0.2874,
+          -0.039916
+        ]
+      }
+    }
+  },
+  "two": {
+    "previous": {
+      "hit": {
+        "mean": 0.438582,
+        "blocks": 16,
+        "interval": [
+          0.329635,
+          0.579184
+        ]
+      },
+      "value": {
+        "mean": 0.792175,
+        "blocks": 16,
+        "interval": [
+          0.735563,
+          0.855291
+        ]
+      },
+      "regret": {
+        "mean": 0.125949,
+        "blocks": 16,
+        "interval": [
+          0.077248,
+          0.17048
+        ]
+      },
+      "rescued": {
+        "mean": 0.212901,
+        "blocks": 16,
+        "interval": [
+          0.12807,
+          0.301878
+        ]
+      },
+      "alternate_better": {
+        "mean": 0.40704,
+        "blocks": 16,
+        "interval": [
+          0.281495,
+          0.515359
+        ]
+      },
+      "hit_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "value_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "regret_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "rescued_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "alternate_better_change": {
+        "mean": 0.0,
+        "blocks": 16,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "trained_mix": {
+      "hit": {
+        "mean": 0.442921,
+        "blocks": 16,
+        "interval": [
+          0.326179,
+          0.590501
+        ]
+      },
+      "value": {
+        "mean": 0.797019,
+        "blocks": 16,
+        "interval": [
+          0.730084,
+          0.861187
+        ]
+      },
+      "regret": {
+        "mean": 0.118391,
+        "blocks": 16,
+        "interval": [
+          0.079358,
+          0.154257
+        ]
+      },
+      "rescued": {
+        "mean": 0.189622,
+        "blocks": 16,
+        "interval": [
+          0.113793,
+          0.252201
+        ]
+      },
+      "alternate_better": {
+        "mean": 0.421919,
+        "blocks": 16,
+        "interval": [
+          0.302891,
+          0.520329
+        ]
+      },
+      "hit_change": {
+        "mean": 0.004338,
+        "blocks": 16,
+        "interval": [
+          -0.058606,
+          0.055723
+        ]
+      },
+      "value_change": {
+        "mean": 0.004845,
+        "blocks": 16,
+        "interval": [
+          -0.041477,
+          0.041534
+        ]
+      },
+      "regret_change": {
+        "mean": -0.007558,
+        "blocks": 16,
+        "interval": [
+          -0.034965,
+          0.02634
+        ]
+      },
+      "rescued_change": {
+        "mean": -0.023278,
+        "blocks": 16,
+        "interval": [
+          -0.099867,
+          0.030564
+        ]
+      },
+      "alternate_better_change": {
+        "mean": 0.01488,
+        "blocks": 16,
+        "interval": [
+          -0.086713,
+          0.104735
+        ]
+      }
+    },
+    "musicality": {
+      "hit": {
+        "mean": 0.425041,
+        "blocks": 16,
+        "interval": [
+          0.314779,
+          0.566221
+        ]
+      },
+      "value": {
+        "mean": 0.804541,
+        "blocks": 16,
+        "interval": [
+          0.743557,
+          0.859929
+        ]
+      },
+      "regret": {
+        "mean": 0.106745,
+        "blocks": 16,
+        "interval": [
+          0.074346,
+          0.136809
+        ]
+      },
+      "rescued": {
+        "mean": 0.220849,
+        "blocks": 16,
+        "interval": [
+          0.131038,
+          0.30342
+        ]
+      },
+      "alternate_better": {
+        "mean": 0.419776,
+        "blocks": 16,
+        "interval": [
+          0.303082,
+          0.519108
+        ]
+      },
+      "hit_change": {
+        "mean": -0.013541,
+        "blocks": 16,
+        "interval": [
+          -0.095888,
+          0.051001
+        ]
+      },
+      "value_change": {
+        "mean": 0.012366,
+        "blocks": 16,
+        "interval": [
+          -0.032231,
+          0.050986
+        ]
+      },
+      "regret_change": {
+        "mean": -0.019204,
+        "blocks": 16,
+        "interval": [
+          -0.047704,
+          0.009292
+        ]
+      },
+      "rescued_change": {
+        "mean": 0.007948,
+        "blocks": 16,
+        "interval": [
+          -0.041625,
+          0.05356
+        ]
+      },
+      "alternate_better_change": {
+        "mean": 0.012737,
+        "blocks": 16,
+        "interval": [
+          -0.054275,
+          0.074308
+        ]
+      }
+    },
+    "random": {
+      "hit": {
+        "mean": 0.41969,
+        "blocks": 16,
+        "interval": [
+          0.314458,
+          0.560334
+        ]
+      },
+      "value": {
+        "mean": 0.789413,
+        "blocks": 16,
+        "interval": [
+          0.743986,
+          0.844191
+        ]
+      },
+      "regret": {
+        "mean": 0.124443,
+        "blocks": 16,
+        "interval": [
+          0.082786,
+          0.159925
+        ]
+      },
+      "rescued": {
+        "mean": 0.197914,
+        "blocks": 16,
+        "interval": [
+          0.12058,
+          0.274244
+        ]
+      },
+      "alternate_better": {
+        "mean": 0.373832,
+        "blocks": 16,
+        "interval": [
+          0.26736,
+          0.472818
+        ]
+      },
+      "hit_change": {
+        "mean": -0.018892,
+        "blocks": 16,
+        "interval": [
+          -0.061886,
+          0.022314
+        ]
+      },
+      "value_change": {
+        "mean": -0.002762,
+        "blocks": 16,
+        "interval": [
+          -0.02681,
+          0.021103
+        ]
+      },
+      "regret_change": {
+        "mean": -0.001506,
+        "blocks": 16,
+        "interval": [
+          -0.017316,
+          0.015217
+        ]
+      },
+      "rescued_change": {
+        "mean": -0.014987,
+        "blocks": 16,
+        "interval": [
+          -0.05129,
+          0.016893
+        ]
+      },
+      "alternate_better_change": {
+        "mean": -0.033208,
+        "blocks": 16,
+        "interval": [
+          -0.094575,
+          0.021586
+        ]
+      }
+    }
+  },
+  "works": [
+    {
+      "song": "ColdStar",
+      "artist": "Kabaret",
+      "panels": 14,
+      "methods": {
+        "previous": {
+          "pair": 0.35,
+          "value": 0.2607143,
+          "regret": 0.4040359,
+          "below": 0.7857143,
+          "hit": 0.0714286
+        },
+        "trained_mix": {
+          "pair": 0.5738095,
+          "value": 0.3785714,
+          "regret": 0.3528568,
+          "below": 0.6428571,
+          "hit": 0.1428571
+        },
+        "content": {
+          "pair": 0.697619,
+          "value": 0.6928571,
+          "regret": 0.1403293,
+          "below": 0.0714286,
+          "hit": 0.2142857
+        },
+        "musicality": {
+          "pair": 0.6214286,
+          "value": 0.6928571,
+          "regret": 0.1403293,
+          "below": 0.0714286,
+          "hit": 0.2142857
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.2756391,
+          "below": 0.0,
+          "hit": 0.1809524
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.2142857,
+          "value": 0.6928571,
+          "regret": 0.1403293,
+          "rescued": 0.7142857,
+          "alternate_better": 0.9285714
+        },
+        "trained_mix": {
+          "hit": 0.1428571,
+          "value": 0.4821429,
+          "regret": 0.3077554,
+          "rescued": 0.2142857,
+          "alternate_better": 0.5714286
+        },
+        "musicality": {
+          "hit": 0.2142857,
+          "value": 0.6928571,
+          "regret": 0.1403293,
+          "rescued": 0.7142857,
+          "alternate_better": 0.9285714
+        },
+        "random": {
+          "hit": 0.275,
+          "value": 0.655,
+          "regret": 0.1949808,
+          "rescued": 0.5035714,
+          "alternate_better": 0.7392857
+        }
+      }
+    },
+    {
+      "song": "GoodTime",
+      "artist": "J Kirk Band",
+      "panels": 5,
+      "methods": {
+        "previous": {
+          "pair": 0.7666667,
+          "value": 1.0,
+          "regret": 0.0,
+          "below": 0.0,
+          "hit": 1.0
+        },
+        "trained_mix": {
+          "pair": 0.7666667,
+          "value": 1.0,
+          "regret": 0.0,
+          "below": 0.0,
+          "hit": 1.0
+        },
+        "content": {
+          "pair": 0.7666667,
+          "value": 1.0,
+          "regret": 0.0,
+          "below": 0.0,
+          "hit": 1.0
+        },
+        "musicality": {
+          "pair": 0.7333333,
+          "value": 1.0,
+          "regret": 0.0,
+          "below": 0.0,
+          "hit": 1.0
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.2766137,
+          "below": 0.0,
+          "hit": 0.25
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        },
+        "trained_mix": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        },
+        "musicality": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        },
+        "random": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        }
+      }
+    },
+    {
+      "song": "HighBloodPressure",
+      "artist": "anon",
+      "panels": 28,
+      "methods": {
+        "previous": {
+          "pair": 0.5458333,
+          "value": 0.656746,
+          "regret": 0.1881579,
+          "below": 0.2857143,
+          "hit": 0.2142857
+        },
+        "trained_mix": {
+          "pair": 0.5039322,
+          "value": 0.4652778,
+          "regret": 0.350477,
+          "below": 0.5357143,
+          "hit": 0.1071429
+        },
+        "content": {
+          "pair": 0.5440115,
+          "value": 0.281746,
+          "regret": 0.4784213,
+          "below": 0.75,
+          "hit": 0.0
+        },
+        "musicality": {
+          "pair": 0.5963384,
+          "value": 0.4652778,
+          "regret": 0.350477,
+          "below": 0.5357143,
+          "hit": 0.1071429
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.3266708,
+          "below": 0.0,
+          "hit": 0.1063492
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.5,
+          "value": 0.8571429,
+          "regret": 0.0667041,
+          "rescued": 0.2857143,
+          "alternate_better": 0.6785714
+        },
+        "trained_mix": {
+          "hit": 0.3214286,
+          "value": 0.8318452,
+          "regret": 0.0886678,
+          "rescued": 0.2857143,
+          "alternate_better": 0.3214286
+        },
+        "musicality": {
+          "hit": 0.3214286,
+          "value": 0.8318452,
+          "regret": 0.0886678,
+          "rescued": 0.2857143,
+          "alternate_better": 0.3214286
+        },
+        "random": {
+          "hit": 0.3080357,
+          "value": 0.7870922,
+          "regret": 0.1150167,
+          "rescued": 0.171131,
+          "alternate_better": 0.343254
+        }
+      }
+    },
+    {
+      "song": "IdLikeToKnow",
+      "artist": "Filthybird",
+      "panels": 30,
+      "methods": {
+        "previous": {
+          "pair": 0.4288889,
+          "value": 0.3044444,
+          "regret": 0.3575755,
+          "below": 0.6,
+          "hit": 0.0666667
+        },
+        "trained_mix": {
+          "pair": 0.4457143,
+          "value": 0.3522222,
+          "regret": 0.3564382,
+          "below": 0.5666667,
+          "hit": 0.0666667
+        },
+        "content": {
+          "pair": 0.4549206,
+          "value": 0.3377778,
+          "regret": 0.344114,
+          "below": 0.6,
+          "hit": 0.0666667
+        },
+        "musicality": {
+          "pair": 0.4022222,
+          "value": 0.3122222,
+          "regret": 0.3656824,
+          "below": 0.6333333,
+          "hit": 0.0666667
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.2598409,
+          "below": 0.0,
+          "hit": 0.1484127
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.1333333,
+          "value": 0.5188889,
+          "regret": 0.253689,
+          "rescued": 0.2666667,
+          "alternate_better": 0.6
+        },
+        "trained_mix": {
+          "hit": 0.1666667,
+          "value": 0.5644444,
+          "regret": 0.2370821,
+          "rescued": 0.3333333,
+          "alternate_better": 0.6
+        },
+        "musicality": {
+          "hit": 0.1333333,
+          "value": 0.5255556,
+          "regret": 0.2528465,
+          "rescued": 0.3,
+          "alternate_better": 0.6
+        },
+        "random": {
+          "hit": 0.23,
+          "value": 0.6578889,
+          "regret": 0.1721637,
+          "rescued": 0.3866667,
+          "alternate_better": 0.6955556
+        }
+      }
+    },
+    {
+      "song": "InTheMeantime",
+      "artist": "Fredy V",
+      "panels": 111,
+      "methods": {
+        "previous": {
+          "pair": 0.6455995,
+          "value": 0.7070106,
+          "regret": 0.1699161,
+          "below": 0.1801802,
+          "hit": 0.2522523
+        },
+        "trained_mix": {
+          "pair": 0.6517407,
+          "value": 0.7093272,
+          "regret": 0.1792035,
+          "below": 0.2072072,
+          "hit": 0.3513514
+        },
+        "content": {
+          "pair": 0.6014807,
+          "value": 0.4423674,
+          "regret": 0.354976,
+          "below": 0.5225225,
+          "hit": 0.0990991
+        },
+        "musicality": {
+          "pair": 0.5293768,
+          "value": 0.6187366,
+          "regret": 0.2423708,
+          "below": 0.2882883,
+          "hit": 0.2252252
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.3117772,
+          "below": 0.0,
+          "hit": 0.1238098
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.5315315,
+          "value": 0.8856571,
+          "regret": 0.0627698,
+          "rescued": 0.1351351,
+          "alternate_better": 0.4504505
+        },
+        "trained_mix": {
+          "hit": 0.5405405,
+          "value": 0.881603,
+          "regret": 0.0711879,
+          "rescued": 0.1441441,
+          "alternate_better": 0.4954955
+        },
+        "musicality": {
+          "hit": 0.4774775,
+          "value": 0.8622337,
+          "regret": 0.0810007,
+          "rescued": 0.1261261,
+          "alternate_better": 0.3513514
+        },
+        "random": {
+          "hit": 0.3590126,
+          "value": 0.806713,
+          "regret": 0.1134875,
+          "rescued": 0.1128307,
+          "alternate_better": 0.2929894
+        }
+      }
+    },
+    {
+      "song": "LeadMe",
+      "artist": "The DoneFors",
+      "panels": 121,
+      "methods": {
+        "previous": {
+          "pair": 0.5959071,
+          "value": 0.6355601,
+          "regret": 0.231119,
+          "below": 0.2727273,
+          "hit": 0.1900826
+        },
+        "trained_mix": {
+          "pair": 0.6320871,
+          "value": 0.5977961,
+          "regret": 0.2493899,
+          "below": 0.3140496,
+          "hit": 0.1404959
+        },
+        "content": {
+          "pair": 0.5493638,
+          "value": 0.5485537,
+          "regret": 0.2839392,
+          "below": 0.4297521,
+          "hit": 0.1900826
+        },
+        "musicality": {
+          "pair": 0.5689755,
+          "value": 0.6088154,
+          "regret": 0.2376699,
+          "below": 0.2561983,
+          "hit": 0.1652893
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.2992693,
+          "below": 0.0,
+          "hit": 0.1267611
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.4132231,
+          "value": 0.8308081,
+          "regret": 0.1119401,
+          "rescued": 0.2066116,
+          "alternate_better": 0.5289256
+        },
+        "trained_mix": {
+          "hit": 0.3636364,
+          "value": 0.8191001,
+          "regret": 0.1197875,
+          "rescued": 0.2066116,
+          "alternate_better": 0.4793388
+        },
+        "musicality": {
+          "hit": 0.214876,
+          "value": 0.7373737,
+          "regret": 0.1747125,
+          "rescued": 0.1487603,
+          "alternate_better": 0.3057851
+        },
+        "random": {
+          "hit": 0.3034894,
+          "value": 0.7695627,
+          "regret": 0.1516498,
+          "rescued": 0.1633379,
+          "alternate_better": 0.3644399
+        }
+      }
+    },
+    {
+      "song": "Lolita",
+      "artist": "Purling Hiss",
+      "panels": 5,
+      "methods": {
+        "previous": {
+          "pair": 0.72,
+          "value": 0.75,
+          "regret": 0.0518877,
+          "below": 0.0,
+          "hit": 0.4
+        },
+        "trained_mix": {
+          "pair": 0.76,
+          "value": 0.75,
+          "regret": 0.0518877,
+          "below": 0.0,
+          "hit": 0.4
+        },
+        "content": {
+          "pair": 0.58,
+          "value": 0.4,
+          "regret": 0.1383049,
+          "below": 0.4,
+          "hit": 0.0
+        },
+        "musicality": {
+          "pair": 0.66,
+          "value": 0.4,
+          "regret": 0.1383049,
+          "below": 0.4,
+          "hit": 0.0
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.1003351,
+          "below": 0.0,
+          "hit": 0.2
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.8,
+          "value": 0.95,
+          "regret": 0.013649,
+          "rescued": 0.0,
+          "alternate_better": 0.4
+        },
+        "trained_mix": {
+          "hit": 0.8,
+          "value": 0.95,
+          "regret": 0.013649,
+          "rescued": 0.0,
+          "alternate_better": 0.4
+        },
+        "musicality": {
+          "hit": 0.4,
+          "value": 0.85,
+          "regret": 0.0279103,
+          "rescued": 0.0,
+          "alternate_better": 0.4
+        },
+        "random": {
+          "hit": 0.55,
+          "value": 0.8375,
+          "regret": 0.0329214,
+          "rescued": 0.0,
+          "alternate_better": 0.25
+        }
+      }
+    },
+    {
+      "song": "Lush",
+      "artist": "TheTontons",
+      "panels": 5,
+      "methods": {
+        "previous": {
+          "pair": 0.46,
+          "value": 0.2,
+          "regret": 0.2980252,
+          "below": 0.8,
+          "hit": 0.0
+        },
+        "trained_mix": {
+          "pair": 0.36,
+          "value": 0.3,
+          "regret": 0.4234155,
+          "below": 0.6,
+          "hit": 0.0
+        },
+        "content": {
+          "pair": 0.6,
+          "value": 0.85,
+          "regret": 0.0254483,
+          "below": 0.0,
+          "hit": 0.4
+        },
+        "musicality": {
+          "pair": 0.54,
+          "value": 0.3,
+          "regret": 0.4234155,
+          "below": 0.6,
+          "hit": 0.0
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.2355307,
+          "below": 0.0,
+          "hit": 0.2
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.4,
+          "value": 0.7,
+          "regret": 0.0863146,
+          "rescued": 0.6,
+          "alternate_better": 0.8
+        },
+        "trained_mix": {
+          "hit": 0.0,
+          "value": 0.5,
+          "regret": 0.1831851,
+          "rescued": 0.4,
+          "alternate_better": 0.6
+        },
+        "musicality": {
+          "hit": 0.0,
+          "value": 0.5,
+          "regret": 0.1831851,
+          "rescued": 0.4,
+          "alternate_better": 0.6
+        },
+        "random": {
+          "hit": 0.25,
+          "value": 0.6625,
+          "regret": 0.111292,
+          "rescued": 0.6,
+          "alternate_better": 0.8
+        }
+      }
+    },
+    {
+      "song": "MyFunnyValentine",
+      "artist": "Joshua Bell",
+      "panels": 36,
+      "methods": {
+        "previous": {
+          "pair": 0.6526375,
+          "value": 0.7334105,
+          "regret": 0.2062984,
+          "below": 0.1666667,
+          "hit": 0.25
+        },
+        "trained_mix": {
+          "pair": 0.484638,
+          "value": 0.5613426,
+          "regret": 0.3622179,
+          "below": 0.3611111,
+          "hit": 0.1944444
+        },
+        "content": {
+          "pair": 0.6339226,
+          "value": 0.7299383,
+          "regret": 0.2072595,
+          "below": 0.1666667,
+          "hit": 0.25
+        },
+        "musicality": {
+          "pair": 0.4920034,
+          "value": 0.2858796,
+          "regret": 0.5261997,
+          "below": 0.8055556,
+          "hit": 0.0555556
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.3683594,
+          "below": 0.0,
+          "hit": 0.1049383
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.3333333,
+          "value": 0.8248457,
+          "regret": 0.148834,
+          "rescued": 0.1388889,
+          "alternate_better": 0.2777778
+        },
+        "trained_mix": {
+          "hit": 0.3333333,
+          "value": 0.8125,
+          "regret": 0.1574757,
+          "rescued": 0.0833333,
+          "alternate_better": 0.2222222
+        },
+        "musicality": {
+          "hit": 0.3055556,
+          "value": 0.8040123,
+          "regret": 0.1554209,
+          "rescued": 0.1111111,
+          "alternate_better": 0.1944444
+        },
+        "random": {
+          "hit": 0.337963,
+          "value": 0.8147237,
+          "regret": 0.1490071,
+          "rescued": 0.0964506,
+          "alternate_better": 0.2665895
+        }
+      }
+    },
+    {
+      "song": "NewSkin",
+      "artist": "Torres",
+      "panels": 53,
+      "methods": {
+        "previous": {
+          "pair": 0.7124888,
+          "value": 0.7327044,
+          "regret": 0.1169435,
+          "below": 0.1132075,
+          "hit": 0.3396226
+        },
+        "trained_mix": {
+          "pair": 0.6972147,
+          "value": 0.5943396,
+          "regret": 0.1965534,
+          "below": 0.3584906,
+          "hit": 0.1132075
+        },
+        "content": {
+          "pair": 0.7070979,
+          "value": 0.6320755,
+          "regret": 0.1701856,
+          "below": 0.1698113,
+          "hit": 0.1509434
+        },
+        "musicality": {
+          "pair": 0.6594789,
+          "value": 0.5943396,
+          "regret": 0.1965534,
+          "below": 0.3584906,
+          "hit": 0.1132075
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.2561274,
+          "below": 0.0,
+          "hit": 0.1428571
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.490566,
+          "value": 0.8522013,
+          "regret": 0.0643994,
+          "rescued": 0.1132075,
+          "alternate_better": 0.3207547
+        },
+        "trained_mix": {
+          "hit": 0.4528302,
+          "value": 0.8238994,
+          "regret": 0.0772415,
+          "rescued": 0.0754717,
+          "alternate_better": 0.3396226
+        },
+        "musicality": {
+          "hit": 0.4528302,
+          "value": 0.8238994,
+          "regret": 0.0772415,
+          "rescued": 0.0754717,
+          "alternate_better": 0.3396226
+        },
+        "random": {
+          "hit": 0.4496855,
+          "value": 0.8233753,
+          "regret": 0.0778511,
+          "rescued": 0.0754717,
+          "alternate_better": 0.2672956
+        }
+      }
+    },
+    {
+      "song": "NoPrize",
+      "artist": "Dawn Langstroth",
+      "panels": 37,
+      "methods": {
+        "previous": {
+          "pair": 0.5078078,
+          "value": 0.4294294,
+          "regret": 0.4125205,
+          "below": 0.5945946,
+          "hit": 0.1081081
+        },
+        "trained_mix": {
+          "pair": 0.6040541,
+          "value": 0.6418919,
+          "regret": 0.2337904,
+          "below": 0.3243243,
+          "hit": 0.2162162
+        },
+        "content": {
+          "pair": 0.5351351,
+          "value": 0.6418919,
+          "regret": 0.2337904,
+          "below": 0.3243243,
+          "hit": 0.2162162
+        },
+        "musicality": {
+          "pair": 0.5427928,
+          "value": 0.6081081,
+          "regret": 0.2601409,
+          "below": 0.3243243,
+          "hit": 0.0810811
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.339002,
+          "below": 0.0,
+          "hit": 0.1051051
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.1891892,
+          "value": 0.6355105,
+          "regret": 0.2685787,
+          "rescued": 0.3243243,
+          "alternate_better": 0.4594595
+        },
+        "trained_mix": {
+          "hit": 0.3243243,
+          "value": 0.7672673,
+          "regret": 0.1746261,
+          "rescued": 0.4324324,
+          "alternate_better": 0.7567568
+        },
+        "musicality": {
+          "hit": 0.1891892,
+          "value": 0.710961,
+          "regret": 0.2120421,
+          "rescued": 0.4054054,
+          "alternate_better": 0.6756757
+        },
+        "random": {
+          "hit": 0.2124625,
+          "value": 0.676124,
+          "regret": 0.2387832,
+          "rescued": 0.3490991,
+          "alternate_better": 0.5705706
+        }
+      }
+    },
+    {
+      "song": "NotAlone",
+      "artist": "Fredy V",
+      "panels": 27,
+      "methods": {
+        "previous": {
+          "pair": 0.4462963,
+          "value": 0.3641975,
+          "regret": 0.422597,
+          "below": 0.6296296,
+          "hit": 0.0740741
+        },
+        "trained_mix": {
+          "pair": 0.5993827,
+          "value": 0.6532922,
+          "regret": 0.2180831,
+          "below": 0.2592593,
+          "hit": 0.1111111
+        },
+        "content": {
+          "pair": 0.5907407,
+          "value": 0.4825103,
+          "regret": 0.3418594,
+          "below": 0.4814815,
+          "hit": 0.0
+        },
+        "musicality": {
+          "pair": 0.6923868,
+          "value": 0.6759259,
+          "regret": 0.2307647,
+          "below": 0.2962963,
+          "hit": 0.2222222
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.3377469,
+          "below": 0.0,
+          "hit": 0.1065844
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.0740741,
+          "value": 0.5997942,
+          "regret": 0.2802929,
+          "rescued": 0.3703704,
+          "alternate_better": 0.5925926
+        },
+        "trained_mix": {
+          "hit": 0.1851852,
+          "value": 0.7088477,
+          "regret": 0.1819883,
+          "rescued": 0.4444444,
+          "alternate_better": 0.7777778
+        },
+        "musicality": {
+          "hit": 0.2962963,
+          "value": 0.7561728,
+          "regret": 0.1760127,
+          "rescued": 0.3703704,
+          "alternate_better": 0.7407407
+        },
+        "random": {
+          "hit": 0.1841564,
+          "value": 0.654814,
+          "regret": 0.2432589,
+          "rescued": 0.3703704,
+          "alternate_better": 0.6358025
+        }
+      }
+    },
+    {
+      "song": "OldTree",
+      "artist": "Creepoid",
+      "panels": 5,
+      "methods": {
+        "previous": {
+          "pair": 0.74,
+          "value": 1.0,
+          "regret": 0.0,
+          "below": 0.0,
+          "hit": 1.0
+        },
+        "trained_mix": {
+          "pair": 0.62,
+          "value": 0.3,
+          "regret": 0.3045652,
+          "below": 0.8,
+          "hit": 0.0
+        },
+        "content": {
+          "pair": 0.66,
+          "value": 1.0,
+          "regret": 0.0,
+          "below": 0.0,
+          "hit": 1.0
+        },
+        "musicality": {
+          "pair": 0.64,
+          "value": 0.3,
+          "regret": 0.3045652,
+          "below": 0.8,
+          "hit": 0.0
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.2109106,
+          "below": 0.0,
+          "hit": 0.2
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        },
+        "trained_mix": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        },
+        "musicality": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        },
+        "random": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        }
+      }
+    },
+    {
+      "song": "PouringRoom",
+      "artist": "The DoneFors",
+      "panels": 39,
+      "methods": {
+        "previous": {
+          "pair": 0.5352055,
+          "value": 0.4120879,
+          "regret": 0.4435638,
+          "below": 0.5897436,
+          "hit": 0.0512821
+        },
+        "trained_mix": {
+          "pair": 0.5647131,
+          "value": 0.4120879,
+          "regret": 0.4435638,
+          "below": 0.5897436,
+          "hit": 0.0512821
+        },
+        "content": {
+          "pair": 0.5611315,
+          "value": 0.4157509,
+          "regret": 0.4421687,
+          "below": 0.5897436,
+          "hit": 0.0769231
+        },
+        "musicality": {
+          "pair": 0.6433048,
+          "value": 0.8241758,
+          "regret": 0.0908253,
+          "below": 0.1025641,
+          "hit": 0.5641026
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.3665059,
+          "below": 0.0,
+          "hit": 0.1143162
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.0769231,
+          "value": 0.5732601,
+          "regret": 0.3402889,
+          "rescued": 0.2820513,
+          "alternate_better": 0.4871795
+        },
+        "trained_mix": {
+          "hit": 0.4358974,
+          "value": 0.7673993,
+          "regret": 0.1753303,
+          "rescued": 0.4615385,
+          "alternate_better": 0.7948718
+        },
+        "musicality": {
+          "hit": 0.6153846,
+          "value": 0.8988095,
+          "regret": 0.0618296,
+          "rescued": 0.5897436,
+          "alternate_better": 0.8717949
+        },
+        "random": {
+          "hit": 0.1739927,
+          "value": 0.66302,
+          "regret": 0.265297,
+          "rescued": 0.3630952,
+          "alternate_better": 0.5879121
+        }
+      }
+    },
+    {
+      "song": "RedToBlue",
+      "artist": "Broken Crank",
+      "panels": 26,
+      "methods": {
+        "previous": {
+          "pair": 0.6354701,
+          "value": 0.8012821,
+          "regret": 0.1369334,
+          "below": 0.1538462,
+          "hit": 0.3846154
+        },
+        "trained_mix": {
+          "pair": 0.6523504,
+          "value": 0.8012821,
+          "regret": 0.1369334,
+          "below": 0.1538462,
+          "hit": 0.3846154
+        },
+        "content": {
+          "pair": 0.5568376,
+          "value": 0.8012821,
+          "regret": 0.1369334,
+          "below": 0.1538462,
+          "hit": 0.3846154
+        },
+        "musicality": {
+          "pair": 0.5938034,
+          "value": 0.3728632,
+          "regret": 0.4521957,
+          "below": 0.6538462,
+          "hit": 0.0
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.3741589,
+          "below": 0.0,
+          "hit": 0.1064103
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.3846154,
+          "value": 0.8157051,
+          "regret": 0.1284381,
+          "rescued": 0.0,
+          "alternate_better": 0.0384615
+        },
+        "trained_mix": {
+          "hit": 0.4230769,
+          "value": 0.857906,
+          "regret": 0.1124421,
+          "rescued": 0.0384615,
+          "alternate_better": 0.2692308
+        },
+        "musicality": {
+          "hit": 0.3846154,
+          "value": 0.8392094,
+          "regret": 0.1183475,
+          "rescued": 0.1153846,
+          "alternate_better": 0.1538462
+        },
+        "random": {
+          "hit": 0.4577991,
+          "value": 0.864205,
+          "regret": 0.0968135,
+          "rescued": 0.0934829,
+          "alternate_better": 0.1987179
+        }
+      }
+    },
+    {
+      "song": "RightOnTime",
+      "artist": "anon",
+      "panels": 40,
+      "methods": {
+        "previous": {
+          "pair": 0.6007576,
+          "value": 0.7458333,
+          "regret": 0.1594285,
+          "below": 0.15,
+          "hit": 0.15
+        },
+        "trained_mix": {
+          "pair": 0.5013258,
+          "value": 0.4420139,
+          "regret": 0.3331658,
+          "below": 0.575,
+          "hit": 0.125
+        },
+        "content": {
+          "pair": 0.5553157,
+          "value": 0.7864583,
+          "regret": 0.1136562,
+          "below": 0.125,
+          "hit": 0.4
+        },
+        "musicality": {
+          "pair": 0.5642045,
+          "value": 0.6715278,
+          "regret": 0.1898909,
+          "below": 0.2,
+          "hit": 0.175
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.3138236,
+          "below": 0.0,
+          "hit": 0.1055556
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.325,
+          "value": 0.8451389,
+          "regret": 0.0837254,
+          "rescued": 0.125,
+          "alternate_better": 0.425
+        },
+        "trained_mix": {
+          "hit": 0.275,
+          "value": 0.8263889,
+          "regret": 0.1224025,
+          "rescued": 0.1,
+          "alternate_better": 0.25
+        },
+        "musicality": {
+          "hit": 0.325,
+          "value": 0.8451389,
+          "regret": 0.0837254,
+          "rescued": 0.125,
+          "alternate_better": 0.425
+        },
+        "random": {
+          "hit": 0.25,
+          "value": 0.815326,
+          "regret": 0.11866,
+          "rescued": 0.0885417,
+          "alternate_better": 0.2541667
+        }
+      }
+    },
+    {
+      "song": "SeaOfLeaves",
+      "artist": "Jokers, Jacks & Kings",
+      "panels": 5,
+      "methods": {
+        "previous": {
+          "pair": 0.7333333,
+          "value": 0.9333333,
+          "regret": 0.0395349,
+          "below": 0.0,
+          "hit": 0.8
+        },
+        "trained_mix": {
+          "pair": 0.7333333,
+          "value": 0.9333333,
+          "regret": 0.0395349,
+          "below": 0.0,
+          "hit": 0.8
+        },
+        "content": {
+          "pair": 0.4333333,
+          "value": 0.3333333,
+          "regret": 0.1398185,
+          "below": 0.6,
+          "hit": 0.2
+        },
+        "musicality": {
+          "pair": 0.2333333,
+          "value": 0.3333333,
+          "regret": 0.1398185,
+          "below": 0.6,
+          "hit": 0.2
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.1441283,
+          "below": 0.0,
+          "hit": 0.25
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.8,
+          "value": 0.9333333,
+          "regret": 0.0395349,
+          "rescued": 0.0,
+          "alternate_better": 0.0
+        },
+        "trained_mix": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.2
+        },
+        "musicality": {
+          "hit": 1.0,
+          "value": 1.0,
+          "regret": 0.0,
+          "rescued": 0.0,
+          "alternate_better": 0.2
+        },
+        "random": {
+          "hit": 0.8666667,
+          "value": 0.9555556,
+          "regret": 0.0263566,
+          "rescued": 0.0,
+          "alternate_better": 0.0666667
+        }
+      }
+    },
+    {
+      "song": "UnderACoveredSky",
+      "artist": "The DoneFors",
+      "panels": 26,
+      "methods": {
+        "previous": {
+          "pair": 0.4974359,
+          "value": 0.5416667,
+          "regret": 0.3489093,
+          "below": 0.4230769,
+          "hit": 0.0384615
+        },
+        "trained_mix": {
+          "pair": 0.4735043,
+          "value": 0.5699786,
+          "regret": 0.3353135,
+          "below": 0.2692308,
+          "hit": 0.0
+        },
+        "content": {
+          "pair": 0.533547,
+          "value": 0.6356838,
+          "regret": 0.2620674,
+          "below": 0.3461538,
+          "hit": 0.1538462
+        },
+        "musicality": {
+          "pair": 0.5668803,
+          "value": 0.590812,
+          "regret": 0.2896601,
+          "below": 0.3461538,
+          "hit": 0.0769231
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.3665613,
+          "below": 0.0,
+          "hit": 0.1064103
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.1538462,
+          "value": 0.6490385,
+          "regret": 0.279579,
+          "rescued": 0.1923077,
+          "alternate_better": 0.3461538
+        },
+        "trained_mix": {
+          "hit": 0.0384615,
+          "value": 0.7056624,
+          "regret": 0.2265951,
+          "rescued": 0.2692308,
+          "alternate_better": 0.6153846
+        },
+        "musicality": {
+          "hit": 0.1153846,
+          "value": 0.7713675,
+          "regret": 0.1820326,
+          "rescued": 0.3461538,
+          "alternate_better": 0.5769231
+        },
+        "random": {
+          "hit": 0.1527778,
+          "value": 0.7054843,
+          "regret": 0.2243414,
+          "rescued": 0.2457265,
+          "alternate_better": 0.4583333
+        }
+      }
+    },
+    {
+      "song": "Vermont",
+      "artist": "The Districts",
+      "panels": 29,
+      "methods": {
+        "previous": {
+          "pair": 0.5837438,
+          "value": 0.7816092,
+          "regret": 0.1118975,
+          "below": 0.1034483,
+          "hit": 0.4482759
+        },
+        "trained_mix": {
+          "pair": 0.6684729,
+          "value": 0.704023,
+          "regret": 0.1395842,
+          "below": 0.1034483,
+          "hit": 0.2758621
+        },
+        "content": {
+          "pair": 0.4756979,
+          "value": 0.2672414,
+          "regret": 0.3726062,
+          "below": 0.7931034,
+          "hit": 0.0689655
+        },
+        "musicality": {
+          "pair": 0.6234811,
+          "value": 0.6293103,
+          "regret": 0.1877292,
+          "below": 0.2758621,
+          "hit": 0.2413793
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.2458963,
+          "below": 0.0,
+          "hit": 0.1830049
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.5517241,
+          "value": 0.8793103,
+          "regret": 0.04432,
+          "rescued": 0.1034483,
+          "alternate_better": 0.2068966
+        },
+        "trained_mix": {
+          "hit": 0.6551724,
+          "value": 0.908046,
+          "regret": 0.0421307,
+          "rescued": 0.1034483,
+          "alternate_better": 0.3448276
+        },
+        "musicality": {
+          "hit": 0.6551724,
+          "value": 0.908046,
+          "regret": 0.0433284,
+          "rescued": 0.1034483,
+          "alternate_better": 0.3103448
+        },
+        "random": {
+          "hit": 0.566092,
+          "value": 0.86159,
+          "regret": 0.0580665,
+          "rescued": 0.0718391,
+          "alternate_better": 0.2183908
+        }
+      }
+    },
+    {
+      "song": "YouAndMeAndTheRadio",
+      "artist": "Human Radio",
+      "panels": 5,
+      "methods": {
+        "previous": {
+          "pair": 0.6,
+          "value": 0.5333333,
+          "regret": 0.1837159,
+          "below": 0.4,
+          "hit": 0.2
+        },
+        "trained_mix": {
+          "pair": 0.5,
+          "value": 0.5333333,
+          "regret": 0.1837159,
+          "below": 0.4,
+          "hit": 0.2
+        },
+        "content": {
+          "pair": 0.4666667,
+          "value": 0.5333333,
+          "regret": 0.1837159,
+          "below": 0.4,
+          "hit": 0.2
+        },
+        "musicality": {
+          "pair": 0.4333333,
+          "value": 0.4,
+          "regret": 0.1779122,
+          "below": 0.8,
+          "hit": 0.2
+        },
+        "random": {
+          "pair": 0.5,
+          "value": 0.5,
+          "regret": 0.192937,
+          "below": 0.0,
+          "hit": 0.25
+        }
+      },
+      "two": {
+        "previous": {
+          "hit": 0.4,
+          "value": 0.8,
+          "regret": 0.1055893,
+          "rescued": 0.4,
+          "alternate_better": 0.6
+        },
+        "trained_mix": {
+          "hit": 0.4,
+          "value": 0.7333333,
+          "regret": 0.0762676,
+          "rescued": 0.2,
+          "alternate_better": 0.4
+        },
+        "musicality": {
+          "hit": 0.4,
+          "value": 0.7333333,
+          "regret": 0.0762676,
+          "rescued": 0.2,
+          "alternate_better": 0.4
+        },
+        "random": {
+          "hit": 0.4666667,
+          "value": 0.7777778,
+          "regret": 0.0989147,
+          "rescued": 0.2666667,
+          "alternate_better": 0.4666667
+        }
+      }
+    }
+  ]
+}

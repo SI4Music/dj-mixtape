@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "365f66acffc57282e474a4c24b32afec3678258c50b8d45646ac849b0a287df3",
+  "model_sha256": "534b2070fcc7df514b13ef660dc8cbb328679c2374d04354a5c42bb14ecce111",
+  "number_of_test_excerpts": 6,
+  "median_si_sdr_improvement_db": 15.88,
+  "median_estimated_vocal_si_sdr_db": 11.93,
+  "known_quiet_true_positive_frames": 232,
+  "known_active_frames_called_quiet": 41,
+  "known_quiet_missed_frames": 2,
+  "positive_quiet_precision": 0.8498,
+  "positive_quiet_recall": 0.9915,
+  "muted_vocal_control_frames_called_quiet": 1512,
+  "muted_vocal_control_frames": 1512
+}

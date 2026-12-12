@@ -1,0 +1,2314 @@
+{
+  "schema_version": "v1",
+  "prompts": [
+    "timestamp",
+    "downbeat_meter",
+    "structure",
+    "key",
+    "chord_full",
+    "melody_full"
+  ],
+  "events": [
+    {
+      "subbeat": 0,
+      "tokens_by_field": {
+        "timestamp": [
+          543
+        ],
+        "rhythm": [
+          30537,
+          30713
+        ],
+        "structure": [
+          30966
+        ],
+        "key": [
+          31000
+        ],
+        "chord": [
+          31209
+        ],
+        "melody": [
+          31596,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 0.26,
+        "rhythm": {
+          "meter": [
+            4,
+            4
+          ],
+          "eighth_position": 4
+        },
+        "structure": "intro",
+        "key": "C:minor",
+        "chord": "C:min7",
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 0.53
+          }
+        ]
+      },
+      "time": 0.26,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 0,
+      "global_subbeat": 0
+    },
+    {
+      "subbeat": 2,
+      "tokens_by_field": {
+        "melody": [
+          31600,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 0.8
+          }
+        ]
+      },
+      "time": 0.53,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 2,
+      "global_subbeat": 2
+    },
+    {
+      "subbeat": 4,
+      "tokens_by_field": {
+        "timestamp": [
+          597
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31601,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 0.8,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 75,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 1.0750000000000002
+          }
+        ]
+      },
+      "time": 0.8,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 4,
+      "global_subbeat": 4
+    },
+    {
+      "subbeat": 6,
+      "tokens_by_field": {
+        "melody": [
+          31600,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 1.35
+          }
+        ]
+      },
+      "time": 1.0750000000000002,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 6,
+      "global_subbeat": 6
+    },
+    {
+      "subbeat": 8,
+      "tokens_by_field": {
+        "timestamp": [
+          652
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31193
+        ],
+        "melody": [
+          31593,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 1.35,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "G#:maj7",
+        "melody": [
+          {
+            "pitch": 67,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 1.62
+          }
+        ]
+      },
+      "time": 1.35,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 8,
+      "global_subbeat": 8
+    },
+    {
+      "subbeat": 12,
+      "tokens_by_field": {
+        "timestamp": [
+          706
+        ],
+        "rhythm": [
+          30711
+        ]
+      },
+      "values": {
+        "timestamp": 1.89,
+        "rhythm": {
+          "eighth_position": 2
+        }
+      },
+      "time": 1.89,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 12,
+      "global_subbeat": 12
+    },
+    {
+      "subbeat": 14,
+      "tokens_by_field": {
+        "melody": [
+          31589,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 63,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 2.44
+          }
+        ]
+      },
+      "time": 2.165,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 14,
+      "global_subbeat": 14
+    },
+    {
+      "subbeat": 16,
+      "tokens_by_field": {
+        "timestamp": [
+          761
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31593,
+          31659
+        ]
+      },
+      "values": {
+        "timestamp": 2.44,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 67,
+            "track": 1,
+            "duration_bin": 5,
+            "duration_steps": 8,
+            "end_time": 3.53
+          }
+        ]
+      },
+      "time": 2.44,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 16,
+      "global_subbeat": 16
+    },
+    {
+      "subbeat": 20,
+      "tokens_by_field": {
+        "timestamp": [
+          816
+        ],
+        "rhythm": [
+          30715
+        ]
+      },
+      "values": {
+        "timestamp": 2.99,
+        "rhythm": {
+          "eighth_position": 6
+        }
+      },
+      "time": 2.99,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 20,
+      "global_subbeat": 20
+    },
+    {
+      "subbeat": 24,
+      "tokens_by_field": {
+        "timestamp": [
+          870
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31237
+        ],
+        "melody": [
+          31596,
+          31659
+        ]
+      },
+      "values": {
+        "timestamp": 3.53,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "G:min7",
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 1,
+            "duration_bin": 5,
+            "duration_steps": 8,
+            "end_time": 4.62
+          }
+        ]
+      },
+      "time": 3.53,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 24,
+      "global_subbeat": 24
+    },
+    {
+      "subbeat": 28,
+      "tokens_by_field": {
+        "timestamp": [
+          925
+        ],
+        "rhythm": [
+          30711
+        ]
+      },
+      "values": {
+        "timestamp": 4.08,
+        "rhythm": {
+          "eighth_position": 2
+        }
+      },
+      "time": 4.08,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 28,
+      "global_subbeat": 28
+    },
+    {
+      "subbeat": 32,
+      "tokens_by_field": {
+        "timestamp": [
+          979
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31600,
+          31657
+        ]
+      },
+      "values": {
+        "timestamp": 4.62,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 1,
+            "duration_bin": 3,
+            "duration_steps": 4,
+            "end_time": 5.17
+          }
+        ]
+      },
+      "time": 4.62,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 32,
+      "global_subbeat": 32
+    },
+    {
+      "subbeat": 36,
+      "tokens_by_field": {
+        "timestamp": [
+          1034
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31598,
+          31657
+        ]
+      },
+      "values": {
+        "timestamp": 5.17,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 1,
+            "duration_bin": 3,
+            "duration_steps": 4,
+            "end_time": 5.71
+          }
+        ]
+      },
+      "time": 5.17,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 36,
+      "global_subbeat": 36
+    },
+    {
+      "subbeat": 40,
+      "tokens_by_field": {
+        "timestamp": [
+          1088
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31209
+        ],
+        "melody": [
+          31596,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 5.71,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "C:min7",
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 5.984999999999999
+          }
+        ]
+      },
+      "time": 5.71,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 40,
+      "global_subbeat": 40
+    },
+    {
+      "subbeat": 44,
+      "tokens_by_field": {
+        "timestamp": [
+          1143
+        ],
+        "rhythm": [
+          30711
+        ]
+      },
+      "values": {
+        "timestamp": 6.26,
+        "rhythm": {
+          "eighth_position": 2
+        }
+      },
+      "time": 6.26,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 44,
+      "global_subbeat": 44
+    },
+    {
+      "subbeat": 46,
+      "tokens_by_field": {
+        "melody": [
+          31591,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 65,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 6.8
+          }
+        ]
+      },
+      "time": 6.529999999999999,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 46,
+      "global_subbeat": 46
+    },
+    {
+      "subbeat": 48,
+      "tokens_by_field": {
+        "timestamp": [
+          1197
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31596,
+          31657
+        ]
+      },
+      "values": {
+        "timestamp": 6.8,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 1,
+            "duration_bin": 3,
+            "duration_steps": 4,
+            "end_time": 7.35
+          }
+        ]
+      },
+      "time": 6.8,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 48,
+      "global_subbeat": 48
+    },
+    {
+      "subbeat": 52,
+      "tokens_by_field": {
+        "timestamp": [
+          1252
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31600,
+          31657
+        ]
+      },
+      "values": {
+        "timestamp": 7.35,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 1,
+            "duration_bin": 3,
+            "duration_steps": 4,
+            "end_time": 7.9
+          }
+        ]
+      },
+      "time": 7.35,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 52,
+      "global_subbeat": 52
+    },
+    {
+      "subbeat": 56,
+      "tokens_by_field": {
+        "timestamp": [
+          1307
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31089
+        ],
+        "melody": [
+          31601,
+          31658
+        ]
+      },
+      "values": {
+        "timestamp": 7.9,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "C:min",
+        "melody": [
+          {
+            "pitch": 75,
+            "track": 1,
+            "duration_bin": 4,
+            "duration_steps": 6,
+            "end_time": 8.715
+          }
+        ]
+      },
+      "time": 7.9,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 56,
+      "global_subbeat": 56
+    },
+    {
+      "subbeat": 60,
+      "tokens_by_field": {
+        "timestamp": [
+          1361
+        ],
+        "rhythm": [
+          30711
+        ]
+      },
+      "values": {
+        "timestamp": 8.44,
+        "rhythm": {
+          "eighth_position": 2
+        }
+      },
+      "time": 8.44,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 60,
+      "global_subbeat": 60
+    },
+    {
+      "subbeat": 62,
+      "tokens_by_field": {
+        "melody": [
+          31605,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 79,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 8.99
+          }
+        ]
+      },
+      "time": 8.715,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 62,
+      "global_subbeat": 62
+    },
+    {
+      "subbeat": 64,
+      "tokens_by_field": {
+        "timestamp": [
+          1416
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31601,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 8.99,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 75,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 9.26
+          }
+        ]
+      },
+      "time": 8.99,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 64,
+      "global_subbeat": 64
+    },
+    {
+      "subbeat": 66,
+      "tokens_by_field": {
+        "melody": [
+          31600,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 9.53
+          }
+        ]
+      },
+      "time": 9.26,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 66,
+      "global_subbeat": 66
+    },
+    {
+      "subbeat": 68,
+      "tokens_by_field": {
+        "timestamp": [
+          1470
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31598,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 9.53,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 9.805
+          }
+        ]
+      },
+      "time": 9.53,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 68,
+      "global_subbeat": 68
+    },
+    {
+      "subbeat": 70,
+      "tokens_by_field": {
+        "melody": [
+          31596,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 1,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 10.08
+          }
+        ]
+      },
+      "time": 9.805,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 70,
+      "global_subbeat": 70
+    },
+    {
+      "subbeat": 72,
+      "tokens_by_field": {
+        "timestamp": [
+          1525
+        ],
+        "rhythm": [
+          30709
+        ],
+        "structure": [
+          30968
+        ],
+        "chord": [
+          31193
+        ],
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 10.08,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "structure": "verse",
+        "chord": "G#:maj7",
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 10.355
+          }
+        ]
+      },
+      "time": 10.08,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 72,
+      "global_subbeat": 72
+    },
+    {
+      "subbeat": 74,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 10.63
+          }
+        ]
+      },
+      "time": 10.355,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 74,
+      "global_subbeat": 74
+    },
+    {
+      "subbeat": 76,
+      "tokens_by_field": {
+        "timestamp": [
+          1580
+        ],
+        "rhythm": [
+          30711
+        ],
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 10.63,
+        "rhythm": {
+          "eighth_position": 2
+        },
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 10.9
+          }
+        ]
+      },
+      "time": 10.63,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 76,
+      "global_subbeat": 76
+    },
+    {
+      "subbeat": 78,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 11.17
+          }
+        ]
+      },
+      "time": 10.9,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 78,
+      "global_subbeat": 78
+    },
+    {
+      "subbeat": 80,
+      "tokens_by_field": {
+        "timestamp": [
+          1634
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 11.17,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 11.465
+          }
+        ]
+      },
+      "time": 11.17,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 80,
+      "global_subbeat": 80
+    },
+    {
+      "subbeat": 82,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 11.76
+          }
+        ]
+      },
+      "time": 11.465,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 82,
+      "global_subbeat": 82
+    },
+    {
+      "subbeat": 84,
+      "tokens_by_field": {
+        "timestamp": [
+          1693
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 11.76,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 12.01
+          }
+        ]
+      },
+      "time": 11.76,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 84,
+      "global_subbeat": 84
+    },
+    {
+      "subbeat": 86,
+      "tokens_by_field": {
+        "melody": [
+          31465,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 67,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 12.26
+          }
+        ]
+      },
+      "time": 12.01,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 86,
+      "global_subbeat": 86
+    },
+    {
+      "subbeat": 88,
+      "tokens_by_field": {
+        "timestamp": [
+          1743
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31081
+        ],
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 12.26,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "A#:maj",
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 12.55
+          }
+        ]
+      },
+      "time": 12.26,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 88,
+      "global_subbeat": 88
+    },
+    {
+      "subbeat": 90,
+      "tokens_by_field": {
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 12.84
+          }
+        ]
+      },
+      "time": 12.55,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 90,
+      "global_subbeat": 90
+    },
+    {
+      "subbeat": 92,
+      "tokens_by_field": {
+        "timestamp": [
+          1801
+        ],
+        "rhythm": [
+          30711
+        ],
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 12.84,
+        "rhythm": {
+          "eighth_position": 2
+        },
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 13.094999999999999
+          }
+        ]
+      },
+      "time": 12.84,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 92,
+      "global_subbeat": 92
+    },
+    {
+      "subbeat": 94,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 13.35
+          }
+        ]
+      },
+      "time": 13.094999999999999,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 94,
+      "global_subbeat": 94
+    },
+    {
+      "subbeat": 96,
+      "tokens_by_field": {
+        "timestamp": [
+          1852
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31475,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 13.35,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 77,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 13.620000000000001
+          }
+        ]
+      },
+      "time": 13.35,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 96,
+      "global_subbeat": 96
+    },
+    {
+      "subbeat": 98,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 13.89
+          }
+        ]
+      },
+      "time": 13.620000000000001,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 98,
+      "global_subbeat": 98
+    },
+    {
+      "subbeat": 100,
+      "tokens_by_field": {
+        "timestamp": [
+          1906
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 13.89,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 14.185
+          }
+        ]
+      },
+      "time": 13.89,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 100,
+      "global_subbeat": 100
+    },
+    {
+      "subbeat": 104,
+      "tokens_by_field": {
+        "timestamp": [
+          1965
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31237
+        ],
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 14.48,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "G:min7",
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 14.735
+          }
+        ]
+      },
+      "time": 14.48,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 104,
+      "global_subbeat": 104
+    },
+    {
+      "subbeat": 106,
+      "tokens_by_field": {
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 14.99
+          }
+        ]
+      },
+      "time": 14.735,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 106,
+      "global_subbeat": 106
+    },
+    {
+      "subbeat": 108,
+      "tokens_by_field": {
+        "timestamp": [
+          2016
+        ],
+        "rhythm": [
+          30711
+        ],
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 14.99,
+        "rhythm": {
+          "eighth_position": 2
+        },
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 15.280000000000001
+          }
+        ]
+      },
+      "time": 14.99,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 108,
+      "global_subbeat": 108
+    },
+    {
+      "subbeat": 110,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 15.57
+          }
+        ]
+      },
+      "time": 15.280000000000001,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 110,
+      "global_subbeat": 110
+    },
+    {
+      "subbeat": 112,
+      "tokens_by_field": {
+        "timestamp": [
+          2074
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 15.57,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 15.825
+          }
+        ]
+      },
+      "time": 15.57,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 112,
+      "global_subbeat": 112
+    },
+    {
+      "subbeat": 114,
+      "tokens_by_field": {
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 16.08
+          }
+        ]
+      },
+      "time": 15.825,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 114,
+      "global_subbeat": 114
+    },
+    {
+      "subbeat": 116,
+      "tokens_by_field": {
+        "timestamp": [
+          2125
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 16.08,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 16.335
+          }
+        ]
+      },
+      "time": 16.08,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 116,
+      "global_subbeat": 116
+    },
+    {
+      "subbeat": 118,
+      "tokens_by_field": {
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 16.59
+          }
+        ]
+      },
+      "time": 16.335,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 118,
+      "global_subbeat": 118
+    },
+    {
+      "subbeat": 120,
+      "tokens_by_field": {
+        "timestamp": [
+          2176
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31089
+        ],
+        "melody": [
+          31465,
+          31657
+        ]
+      },
+      "values": {
+        "timestamp": 16.59,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "C:min",
+        "melody": [
+          {
+            "pitch": 67,
+            "track": 0,
+            "duration_bin": 3,
+            "duration_steps": 4,
+            "end_time": 17.17
+          }
+        ]
+      },
+      "time": 16.59,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 120,
+      "global_subbeat": 120
+    },
+    {
+      "subbeat": 124,
+      "tokens_by_field": {
+        "timestamp": [
+          2234
+        ],
+        "rhythm": [
+          30711
+        ]
+      },
+      "values": {
+        "timestamp": 17.17,
+        "rhythm": {
+          "eighth_position": 2
+        }
+      },
+      "time": 17.17,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 124,
+      "global_subbeat": 124
+    },
+    {
+      "subbeat": 126,
+      "tokens_by_field": {
+        "melody": [
+          31463,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 65,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 17.72
+          }
+        ]
+      },
+      "time": 17.445,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 126,
+      "global_subbeat": 126
+    },
+    {
+      "subbeat": 128,
+      "tokens_by_field": {
+        "timestamp": [
+          2289
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31465,
+          31657
+        ]
+      },
+      "values": {
+        "timestamp": 17.72,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 67,
+            "track": 0,
+            "duration_bin": 3,
+            "duration_steps": 4,
+            "end_time": 18.3
+          }
+        ]
+      },
+      "time": 17.72,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 128,
+      "global_subbeat": 128
+    },
+    {
+      "subbeat": 132,
+      "tokens_by_field": {
+        "timestamp": [
+          2347
+        ],
+        "rhythm": [
+          30715
+        ]
+      },
+      "values": {
+        "timestamp": 18.3,
+        "rhythm": {
+          "eighth_position": 6
+        }
+      },
+      "time": 18.3,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 132,
+      "global_subbeat": 132
+    },
+    {
+      "subbeat": 136,
+      "tokens_by_field": {
+        "timestamp": [
+          2397
+        ],
+        "rhythm": [
+          30709
+        ],
+        "structure": [
+          30968
+        ],
+        "chord": [
+          31193
+        ],
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 18.8,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "structure": "verse",
+        "chord": "G#:maj7",
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 19.055
+          }
+        ]
+      },
+      "time": 18.8,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 136,
+      "global_subbeat": 136
+    },
+    {
+      "subbeat": 138,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 19.31
+          }
+        ]
+      },
+      "time": 19.055,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 138,
+      "global_subbeat": 138
+    },
+    {
+      "subbeat": 140,
+      "tokens_by_field": {
+        "timestamp": [
+          2448
+        ],
+        "rhythm": [
+          30711
+        ],
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 19.31,
+        "rhythm": {
+          "eighth_position": 2
+        },
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 19.6
+          }
+        ]
+      },
+      "time": 19.31,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 140,
+      "global_subbeat": 140
+    },
+    {
+      "subbeat": 142,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 19.89
+          }
+        ]
+      },
+      "time": 19.6,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 142,
+      "global_subbeat": 142
+    },
+    {
+      "subbeat": 144,
+      "tokens_by_field": {
+        "timestamp": [
+          2506
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 19.89,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 20.165
+          }
+        ]
+      },
+      "time": 19.89,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 144,
+      "global_subbeat": 144
+    },
+    {
+      "subbeat": 146,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 20.44
+          }
+        ]
+      },
+      "time": 20.165,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 146,
+      "global_subbeat": 146
+    },
+    {
+      "subbeat": 148,
+      "tokens_by_field": {
+        "timestamp": [
+          2561
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 20.44,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 20.735
+          }
+        ]
+      },
+      "time": 20.44,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 148,
+      "global_subbeat": 148
+    },
+    {
+      "subbeat": 150,
+      "tokens_by_field": {
+        "melody": [
+          31465,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 67,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 21.03
+          }
+        ]
+      },
+      "time": 20.735,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 150,
+      "global_subbeat": 150
+    },
+    {
+      "subbeat": 152,
+      "tokens_by_field": {
+        "timestamp": [
+          2620
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31081
+        ],
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 21.03,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "A#:maj",
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 21.3
+          }
+        ]
+      },
+      "time": 21.03,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 152,
+      "global_subbeat": 152
+    },
+    {
+      "subbeat": 154,
+      "tokens_by_field": {
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 21.57
+          }
+        ]
+      },
+      "time": 21.3,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 154,
+      "global_subbeat": 154
+    },
+    {
+      "subbeat": 156,
+      "tokens_by_field": {
+        "timestamp": [
+          2674
+        ],
+        "rhythm": [
+          30711
+        ],
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 21.57,
+        "rhythm": {
+          "eighth_position": 2
+        },
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 21.825
+          }
+        ]
+      },
+      "time": 21.57,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 156,
+      "global_subbeat": 156
+    },
+    {
+      "subbeat": 158,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 22.08
+          }
+        ]
+      },
+      "time": 21.825,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 158,
+      "global_subbeat": 158
+    },
+    {
+      "subbeat": 160,
+      "tokens_by_field": {
+        "timestamp": [
+          2725
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31475,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 22.08,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 77,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 22.35
+          }
+        ]
+      },
+      "time": 22.08,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 160,
+      "global_subbeat": 160
+    },
+    {
+      "subbeat": 162,
+      "tokens_by_field": {
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 22.62
+          }
+        ]
+      },
+      "time": 22.35,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 162,
+      "global_subbeat": 162
+    },
+    {
+      "subbeat": 164,
+      "tokens_by_field": {
+        "timestamp": [
+          2779
+        ],
+        "rhythm": [
+          30715
+        ],
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 22.62,
+        "rhythm": {
+          "eighth_position": 6
+        },
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 22.895000000000003
+          }
+        ]
+      },
+      "time": 22.62,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 164,
+      "global_subbeat": 164
+    },
+    {
+      "subbeat": 168,
+      "tokens_by_field": {
+        "timestamp": [
+          2834
+        ],
+        "rhythm": [
+          30709
+        ],
+        "chord": [
+          31237
+        ],
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 23.17,
+        "rhythm": {
+          "eighth_position": 0
+        },
+        "chord": "G:min7",
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 23.465000000000003
+          }
+        ]
+      },
+      "time": 23.17,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 168,
+      "global_subbeat": 168
+    },
+    {
+      "subbeat": 170,
+      "tokens_by_field": {
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 23.76
+          }
+        ]
+      },
+      "time": 23.465000000000003,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 170,
+      "global_subbeat": 170
+    },
+    {
+      "subbeat": 172,
+      "tokens_by_field": {
+        "timestamp": [
+          2893
+        ],
+        "rhythm": [
+          30711
+        ],
+        "melody": [
+          31465,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 23.76,
+        "rhythm": {
+          "eighth_position": 2
+        },
+        "melody": [
+          {
+            "pitch": 67,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 24.01
+          }
+        ]
+      },
+      "time": 23.76,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 172,
+      "global_subbeat": 172
+    },
+    {
+      "subbeat": 174,
+      "tokens_by_field": {
+        "melody": [
+          31468,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 70,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 24.26
+          }
+        ]
+      },
+      "time": 24.01,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 174,
+      "global_subbeat": 174
+    },
+    {
+      "subbeat": 176,
+      "tokens_by_field": {
+        "timestamp": [
+          2943
+        ],
+        "rhythm": [
+          30713
+        ],
+        "melody": [
+          31470,
+          31655
+        ]
+      },
+      "values": {
+        "timestamp": 24.26,
+        "rhythm": {
+          "eighth_position": 4
+        },
+        "melody": [
+          {
+            "pitch": 72,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 24.55
+          }
+        ]
+      },
+      "time": 24.26,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 176,
+      "global_subbeat": 176
+    },
+    {
+      "subbeat": 178,
+      "tokens_by_field": {
+        "melody": [
+          31472,
+          31655
+        ]
+      },
+      "values": {
+        "melody": [
+          {
+            "pitch": 74,
+            "track": 0,
+            "duration_bin": 1,
+            "duration_steps": 2,
+            "end_time": 24.84
+          }
+        ]
+      },
+      "time": 24.55,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 178,
+      "global_subbeat": 178
+    },
+    {
+      "subbeat": 180,
+      "tokens_by_field": {
+        "timestamp": [
+          3001
+        ],
+        "rhythm": [
+          30715
+        ]
+      },
+      "values": {
+        "timestamp": 24.84,
+        "rhythm": {
+          "eighth_position": 6
+        }
+      },
+      "time": 24.84,
+      "window_index": 0,
+      "window_start": 0.0,
+      "source_subbeat": 180,
+      "global_subbeat": 180
+    }
+  ],
+  "has_eos": true
+}

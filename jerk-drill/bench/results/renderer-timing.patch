@@ -1,0 +1,27 @@
+--- a/scripts/render.py
++++ b/scripts/render.py
+@@ -199,14 +199,24 @@
+     return round((beat * seconds_per_beat + offset_ms / 1000) * RATE)
+ 
+ 
++def check_fixed_grid(settings, bpm):
++    for field in ("time_signature", "meter"):
++        if field in settings and settings[field] not in ("4/4", [4, 4]):
++            raise ValueError(f"{field} must be 4/4 for this renderer. Map other meters in a DAW.")
++    if settings.get("tempo_map") or settings.get("bpm", bpm) != bpm:
++        raise ValueError("This renderer uses one BPM. Map tempo changes in a DAW before rendering.")
++
++
+ def section_layout(plan):
+     sections = plan["sections"]
+     if not isinstance(sections, list) or not sections:
+         raise ValueError("Provide at least one section")
+     total_bars = 0
+     result = []
++    check_fixed_grid(plan, plan["bpm"])
+     for section in sections:
+         name = section["name"]
++        check_fixed_grid(section, plan["bpm"])
+         bars = section["bars"]
+         if not isinstance(name, str) or not name.strip() or type(bars) is not int or bars < 1:
+             raise ValueError("Each section needs a name and a positive integer number of bars")

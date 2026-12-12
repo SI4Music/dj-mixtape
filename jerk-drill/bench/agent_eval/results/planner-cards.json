@@ -1,0 +1,782 @@
+[
+  {
+    "card": "P16F468",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 6.52,
+    "vocal_margin_median_db": 13.42,
+    "kick": [
+      {
+        "bar": 3,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 3.953,
+        "revision_time_s": 4.054,
+        "voice_change_at_kick_db": -13.14
+      },
+      {
+        "bar": 5,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 7.196,
+        "revision_time_s": 7.297,
+        "voice_change_at_kick_db": -13.16
+      },
+      {
+        "bar": 8,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.5,
+        "original_time_s": 12.264,
+        "revision_time_s": 12.365,
+        "voice_change_at_kick_db": -3.29
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 0.4,
+        "margin_db": 1.56,
+        "strength": 11.86
+      },
+      {
+        "time_s": 5.92,
+        "margin_db": 0.11,
+        "strength": 10.42
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 5,
+        "note_index": 0,
+        "new_length_beats": 0.97,
+        "time_s": 6.88,
+        "strength": 44.83
+      },
+      {
+        "bar": 6,
+        "note_index": 2,
+        "new_length_beats": 0.77,
+        "time_s": 9.332,
+        "strength": 22.99
+      }
+    ]
+  },
+  {
+    "card": "P303AD5",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": -4.02,
+    "vocal_margin_median_db": 1.76,
+    "kick": [
+      {
+        "bar": 2,
+        "original_beat_in_bar": 0.75,
+        "revision_beat_in_bar": 1.0,
+        "original_time_s": 1.926,
+        "revision_time_s": 2.027,
+        "voice_change_at_kick_db": -6.31
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 3.94,
+        "margin_db": -8.53,
+        "strength": 10.27
+      },
+      {
+        "time_s": 5.62,
+        "margin_db": -7.46,
+        "strength": 9.22
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 2,
+        "note_index": 1,
+        "new_length_beats": 0.89,
+        "time_s": 2.286,
+        "strength": 10.64
+      },
+      {
+        "bar": 3,
+        "note_index": 0,
+        "new_length_beats": 0.97,
+        "time_s": 3.636,
+        "strength": 23.13
+      }
+    ]
+  },
+  {
+    "card": "P64E278",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 8.59,
+    "vocal_margin_median_db": 17.09,
+    "kick": [
+      {
+        "bar": 1,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 0.709,
+        "revision_time_s": 0.811,
+        "voice_change_at_kick_db": -11.2
+      },
+      {
+        "bar": 6,
+        "original_beat_in_bar": 0.75,
+        "revision_beat_in_bar": 1.0,
+        "original_time_s": 8.412,
+        "revision_time_s": 8.514,
+        "voice_change_at_kick_db": -18.16
+      },
+      {
+        "bar": 8,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.5,
+        "original_time_s": 12.264,
+        "revision_time_s": 12.365,
+        "voice_change_at_kick_db": -14.32
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 9.64,
+        "margin_db": -0.92,
+        "strength": 17.38
+      },
+      {
+        "time_s": 11.2,
+        "margin_db": 1.75,
+        "strength": 15.32
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 3,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 4.524,
+        "strength": 7.92
+      }
+    ]
+  },
+  {
+    "card": "P67FF13",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": -5.57,
+    "vocal_margin_median_db": 3.7,
+    "kick": [
+      {
+        "bar": 4,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 5.777,
+        "revision_time_s": 5.676,
+        "voice_change_at_kick_db": -3.77
+      },
+      {
+        "bar": 5,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 7.196,
+        "revision_time_s": 7.297,
+        "voice_change_at_kick_db": -6.23
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 5.5,
+        "margin_db": -10.01,
+        "strength": 13.71
+      },
+      {
+        "time_s": 6.76,
+        "margin_db": -9.54,
+        "strength": 13.23
+      }
+    ],
+    "bass_short": []
+  },
+  {
+    "card": "P697296",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 2.23,
+    "vocal_margin_median_db": 10.3,
+    "kick": [
+      {
+        "bar": 2,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 2.534,
+        "revision_time_s": 2.432,
+        "voice_change_at_kick_db": -7.91
+      },
+      {
+        "bar": 4,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 5.777,
+        "revision_time_s": 5.676,
+        "voice_change_at_kick_db": -7.76
+      },
+      {
+        "bar": 7,
+        "original_beat_in_bar": 2.5,
+        "revision_beat_in_bar": 2.25,
+        "original_time_s": 10.743,
+        "revision_time_s": 10.642,
+        "voice_change_at_kick_db": -6.83
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 7.6,
+        "margin_db": -7.81,
+        "strength": 16.8
+      },
+      {
+        "time_s": 10.84,
+        "margin_db": -7.33,
+        "strength": 16.0
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 1,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 1.281,
+        "strength": 13.07
+      },
+      {
+        "bar": 7,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 11.011,
+        "strength": 12.39
+      }
+    ]
+  },
+  {
+    "card": "P6E7750",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 5.59,
+    "vocal_margin_median_db": 13.43,
+    "kick": [
+      {
+        "bar": 1,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 0.709,
+        "revision_time_s": 0.811,
+        "voice_change_at_kick_db": -7.57
+      },
+      {
+        "bar": 5,
+        "original_beat_in_bar": 2.5,
+        "revision_beat_in_bar": 2.25,
+        "original_time_s": 7.5,
+        "revision_time_s": 7.399,
+        "voice_change_at_kick_db": -4.88
+      },
+      {
+        "bar": 7,
+        "original_beat_in_bar": 2.5,
+        "revision_beat_in_bar": 2.25,
+        "original_time_s": 10.743,
+        "revision_time_s": 10.642,
+        "voice_change_at_kick_db": -3.68
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 5.14,
+        "margin_db": 4.86,
+        "strength": 8.57
+      },
+      {
+        "time_s": 12.28,
+        "margin_db": 4.89,
+        "strength": 8.54
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 4,
+        "note_index": 0,
+        "new_length_beats": 0.95,
+        "time_s": 5.25,
+        "strength": 14.02
+      },
+      {
+        "bar": 5,
+        "note_index": 0,
+        "new_length_beats": 0.97,
+        "time_s": 6.88,
+        "strength": 14.34
+      }
+    ]
+  },
+  {
+    "card": "P73786D",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": -10.96,
+    "vocal_margin_median_db": -2.25,
+    "kick": [
+      {
+        "bar": 1,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 0.709,
+        "revision_time_s": 0.811,
+        "voice_change_at_kick_db": -3.94
+      },
+      {
+        "bar": 4,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 5.777,
+        "revision_time_s": 5.676,
+        "voice_change_at_kick_db": -6.76
+      },
+      {
+        "bar": 6,
+        "original_beat_in_bar": 0.75,
+        "revision_beat_in_bar": 1.0,
+        "original_time_s": 8.412,
+        "revision_time_s": 8.514,
+        "voice_change_at_kick_db": -6.79
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 6.28,
+        "margin_db": -14.94,
+        "strength": 12.11
+      },
+      {
+        "time_s": 8.44,
+        "margin_db": -13.15,
+        "strength": 10.9
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 1,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 1.281,
+        "strength": 6.57
+      },
+      {
+        "bar": 3,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 4.524,
+        "strength": 9.9
+      }
+    ]
+  },
+  {
+    "card": "P74CB56",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 6.58,
+    "vocal_margin_median_db": 15.07,
+    "kick": [
+      {
+        "bar": 1,
+        "original_beat_in_bar": 2.5,
+        "revision_beat_in_bar": 2.25,
+        "original_time_s": 1.014,
+        "revision_time_s": 0.912,
+        "voice_change_at_kick_db": -3.37
+      },
+      {
+        "bar": 2,
+        "original_beat_in_bar": 3.5,
+        "revision_beat_in_bar": 3.25,
+        "original_time_s": 3.041,
+        "revision_time_s": 2.939,
+        "voice_change_at_kick_db": -34.68
+      },
+      {
+        "bar": 6,
+        "original_beat_in_bar": 3.5,
+        "revision_beat_in_bar": 3.25,
+        "original_time_s": 9.527,
+        "revision_time_s": 9.426,
+        "voice_change_at_kick_db": -15.31
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 0.76,
+        "margin_db": 2.71,
+        "strength": 12.34
+      },
+      {
+        "time_s": 10.06,
+        "margin_db": 4.18,
+        "strength": 10.88
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 4,
+        "note_index": 0,
+        "new_length_beats": 0.95,
+        "time_s": 5.25,
+        "strength": 31.74
+      },
+      {
+        "bar": 8,
+        "note_index": 0,
+        "new_length_beats": 0.95,
+        "time_s": 11.736,
+        "strength": 31.97
+      }
+    ]
+  },
+  {
+    "card": "P8AB7B6",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 2.54,
+    "vocal_margin_median_db": 11.41,
+    "kick": [
+      {
+        "bar": 1,
+        "original_beat_in_bar": 2.5,
+        "revision_beat_in_bar": 2.25,
+        "original_time_s": 1.014,
+        "revision_time_s": 0.912,
+        "voice_change_at_kick_db": -9.93
+      },
+      {
+        "bar": 2,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.5,
+        "original_time_s": 2.534,
+        "revision_time_s": 2.635,
+        "voice_change_at_kick_db": -7.57
+      },
+      {
+        "bar": 6,
+        "original_beat_in_bar": 0.75,
+        "revision_beat_in_bar": 1.0,
+        "original_time_s": 8.412,
+        "revision_time_s": 8.514,
+        "voice_change_at_kick_db": -7.05
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 0.88,
+        "margin_db": -1.2,
+        "strength": 12.61
+      },
+      {
+        "time_s": 7.66,
+        "margin_db": -2.9,
+        "strength": 14.24
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 3,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 4.524,
+        "strength": 16.44
+      },
+      {
+        "bar": 5,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 7.768,
+        "strength": 9.52
+      }
+    ]
+  },
+  {
+    "card": "P9E2F54",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 1.68,
+    "vocal_margin_median_db": 8.3,
+    "kick": [
+      {
+        "bar": 1,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 0.709,
+        "revision_time_s": 0.811,
+        "voice_change_at_kick_db": -5.83
+      },
+      {
+        "bar": 2,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.5,
+        "original_time_s": 2.534,
+        "revision_time_s": 2.635,
+        "voice_change_at_kick_db": -5.51
+      },
+      {
+        "bar": 6,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.5,
+        "original_time_s": 9.02,
+        "revision_time_s": 9.122,
+        "voice_change_at_kick_db": -7.25
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 0.88,
+        "margin_db": -1.1,
+        "strength": 9.41
+      },
+      {
+        "time_s": 9.76,
+        "margin_db": -5.41,
+        "strength": 13.71
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 2,
+        "note_index": 2,
+        "new_length_beats": 0.77,
+        "time_s": 2.846,
+        "strength": 10.55
+      },
+      {
+        "bar": 3,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 4.524,
+        "strength": 9.22
+      }
+    ]
+  },
+  {
+    "card": "PA22856",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": -3.11,
+    "vocal_margin_median_db": 8.08,
+    "kick": [
+      {
+        "bar": 2,
+        "original_beat_in_bar": 0.75,
+        "revision_beat_in_bar": 0.5,
+        "original_time_s": 1.926,
+        "revision_time_s": 1.824,
+        "voice_change_at_kick_db": -7.05
+      },
+      {
+        "bar": 6,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 9.02,
+        "revision_time_s": 8.919,
+        "voice_change_at_kick_db": -10.15
+      },
+      {
+        "bar": 8,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 12.264,
+        "revision_time_s": 12.162,
+        "voice_change_at_kick_db": -7.39
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 3.64,
+        "margin_db": -9.97,
+        "strength": 18.05
+      },
+      {
+        "time_s": 5.2,
+        "margin_db": -6.12,
+        "strength": 14.2
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 1,
+        "note_index": 0,
+        "new_length_beats": 0.97,
+        "time_s": 0.393,
+        "strength": 47.09
+      },
+      {
+        "bar": 7,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 11.011,
+        "strength": 16.65
+      }
+    ]
+  },
+  {
+    "card": "PCB51CB",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 3.15,
+    "vocal_margin_median_db": 12.19,
+    "kick": [
+      {
+        "bar": 2,
+        "original_beat_in_bar": 0.75,
+        "revision_beat_in_bar": 1.0,
+        "original_time_s": 1.926,
+        "revision_time_s": 2.027,
+        "voice_change_at_kick_db": -7.38
+      },
+      {
+        "bar": 3,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 3.953,
+        "revision_time_s": 4.054,
+        "voice_change_at_kick_db": -11.96
+      },
+      {
+        "bar": 4,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.5,
+        "original_time_s": 5.777,
+        "revision_time_s": 5.878,
+        "voice_change_at_kick_db": -10.99
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 8.26,
+        "margin_db": 0.04,
+        "strength": 12.15
+      },
+      {
+        "time_s": 11.92,
+        "margin_db": -6.9,
+        "strength": 19.08
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 8,
+        "note_index": 1,
+        "new_length_beats": 0.7,
+        "time_s": 12.547,
+        "strength": 5.25
+      }
+    ]
+  },
+  {
+    "card": "PF26884",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 5.43,
+    "vocal_margin_median_db": 12.08,
+    "kick": [
+      {
+        "bar": 3,
+        "original_beat_in_bar": 2.5,
+        "revision_beat_in_bar": 2.25,
+        "original_time_s": 4.257,
+        "revision_time_s": 4.155,
+        "voice_change_at_kick_db": -24.56
+      },
+      {
+        "bar": 5,
+        "original_beat_in_bar": 2.5,
+        "revision_beat_in_bar": 2.25,
+        "original_time_s": 7.5,
+        "revision_time_s": 7.399,
+        "voice_change_at_kick_db": -9.49
+      },
+      {
+        "bar": 8,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 12.264,
+        "revision_time_s": 12.162,
+        "voice_change_at_kick_db": -14.26
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 4.06,
+        "margin_db": 1.86,
+        "strength": 10.22
+      },
+      {
+        "time_s": 9.88,
+        "margin_db": 0.11,
+        "strength": 11.97
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 7,
+        "note_index": 0,
+        "new_length_beats": 0.97,
+        "time_s": 10.123,
+        "strength": 12.7
+      }
+    ]
+  },
+  {
+    "card": "PF369F1",
+    "duration_s": 12.973,
+    "vocal_margin_p10_db": 2.49,
+    "vocal_margin_median_db": 10.74,
+    "kick": [
+      {
+        "bar": 1,
+        "original_beat_in_bar": 1.75,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 0.709,
+        "revision_time_s": 0.811,
+        "voice_change_at_kick_db": -4.1
+      },
+      {
+        "bar": 2,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.5,
+        "original_time_s": 2.534,
+        "revision_time_s": 2.635,
+        "voice_change_at_kick_db": -12.44
+      },
+      {
+        "bar": 8,
+        "original_beat_in_bar": 2.25,
+        "revision_beat_in_bar": 2.0,
+        "original_time_s": 12.264,
+        "revision_time_s": 12.162,
+        "voice_change_at_kick_db": -6.86
+      }
+    ],
+    "bed": [
+      {
+        "time_s": 4.06,
+        "margin_db": -0.83,
+        "strength": 11.57
+      },
+      {
+        "time_s": 7.36,
+        "margin_db": -1.43,
+        "strength": 12.17
+      }
+    ],
+    "bass_short": [
+      {
+        "bar": 1,
+        "note_index": 2,
+        "new_length_beats": 0.66,
+        "time_s": 1.281,
+        "strength": 13.86
+      },
+      {
+        "bar": 2,
+        "note_index": 2,
+        "new_length_beats": 0.77,
+        "time_s": 2.846,
+        "strength": 12.88
+      }
+    ]
+  }
+]

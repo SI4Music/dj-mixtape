@@ -1,0 +1,118 @@
+{
+  "db-6bbc63b179": {
+    "original": {
+      "centre": 172.0885918367347,
+      "CE": 7.566513,
+      "CU": 7.463782,
+      "PC": 7.142122,
+      "PQ": 8.26595,
+      "Coherence": 4.179513,
+      "Musicality": 4.196998,
+      "Memorability": 4.231273,
+      "Clarity": 3.959325,
+      "Naturalness": 3.944468
+    },
+    "attenuated": {
+      "CE": 7.566513,
+      "CU": 7.463782,
+      "PC": 7.142122,
+      "PQ": 8.26595,
+      "Coherence": 4.179513,
+      "Musicality": 4.196998,
+      "Memorability": 4.231273,
+      "Clarity": 3.959325,
+      "Naturalness": 3.944468
+    },
+    "lowpass": {
+      "CE": 6.804079,
+      "CU": 6.772543,
+      "PC": 6.688138,
+      "PQ": 6.549167,
+      "Coherence": 2.919407,
+      "Musicality": 2.599241,
+      "Memorability": 2.794151,
+      "Clarity": 2.683857,
+      "Naturalness": 2.629093
+    },
+    "repeat": {
+      "CE": 7.23985,
+      "CU": 7.653508,
+      "PC": 6.599287,
+      "PQ": 7.920385,
+      "Coherence": 3.769118,
+      "Musicality": 3.568823,
+      "Memorability": 3.849245,
+      "Clarity": 3.566854,
+      "Naturalness": 3.481143
+    },
+    "reversed": {
+      "CE": 6.227509,
+      "CU": 5.790131,
+      "PC": 6.916705,
+      "PQ": 6.829737,
+      "Coherence": 3.254055,
+      "Musicality": 2.965363,
+      "Memorability": 3.081384,
+      "Clarity": 3.006848,
+      "Naturalness": 2.954235
+    }
+  },
+  "db-ef80c14546": {
+    "original": {
+      "centre": 187.31293786848073,
+      "CE": 7.315688,
+      "CU": 7.59453,
+      "PC": 7.13506,
+      "PQ": 8.239575,
+      "Coherence": 3.584599,
+      "Musicality": 3.348596,
+      "Memorability": 3.567543,
+      "Clarity": 3.392257,
+      "Naturalness": 3.307736
+    },
+    "attenuated": {
+      "CE": 7.315688,
+      "CU": 7.59453,
+      "PC": 7.13506,
+      "PQ": 8.239575,
+      "Coherence": 3.584599,
+      "Musicality": 3.348596,
+      "Memorability": 3.567543,
+      "Clarity": 3.392257,
+      "Naturalness": 3.307736
+    },
+    "lowpass": {
+      "CE": 5.363001,
+      "CU": 6.495847,
+      "PC": 6.148472,
+      "PQ": 5.181712,
+      "Coherence": 2.292463,
+      "Musicality": 1.937976,
+      "Memorability": 1.9464,
+      "Clarity": 1.880246,
+      "Naturalness": 1.928731
+    },
+    "repeat": {
+      "CE": 6.649285,
+      "CU": 7.18811,
+      "PC": 6.823617,
+      "PQ": 7.1216,
+      "Coherence": 3.473235,
+      "Musicality": 3.228826,
+      "Memorability": 3.504876,
+      "Clarity": 3.292639,
+      "Naturalness": 3.181717
+    },
+    "reversed": {
+      "CE": 5.159705,
+      "CU": 6.490517,
+      "PC": 6.878334,
+      "PQ": 6.742296,
+      "Coherence": 3.05899,
+      "Musicality": 2.744048,
+      "Memorability": 2.937386,
+      "Clarity": 2.836566,
+      "Naturalness": 2.757267
+    }
+  }
+}

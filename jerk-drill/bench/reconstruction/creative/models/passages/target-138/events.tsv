@@ -1,0 +1,76 @@
+time	global_subbeat	fields
+0.0	0	timestamp=0.0; rhythm=meter:(4, 4),eighth_position:2; structure=verse; key=C:minor; chord=A#:maj
+0.265	2	melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+0.53	4	timestamp=0.53; rhythm=eighth_position:4; melody=[pitch=74:track=0:dur_bin=2:dur_steps=3]
+0.935	7	melody=[pitch=72:track=0:dur_bin=2:dur_steps=3]
+1.07	8	timestamp=1.07; rhythm=eighth_position:6
+1.3450000000000002	10	melody=[pitch=74:track=0:dur_bin=1:dur_steps=2]
+1.62	12	timestamp=1.62; rhythm=eighth_position:0; chord=G:min7; melody=[pitch=74:track=0:dur_bin=3:dur_steps=4]
+2.16	16	timestamp=2.16; rhythm=eighth_position:2; melody=[pitch=75:track=0:dur_bin=1:dur_steps=2]
+2.435	18	melody=[pitch=77:track=0:dur_bin=1:dur_steps=2]
+2.71	20	timestamp=2.71; rhythm=eighth_position:4; melody=[pitch=77:track=0:dur_bin=1:dur_steps=2]
+2.985	22	melody=[pitch=74:track=0:dur_bin=1:dur_steps=2]
+3.26	24	timestamp=3.26; rhythm=eighth_position:6; melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+3.53	26	melody=[pitch=72:track=0:dur_bin=4:dur_steps=6]
+3.8	28	timestamp=3.8; rhythm=eighth_position:0; chord=C:min
+4.35	32	timestamp=4.35; rhythm=eighth_position:2
+4.625	34	melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+4.9	36	timestamp=4.9; rhythm=eighth_position:4; melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+5.17	38	melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+5.44	40	timestamp=5.44; rhythm=eighth_position:6; melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+5.715	42	melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+5.99	44	timestamp=5.99; rhythm=eighth_position:0; structure=chorus; chord=G#:maj7; melody=[pitch=72:track=0:dur_bin=3:dur_steps=4]
+6.53	48	timestamp=6.53; rhythm=eighth_position:2; melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+6.805	50	melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+7.08	52	timestamp=7.08; rhythm=eighth_position:4; melody=[pitch=67:track=0:dur_bin=1:dur_steps=2]
+7.35	54	melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+7.62	56	timestamp=7.62; rhythm=eighth_position:6; melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+7.895	58	melody=[pitch=65:track=0:dur_bin=4:dur_steps=6]
+8.17	60	timestamp=8.17; rhythm=eighth_position:0; chord=A#:maj
+8.71	64	timestamp=8.71; rhythm=eighth_position:2
+8.985	66	melody=[pitch=74:track=0:dur_bin=1:dur_steps=2]
+9.26	68	timestamp=9.26; rhythm=eighth_position:4; melody=[pitch=74:track=0:dur_bin=1:dur_steps=2]
+9.530000000000001	70	melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+9.8	72	timestamp=9.8; rhythm=eighth_position:6; melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+10.075	74	melody=[pitch=74:track=0:dur_bin=1:dur_steps=2]
+10.35	76	timestamp=10.35; rhythm=eighth_position:0; chord=G:min7; melody=[pitch=74:track=0:dur_bin=3:dur_steps=4]
+10.9	80	timestamp=10.9; rhythm=eighth_position:2; melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+11.17	82	melody=[pitch=67:track=0:dur_bin=1:dur_steps=2]
+11.44	84	timestamp=11.44; rhythm=eighth_position:4; melody=[pitch=65:track=0:dur_bin=1:dur_steps=2]
+11.695	86	melody=[pitch=65:track=0:dur_bin=1:dur_steps=2]
+11.95	88	timestamp=11.95; rhythm=eighth_position:6; melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+12.239999999999998	90	melody=[pitch=67:track=0:dur_bin=4:dur_steps=6]
+12.53	92	timestamp=12.53; rhythm=eighth_position:0; chord=C:min
+13.08	96	timestamp=13.08; rhythm=eighth_position:2
+13.370000000000001	98	melody=[pitch=60:track=0:dur_bin=1:dur_steps=2]
+13.66	100	timestamp=13.66; rhythm=eighth_position:4; melody=[pitch=72:track=0:dur_bin=3:dur_steps=4]
+14.16	104	timestamp=14.16; rhythm=eighth_position:6; melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+14.415	106	melody=[pitch=72:track=0:dur_bin=4:dur_steps=6]
+14.67	108	timestamp=14.67; rhythm=eighth_position:0; chord=G#:maj7
+15.26	112	timestamp=15.26; rhythm=eighth_position:2; melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+15.530000000000001	114	melody=[pitch=72:track=0:dur_bin=3:dur_steps=4]
+15.8	116	timestamp=15.8; rhythm=eighth_position:4
+16.095	118	melody=[pitch=75:track=0:dur_bin=3:dur_steps=4]
+16.39	120	timestamp=16.39; rhythm=eighth_position:6
+16.645	122	melody=[pitch=77:track=0:dur_bin=4:dur_steps=6]
+16.9	124	timestamp=16.9; rhythm=eighth_position:0; chord=A#:maj
+17.48	128	timestamp=17.48; rhythm=eighth_position:2
+17.755000000000003	130	melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+18.03	132	timestamp=18.03; rhythm=eighth_position:4; melody=[pitch=74:track=0:dur_bin=2:dur_steps=3]
+18.405	135	melody=[pitch=72:track=0:dur_bin=2:dur_steps=3]
+18.53	136	timestamp=18.53; rhythm=eighth_position:6
+18.82	138	melody=[pitch=70:track=0:dur_bin=3:dur_steps=4]
+19.11	140	timestamp=19.11; rhythm=eighth_position:0; chord=G:min7
+19.62	144	timestamp=19.62; rhythm=eighth_position:2; melody=[pitch=65:track=0:dur_bin=1:dur_steps=2]
+19.915	146	melody=[pitch=67:track=0:dur_bin=3:dur_steps=4]
+20.21	148	timestamp=20.21; rhythm=eighth_position:4
+20.46	150	melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+20.71	152	timestamp=20.71; rhythm=eighth_position:6; melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+20.985	154	melody=[pitch=72:track=0:dur_bin=5:dur_steps=8]
+21.26	156	timestamp=21.26; rhythm=eighth_position:0; chord=C:min
+21.84	160	timestamp=21.84; rhythm=eighth_position:2
+22.075	162	melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+22.31	164	timestamp=22.31; rhythm=eighth_position:4; melody=[pitch=72:track=0:dur_bin=3:dur_steps=4]
+22.94	168	timestamp=22.94; rhythm=eighth_position:6; melody=[pitch=70:track=0:dur_bin=1:dur_steps=2]
+23.21	170	melody=[pitch=72:track=0:dur_bin=1:dur_steps=2]
+23.48	172	timestamp=23.48; rhythm=eighth_position:0; structure=chorus; chord=G#:maj7; melody=[pitch=72:track=0:dur_bin=3:dur_steps=4]

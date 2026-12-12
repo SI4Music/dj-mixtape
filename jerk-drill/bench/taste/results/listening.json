@@ -1,0 +1,110 @@
+[
+  [
+    {
+      "label": "S024 · Lyria 3.5 · overall 5/5",
+      "lufs": -19.01,
+      "peak": -5.83,
+      "sha256": "3317a56ab4c4f1b5587c39660fc7aaca3dc3e26e83c8518e1ac3e47797994b4c"
+    },
+    {
+      "label": "S004 · ACE-Step 1.5 · overall 2/5",
+      "lufs": -19.0,
+      "peak": -6.81,
+      "sha256": "0d02a7d316c9af9a416b0132c7efd0ee03d367f21cacc1940572461f5d8f3691"
+    }
+  ],
+  [
+    {
+      "label": "One second repeated five times",
+      "lufs": -19.01,
+      "peak": -11.27,
+      "sha256": "2e9441d29119478536b4eff7233c075fd974007278d05160ae9af4b90c2871ae"
+    },
+    {
+      "label": "Unaltered Flow excerpt",
+      "lufs": -19.02,
+      "peak": -11.12,
+      "sha256": "78897e7a6898c854baa9242ce54a0e837f31a814ca526ab508c63f5e81e8f67d"
+    },
+    {
+      "label": "Low-pass filter at 1.4 kHz",
+      "lufs": -19.01,
+      "peak": -10.34,
+      "sha256": "86ae739600c841ca1437573f66b050ba4f7a6fa1f8e98d044fdbb2b16b796e0a"
+    }
+  ],
+  [
+    {
+      "label": "Suspension",
+      "lufs": -19.01,
+      "peak": -10.85,
+      "sha256": "19761d2d927ba909973f45e038ba32e2237af7efdb294cd551237f1d2b52d5c0"
+    },
+    {
+      "label": "Lift",
+      "lufs": -19.01,
+      "peak": -10.74,
+      "sha256": "da74ecb7550189175802fd730eb426ec6bb23a9a08428470832e0a71c5627597"
+    },
+    {
+      "label": "Flow",
+      "lufs": -19.01,
+      "peak": -10.93,
+      "sha256": "4302105094ba3742c118f9b87ff1da161dcf5d6c1edb4b8f91528d775897051c"
+    }
+  ],
+  [
+    {
+      "label": "Suspension · open downbeat",
+      "lufs": -19.01,
+      "peak": -10.56,
+      "sha256": "406bbc2b7c4c1bf1c32d51258c1bcc43cabef6147d0d4970191bcccbeb274ae9"
+    },
+    {
+      "label": "Restored downbeat · one added kick",
+      "lufs": -19.01,
+      "peak": -10.64,
+      "sha256": "d5f975be950be486ac26f3e62dd1e34d1546dfe797ab85d2e964f93e9ae0cc63"
+    }
+  ],
+  [
+    {
+      "label": "Build",
+      "lufs": -19.02,
+      "peak": -9.78,
+      "sha256": "194ffac1206d432f0513ec4400debce57bd2d67b6ae50653081a4471512702b1"
+    },
+    {
+      "label": "Suspension",
+      "lufs": -19.01,
+      "peak": -9.74,
+      "sha256": "0ff95400431ab12f20dfc4e87a509491dfee2d1f93f44f4c9a34e884ed69efbf"
+    },
+    {
+      "label": "Lift",
+      "lufs": -19.01,
+      "peak": -9.54,
+      "sha256": "d1aec15cabfb24ebcf2745668b597441305fb598fcf28a1facad2a3c0555161e"
+    }
+  ],
+  [
+    {
+      "label": "Lift",
+      "lufs": -19.01,
+      "peak": -8.25,
+      "sha256": "02e404ce5b22bea9fe7eb2cfeb75109cfd6f3e340cf6521d4a261bc7e95e82be"
+    },
+    {
+      "label": "Kinetic",
+      "lufs": -19.02,
+      "peak": -8.46,
+      "sha256": "b0d8e9f187cf604dd4f48491b869a137e74153bb8d980e7a1b3372a06f2352ad"
+    },
+    {
+      "label": "Suspension",
+      "lufs": -19.01,
+      "peak": -8.5,
+      "sha256": "3487a89886c892d511b312963c69b40dc9a7f16093ad0e45231b96d58ac2e09c"
+    }
+  ]
+]

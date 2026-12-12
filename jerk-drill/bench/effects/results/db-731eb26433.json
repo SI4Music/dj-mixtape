@@ -1,0 +1,195 @@
+{
+  "first": {
+    "measurements": {
+      "status": "measured",
+      "raw_share": 0.4549008,
+      "wet_share": 0.043445,
+      "shift_share": 0.9895526,
+      "guard_delta_db": -10.1998,
+      "wet_change_db": -2.7299,
+      "sub_share": 0.0027158,
+      "mono_share": 0.9149264,
+      "active_s": 6.08,
+      "active_cells": 4610
+    },
+    "events": 21,
+    "warnings": [
+      {
+        "id": "cue-007",
+        "time_s": 112.1525,
+        "reason": "mostly masked, move or remove"
+      },
+      {
+        "id": "cue-008",
+        "time_s": 112.3277,
+        "reason": "mostly masked, move or remove"
+      },
+      {
+        "id": "cue-012",
+        "time_s": 215.9265,
+        "reason": "mostly masked, move or remove"
+      },
+      {
+        "id": "cue-018",
+        "time_s": 273.717,
+        "reason": "mostly masked, move or remove"
+      },
+      {
+        "id": "cue-020",
+        "time_s": 274.0426,
+        "reason": "mostly masked, move or remove"
+      }
+    ]
+  },
+  "final": {
+    "measurements": {
+      "status": "measured",
+      "raw_share": 0.0080384,
+      "wet_share": 0.0017531,
+      "shift_share": 0.9908391,
+      "guard_delta_db": -6.6137,
+      "wet_change_db": -0.9862,
+      "sub_share": 0.0026558,
+      "mono_share": 0.9409301,
+      "active_s": 4.88,
+      "active_cells": 4610
+    },
+    "events": 17,
+    "warnings": [],
+    "levels": {
+      "before": {
+        "lufs_i": -15.0,
+        "true_peak_dbtp": -3.6,
+        "lra_lu": 6.5
+      },
+      "mix": {
+        "lufs_i": -15.0,
+        "true_peak_dbtp": -3.6,
+        "lra_lu": 6.5
+      }
+    },
+    "cues": [
+      {
+        "id": "cue-001",
+        "at": 39.355,
+        "kind": "rake",
+        "relative_delta_db": -13.741,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-002",
+        "at": 52.18,
+        "kind": "chime",
+        "relative_delta_db": -14.3993,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-003",
+        "at": 60.9525,
+        "kind": "throw",
+        "relative_delta_db": -19.566,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-004",
+        "at": 72.74375,
+        "kind": "throw",
+        "relative_delta_db": -13.711,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-005",
+        "at": 73.977,
+        "kind": "reverse",
+        "relative_delta_db": -19.1976,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-006",
+        "at": 74.4025,
+        "kind": "pull",
+        "relative_delta_db": -14.6645,
+        "arrival_delta_db": 0.6566
+      },
+      {
+        "id": "cue-007",
+        "at": 111.69625,
+        "kind": "air",
+        "relative_delta_db": -13.9123,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-009",
+        "at": 112.335,
+        "kind": "pull",
+        "relative_delta_db": -16.075,
+        "arrival_delta_db": 0.4844
+      },
+      {
+        "id": "cue-010",
+        "at": 117.83,
+        "kind": "throw",
+        "relative_delta_db": -20.1393,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-011",
+        "at": 192.74375,
+        "kind": "throw",
+        "relative_delta_db": -17.8825,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-013",
+        "at": 216.34625,
+        "kind": "pull",
+        "relative_delta_db": -19.0882,
+        "arrival_delta_db": 0.2929
+      },
+      {
+        "id": "cue-014",
+        "at": 231.98,
+        "kind": "throw",
+        "relative_delta_db": -21.1815,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-015",
+        "at": 237.83,
+        "kind": "rake",
+        "relative_delta_db": -16.1648,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-016",
+        "at": 246.245,
+        "kind": "rake",
+        "relative_delta_db": -19.5566,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-017",
+        "at": 270.04,
+        "kind": "rake",
+        "relative_delta_db": -18.9426,
+        "arrival_delta_db": null
+      },
+      {
+        "id": "cue-019",
+        "at": 273.865,
+        "kind": "pull",
+        "relative_delta_db": -14.7757,
+        "arrival_delta_db": 0.4397
+      },
+      {
+        "id": "cue-021",
+        "at": 287.6,
+        "kind": "rake",
+        "relative_delta_db": -24.2689,
+        "arrival_delta_db": null
+      }
+    ],
+    "watch": [],
+    "listener_status": "unrated"
+  }
+}

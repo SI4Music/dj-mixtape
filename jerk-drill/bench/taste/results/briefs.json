@@ -1,0 +1,2061 @@
+{
+  "all": {
+    "mean": {
+      "previous": {
+        "pair": 0.5767895,
+        "value": 0.4777778,
+        "regret": 1.0666667,
+        "below": 0.4,
+        "hit": 0.3333333
+      },
+      "trained_mix": {
+        "pair": 0.4906918,
+        "value": 0.4777778,
+        "regret": 1.0666667,
+        "below": 0.4,
+        "hit": 0.3333333
+      },
+      "content": {
+        "pair": 0.5128223,
+        "value": 0.3277778,
+        "regret": 1.5333333,
+        "below": 0.6666667,
+        "hit": 0.2666667
+      },
+      "musicality": {
+        "pair": 0.2476502,
+        "value": 0.2277778,
+        "regret": 1.8666667,
+        "below": 0.8,
+        "hit": 0.2
+      },
+      "random": {
+        "pair": 0.5,
+        "value": 0.5,
+        "regret": 0.9984127,
+        "below": 0.0,
+        "hit": 0.363492
+      }
+    },
+    "two": {
+      "previous": 0.4,
+      "trained_mix": 0.533333,
+      "musicality": 0.333333,
+      "random": 0.544444
+    },
+    "works": [
+      {
+        "brief": "B1",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.5196078,
+            "value": 0.5833333,
+            "regret": 1.0,
+            "below": 0.0,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.1732026,
+            "value": 0.5833333,
+            "regret": 1.0,
+            "below": 0.0,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.5588235,
+            "value": 0.3333333,
+            "regret": 1.6666667,
+            "below": 0.6666667,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.1339869,
+            "value": 0.0,
+            "regret": 3.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.2857143,
+            "below": 0.0,
+            "hit": 0.2380952
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.0,
+            "value": 0.5833333,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 0.0,
+            "value": 0.5833333,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.5833333,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.2777778,
+            "value": 0.6851852,
+            "regret": 0.7222222,
+            "rescued": 0.0,
+            "alternate_better": 0.2777778
+          }
+        },
+        "choice": {
+          "previous": [
+            "S028"
+          ],
+          "trained_mix": [
+            "S013"
+          ],
+          "content": [
+            "S002"
+          ],
+          "musicality": [
+            "S020"
+          ],
+          "random": [
+            "S001",
+            "S002",
+            "S008",
+            "S009",
+            "S013",
+            "S020",
+            "S028"
+          ]
+        }
+      },
+      {
+        "brief": "B2",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.5888889,
+            "value": 0.3055556,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.6793651,
+            "value": 0.3055556,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.5222222,
+            "value": 0.4722222,
+            "regret": 0.6666667,
+            "below": 0.6666667,
+            "hit": 0.3333333
+          },
+          "musicality": {
+            "pair": 0.1365079,
+            "value": 0.3055556,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.952381,
+            "below": 0.0,
+            "hit": 0.4761905
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.3333333,
+            "value": 0.4722222,
+            "regret": 0.6666667,
+            "rescued": 0.3333333,
+            "alternate_better": 0.3333333
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 0.8055556,
+            "regret": 0.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.3055556,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.5555556,
+            "value": 0.5833333,
+            "regret": 0.4444444,
+            "rescued": 0.5555556,
+            "alternate_better": 0.5555556
+          }
+        },
+        "choice": {
+          "previous": [
+            "S010"
+          ],
+          "trained_mix": [
+            "S010"
+          ],
+          "content": [
+            "S003"
+          ],
+          "musicality": [
+            "S010"
+          ],
+          "random": [
+            "S003",
+            "S010",
+            "S018",
+            "S019",
+            "S029",
+            "S030",
+            "S032"
+          ]
+        }
+      },
+      {
+        "brief": "B3",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.2727273,
+            "value": 0.0,
+            "regret": 3.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.3636364,
+            "value": 0.0,
+            "regret": 3.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.0909091,
+            "value": 0.0,
+            "regret": 3.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.0,
+            "value": 0.0,
+            "regret": 3.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.1428571,
+            "below": 0.0,
+            "hit": 0.1428571
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.0,
+            "value": 0.5,
+            "regret": 1.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "trained_mix": {
+            "hit": 0.0,
+            "value": 0.5,
+            "regret": 1.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.5,
+            "regret": 1.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "random": {
+            "hit": 0.1666667,
+            "value": 0.5833333,
+            "regret": 0.8333333,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          }
+        },
+        "choice": {
+          "previous": [
+            "S004"
+          ],
+          "trained_mix": [
+            "S004"
+          ],
+          "content": [
+            "S004"
+          ],
+          "musicality": [
+            "S004"
+          ],
+          "random": [
+            "S004",
+            "S005",
+            "S011",
+            "S017",
+            "S024",
+            "S025",
+            "S031"
+          ]
+        }
+      },
+      {
+        "brief": "B4",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.75,
+            "value": 0.6666667,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "trained_mix": {
+            "pair": 0.6,
+            "value": 0.6666667,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "content": {
+            "pair": 0.8333333,
+            "value": 0.6666667,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "musicality": {
+            "pair": 0.4666667,
+            "value": 0.6666667,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.2777778,
+            "below": 0.0,
+            "hit": 0.7222222
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 1.0,
+            "value": 0.6666667,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 0.6666667,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 1.0,
+            "value": 0.6666667,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 1.0,
+            "value": 0.6666667,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          }
+        },
+        "choice": {
+          "previous": [
+            "S026"
+          ],
+          "trained_mix": [
+            "S026"
+          ],
+          "content": [
+            "S026"
+          ],
+          "musicality": [
+            "S026"
+          ],
+          "random": [
+            "S006",
+            "S012",
+            "S016",
+            "S026",
+            "S027",
+            "S033"
+          ]
+        }
+      },
+      {
+        "brief": "B5",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.7527233,
+            "value": 0.8333333,
+            "regret": 0.3333333,
+            "below": 0.0,
+            "hit": 0.6666667
+          },
+          "trained_mix": {
+            "pair": 0.6372549,
+            "value": 0.8333333,
+            "regret": 0.3333333,
+            "below": 0.0,
+            "hit": 0.6666667
+          },
+          "content": {
+            "pair": 0.5588235,
+            "value": 0.1666667,
+            "regret": 2.3333333,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.5010893,
+            "value": 0.1666667,
+            "regret": 2.3333333,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.3333333,
+            "below": 0.0,
+            "hit": 0.2380952
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.6666667,
+            "value": 0.8333333,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 0.6666667,
+            "value": 0.8333333,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 0.6666667,
+            "value": 0.8333333,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.7222222,
+            "value": 0.8518519,
+            "regret": 0.2777778,
+            "rescued": 0.0,
+            "alternate_better": 0.0555556
+          }
+        },
+        "choice": {
+          "previous": [
+            "S022"
+          ],
+          "trained_mix": [
+            "S022"
+          ],
+          "content": [
+            "S021"
+          ],
+          "musicality": [
+            "S021"
+          ],
+          "random": [
+            "S007",
+            "S014",
+            "S015",
+            "S021",
+            "S022",
+            "S023",
+            "S034"
+          ]
+        }
+      }
+    ]
+  },
+  "remove_lowest": {
+    "mean": {
+      "previous": {
+        "pair": 0.407963,
+        "value": 0.4983333,
+        "regret": 0.6666667,
+        "below": 0.4666667,
+        "hit": 0.3333333
+      },
+      "trained_mix": {
+        "pair": 0.4254882,
+        "value": 0.4983333,
+        "regret": 0.6666667,
+        "below": 0.4666667,
+        "hit": 0.3333333
+      },
+      "content": {
+        "pair": 0.308266,
+        "value": 0.3183333,
+        "regret": 1.1333333,
+        "below": 0.7333333,
+        "hit": 0.2666667
+      },
+      "musicality": {
+        "pair": 0.211532,
+        "value": 0.2516667,
+        "regret": 1.2666667,
+        "below": 0.8,
+        "hit": 0.2
+      },
+      "random": {
+        "pair": 0.5,
+        "value": 0.5,
+        "regret": 0.6955555,
+        "below": 0.0,
+        "hit": 0.4155556
+      }
+    },
+    "two": {
+      "previous": 0.4,
+      "trained_mix": 0.733333,
+      "musicality": 0.4,
+      "random": 0.586667
+    },
+    "works": [
+      {
+        "brief": "B1",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.2651515,
+            "value": 0.5,
+            "regret": 1.0,
+            "below": 0.3333333,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.1767677,
+            "value": 0.5,
+            "regret": 1.0,
+            "below": 0.3333333,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.3257576,
+            "value": 0.2,
+            "regret": 1.6666667,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.2045455,
+            "value": 0.0666667,
+            "regret": 2.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.0,
+            "below": 0.0,
+            "hit": 0.2777778
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.0,
+            "value": 0.5,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 0.0,
+            "value": 0.5,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.5,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.3333333,
+            "value": 0.6466667,
+            "regret": 0.6666667,
+            "rescued": 0.1333333,
+            "alternate_better": 0.3333333
+          }
+        },
+        "choice": {
+          "previous": [
+            "S028"
+          ],
+          "trained_mix": [
+            "S013"
+          ],
+          "content": [
+            "S002"
+          ],
+          "musicality": [
+            "S001"
+          ],
+          "random": [
+            "S001",
+            "S002",
+            "S008",
+            "S009",
+            "S013",
+            "S028"
+          ]
+        }
+      },
+      {
+        "brief": "B2",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.3009259,
+            "value": 0.1666667,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.4537037,
+            "value": 0.1666667,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.1898148,
+            "value": 0.3666667,
+            "regret": 0.6666667,
+            "below": 0.6666667,
+            "hit": 0.3333333
+          },
+          "musicality": {
+            "pair": 0.1157407,
+            "value": 0.1666667,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.4444444,
+            "below": 0.0,
+            "hit": 0.5555556
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.3333333,
+            "value": 0.3666667,
+            "regret": 0.6666667,
+            "rescued": 0.3333333,
+            "alternate_better": 0.3333333
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 0.7666667,
+            "regret": 0.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "musicality": {
+            "hit": 0.3333333,
+            "value": 0.3666667,
+            "regret": 0.6666667,
+            "rescued": 0.3333333,
+            "alternate_better": 0.3333333
+          },
+          "random": {
+            "hit": 0.6666667,
+            "value": 0.5666667,
+            "regret": 0.3333333,
+            "rescued": 0.6666667,
+            "alternate_better": 0.6666667
+          }
+        },
+        "choice": {
+          "previous": [
+            "S010"
+          ],
+          "trained_mix": [
+            "S010"
+          ],
+          "content": [
+            "S003"
+          ],
+          "musicality": [
+            "S010"
+          ],
+          "random": [
+            "S003",
+            "S010",
+            "S018",
+            "S019",
+            "S029",
+            "S030"
+          ]
+        }
+      },
+      {
+        "brief": "B3",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.6,
+            "value": 0.4,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.8,
+            "value": 0.4,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.2,
+            "value": 0.4,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.0,
+            "value": 0.4,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.8333333,
+            "below": 0.0,
+            "hit": 0.1666667
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.0,
+            "value": 0.4,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 1.0,
+            "regret": 0.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.4,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.2,
+            "value": 0.52,
+            "regret": 0.8,
+            "rescued": 0.2,
+            "alternate_better": 0.2
+          }
+        },
+        "choice": {
+          "previous": [
+            "S017"
+          ],
+          "trained_mix": [
+            "S017"
+          ],
+          "content": [
+            "S011"
+          ],
+          "musicality": [
+            "S017"
+          ],
+          "random": [
+            "S005",
+            "S011",
+            "S017",
+            "S024",
+            "S025",
+            "S031"
+          ]
+        }
+      },
+      {
+        "brief": "B4",
+        "panels": 2,
+        "methods": {
+          "previous": {
+            "pair": 0.25,
+            "value": 0.625,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "trained_mix": {
+            "pair": 0.25,
+            "value": 0.625,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "content": {
+            "pair": 0.5,
+            "value": 0.625,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "musicality": {
+            "pair": 0.5,
+            "value": 0.625,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.2,
+            "below": 0.0,
+            "hit": 0.8
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 1.0,
+            "value": 0.625,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 0.625,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 1.0,
+            "value": 0.625,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 1.0,
+            "value": 0.625,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          }
+        },
+        "choice": {
+          "previous": [
+            "S026"
+          ],
+          "trained_mix": [
+            "S026"
+          ],
+          "content": [
+            "S026"
+          ],
+          "musicality": [
+            "S026"
+          ],
+          "random": [
+            "S006",
+            "S012",
+            "S016",
+            "S026",
+            "S027"
+          ]
+        }
+      },
+      {
+        "brief": "B5",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.6237374,
+            "value": 0.8,
+            "regret": 0.3333333,
+            "below": 0.0,
+            "hit": 0.6666667
+          },
+          "trained_mix": {
+            "pair": 0.4469697,
+            "value": 0.8,
+            "regret": 0.3333333,
+            "below": 0.0,
+            "hit": 0.6666667
+          },
+          "content": {
+            "pair": 0.3257576,
+            "value": 0.0,
+            "regret": 2.3333333,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.2373737,
+            "value": 0.0,
+            "regret": 2.3333333,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.0,
+            "below": 0.0,
+            "hit": 0.2777778
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.6666667,
+            "value": 0.8,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 0.6666667,
+            "value": 0.8,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 0.6666667,
+            "value": 0.8,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.7333333,
+            "value": 0.8266667,
+            "regret": 0.2666667,
+            "rescued": 0.0,
+            "alternate_better": 0.0666667
+          }
+        },
+        "choice": {
+          "previous": [
+            "S022"
+          ],
+          "trained_mix": [
+            "S022"
+          ],
+          "content": [
+            "S021"
+          ],
+          "musicality": [
+            "S021"
+          ],
+          "random": [
+            "S014",
+            "S015",
+            "S021",
+            "S022",
+            "S023",
+            "S034"
+          ]
+        }
+      }
+    ]
+  },
+  "structure": {
+    "mean": {
+      "previous": {
+        "pair": 0.5516506,
+        "value": 0.3888889,
+        "regret": 1.5333333,
+        "below": 0.6666667,
+        "hit": 0.1333333
+      },
+      "trained_mix": {
+        "pair": 0.4432299,
+        "value": 0.3888889,
+        "regret": 1.5333333,
+        "below": 0.6666667,
+        "hit": 0.1333333
+      },
+      "content": {
+        "pair": 0.5743903,
+        "value": 0.4777778,
+        "regret": 1.4,
+        "below": 0.5333333,
+        "hit": 0.4
+      },
+      "musicality": {
+        "pair": 0.2590942,
+        "value": 0.2388889,
+        "regret": 2.2666667,
+        "below": 0.8666667,
+        "hit": 0.1333333
+      },
+      "random": {
+        "pair": 0.5,
+        "value": 0.5,
+        "regret": 1.0746032,
+        "below": 0.0,
+        "hit": 0.3936508
+      }
+    },
+    "two": {
+      "previous": 0.666667,
+      "trained_mix": 0.533333,
+      "musicality": 0.333333,
+      "random": 0.515556
+    },
+    "works": [
+      {
+        "brief": "B1",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.6917211,
+            "value": 0.4722222,
+            "regret": 1.3333333,
+            "below": 0.3333333,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.2864924,
+            "value": 0.4722222,
+            "regret": 1.3333333,
+            "below": 0.3333333,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.7864924,
+            "value": 0.8611111,
+            "regret": 0.3333333,
+            "below": 0.0,
+            "hit": 0.6666667
+          },
+          "musicality": {
+            "pair": 0.037037,
+            "value": 0.0,
+            "regret": 4.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.4761905,
+            "below": 0.0,
+            "hit": 0.2380952
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.6666667,
+            "value": 0.8611111,
+            "regret": 0.3333333,
+            "rescued": 0.3333333,
+            "alternate_better": 1.0
+          },
+          "trained_mix": {
+            "hit": 0.0,
+            "value": 0.4722222,
+            "regret": 1.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.4722222,
+            "regret": 1.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.2777778,
+            "value": 0.6388889,
+            "regret": 0.8888889,
+            "rescued": 0.1666667,
+            "alternate_better": 0.3888889
+          }
+        },
+        "choice": {
+          "previous": [
+            "S028"
+          ],
+          "trained_mix": [
+            "S013"
+          ],
+          "content": [
+            "S002"
+          ],
+          "musicality": [
+            "S020"
+          ],
+          "random": [
+            "S001",
+            "S002",
+            "S008",
+            "S009",
+            "S013",
+            "S020",
+            "S028"
+          ]
+        }
+      },
+      {
+        "brief": "B2",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.6809524,
+            "value": 0.3611111,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.7730159,
+            "value": 0.3611111,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.6603175,
+            "value": 0.6944444,
+            "regret": 0.3333333,
+            "below": 0.3333333,
+            "hit": 0.6666667
+          },
+          "musicality": {
+            "pair": 0.2269841,
+            "value": 0.3611111,
+            "regret": 1.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.9047619,
+            "below": 0.0,
+            "hit": 0.3809524
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.6666667,
+            "value": 0.6944444,
+            "regret": 0.3333333,
+            "rescued": 0.6666667,
+            "alternate_better": 0.6666667
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 0.8611111,
+            "regret": 0.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.3611111,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.4444444,
+            "value": 0.5833333,
+            "regret": 0.5555556,
+            "rescued": 0.4444444,
+            "alternate_better": 0.4444444
+          }
+        },
+        "choice": {
+          "previous": [
+            "S010"
+          ],
+          "trained_mix": [
+            "S010"
+          ],
+          "content": [
+            "S003"
+          ],
+          "musicality": [
+            "S010"
+          ],
+          "random": [
+            "S003",
+            "S010",
+            "S018",
+            "S019",
+            "S029",
+            "S030",
+            "S032"
+          ]
+        }
+      },
+      {
+        "brief": "B3",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.1851852,
+            "value": 0.0,
+            "regret": 3.3333333,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.1851852,
+            "value": 0.0,
+            "regret": 3.3333333,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.1296296,
+            "value": 0.0,
+            "regret": 3.3333333,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.1481481,
+            "value": 0.0,
+            "regret": 3.3333333,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.7619048,
+            "below": 0.0,
+            "hit": 0.6666667
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 1.0,
+            "value": 0.6944444,
+            "regret": 0.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 0.6944444,
+            "regret": 0.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "musicality": {
+            "hit": 1.0,
+            "value": 0.6944444,
+            "regret": 0.0,
+            "rescued": 1.0,
+            "alternate_better": 1.0
+          },
+          "random": {
+            "hit": 0.7777778,
+            "value": 0.5833333,
+            "regret": 0.3333333,
+            "rescued": 0.8888889,
+            "alternate_better": 1.0
+          }
+        },
+        "choice": {
+          "previous": [
+            "S004"
+          ],
+          "trained_mix": [
+            "S004"
+          ],
+          "content": [
+            "S004"
+          ],
+          "musicality": [
+            "S004"
+          ],
+          "random": [
+            "S004",
+            "S005",
+            "S011",
+            "S017",
+            "S024",
+            "S025",
+            "S031"
+          ]
+        }
+      },
+      {
+        "brief": "B4",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.6818182,
+            "value": 0.6666667,
+            "regret": 0.3333333,
+            "below": 0.3333333,
+            "hit": 0.6666667
+          },
+          "trained_mix": {
+            "pair": 0.5075758,
+            "value": 0.6666667,
+            "regret": 0.3333333,
+            "below": 0.3333333,
+            "hit": 0.6666667
+          },
+          "content": {
+            "pair": 0.7954545,
+            "value": 0.6666667,
+            "regret": 0.3333333,
+            "below": 0.3333333,
+            "hit": 0.6666667
+          },
+          "musicality": {
+            "pair": 0.3636364,
+            "value": 0.6666667,
+            "regret": 0.3333333,
+            "below": 0.3333333,
+            "hit": 0.6666667
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.6111111,
+            "below": 0.0,
+            "hit": 0.4444444
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.6666667,
+            "value": 0.6666667,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 0.6666667,
+            "value": 0.6666667,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 0.6666667,
+            "value": 0.6666667,
+            "regret": 0.3333333,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.8,
+            "value": 0.7333333,
+            "regret": 0.2,
+            "rescued": 0.1333333,
+            "alternate_better": 0.1333333
+          }
+        },
+        "choice": {
+          "previous": [
+            "S026"
+          ],
+          "trained_mix": [
+            "S026"
+          ],
+          "content": [
+            "S026"
+          ],
+          "musicality": [
+            "S026"
+          ],
+          "random": [
+            "S006",
+            "S012",
+            "S016",
+            "S026",
+            "S027",
+            "S033"
+          ]
+        }
+      },
+      {
+        "brief": "B5",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.5185759,
+            "value": 0.4444444,
+            "regret": 1.6666667,
+            "below": 0.6666667,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.4638803,
+            "value": 0.4444444,
+            "regret": 1.6666667,
+            "below": 0.6666667,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.5000573,
+            "value": 0.1666667,
+            "regret": 2.6666667,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.5196652,
+            "value": 0.1666667,
+            "regret": 2.6666667,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.6190476,
+            "below": 0.0,
+            "hit": 0.2380952
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.3333333,
+            "value": 0.6944444,
+            "regret": 1.0,
+            "rescued": 0.6666667,
+            "alternate_better": 0.6666667
+          },
+          "trained_mix": {
+            "hit": 0.0,
+            "value": 0.4444444,
+            "regret": 1.6666667,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.4444444,
+            "regret": 1.6666667,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.2777778,
+            "value": 0.6296296,
+            "regret": 1.1111111,
+            "rescued": 0.3333333,
+            "alternate_better": 0.4444444
+          }
+        },
+        "choice": {
+          "previous": [
+            "S022"
+          ],
+          "trained_mix": [
+            "S022"
+          ],
+          "content": [
+            "S021"
+          ],
+          "musicality": [
+            "S021"
+          ],
+          "random": [
+            "S007",
+            "S014",
+            "S015",
+            "S021",
+            "S022",
+            "S023",
+            "S034"
+          ]
+        }
+      }
+    ]
+  },
+  "audio": {
+    "mean": {
+      "previous": {
+        "pair": 0.6249513,
+        "value": 0.5055556,
+        "regret": 0.9333333,
+        "below": 0.4,
+        "hit": 0.4
+      },
+      "trained_mix": {
+        "pair": 0.525666,
+        "value": 0.5055556,
+        "regret": 0.9333333,
+        "below": 0.4,
+        "hit": 0.4
+      },
+      "content": {
+        "pair": 0.5322651,
+        "value": 0.3666667,
+        "regret": 1.3333333,
+        "below": 0.6,
+        "hit": 0.2666667
+      },
+      "musicality": {
+        "pair": 0.3546489,
+        "value": 0.2888889,
+        "regret": 1.5333333,
+        "below": 0.7333333,
+        "hit": 0.2
+      },
+      "random": {
+        "pair": 0.5,
+        "value": 0.5,
+        "regret": 0.8634921,
+        "below": 0.0,
+        "hit": 0.3650793
+      }
+    },
+    "two": {
+      "previous": 0.533333,
+      "trained_mix": 0.6,
+      "musicality": 0.466667,
+      "random": 0.644444
+    },
+    "works": [
+      {
+        "brief": "B1",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.5535354,
+            "value": 0.4722222,
+            "regret": 1.0,
+            "below": 0.3333333,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.1272727,
+            "value": 0.4722222,
+            "regret": 1.0,
+            "below": 0.3333333,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.4151515,
+            "value": 0.3333333,
+            "regret": 1.3333333,
+            "below": 0.6666667,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.2050505,
+            "value": 0.1111111,
+            "regret": 2.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.0,
+            "below": 0.0,
+            "hit": 0.1904762
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.0,
+            "value": 0.4722222,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 0.0,
+            "value": 0.4722222,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.4722222,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.2222222,
+            "value": 0.587963,
+            "regret": 0.7777778,
+            "rescued": 0.1111111,
+            "alternate_better": 0.2222222
+          }
+        },
+        "choice": {
+          "previous": [
+            "S028"
+          ],
+          "trained_mix": [
+            "S013"
+          ],
+          "content": [
+            "S002"
+          ],
+          "musicality": [
+            "S020"
+          ],
+          "random": [
+            "S001",
+            "S002",
+            "S008",
+            "S009",
+            "S013",
+            "S020",
+            "S028"
+          ]
+        }
+      },
+      {
+        "brief": "B2",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.5025253,
+            "value": 0.3055556,
+            "regret": 1.0,
+            "below": 0.6666667,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.5580808,
+            "value": 0.3055556,
+            "regret": 1.0,
+            "below": 0.6666667,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.5378788,
+            "value": 0.4722222,
+            "regret": 0.6666667,
+            "below": 0.3333333,
+            "hit": 0.3333333
+          },
+          "musicality": {
+            "pair": 0.0909091,
+            "value": 0.3055556,
+            "regret": 1.0,
+            "below": 0.6666667,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.6666667,
+            "below": 0.0,
+            "hit": 0.4285714
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.3333333,
+            "value": 0.4722222,
+            "regret": 0.6666667,
+            "rescued": 0.3333333,
+            "alternate_better": 0.3333333
+          },
+          "trained_mix": {
+            "hit": 0.6666667,
+            "value": 0.6666667,
+            "regret": 0.3333333,
+            "rescued": 0.6666667,
+            "alternate_better": 0.6666667
+          },
+          "musicality": {
+            "hit": 0.0,
+            "value": 0.3055556,
+            "regret": 1.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 0.5,
+            "value": 0.5694444,
+            "regret": 0.5,
+            "rescued": 0.4444444,
+            "alternate_better": 0.5
+          }
+        },
+        "choice": {
+          "previous": [
+            "S010"
+          ],
+          "trained_mix": [
+            "S010"
+          ],
+          "content": [
+            "S003"
+          ],
+          "musicality": [
+            "S010"
+          ],
+          "random": [
+            "S003",
+            "S010",
+            "S018",
+            "S019",
+            "S029",
+            "S030",
+            "S032"
+          ]
+        }
+      },
+      {
+        "brief": "B3",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.5238095,
+            "value": 0.0277778,
+            "regret": 2.6666667,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "trained_mix": {
+            "pair": 0.4215686,
+            "value": 0.0277778,
+            "regret": 2.6666667,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "content": {
+            "pair": 0.4607843,
+            "value": 0.0277778,
+            "regret": 2.6666667,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.3389356,
+            "value": 0.0277778,
+            "regret": 2.6666667,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.952381,
+            "below": 0.0,
+            "hit": 0.4285714
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 0.3333333,
+            "value": 0.5555556,
+            "regret": 0.6666667,
+            "rescued": 0.6666667,
+            "alternate_better": 1.0
+          },
+          "trained_mix": {
+            "hit": 0.3333333,
+            "value": 0.5555556,
+            "regret": 0.6666667,
+            "rescued": 0.6666667,
+            "alternate_better": 1.0
+          },
+          "musicality": {
+            "hit": 0.3333333,
+            "value": 0.5555556,
+            "regret": 0.6666667,
+            "rescued": 0.6666667,
+            "alternate_better": 1.0
+          },
+          "random": {
+            "hit": 0.5,
+            "value": 0.5787037,
+            "regret": 0.6666667,
+            "rescued": 0.6666667,
+            "alternate_better": 0.9444444
+          }
+        },
+        "choice": {
+          "previous": [
+            "S004"
+          ],
+          "trained_mix": [
+            "S004"
+          ],
+          "content": [
+            "S004"
+          ],
+          "musicality": [
+            "S004"
+          ],
+          "random": [
+            "S004",
+            "S005",
+            "S011",
+            "S017",
+            "S024",
+            "S025",
+            "S031"
+          ]
+        }
+      },
+      {
+        "brief": "B4",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.8796296,
+            "value": 0.8333333,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "trained_mix": {
+            "pair": 0.8055556,
+            "value": 0.8333333,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "content": {
+            "pair": 0.8009259,
+            "value": 0.8333333,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "musicality": {
+            "pair": 0.7685185,
+            "value": 0.8333333,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 0.5555556,
+            "below": 0.0,
+            "hit": 0.4444444
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 1.0,
+            "value": 0.8333333,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 0.8333333,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 1.0,
+            "value": 0.8333333,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 1.0,
+            "value": 0.8333333,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          }
+        },
+        "choice": {
+          "previous": [
+            "S026"
+          ],
+          "trained_mix": [
+            "S026"
+          ],
+          "content": [
+            "S026"
+          ],
+          "musicality": [
+            "S026"
+          ],
+          "random": [
+            "S006",
+            "S012",
+            "S016",
+            "S026",
+            "S027",
+            "S033"
+          ]
+        }
+      },
+      {
+        "brief": "B5",
+        "panels": 3,
+        "methods": {
+          "previous": {
+            "pair": 0.6652569,
+            "value": 0.8888889,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "trained_mix": {
+            "pair": 0.7158521,
+            "value": 0.8888889,
+            "regret": 0.0,
+            "below": 0.0,
+            "hit": 1.0
+          },
+          "content": {
+            "pair": 0.4465852,
+            "value": 0.1666667,
+            "regret": 2.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "musicality": {
+            "pair": 0.3698308,
+            "value": 0.1666667,
+            "regret": 2.0,
+            "below": 1.0,
+            "hit": 0.0
+          },
+          "random": {
+            "pair": 0.5,
+            "value": 0.5,
+            "regret": 1.1428571,
+            "below": 0.0,
+            "hit": 0.3333333
+          }
+        },
+        "two": {
+          "previous": {
+            "hit": 1.0,
+            "value": 0.8888889,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "trained_mix": {
+            "hit": 1.0,
+            "value": 0.8888889,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "musicality": {
+            "hit": 1.0,
+            "value": 0.8888889,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          },
+          "random": {
+            "hit": 1.0,
+            "value": 0.8888889,
+            "regret": 0.0,
+            "rescued": 0.0,
+            "alternate_better": 0.0
+          }
+        },
+        "choice": {
+          "previous": [
+            "S022"
+          ],
+          "trained_mix": [
+            "S022"
+          ],
+          "content": [
+            "S021"
+          ],
+          "musicality": [
+            "S021"
+          ],
+          "random": [
+            "S007",
+            "S014",
+            "S015",
+            "S021",
+            "S022",
+            "S023",
+            "S034"
+          ]
+        }
+      }
+    ]
+  }
+}

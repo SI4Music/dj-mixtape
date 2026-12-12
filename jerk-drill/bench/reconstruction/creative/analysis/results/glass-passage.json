@@ -1,0 +1,59 @@
+{
+  "start_s": 109.1,
+  "end_s": 121.0,
+  "margin_s": 2.5,
+  "common_input_peak": 0.559468686580658,
+  "full_file_sha256": {
+    "previous": "8fcf29110ca96cca1284521fe7072f356c99b359a1f58030f394770cbf93cd18",
+    "release": "1848ecdfdd02eca61616b505abe6a8b9f3dfb9252189e9516e0df28194a709e3",
+    "creative": "07f6e37738b186ec3acafa898f0930e54ed45501438ae787f8b9b47a11e3cd3d"
+  },
+  "sample_rate": 44100,
+  "crop_pcm_sha256": {
+    "previous": "d69d0727441fed04084a790e401034986f277d5df096a4b50301c63cf94930ea",
+    "release": "db1996cdfaaccb2959bdb47d49cfdb41e022b996c91bcce4a4ec0ef3222935a7",
+    "creative": "fd3909622bd22aeaf85b3872455a387aa4626c2eac6838e817141ad1525b0dd5",
+    "quieter_vocal_control": "6f341a8846d4b25089490ad0d232dfc38881439f0017c1bc1a56fd986aaf72bb"
+  },
+  "active_frames": 405,
+  "all_frames": 476,
+  "eligible_pitch_frames_from_earlier_vocal": 754,
+  "labels": {
+    "previous": {
+      "median_voice_over_bed_db": 0.251,
+      "median_voice_over_bed_change_from_earlier_db": 0.0,
+      "p10_voice_over_bed_change_from_earlier_db": 0.0,
+      "median_abs_vocal_shape_error_vs_release_db": 1.045,
+      "median_abs_vocal_level_change_from_earlier_db": 0.0,
+      "shared_high_salience_pitch_frames": 754,
+      "pitch_retained_vs_earlier_fraction_where_both_confident": 1.0
+    },
+    "release": {
+      "median_voice_over_bed_db": -0.145,
+      "median_voice_over_bed_change_from_earlier_db": -0.752,
+      "p10_voice_over_bed_change_from_earlier_db": -4.354,
+      "median_abs_vocal_shape_error_vs_release_db": 0.0,
+      "median_abs_vocal_level_change_from_earlier_db": 1.106,
+      "shared_high_salience_pitch_frames": 727,
+      "pitch_retained_vs_earlier_fraction_where_both_confident": 0.983
+    },
+    "creative": {
+      "median_voice_over_bed_db": 0.825,
+      "median_voice_over_bed_change_from_earlier_db": 0.332,
+      "p10_voice_over_bed_change_from_earlier_db": -0.297,
+      "median_abs_vocal_shape_error_vs_release_db": 1.072,
+      "median_abs_vocal_level_change_from_earlier_db": 0.033,
+      "shared_high_salience_pitch_frames": 754,
+      "pitch_retained_vs_earlier_fraction_where_both_confident": 1.0
+    },
+    "quieter_vocal_control": {
+      "median_voice_over_bed_db": -6.289,
+      "median_voice_over_bed_change_from_earlier_db": -6.44,
+      "p10_voice_over_bed_change_from_earlier_db": -9.042,
+      "median_abs_vocal_shape_error_vs_release_db": 1.251,
+      "median_abs_vocal_level_change_from_earlier_db": 6.296,
+      "shared_high_salience_pitch_frames": 744,
+      "pitch_retained_vs_earlier_fraction_where_both_confident": 0.989
+    }
+  }
+}

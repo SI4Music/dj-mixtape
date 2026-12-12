@@ -1,0 +1,6 @@
+name,time_aligned_log_mel_mae_db,low_attack_f1_50ms,low_attack_count,reference_low_attack_count,two_second_level_correlation
+release,0.0,1.0,218,218,1.0
+glass,5.087,0.8571,237,218,0.9722
+skip,5.285,0.7008,270,218,0.9718
+turn,5.497,0.5107,248,218,0.9729
+even,5.518,0.2505,293,218,0.9727

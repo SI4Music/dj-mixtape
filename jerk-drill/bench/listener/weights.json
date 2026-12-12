@@ -1,0 +1,46 @@
+{
+  "meta/model.safetensors": {
+    "url": "https://huggingface.co/facebook/audiobox-aesthetics/resolve/9b1dd8e5df9af7216e836a98974fe3b82c56ded6/model.safetensors",
+    "sha256": "a5a3c2412649cc2384ec525ffd5180ce6c4778f43bed6108e0a1303de04d014e"
+  },
+  "meta/config.json": {
+    "url": "https://huggingface.co/facebook/audiobox-aesthetics/resolve/9b1dd8e5df9af7216e836a98974fe3b82c56ded6/config.json",
+    "sha256": "0b8eabc5ced92cefed116a3aca8f1e59d2a33dc4d376b9e86dfb9c072e1d280d"
+  },
+  "laion/preprocessor_config.json": {
+    "url": "https://huggingface.co/laion/music-whisper/resolve/23dfa367927599130a7be9cfc33d1205d6e4b427/preprocessor_config.json",
+    "sha256": "994838f1fa6462c8b9b3c90edada831f11f3dd8b4664634e18f4694d005c9dbf"
+  },
+  "laion/config.json": {
+    "url": "https://huggingface.co/laion/music-whisper/resolve/23dfa367927599130a7be9cfc33d1205d6e4b427/config.json",
+    "sha256": "b5464429f7e81f7594183985327c7473c0c8811220aa16fcd19b67188ac47921"
+  },
+  "laion/model.safetensors": {
+    "url": "https://huggingface.co/laion/music-whisper/resolve/23dfa367927599130a7be9cfc33d1205d6e4b427/model.safetensors",
+    "sha256": "d8a08bebb6afd87522f35edf6f8efb134b76aaa684aca582688c688c2b4d2e63"
+  },
+  "laion/expert_Clarity.pt": {
+    "url": "https://huggingface.co/laion/music-aesthetics/resolve/f26ef77d263e664eca54379aee04ae0113061832/expert_Clarity.pt",
+    "sha256": "06e7b43fe85ca2a4c8e2d4168b5d96868afc824d2812bf50abf2db867affa8ac"
+  },
+  "laion/expert_Coherence.pt": {
+    "url": "https://huggingface.co/laion/music-aesthetics/resolve/f26ef77d263e664eca54379aee04ae0113061832/expert_Coherence.pt",
+    "sha256": "0923cd331f5f1985046dc086c51d8361d0f22ed658aae86316d2dbfeda6e8404"
+  },
+  "laion/expert_Memorability.pt": {
+    "url": "https://huggingface.co/laion/music-aesthetics/resolve/f26ef77d263e664eca54379aee04ae0113061832/expert_Memorability.pt",
+    "sha256": "0d5bdf2a866d72b3041383f5ef809d66b121f76715fb7a6e5f6a252cec45d81d"
+  },
+  "laion/expert_Musicality.pt": {
+    "url": "https://huggingface.co/laion/music-aesthetics/resolve/f26ef77d263e664eca54379aee04ae0113061832/expert_Musicality.pt",
+    "sha256": "de84cc19611c62a2f94465abc111d17f738ff6bfe3d7d90d33694d71e1978c84"
+  },
+  "laion/expert_Naturalness.pt": {
+    "url": "https://huggingface.co/laion/music-aesthetics/resolve/f26ef77d263e664eca54379aee04ae0113061832/expert_Naturalness.pt",
+    "sha256": "80ae3fc866a5cc532b60938f2b85280f5fd223599ebfbe13a03c956d72c7d25e"
+  },
+  "laion/stage1_bottleneck.pt": {
+    "url": "https://huggingface.co/laion/music-aesthetics/resolve/f26ef77d263e664eca54379aee04ae0113061832/stage1_bottleneck.pt",
+    "sha256": "4aa89ae2fb45ef015e488e8a9712f3c58afccf202f54eba6be545bce3ba9697e"
+  }
+}

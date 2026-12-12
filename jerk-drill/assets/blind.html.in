@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drill Bench · Blind listening session</title>
+<style>
+:root{color-scheme:dark;--paper:#151716;--box:#202321;--ink:#eff3eb;--dim:#bcc6bf;--line:#404843;--green:#b9efbf;--ochre:#f4c168}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.48 system-ui,sans-serif}
+main{width:min(100%,780px);margin:auto;padding:clamp(1rem,4vw,2.4rem)}
+header,.row{display:flex;flex-wrap:wrap;align-items:center;gap:.62rem}
+header{justify-content:space-between;color:var(--green);font-weight:700;font-size:.87rem;letter-spacing:.085em;text-transform:uppercase}
+progress{width:100%;height:5px;accent-color:var(--green);margin:1rem 0}
+h1{font-size:clamp(1.85rem,5.8vw,2.9rem);line-height:1.1;letter-spacing:-.05em;margin:.8rem 0}
+h2{font-size:1.18rem;line-height:1.3;margin:1.25rem 0 .65rem;letter-spacing:-.02em}
+p{color:var(--dim);margin:.4rem 0 .85rem}
+button,input,select{font:inherit;color:inherit}button,select,input[type=text]{border:1px solid var(--line);background:#2b302d;padding:.68rem .86rem;border-radius:.65rem;max-width:100%;min-height:45px}
+select,input[type=text]{width:100%}button{cursor:pointer;font-weight:610}button:hover{border-color:var(--green)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+button:disabled{opacity:.42;cursor:default}button[aria-pressed=true],#next,#export{background:var(--green);color:#1a2920;border-color:var(--green)}
+.box{background:var(--box);padding:clamp(.85rem,4vw,1.4rem);border:1px solid var(--line);border-radius:1rem;margin:1rem 0}
+#deck button.letter{flex:1;font-size:1.3rem;min-height:54px}
+#deck .timeline{position:relative;display:flex;align-items:center;margin:.9rem 0 .65rem;gap:.65rem}
+#scrub{flex:1;width:100%;min-width:70px;accent-color:var(--green);margin:0}
+#time,.num{font-variant-numeric:tabular-nums;color:var(--ochre)}
+#time{font-size:.94rem}#mark,#state{font-size:.9rem}#mark{color:var(--ochre)}
+#state{margin:.5rem 0 0;min-height:1.35rem}
+.answers button{flex:1 1 auto}#next{min-width:8.8rem}label{display:block;margin:.8rem 0 .4rem}
+section.answer{padding:.9rem 0;border-bottom:1px solid var(--line)}.answer p{overflow-wrap:anywhere;margin:.3rem 0}
+.note{font-size:.9rem;color:var(--dim)}[hidden]{display:none!important}
+footer{margin-top:1.6rem;border-top:1px solid var(--line);padding-top:1rem}a{color:var(--green)}
+</style></head>
+<body>
+<main><header><span>Drill Bench · Blind session</span><span id="counter"></span></header>
+<progress id="prog" value="0" max="1"></progress>
+<h1 id="song"></h1><p id="artist"></p>
+<div id="session">
+<p>Choose the take you would release. Switch at the same point while the music loops. Listen to each side for at least three seconds. Take names stay hidden until the end.</p>
+<section class="box" id="deck">
+<div class="row"><button type="button" class="letter" id="A" aria-pressed="false">A</button><button type="button" class="letter" id="B" aria-pressed="false">B</button><button id="pause" type="button" disabled>Pause</button></div>
+<div class="timeline"><input type="range" min="0" max="17.99" step=".01" id="scrub" value="0" aria-label="Song position"><span id="time"></span></div>
+<div class="row"><button id="stamp" type="button" disabled>Mark this moment</button><span id="mark"></span></div>
+<p id="state" role="status"></p>
+</section>
+<h2>Which would you release?</h2>
+<div id="choice" class="row answers"></div>
+<label for="reason">What influenced your call most?</label>
+<select id="reason"><option value="">Choose a reason</option><option>Groove and movement</option><option>Vocal clarity</option><option>Kick and bass</option><option>Sound choices</option><option>Impact of the transition</option><option>Musical idea</option><option>Overall balance</option><option>No clear difference</option><option>Other or unsure</option></select>
+<label for="comment">One thing you would keep or change <span class="note">· optional</span></label>
+<input type="text" id="comment" maxlength="260" placeholder="Describe the moment in your own words">
+<div class="row" style="margin-top:1.15rem"><button type="button" id="next" disabled>Next pair</button><span class="note" id="exposure"></span></div>
+</div>
+<section id="complete" hidden>
+<h2>Your listening notes</h2>
+<p>Each decision belongs to this session. A repeated recording checks consistency. A preference on that pair is a reason to recheck the comparison. No score here estimates general audience preference.</p>
+<div class="row"><button id="export">Download notes</button><button id="reset">Start over</button></div>
+<div id="summary"></div>
+<p class="note" id="level"></p></section>
+<footer class="note">The audio is matched separately for each pair. A repeated take checks consistency. Responses stay in this tab unless you download them. Reloading clears the session.</footer>
+</main>
+<script>
+"use strict";
+const manifest=MANIFEST_DATA;
+const files=AUDIO_DATA;
+const token=Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-');
+const by=id=>document.getElementById(id);
+const unsort=rows=>{for(let i=rows.length-1;i>0;i--){let j=crypto.getRandomValues(new Uint32Array(1))[0]%(i+1);[rows[j],rows[i]]=[rows[i],rows[j]]}return rows};
+const pairs=Object.fromEntries(manifest.pairs.map(p=>[p.id,p]));
+let schedule=unsort(manifest.pairs.slice()).map(p=>{const [A,B]=unsort(p.sides.map(s=>s.sha256));return {id:p.id,A,B,start:p.start,seconds:p.seconds}});
+const sideName=(r,k)=>pairs[r.id].sides.find(s=>s.sha256===k)?.label||k;
+by("prog").max=schedule.length;
+document.title=manifest.title+" · Blind session";
+let idx=0,log=[],ctx,cache=new Map(),nodes={},side=null,on=false,origin=0,loc=0,heard={},last=0,decision="",marked=null,record,epoch=0;
+const position=()=>on?(ctx.currentTime-origin)%record.seconds:loc;
+const clock=n=>Math.floor(n/60)+":"+String(Math.floor(n%60)).padStart(2,"0")+"."+Math.floor((n*10)%10);
+function count(){if(on&&ctx.state==="running"){const n=ctx.currentTime;heard[side]+=Math.max(0,Math.min(.25,n-last));last=n}}
+function draw(){
+ if(idx>=schedule.length)return;
+ count();
+ const t=position();
+ by('time').textContent=clock(record.start+t);
+ by('scrub').value=t;
+ by('exposure').textContent=['A','B'].map(k=>k+' '+(heard[k]>=3?'✓':Math.floor(heard[k])+' / 3 s')).join('    ·    ');
+ by('next').disabled=!(decision&&by('reason').value&&heard.A>=3&&heard.B>=3);
+ by('stamp').disabled=!on;
+ by('pause').disabled=!side;
+ by('pause').textContent=on?'Pause':'Resume';
+ for(let id of ['A','B'])by(id).setAttribute('aria-pressed',String(id===side));
+}
+function stop(){
+ ++epoch;
+ if(on){
+   count();loc=position();on=false;
+   for(let o of Object.values(nodes)){o.node.stop();o.node.disconnect();o.vol.disconnect()}
+   nodes={};
+ }
+}
+function load(key){
+ if(!cache.has(key)){
+   let b=atob(files[key]),a=new Uint8Array(b.length);
+   for(let i=0;i<a.length;i++)a[i]=b.charCodeAt(i);
+   cache.set(key,ctx.decodeAudioData(a.buffer));
+ }
+ return cache.get(key);
+}
+function gains(k){
+ const now=ctx.currentTime;
+ for(const v of ['A','B']){
+   const g=nodes[v].vol.gain;g.cancelScheduledValues(now);g.setValueAtTime(g.value,now);g.linearRampToValueAtTime(v===k?1:0,now+.014);
+ }
+}
+async function play(k){
+ if(on){count();side=k;gains(k);draw();return}
+ const ticket=++epoch;
+ try{
+   if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();
+   await ctx.resume();
+   by('state').textContent='Preparing the pair…';
+   const buffers=await Promise.all(['A','B'].map(s=>load(record[s])));
+   if(ticket!==epoch)return;
+   const start=ctx.currentTime+.025;origin=start-loc;last=start;
+   for(const [i,v] of ['A','B'].entries()){
+     const node=ctx.createBufferSource(),vol=ctx.createGain();
+     node.buffer=buffers[i];node.loop=true;node.loopEnd=record.seconds;vol.gain.value=0;
+     node.connect(vol);vol.connect(ctx.destination);node.start(start,loc);nodes[v]={node,vol};
+   }
+   side=k;on=true;gains(k);
+   by('state').textContent="Switch A and B at the same moment. Mark a detail if useful.";draw();
+ }catch(e){by('state').textContent='Audio unavailable. Save the file and open it in a current browser.'}
+}
+function trial(){
+ stop();loc=0;heard={A:0,B:0};decision="";marked=null;side=null;record=schedule[idx];
+ by("song").textContent=pairs[record.id].song;
+ by("artist").textContent=pairs[record.id].artist;
+ by("scrub").max=record.seconds-.01;
+ by("counter").textContent=(idx+1)+" / "+schedule.length;by("prog").value=idx;
+ by("reason").value="";by("comment").value="";by('mark').textContent="";
+ by("state").textContent="Press A or B to begin.";
+ by("next").textContent=idx===schedule.length-1?"Reveal takes":"Next pair";
+ for(const b of by('choice').children)b.setAttribute('aria-pressed','false');
+ draw();
+}
+by("A").onclick=()=>play("A");by("B").onclick=()=>play("B");
+by("pause").onclick=()=>{if(on){stop();draw()}else if(side)play(side)};
+by("scrub").oninput=e=>{const val=Number(e.target.value),was=on;stop();loc=val;if(was)play(side);draw()};
+by("stamp").onclick=()=>{marked={side,songSeconds:+(record.start+position()).toFixed(2)};by('mark').textContent=side+' · '+clock(marked.songSeconds)};
+for(const k of ['A','B','Both','Neither','Unsure']){
+ const b=document.createElement("button");b.textContent=k;b.type="button";b.onclick=()=>{decision=k;for(const bb of by('choice').children)bb.setAttribute('aria-pressed',String(b===bb));draw()};by('choice').append(b);
+}
+by('reason').onchange=draw;
+by('next').onclick=()=>{
+ if(by('next').disabled)return;
+ stop();log.push({...record,decision,picked:record[decision]||decision,reason:by("reason").value,note:by("comment").value,marked,exposure:{...heard}});
+ if(++idx<schedule.length){trial();by("A").focus({preventScroll:true});window.scrollTo(0,0);return}
+ by('session').hidden=true;by('complete').hidden=false;by('prog').value=idx;by('counter').textContent="Complete";
+ for(let i=0;i<log.length;i++){
+  const r=log[i],box=document.createElement('section');box.className='answer';
+  const head=document.createElement("strong");head.textContent=(i+1)+" · "+pairs[r.id].song+" · "+clock(r.start)+"　 A · "+sideName(r,r.A)+"　 B · "+sideName(r,r.B)+(r.A===r.B?"　 Same audio":"");
+  const p=document.createElement("p");p.textContent="Your choice · "+(sideName(r,r.picked))+"　 "+r.reason+(r.marked?"　 "+r.marked.side+" · "+clock(r.marked.songSeconds):"");
+  box.append(head,p);if(r.note){const q=document.createElement('p');q.textContent=r.note;box.append(q)}by('summary').append(box);
+ }
+ by('level').textContent="Largest loudness difference across pairs · "+Math.max(...manifest.pairs.map(p=>p.spread_lu)).toFixed(2)+" LU";
+ window.scrollTo(0,0);
+};
+by('export').onclick=()=>{
+ let blob=new Blob([JSON.stringify({study:manifest.study,session:token,date:new Date().toISOString(),results:log},null,2)],{type:"application/json"});
+ const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='listening-notes.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2500);
+};
+by('reset').onclick=()=>location.reload();
+trial();setInterval(draw,80);
+</script></body></html>

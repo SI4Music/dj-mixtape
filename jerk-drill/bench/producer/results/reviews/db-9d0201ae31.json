@@ -1,0 +1,78 @@
+{
+  "technical_issues": [],
+  "clock_and_arrangement_flags": [
+    "repaired phase from downbeats, check the pickup",
+    "check missing beats or meter changes"
+  ],
+  "hook_residual": 0.689752,
+  "vocal_weighted_upper_drums_delta_db": 0.5387,
+  "unresolved_roots": 11,
+  "returns": [
+    {
+      "second": 85.36143,
+      "two_bar_rms_change_db": 3.998
+    },
+    {
+      "second": 173.35848,
+      "two_bar_rms_change_db": 3.855
+    },
+    {
+      "second": 217.35701,
+      "two_bar_rms_change_db": 6.009
+    }
+  ],
+  "listen": [
+    {
+      "second": 217.35701,
+      "section": "hook",
+      "review": "Upper drum energy increased under the vocal. Check syllable clarity"
+    },
+    {
+      "second": 0.03095,
+      "section": "intro",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 1.36424,
+      "section": "intro",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 10.69728,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 12.03057,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 17.36372,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 18.69701,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 113.3605,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 257.35565,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 258.68893,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    }
+  ],
+  "status": "review cues",
+  "listener_preference": "unmeasured"
+}

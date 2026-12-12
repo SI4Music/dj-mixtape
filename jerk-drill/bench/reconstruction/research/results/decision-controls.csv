@@ -1,0 +1,91 @@
+case_id,song,split,input_start_s,condition,expected,picked,attempted_renders,events,heldout_low_error_before_db,heldout_low_error_after_db,fixed_strong_heldout_low_db,heldout_improvement_db,passed,committed_pcm_sha256
+db-6bbc63b179,Chúc Phúc Cho Em,development,44.678,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,51993ee097ae78db9b23ff8a464d43a1c5633bfac365da8655d34b1f94654cd1
+db-6bbc63b179,Chúc Phúc Cho Em,development,44.678,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,92063b93ba354534425f04fefdabb9fc6462929f6fe333678550796cfbaa852c
+db-6bbc63b179,Chúc Phúc Cho Em,development,44.678,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,3555146139a4ef6105d27e382e21e41aa0eec9ea6bc9919531dbe2291d57358d
+db-6bbc63b179,Chúc Phúc Cho Em,development,44.678,shift low band by 80ms,repair,strong,2,224,3.0172,2.1586,2.1586,0.8586,True,0307c6814945f444af4707feb75ddcee63fe0202fd7b494cd3d6e1197a5ea05d
+db-6bbc63b179,Chúc Phúc Cho Em,development,44.678,shift low band by 160ms,repair,strong,2,243,4.7856,3.1968,3.1968,1.5888,True,9a72e3a832a48d632791c872b0b07abf9b36817c13454ce3383d4874910415fc
+db-1890ef317b,The Perfect Pair,development,13.83,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,c0f5be08e92e2d81044fea93ca86eb0f31f75857bf7ffb977a5b6938bb776bb2
+db-1890ef317b,The Perfect Pair,development,13.83,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,ce21f1c26e4be8c5da4f7ac88f339d6f09a1bf2bf2fc55def01695de268691db
+db-1890ef317b,The Perfect Pair,development,13.83,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,0f6bebb9669d6a3d9ac8569c7424f3f0a5139f5a5bba9750f0e075040fd3270e
+db-1890ef317b,The Perfect Pair,development,13.83,shift low band by 80ms,repair,strong,2,341,2.965,1.978,1.978,0.987,True,661af92c1405fd26922d8300ec3ab153617acf909e1fe29a4034e60ff1a1d9fd
+db-1890ef317b,The Perfect Pair,development,13.83,shift low band by 160ms,repair,strong,2,328,4.3536,2.672,2.672,1.6816,True,0cf783d3c4b891642cdeab0c56cd1e9dd8dd4aeedc0afd29a105b254dab34554
+db-453c4a5c03,Mr. Saxobeat,development,51.342,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,c54bf9cc94f936db476b409afb6b1d37bbc2a3082202fe56dcb99e585f9658cd
+db-453c4a5c03,Mr. Saxobeat,development,51.342,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,cf72cb3e22b88f106c98a837d4d5cb0d78b782d439f694a8beec5496d2f6c2b0
+db-453c4a5c03,Mr. Saxobeat,development,51.342,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,ac7dccae59d056efc2b72b84e575a49acf68a0d27993021ec4e04cb9e1541524
+db-453c4a5c03,Mr. Saxobeat,development,51.342,shift low band by 80ms,repair,strong,2,118,4.6536,3.2203,3.2203,1.4333,True,4a3e96e38a2c73e45e63e9ad910af095c19999dc3870d9d112609bd2c19fe550
+db-453c4a5c03,Mr. Saxobeat,development,51.342,shift low band by 160ms,repair,strong,2,130,7.3254,5.0724,5.0724,2.2529,True,1f19aef7199663f7d9ee72e5b528d821d8db88de3096f1ea86251e1369c9f1df
+db-f6e00ff6f5,Zeehale Muskin,development,29.851,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,d912b749a43feb7215e37da9cb187b4ca6ef0f30a10d338379e9df39b1944715
+db-f6e00ff6f5,Zeehale Muskin,development,29.851,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,8891224280f0123fe918529c382fee39694160a93bb3a0425e7d47f57c24d1dd
+db-f6e00ff6f5,Zeehale Muskin,development,29.851,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,0c5f570d9e8eadb66f70dc43bafd945d2e419e372cf44b917b97ac668325a3b4
+db-f6e00ff6f5,Zeehale Muskin,development,29.851,shift low band by 80ms,repair,strong,2,333,3.6798,2.6698,2.6698,1.01,True,9ad549ed8649ca2686abc3cf35a9d2f88006d2b4d39f904e2340ddf660b3a982
+db-f6e00ff6f5,Zeehale Muskin,development,29.851,shift low band by 160ms,repair,strong,2,334,5.1481,3.4892,3.4892,1.6589,True,d589f369a14d54714e2f70066d2bf1b517100ebb497ffdcc145d6a2a42fd0158
+db-a4d0beb9ad,Kya Khoob Lagti Ho,development,37.86,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,fbba071a6cbfa452ace4abb12f8ce32f6726880548da9c0b804b31253dbc72c2
+db-a4d0beb9ad,Kya Khoob Lagti Ho,development,37.86,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,261c6209d43aa7523fd2672b898233b32ad65ab24c51bf80cc2fda237956aa95
+db-a4d0beb9ad,Kya Khoob Lagti Ho,development,37.86,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,5e897aa401dbc612b298538fa3cf81bd82744ab70ce9ee428fe1b73399ccee0c
+db-a4d0beb9ad,Kya Khoob Lagti Ho,development,37.86,shift low band by 80ms,repair,strong,2,391,4.7635,3.3752,3.3752,1.3884,True,11d0dd5df99a32b70a592d435245dd0a17498189441b8ea6d4949a0bb547a879
+db-a4d0beb9ad,Kya Khoob Lagti Ho,development,37.86,shift low band by 160ms,repair,strong,2,388,6.2547,4.2337,4.2337,2.0209,True,f9cf72e6a90e43b91822098870783f8fb45a433c38324add61b31e329e8d5c16
+db-1259d668a3,Silsila Ye Chahat Ka,development,30.91,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,d7c4183462e5a547b61261b327fc9fae049a26a80436c95bfb27084a75ee652e
+db-1259d668a3,Silsila Ye Chahat Ka,development,30.91,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,6cff6a037fdba93b1a2780d147f53debb572a50092c90d2f7f9ca3356f0a7527
+db-1259d668a3,Silsila Ye Chahat Ka,development,30.91,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,fdbc0f4bbc6162541cd82815a25288aa481e0353cb981da6413d3c70b6d4ab7b
+db-1259d668a3,Silsila Ye Chahat Ka,development,30.91,shift low band by 80ms,repair,strong,2,220,3.5216,2.7221,2.7221,0.7995,True,0b32830ad151a493587f5d3eba1ff04daf2b4ebeb9a9e5c41aa529a873b1f118
+db-1259d668a3,Silsila Ye Chahat Ka,development,30.91,shift low band by 160ms,repair,strong,2,222,5.0721,3.628,3.628,1.444,True,2d22603b2f0de77cdfee0eaef634a90f25711aafa0c5658ecac9c9bfe9b9f5d5
+db-66d51033bd,Cookie,development,60.209,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,6d1d6c9a08a9381aec6e2f3e8c81155878ac0362b36f020fe49bcc77218d151d
+db-66d51033bd,Cookie,development,60.209,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,e6b476184775835b1b96b11722892104486d9468ace6d4351a3d94158b59866f
+db-66d51033bd,Cookie,development,60.209,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,45330cb3d54d6bfa647716bb90b77021531d301f33fd4753c54f11bc100a7e7c
+db-66d51033bd,Cookie,development,60.209,shift low band by 80ms,repair,strong,2,185,2.2607,1.835,1.835,0.4257,True,f3c154f23115539a9cea348d36cfdda9ef6b3c4556763203fbb6200bf69b9e0e
+db-66d51033bd,Cookie,development,60.209,shift low band by 160ms,repair,strong,2,191,3.0468,2.3149,2.3149,0.7319,True,8575a6c75d1ca2b9c08bad330b2e136dcfe2fb2ffd545b46b76111850ba87cc1
+db-ffa1258ccd,Ditto,development,48.61,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,f5ee2096ee70cfbf64c42421d065659a6a3cdab4c1900041ef9b63ee2e0e5f65
+db-ffa1258ccd,Ditto,development,48.61,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,b2b6cbbe2d5a541ce1ead0930c22abe6890b9b92e6c9ffa8ba58a5a89cb8acfe
+db-ffa1258ccd,Ditto,development,48.61,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,608b8b95a79281d0e98335ccebcf0a49c475b2c64601a04e583f3aea83e671d5
+db-ffa1258ccd,Ditto,development,48.61,shift low band by 80ms,repair,strong,2,291,2.6454,2.1411,2.1411,0.5043,True,6f4ed7971c24dce77925121c4084b5bc2b1b62500ea73c85d8e8774c5a495bca
+db-ffa1258ccd,Ditto,development,48.61,shift low band by 160ms,repair,strong,2,302,3.4721,2.4705,2.4705,1.0016,True,cb67496234f14800c166aa4a389982d764efeead626d29f0930c42861f127bda
+db-db5b70aaac,Shape of You,holdout,47.596,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,7262f12678fc3fe3eb2dc87a8f3e585b6e0703d5942ad97b4bdfb2359695fafa
+db-db5b70aaac,Shape of You,holdout,47.596,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,c0f8ef81f8942a4ea214fcfaeff244206ba6ca1e7d58144ff0e93c4f25473a06
+db-db5b70aaac,Shape of You,holdout,47.596,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,d54b467e63fd413515436a24471037b6d8962f61744b29b287e63e22c955ee9b
+db-db5b70aaac,Shape of You,holdout,47.596,shift low band by 80ms,repair,strong,2,235,3.532,2.6294,2.6294,0.9026,True,e71759ba6b9ad0e7838c7e020b83a55fe870f83f60b5d70e542341f7fd7652fa
+db-db5b70aaac,Shape of You,holdout,47.596,shift low band by 160ms,repair,strong,2,246,5.2413,3.6069,3.6069,1.6345,True,99f54fd67aab34dd7a88e532cfdb1b5b2d5cbed368b76053a011aecbde92c7a8
+db-8a898b96c9,Poker Face,development,57.743,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,27705bc70b5ed1eb2e00c721f921826981da897c766a3d3c136ee162148f30d8
+db-8a898b96c9,Poker Face,development,57.743,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,ffae5ae5e28a47333f72878f7bafaeac167c272d3f55db7a9c54610d7e9e94e1
+db-8a898b96c9,Poker Face,development,57.743,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,aea536de22e16a0cb443d5fb2f3da5462e0025479e98f51c0e28a3ec96ecbeed
+db-8a898b96c9,Poker Face,development,57.743,shift low band by 80ms,repair,strong,2,195,2.8572,2.0281,2.0281,0.8291,True,0d45f22abd61adb696a6f8aea8b79b774511042c428e94db21e2e30ec4c34f4e
+db-8a898b96c9,Poker Face,development,57.743,shift low band by 160ms,repair,strong,2,234,4.6058,2.9885,2.9885,1.6173,True,920ca820abb7c3c45b420395cbe79da7f593379adf839a7378f9418b7f9264b2
+db-1a50f776e2,Closer,development,52.347,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,f7e5a3131f01690604c1528b6b5c1922cafaa7c5cd25228fc79b4bf3426a71fd
+db-1a50f776e2,Closer,development,52.347,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,5375ab5555e22219414d7cb5f3c33a59b38e59bc930885f29f3525aa70e970bb
+db-1a50f776e2,Closer,development,52.347,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,71ce9e148e09e960ccebec0f90d98561a4458d79b304a15facafc4c6cbea75e7
+db-1a50f776e2,Closer,development,52.347,shift low band by 80ms,repair,strong,2,111,3.2451,2.3965,2.3965,0.8486,True,f083e2875ba40260f676a5b56822a2027506e8d27bca3e950e515417de48235c
+db-1a50f776e2,Closer,development,52.347,shift low band by 160ms,repair,strong,2,122,4.6081,3.1691,3.1691,1.4389,True,c72c24aae63c53ee70689c4802fe0e92ccae0175a96c8f2517e51f69ad316b49
+db-71a98d569c,Bad Habit,development,11.849,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,746fc434b3dab7132b5f36d819a8307e832c5fc0d681ea6b71d1bc2905afddac
+db-71a98d569c,Bad Habit,development,11.849,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,6cae02cbc6961b8d26e1724d9d53fe230751b97a5f4cf5c351342701321966bf
+db-71a98d569c,Bad Habit,development,11.849,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,d3db5bec6a42d7ab6f64da71823815b322fddf9ff829e09174a5b0d52cf0770c
+db-71a98d569c,Bad Habit,development,11.849,shift low band by 80ms,repair,strong,2,124,3.8122,2.3409,2.3409,1.4712,True,564c2be894cf7771703c49047a28d83386651bf0eae414dfdde090103736eba7
+db-71a98d569c,Bad Habit,development,11.849,shift low band by 160ms,repair,strong,2,126,6.4303,3.8476,3.8476,2.5827,True,5190e9f9e53071c29e288ec140843d6bd25ff2d1ff285b81309524c107abefb8
+db-087f81441a,Viva La Vida,holdout,24.073,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,3ccd876281a5df19e4c46ec6616f4a7b0dfdb2852e6bd39b0499d5ef0d7202a2
+db-087f81441a,Viva La Vida,holdout,24.073,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,932767f3cdcafc508ae1b3b7a28066fd6b3e6c401e62d9a1c9a2839fab562c4b
+db-087f81441a,Viva La Vida,holdout,24.073,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,62d2def65ffcfc2377f864c88e91591858f0aebd1e280cb2c5ba6db12b797e98
+db-087f81441a,Viva La Vida,holdout,24.073,shift low band by 80ms,repair,strong,2,157,3.5812,2.8247,2.8247,0.7565,True,e3a74347475d5e87f50790167275683f946b31d056f8c3cc51eb8166a581c22b
+db-087f81441a,Viva La Vida,holdout,24.073,shift low band by 160ms,repair,strong,2,152,5.1476,3.9191,3.9191,1.2285,True,0b1b09822478036e290e2aa470e296207546a13cc57018e79d3a20fcb3216c9a
+db-731eb26433,Thương Nhau Đến Thế,holdout,52.374,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,28df4c9c040fbfced668d5ec7b42f40c31c121762ee6ef15cef3b77d6c1872e6
+db-731eb26433,Thương Nhau Đến Thế,holdout,52.374,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,aeff4b42d249f85a3fd292c67b92b6b5bd6ba754af2fdedbcb0016e9c8ea9192
+db-731eb26433,Thương Nhau Đến Thế,holdout,52.374,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,0cd7f1e7123153072e1b0c0940ad2c9a5a3a779d69534c22ff47744d9dcc9cc5
+db-731eb26433,Thương Nhau Đến Thế,holdout,52.374,shift low band by 80ms,repair,strong,2,147,3.6645,2.9303,2.9303,0.7342,True,659fcb7f29c31c8f47462a8236c9cbc7412c3a2908e394f6d6ad9d824cb9d65d
+db-731eb26433,Thương Nhau Đến Thế,holdout,52.374,shift low band by 160ms,repair,strong,2,140,5.3899,3.9304,3.9304,1.4595,True,da1ed6abe4b96732fa5b66fb6d34ad555c8101176d857371329098fbb445eaef
+db-ef80c14546,Thành Đô,holdout,26.042,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,6e51a2a89900a43090b93aecc3d9209337c6fd2983296b3386de3d528714697c
+db-ef80c14546,Thành Đô,holdout,26.042,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,9417f9891bd9d5f232bdbebc6887cf480d1a268bced580a6de8970413934e9f2
+db-ef80c14546,Thành Đô,holdout,26.042,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,e29e489576ca548e14fc72eb9f3e6f0bb87048363117d4de505dada2e7339493
+db-ef80c14546,Thành Đô,holdout,26.042,shift low band by 80ms,repair,strong,2,228,2.662,2.0326,2.0326,0.6294,True,c101bf0f6f8be6179e3bbef829e8bf5ed8ec23fd8365393fd3281faf23e31846
+db-ef80c14546,Thành Đô,holdout,26.042,shift low band by 160ms,repair,strong,2,228,4.0074,3.0175,3.0175,0.9899,True,3e57cb6522588b32dbcce7be2c472925afcd3310c3599b9b17b73b2e33643255
+db-6aee8c1604,"Có Công Mài ""Sắc""",development,33.828,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,e39c3d3b78fb39d9da40b66d35ecd9fde1ec1ab5d5c90398d66adad2cd909c89
+db-6aee8c1604,"Có Công Mài ""Sắc""",development,33.828,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,63346d4e4c2973297966fd93619bbf4e32a8232a8a483f508289c552d0fea8d7
+db-6aee8c1604,"Có Công Mài ""Sắc""",development,33.828,high band only,keep,keep,1,0,0.0002,0.0002,0.0002,0.0,True,6a1029a729c44e4accb01f09e40f4bc362bb2f28920f1768628b37870ac2b096
+db-6aee8c1604,"Có Công Mài ""Sắc""",development,33.828,shift low band by 80ms,repair,strong,2,196,2.2413,1.6791,1.6791,0.5622,True,7bcfabe9b4b819b9a4a1017c25f38c440e7618b645e715b5dc819049745bf571
+db-6aee8c1604,"Có Công Mài ""Sắc""",development,33.828,shift low band by 160ms,repair,strong,2,227,3.4788,2.3906,2.3906,1.0882,True,5fb647dc0d97d4886510bdb65cd0dd953fd78abd8e2d55ee3c8b6a5a07af7a8b
+db-2b648888e9,Lo Người Ướt Áo,development,40.12,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,b98d3d644e2729a1040c9ba97ca17b067473defec2deedb8842e7d530f1fdcd8
+db-2b648888e9,Lo Người Ướt Áo,development,40.12,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,44bc46bdef892fc1bb31691f4190420d1f3b2358c40127eae0a3dab648b8b83b
+db-2b648888e9,Lo Người Ướt Áo,development,40.12,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,85cf67b367329696cf6e38d78c62c31fe7ffa9fc6c046ffa3c3afb8aacc15aa4
+db-2b648888e9,Lo Người Ướt Áo,development,40.12,shift low band by 80ms,repair,strong,2,220,3.138,2.5265,2.5265,0.6115,True,af2c1630fde07f18523fcb0d3553914fa82bb8354cf12eb2d19f88d959c146a8
+db-2b648888e9,Lo Người Ướt Áo,development,40.12,shift low band by 160ms,repair,strong,2,255,4.9566,3.5296,3.5296,1.427,True,aa6a96662c8ae5117956536185e79f94e1dcdd308b732fea03a38773f89ba8a7
+db-61abc16f7e,LAVIEM,development,48.228,no change,keep,keep,1,0,0.0,0.0,0.0,0.0,True,231a96ca13147b761b0b92e912052f36036627ccadf994a16df41bd5c7285df8
+db-61abc16f7e,LAVIEM,development,48.228,constant gain,keep,keep,1,0,0.0,0.0,0.0,0.0,True,cedd21d91da0025470889c6718132b778b319bb5c5558f5b166ef82a30d536e0
+db-61abc16f7e,LAVIEM,development,48.228,high band only,keep,keep,1,0,0.0001,0.0001,0.0001,0.0,True,f9f3c55e7aad58e78be1657c73cf3c4a28bcf35e669511395bff8d6ac3d43094
+db-61abc16f7e,LAVIEM,development,48.228,shift low band by 80ms,repair,strong,2,259,3.5728,2.4519,2.4519,1.1209,True,9eafd9fab57105da718a3c1011a897097b7b64c1fdb2bf8ea3af8f81d642d28b
+db-61abc16f7e,LAVIEM,development,48.228,shift low band by 160ms,repair,strong,2,219,5.0473,3.1432,3.1432,1.9041,True,b5f2c9da5ce573eea0ada3b3f73d88cdb40c05321871680c507773e0f3099bf9

@@ -1,0 +1,366 @@
+case_id,song,label,landmark_s,start_s,variant,accent_matches,accent_misses,accent_extras,accent_f1,width_db,pan_db,air_db,tail_db,transition_db
+db-6bbc63b179,Chúc Phúc Cho Em,previously reported passage,150.0,144.0,earlier,32,7,29,0.64,7.2662,1.3677,10.2625,9.2877,1.2867
+db-6bbc63b179,Chúc Phúc Cho Em,release change 1,71.63,66.63,earlier,42,5,19,0.7778,7.3835,2.0926,8.65,8.7471,7.4632
+db-6bbc63b179,Chúc Phúc Cho Em,release change 2,62.76,57.76,earlier,43,3,21,0.7818,6.0617,2.1232,6.8226,6.7741,4.1429
+db-6bbc63b179,Chúc Phúc Cho Em,release change 3,145.38,140.38,earlier,30,6,27,0.6452,7.5745,1.6485,10.3453,10.8523,5.4703
+db-6bbc63b179,Chúc Phúc Cho Em,release change 4,136.61,131.61,earlier,37,5,19,0.7551,7.4489,1.5195,9.0829,9.0393,4.45
+db-6bbc63b179,Chúc Phúc Cho Em,previously reported passage,150.0,144.0,space,32,7,28,0.6465,3.6201,1.2058,10.1443,8.8744,1.1341
+db-6bbc63b179,Chúc Phúc Cho Em,release change 1,71.63,66.63,space,42,5,25,0.7368,4.5638,1.9155,8.6816,8.3986,7.6119
+db-6bbc63b179,Chúc Phúc Cho Em,release change 2,62.76,57.76,space,43,3,25,0.7544,3.323,1.9631,6.8295,6.3239,4.0773
+db-6bbc63b179,Chúc Phúc Cho Em,release change 3,145.38,140.38,space,29,7,26,0.6374,4.0365,1.5313,9.965,10.3328,5.6264
+db-6bbc63b179,Chúc Phúc Cho Em,release change 4,136.61,131.61,space,37,5,22,0.7327,3.9328,1.5022,8.2013,8.3761,4.4493
+db-6bbc63b179,Chúc Phúc Cho Em,previously reported passage,150.0,144.0,layers,33,6,18,0.7333,5.3585,1.2559,7.912,5.7489,1.2861
+db-6bbc63b179,Chúc Phúc Cho Em,release change 1,71.63,66.63,layers,44,3,12,0.8544,4.9426,1.9351,5.5663,4.3804,3.1649
+db-6bbc63b179,Chúc Phúc Cho Em,release change 2,62.76,57.76,layers,43,3,9,0.8776,4.3601,1.9528,4.6742,3.3875,3.2226
+db-6bbc63b179,Chúc Phúc Cho Em,release change 3,145.38,140.38,layers,31,5,17,0.7381,5.3868,1.5227,7.0871,5.3364,2.0211
+db-6bbc63b179,Chúc Phúc Cho Em,release change 4,136.61,131.61,layers,35,7,6,0.8434,5.2519,1.3435,5.664,5.1392,4.118
+db-6bbc63b179,Chúc Phúc Cho Em,previously reported passage,150.0,144.0,combined,33,6,19,0.7253,3.3537,1.1453,8.2987,5.7247,1.0892
+db-6bbc63b179,Chúc Phúc Cho Em,release change 1,71.63,66.63,combined,44,3,16,0.8224,4.1451,1.7971,5.8883,4.7601,3.5987
+db-6bbc63b179,Chúc Phúc Cho Em,release change 2,62.76,57.76,combined,43,3,12,0.8515,2.9656,1.8368,5.0956,3.7519,3.2502
+db-6bbc63b179,Chúc Phúc Cho Em,release change 3,145.38,140.38,combined,30,6,18,0.7143,3.74,1.463,7.3248,5.4604,2.0382
+db-6bbc63b179,Chúc Phúc Cho Em,release change 4,136.61,131.61,combined,37,5,9,0.8409,3.7841,1.3693,5.5437,5.0774,4.1476
+db-6bbc63b179,Chúc Phúc Cho Em,previously reported passage,150.0,144.0,edited,33,6,19,0.7253,3.1547,1.1284,8.0364,5.9343,1.3168
+db-6bbc63b179,Chúc Phúc Cho Em,release change 1,71.63,66.63,edited,43,4,18,0.7963,4.0979,1.7917,5.6577,4.5508,3.6689
+db-6bbc63b179,Chúc Phúc Cho Em,release change 2,62.76,57.76,edited,43,3,13,0.8431,2.8975,1.8362,4.8813,3.9689,3.2421
+db-6bbc63b179,Chúc Phúc Cho Em,release change 3,145.38,140.38,edited,30,6,18,0.7143,3.6127,1.4473,7.0494,5.1218,2.0449
+db-6bbc63b179,Chúc Phúc Cho Em,release change 4,136.61,131.61,edited,37,5,9,0.8409,3.749,1.3583,5.342,3.7841,4.158
+db-1890ef317b,The Perfect Pair,release change 1,50.3,45.3,earlier,34,8,12,0.7727,5.2083,0.2568,5.1531,5.5321,3.1135
+db-1890ef317b,The Perfect Pair,release change 2,60.28,55.28,earlier,55,4,7,0.9091,5.9553,0.4269,5.3396,4.9945,4.4962
+db-1890ef317b,The Perfect Pair,release change 3,70.31,65.31,earlier,58,5,8,0.8992,4.4493,0.4921,5.3977,4.4498,3.0546
+db-1890ef317b,The Perfect Pair,release change 4,22.3,17.3,earlier,57,6,10,0.8769,4.2396,0.4945,5.4251,4.4286,3.0725
+db-1890ef317b,The Perfect Pair,release change 1,50.3,45.3,space,34,8,12,0.7727,3.598,0.2248,5.1175,5.5491,3.0982
+db-1890ef317b,The Perfect Pair,release change 2,60.28,55.28,space,55,4,7,0.9091,4.7668,0.3888,5.277,4.9658,4.4832
+db-1890ef317b,The Perfect Pair,release change 3,70.31,65.31,space,58,5,8,0.8992,4.1831,0.4827,5.3268,4.4238,3.0558
+db-1890ef317b,The Perfect Pair,release change 4,22.3,17.3,space,58,5,9,0.8923,3.9437,0.4846,5.3489,4.3923,3.0702
+db-1890ef317b,The Perfect Pair,release change 1,50.3,45.3,layers,34,8,10,0.7907,5.4275,0.2522,4.8969,4.4026,3.1426
+db-1890ef317b,The Perfect Pair,release change 2,60.28,55.28,layers,56,3,4,0.9412,6.2434,0.3993,4.3576,4.1061,5.4555
+db-1890ef317b,The Perfect Pair,release change 3,70.31,65.31,layers,59,4,4,0.9365,4.7826,0.4498,4.4718,3.8313,2.7778
+db-1890ef317b,The Perfect Pair,release change 4,22.3,17.3,layers,59,4,5,0.9291,4.4707,0.4646,4.4427,3.7661,2.7849
+db-1890ef317b,The Perfect Pair,release change 1,50.3,45.3,combined,34,8,10,0.7907,4.1196,0.2227,4.8768,4.4268,3.127
+db-1890ef317b,The Perfect Pair,release change 2,60.28,55.28,combined,56,3,4,0.9412,5.6784,0.3702,4.315,4.0395,5.4066
+db-1890ef317b,The Perfect Pair,release change 3,70.31,65.31,combined,59,4,4,0.9365,4.8241,0.454,4.4419,3.8373,2.7876
+db-1890ef317b,The Perfect Pair,release change 4,22.3,17.3,combined,59,4,5,0.9291,4.5322,0.4618,4.4111,3.7718,2.7937
+db-1890ef317b,The Perfect Pair,release change 1,50.3,45.3,edited,35,7,9,0.814,4.1475,0.221,4.8394,4.1878,3.1268
+db-1890ef317b,The Perfect Pair,release change 2,60.28,55.28,edited,56,3,4,0.9412,5.6735,0.3703,4.2313,3.7826,5.4957
+db-1890ef317b,The Perfect Pair,release change 3,70.31,65.31,edited,59,4,4,0.9365,4.8336,0.4543,4.4145,3.7008,2.7876
+db-1890ef317b,The Perfect Pair,release change 4,22.3,17.3,edited,59,4,5,0.9291,4.526,0.4607,4.3867,3.6411,2.7937
+db-453c4a5c03,Mr. Saxobeat,release change 1,92.17,87.17,earlier,32,27,28,0.5378,9.6603,0.7584,9.8621,13.2422,11.4557
+db-453c4a5c03,Mr. Saxobeat,release change 2,184.23,179.23,earlier,32,27,28,0.5378,9.4052,0.7231,11.1399,12.0057,10.6969
+db-453c4a5c03,Mr. Saxobeat,release change 3,131.63,126.63,earlier,57,11,10,0.8444,15.486,1.2583,9.4775,10.5264,3.0212
+db-453c4a5c03,Mr. Saxobeat,release change 4,39.57,34.57,earlier,57,12,9,0.8444,15.5623,1.2331,9.4321,10.0268,3.6721
+db-453c4a5c03,Mr. Saxobeat,release change 1,92.17,87.17,space,32,27,28,0.5378,4.3492,0.7742,10.411,12.6591,11.2556
+db-453c4a5c03,Mr. Saxobeat,release change 2,184.23,179.23,space,35,24,25,0.5882,4.197,0.757,11.9745,11.5282,10.6737
+db-453c4a5c03,Mr. Saxobeat,release change 3,131.63,126.63,space,58,10,10,0.8529,4.8352,1.3108,9.4412,10.0365,3.5356
+db-453c4a5c03,Mr. Saxobeat,release change 4,39.57,34.57,space,57,12,9,0.8444,4.9276,1.3075,9.4236,9.5144,3.9738
+db-453c4a5c03,Mr. Saxobeat,release change 1,92.17,87.17,layers,37,22,27,0.6016,9.5032,0.7549,9.9782,11.9766,11.2049
+db-453c4a5c03,Mr. Saxobeat,release change 2,184.23,179.23,layers,35,24,26,0.5833,9.0705,0.7173,11.3394,10.8845,9.5519
+db-453c4a5c03,Mr. Saxobeat,release change 3,131.63,126.63,layers,59,9,8,0.8741,11.4695,1.2002,8.4073,7.2518,4.5406
+db-453c4a5c03,Mr. Saxobeat,release change 4,39.57,34.57,layers,59,10,7,0.8741,12.0732,1.1831,8.216,7.3894,5.2494
+db-453c4a5c03,Mr. Saxobeat,release change 1,92.17,87.17,combined,35,24,27,0.5785,4.3242,0.7758,10.5263,11.8075,11.0659
+db-453c4a5c03,Mr. Saxobeat,release change 2,184.23,179.23,combined,36,23,22,0.6154,4.1447,0.7553,12.1634,10.6846,9.7764
+db-453c4a5c03,Mr. Saxobeat,release change 3,131.63,126.63,combined,59,9,9,0.8676,4.7291,1.2534,8.444,7.1009,5.1072
+db-453c4a5c03,Mr. Saxobeat,release change 4,39.57,34.57,combined,59,10,7,0.8741,4.7929,1.2558,8.2493,7.1938,5.5147
+db-453c4a5c03,Mr. Saxobeat,release change 1,92.17,87.17,edited,36,23,28,0.5854,3.8973,0.7758,9.8416,9.6046,12.0437
+db-453c4a5c03,Mr. Saxobeat,release change 2,184.23,179.23,edited,36,23,22,0.6154,3.7881,0.7555,11.5707,9.0432,10.7505
+db-453c4a5c03,Mr. Saxobeat,release change 3,131.63,126.63,edited,60,8,11,0.8633,4.7926,1.2292,7.9406,6.0224,5.5438
+db-453c4a5c03,Mr. Saxobeat,release change 4,39.57,34.57,edited,61,8,7,0.8905,4.8806,1.2465,7.7052,6.2226,5.9718
+db-f6e00ff6f5,Zeehale Muskin,release change 1,137.17,128.68,earlier,50,4,2,0.9434,10.5437,0.5368,5.0002,8.2875,7.9485
+db-f6e00ff6f5,Zeehale Muskin,release change 2,38.03,33.03,earlier,48,24,9,0.7442,9.0271,0.6868,8.0242,9.177,12.6183
+db-f6e00ff6f5,Zeehale Muskin,release change 3,74.33,69.33,earlier,49,31,4,0.7368,8.06,0.7992,8.0829,10.9203,7.3638
+db-f6e00ff6f5,Zeehale Muskin,release change 4,122.32,117.32,earlier,52,27,7,0.7536,7.9914,0.9289,7.5551,9.0529,5.5199
+db-f6e00ff6f5,Zeehale Muskin,release change 1,137.17,128.68,space,49,5,2,0.9333,5.2482,0.4882,4.9788,7.7368,8.3243
+db-f6e00ff6f5,Zeehale Muskin,release change 2,38.03,33.03,space,48,24,12,0.7273,4.0406,0.5361,8.0801,8.2575,13.4396
+db-f6e00ff6f5,Zeehale Muskin,release change 3,74.33,69.33,space,51,29,5,0.75,3.905,0.5949,8.242,9.9205,7.3581
+db-f6e00ff6f5,Zeehale Muskin,release change 4,122.32,117.32,space,53,26,6,0.7681,4.0231,0.6497,7.7774,8.3424,6.0687
+db-f6e00ff6f5,Zeehale Muskin,release change 1,137.17,128.68,layers,49,5,2,0.9333,9.4835,0.5354,4.777,8.1964,7.9484
+db-f6e00ff6f5,Zeehale Muskin,release change 2,38.03,33.03,layers,54,18,8,0.806,6.6221,0.6597,7.2192,7.0951,10.5915
+db-f6e00ff6f5,Zeehale Muskin,release change 3,74.33,69.33,layers,55,25,4,0.7914,6.7146,0.8032,6.7043,9.9951,3.5205
+db-f6e00ff6f5,Zeehale Muskin,release change 4,122.32,117.32,layers,58,21,5,0.8169,6.3378,0.9278,6.7737,8.4753,3.6817
+db-f6e00ff6f5,Zeehale Muskin,release change 1,137.17,128.68,combined,49,5,2,0.9333,5.258,0.4833,4.8212,7.6673,8.3242
+db-f6e00ff6f5,Zeehale Muskin,release change 2,38.03,33.03,combined,54,18,9,0.8,3.9337,0.5176,7.4848,6.646,11.2644
+db-f6e00ff6f5,Zeehale Muskin,release change 3,74.33,69.33,combined,53,27,5,0.7681,3.8346,0.5976,6.9605,9.3249,3.7241
+db-f6e00ff6f5,Zeehale Muskin,release change 4,122.32,117.32,combined,56,23,5,0.8,3.8284,0.6526,7.383,8.079,4.4528
+db-f6e00ff6f5,Zeehale Muskin,release change 1,137.17,128.68,edited,49,5,4,0.9159,5.0777,0.4796,3.9403,5.5732,8.4506
+db-f6e00ff6f5,Zeehale Muskin,release change 2,38.03,33.03,edited,54,18,9,0.8,3.78,0.5155,6.7221,5.76,11.1139
+db-f6e00ff6f5,Zeehale Muskin,release change 3,74.33,69.33,edited,54,26,5,0.777,3.7556,0.6056,6.2036,8.0247,3.5997
+db-f6e00ff6f5,Zeehale Muskin,release change 4,122.32,117.32,edited,56,23,5,0.8,3.738,0.6527,6.7062,6.9674,4.3633
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 1,99.27,94.27,earlier,48,7,12,0.8348,20.8249,0.597,7.0828,7.0179,2.8826
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 2,7.99,2.99,earlier,55,6,5,0.9091,21.4255,0.7061,7.1797,7.3657,7.8364
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 3,40.93,35.93,earlier,58,2,12,0.8923,18.8849,0.624,7.2144,7.4512,3.9336
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 4,158.82,150.32,earlier,47,2,12,0.8704,18.2527,0.6588,5.5398,6.9064,4.212
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 1,99.27,94.27,space,48,7,10,0.8496,5.5915,0.5678,7.04,6.9025,3.11
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 2,7.99,2.99,space,55,6,5,0.9091,5.5977,0.7801,7.1874,7.2811,7.8362
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 3,40.93,35.93,space,58,2,12,0.8923,5.5664,0.5616,7.1124,7.3486,3.8266
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 4,158.82,150.32,space,46,3,8,0.8932,4.8861,0.6299,5.4063,6.7941,3.8887
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 1,99.27,94.27,layers,45,10,12,0.8036,17.6938,0.5876,6.7469,6.6901,4.3203
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 2,7.99,2.99,layers,55,6,5,0.9091,18.2267,0.6954,6.4087,6.5844,5.6574
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 3,40.93,35.93,layers,58,2,9,0.9134,15.7406,0.6371,6.3578,7.0224,3.2026
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 4,158.82,150.32,layers,47,2,11,0.8785,15.1701,0.6799,4.8903,6.2109,3.8296
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 1,99.27,94.27,combined,45,10,11,0.8108,5.4878,0.5614,6.7751,6.6324,4.4942
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 2,7.99,2.99,combined,55,6,5,0.9091,5.5578,0.7717,6.4821,6.5665,5.7459
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 3,40.93,35.93,combined,58,2,9,0.9134,5.4944,0.5736,6.3454,6.9775,3.1338
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 4,158.82,150.32,combined,46,3,8,0.8932,4.8208,0.6485,4.8305,6.2008,3.552
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 1,99.27,94.27,edited,45,10,13,0.7965,5.4604,0.5577,6.3032,5.0507,4.3122
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 2,7.99,2.99,edited,55,6,7,0.8943,5.5325,0.7615,5.6496,4.9577,5.1838
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 3,40.93,35.93,edited,58,2,10,0.9062,5.4793,0.5591,6.0022,5.2695,2.8741
+db-a4d0beb9ad,Kya Khoob Lagti Ho,release change 4,158.82,150.32,edited,45,4,9,0.8738,4.7932,0.6414,4.5827,4.7801,3.8345
+db-1259d668a3,Silsila Ye Chahat Ka,release change 1,138.59,131.54,earlier,31,5,1,0.9118,7.9742,0.3308,2.8309,6.3265,14.6422
+db-1259d668a3,Silsila Ye Chahat Ka,release change 2,123.54,118.54,earlier,49,8,6,0.875,6.925,0.9863,4.0102,4.6419,4.1266
+db-1259d668a3,Silsila Ye Chahat Ka,release change 3,16.41,11.41,earlier,36,13,11,0.75,6.4637,1.145,5.9304,7.2308,8.0117
+db-1259d668a3,Silsila Ye Chahat Ka,release change 4,56.91,51.91,earlier,35,15,13,0.7143,9.5431,1.5303,5.0302,5.107,3.9939
+db-1259d668a3,Silsila Ye Chahat Ka,release change 1,138.59,131.54,space,30,6,1,0.8955,4.299,0.3778,2.4839,5.4967,14.8828
+db-1259d668a3,Silsila Ye Chahat Ka,release change 2,123.54,118.54,space,49,8,9,0.8522,2.4829,1.0075,4.5896,4.3656,4.4644
+db-1259d668a3,Silsila Ye Chahat Ka,release change 3,16.41,11.41,space,35,14,12,0.7292,2.9995,1.027,5.675,6.6857,8.2912
+db-1259d668a3,Silsila Ye Chahat Ka,release change 4,56.91,51.91,space,36,14,13,0.7273,2.8581,1.5796,4.8274,5.0058,4.1379
+db-1259d668a3,Silsila Ye Chahat Ka,release change 1,138.59,131.54,layers,31,5,1,0.9118,7.9742,0.3308,2.8309,6.3265,14.6422
+db-1259d668a3,Silsila Ye Chahat Ka,release change 2,123.54,118.54,layers,48,9,5,0.8727,6.0028,0.9486,3.9417,4.0999,4.0944
+db-1259d668a3,Silsila Ye Chahat Ka,release change 3,16.41,11.41,layers,35,14,14,0.7143,5.9928,1.0977,4.7521,6.7019,4.7769
+db-1259d668a3,Silsila Ye Chahat Ka,release change 4,56.91,51.91,layers,35,15,15,0.7,8.6166,1.3594,4.3962,4.6432,3.9804
+db-1259d668a3,Silsila Ye Chahat Ka,release change 1,138.59,131.54,combined,30,6,1,0.8955,4.299,0.3778,2.4839,5.4967,14.8828
+db-1259d668a3,Silsila Ye Chahat Ka,release change 2,123.54,118.54,combined,48,9,8,0.8496,2.3739,0.9939,4.5765,3.9414,4.4255
+db-1259d668a3,Silsila Ye Chahat Ka,release change 3,16.41,11.41,combined,35,14,14,0.7143,2.9101,0.9741,4.6402,6.1648,5.1761
+db-1259d668a3,Silsila Ye Chahat Ka,release change 4,56.91,51.91,combined,36,14,15,0.7129,2.8244,1.4513,4.2179,4.5359,4.1245
+db-1259d668a3,Silsila Ye Chahat Ka,release change 1,138.59,131.54,edited,30,6,1,0.8955,3.9946,0.3742,1.9932,3.8623,14.0392
+db-1259d668a3,Silsila Ye Chahat Ka,release change 2,123.54,118.54,edited,49,8,8,0.8596,2.376,0.9947,4.1379,3.5286,4.587
+db-1259d668a3,Silsila Ye Chahat Ka,release change 3,16.41,11.41,edited,36,13,15,0.72,3.0331,0.9694,4.3964,5.2136,5.0056
+db-1259d668a3,Silsila Ye Chahat Ka,release change 4,56.91,51.91,edited,37,13,14,0.7327,2.7014,1.4421,3.7946,3.8744,4.751
+db-66d51033bd,Cookie,release change 1,219.03,210.73,earlier,29,1,3,0.9355,6.8787,0.6654,2.6002,2.1441,11.1145
+db-66d51033bd,Cookie,release change 2,206.7,201.7,earlier,40,0,2,0.9756,6.0104,0.3627,1.6439,0.8492,5.2884
+db-66d51033bd,Cookie,release change 3,97.69,92.69,earlier,48,7,12,0.8348,4.2347,0.6447,4.3001,3.8405,7.6663
+db-66d51033bd,Cookie,release change 4,38.1,33.1,earlier,51,7,8,0.8718,4.7046,0.5898,4.4233,4.4746,4.4589
+db-66d51033bd,Cookie,release change 1,219.03,210.73,space,29,1,3,0.9355,5.6276,0.6587,2.7389,2.1103,10.9814
+db-66d51033bd,Cookie,release change 2,206.7,201.7,space,40,0,2,0.9756,5.9126,0.3338,1.6532,0.8564,5.4161
+db-66d51033bd,Cookie,release change 3,97.69,92.69,space,48,7,12,0.8348,3.4958,0.6317,4.2687,3.7796,7.7669
+db-66d51033bd,Cookie,release change 4,38.1,33.1,space,51,7,8,0.8718,3.5989,0.5935,4.4036,4.3959,4.439
+db-66d51033bd,Cookie,release change 1,219.03,210.73,layers,29,1,3,0.9355,6.827,0.6617,2.6018,2.1441,10.8213
+db-66d51033bd,Cookie,release change 2,206.7,201.7,layers,40,0,2,0.9756,5.7916,0.3645,1.6381,0.8246,5.282
+db-66d51033bd,Cookie,release change 3,97.69,92.69,layers,48,7,10,0.8496,3.5447,0.6328,3.1587,3.4016,7.6428
+db-66d51033bd,Cookie,release change 4,38.1,33.1,layers,51,7,5,0.8947,4.3473,0.5898,3.2758,3.5619,4.4841
+db-66d51033bd,Cookie,release change 1,219.03,210.73,combined,29,1,3,0.9355,5.5759,0.654,2.7403,2.1103,10.6856
+db-66d51033bd,Cookie,release change 2,206.7,201.7,combined,40,0,2,0.9756,5.8067,0.3358,1.6475,0.8348,5.4097
+db-66d51033bd,Cookie,release change 3,97.69,92.69,combined,48,7,10,0.8496,3.1015,0.6073,3.1948,3.421,7.7483
+db-66d51033bd,Cookie,release change 4,38.1,33.1,combined,51,7,5,0.8947,3.5703,0.5869,3.3566,3.5314,4.4638
+db-66d51033bd,Cookie,release change 1,219.03,210.73,edited,29,1,3,0.9355,5.5761,0.6543,2.697,1.9072,10.707
+db-66d51033bd,Cookie,release change 2,206.7,201.7,edited,40,0,2,0.9756,5.7989,0.3358,1.6391,0.8028,5.4096
+db-66d51033bd,Cookie,release change 3,97.69,92.69,edited,48,7,10,0.8496,2.8953,0.6021,2.8497,2.422,7.7931
+db-66d51033bd,Cookie,release change 4,38.1,33.1,edited,51,7,5,0.8947,3.237,0.5844,3.0004,2.7295,4.3723
+db-ffa1258ccd,Ditto,release change 1,187.87,179.38,earlier,12,8,16,0.5,6.9917,1.6982,9.5637,10.7748,11.8593
+db-ffa1258ccd,Ditto,release change 2,93.5,88.5,earlier,53,12,6,0.8548,9.1705,1.0134,5.4384,6.2713,1.7278
+db-ffa1258ccd,Ditto,release change 3,67.18,62.18,earlier,32,10,7,0.7901,6.8599,0.9082,3.0597,2.3838,5.4194
+db-ffa1258ccd,Ditto,release change 4,161.16,156.16,earlier,59,5,14,0.8613,6.4884,1.1775,3.8395,3.0421,3.9732
+db-ffa1258ccd,Ditto,release change 1,187.87,179.38,space,12,8,13,0.5333,3.452,1.6374,9.3368,10.3812,11.6025
+db-ffa1258ccd,Ditto,release change 2,93.5,88.5,space,53,12,6,0.8548,3.6105,0.957,4.9319,6.0007,1.8233
+db-ffa1258ccd,Ditto,release change 3,67.18,62.18,space,32,10,7,0.7901,4.2402,0.8487,2.9169,2.3688,5.4896
+db-ffa1258ccd,Ditto,release change 4,161.16,156.16,space,60,4,13,0.8759,3.3759,0.961,3.5661,2.9805,3.9675
+db-ffa1258ccd,Ditto,release change 1,187.87,179.38,layers,12,8,15,0.5106,6.1998,1.744,8.9428,8.5372,11.9061
+db-ffa1258ccd,Ditto,release change 2,93.5,88.5,layers,54,11,5,0.871,7.3554,0.9906,5.0589,5.8709,1.7153
+db-ffa1258ccd,Ditto,release change 3,67.18,62.18,layers,31,11,8,0.7654,5.3403,0.9237,2.7808,2.2482,5.1367
+db-ffa1258ccd,Ditto,release change 4,161.16,156.16,layers,59,5,10,0.8872,5.8465,1.1761,3.6016,2.7124,3.7984
+db-ffa1258ccd,Ditto,release change 1,187.87,179.38,combined,12,8,13,0.5333,3.3187,1.6737,8.7255,8.2832,11.6474
+db-ffa1258ccd,Ditto,release change 2,93.5,88.5,combined,54,11,5,0.871,3.5076,0.9405,4.6088,5.6441,1.8215
+db-ffa1258ccd,Ditto,release change 3,67.18,62.18,combined,31,11,8,0.7654,3.77,0.863,2.6583,2.2452,5.2153
+db-ffa1258ccd,Ditto,release change 4,161.16,156.16,combined,60,4,10,0.8955,3.2573,0.9578,3.3706,2.6841,3.828
+db-ffa1258ccd,Ditto,release change 1,187.87,179.38,edited,12,8,13,0.5333,3.3056,1.6735,8.6885,8.1189,11.6472
+db-ffa1258ccd,Ditto,release change 2,93.5,88.5,edited,56,9,4,0.896,3.3173,0.9295,4.2712,3.8556,1.8476
+db-ffa1258ccd,Ditto,release change 3,67.18,62.18,edited,31,11,8,0.7654,3.754,0.8624,2.6171,2.0979,5.2153
+db-ffa1258ccd,Ditto,release change 4,161.16,156.16,edited,60,4,9,0.9023,3.0605,0.9581,3.1678,2.5797,3.8676
+db-db5b70aaac,Shape of You,release change 1,7.98,2.98,earlier,35,5,19,0.7447,7.5729,1.3156,3.2338,3.8009,3.0565
+db-db5b70aaac,Shape of You,release change 2,182.97,176.64,earlier,24,5,14,0.7164,5.7761,1.1459,2.49,4.5115,1.9998
+db-db5b70aaac,Shape of You,release change 3,38.78,33.78,earlier,48,9,9,0.8421,7.8382,0.8901,7.1449,6.3291,3.0333
+db-db5b70aaac,Shape of You,release change 4,78.93,73.93,earlier,52,6,6,0.8966,8.0072,0.5987,3.4681,5.9256,2.1337
+db-db5b70aaac,Shape of You,release change 1,7.98,2.98,space,36,4,17,0.7742,4.6594,1.3605,3.3309,3.262,3.566
+db-db5b70aaac,Shape of You,release change 2,182.97,176.64,space,26,3,9,0.8125,3.4652,1.0596,2.1214,3.8683,1.7594
+db-db5b70aaac,Shape of You,release change 3,38.78,33.78,space,48,9,11,0.8276,3.4444,0.7267,7.2785,6.1996,3.9864
+db-db5b70aaac,Shape of You,release change 4,78.93,73.93,space,51,7,9,0.8644,3.8195,0.6083,3.5668,5.6866,2.167
+db-db5b70aaac,Shape of You,release change 1,7.98,2.98,layers,35,5,19,0.7447,7.5885,1.3671,3.2328,3.8009,3.0571
+db-db5b70aaac,Shape of You,release change 2,182.97,176.64,layers,24,5,14,0.7164,5.7213,1.1535,2.4455,4.3904,1.9296
+db-db5b70aaac,Shape of You,release change 3,38.78,33.78,layers,51,6,6,0.8947,6.4088,0.8621,5.543,5.0587,3.3244
+db-db5b70aaac,Shape of You,release change 4,78.93,73.93,layers,52,6,6,0.8966,7.8984,0.6099,3.4606,5.9162,2.1236
+db-db5b70aaac,Shape of You,release change 1,7.98,2.98,combined,36,4,17,0.7742,4.6467,1.4105,3.3295,3.262,3.5665
+db-db5b70aaac,Shape of You,release change 2,182.97,176.64,combined,26,3,7,0.8387,3.4607,1.0699,2.0882,3.7597,1.7021
+db-db5b70aaac,Shape of You,release change 3,38.78,33.78,combined,51,6,7,0.887,3.4248,0.7077,5.9216,5.0575,4.241
+db-db5b70aaac,Shape of You,release change 4,78.93,73.93,combined,51,7,9,0.8644,3.8086,0.6184,3.5598,5.6778,2.156
+db-db5b70aaac,Shape of You,release change 1,7.98,2.98,edited,36,4,18,0.766,4.6334,1.4092,3.341,2.9782,3.5516
+db-db5b70aaac,Shape of You,release change 2,182.97,176.64,edited,26,3,10,0.8,3.272,1.0694,2.0403,3.0338,2.0867
+db-db5b70aaac,Shape of You,release change 3,38.78,33.78,edited,53,4,8,0.8983,3.5381,0.7171,5.4923,4.5631,4.385
+db-db5b70aaac,Shape of You,release change 4,78.93,73.93,edited,51,7,9,0.8644,3.5152,0.6081,2.7579,3.8704,2.1916
+db-8a898b96c9,Poker Face,release change 1,40.96,35.96,earlier,51,16,4,0.8361,10.1816,1.0685,9.4623,8.4955,6.4199
+db-8a898b96c9,Poker Face,release change 2,212.56,204.06,earlier,1,1,48,0.0392,2.766,1.188,5.4021,3.441,6.2623
+db-8a898b96c9,Poker Face,release change 3,64.54,59.54,earlier,60,5,8,0.9023,10.4066,0.84,9.5406,7.9521,5.6593
+db-8a898b96c9,Poker Face,release change 4,49.27,44.27,earlier,58,9,9,0.8657,12.3852,0.7292,9.2089,8.27,2.5452
+db-8a898b96c9,Poker Face,release change 1,40.96,35.96,space,52,15,6,0.832,3.2284,1.1182,9.5539,7.5154,7.1177
+db-8a898b96c9,Poker Face,release change 2,212.56,204.06,space,1,1,47,0.04,2.542,1.1478,5.3951,3.4517,6.2306
+db-8a898b96c9,Poker Face,release change 3,64.54,59.54,space,60,5,8,0.9023,3.3043,0.8505,8.9115,7.1558,5.9197
+db-8a898b96c9,Poker Face,release change 4,49.27,44.27,space,58,9,8,0.8722,3.5589,0.7827,9.0457,7.6287,2.5493
+db-8a898b96c9,Poker Face,release change 1,40.96,35.96,layers,53,14,4,0.8548,7.4935,1.0425,8.7967,7.7677,6.5933
+db-8a898b96c9,Poker Face,release change 2,212.56,204.06,layers,1,1,46,0.0408,2.6936,1.2511,5.1125,3.441,7.1038
+db-8a898b96c9,Poker Face,release change 3,64.54,59.54,layers,59,6,9,0.8872,7.6767,0.8113,7.7199,6.4433,5.0099
+db-8a898b96c9,Poker Face,release change 4,49.27,44.27,layers,58,9,8,0.8722,9.5301,0.7174,8.4063,7.4888,2.5007
+db-8a898b96c9,Poker Face,release change 1,40.96,35.96,combined,53,14,6,0.8413,3.0456,1.093,9.0486,7.0036,7.2409
+db-8a898b96c9,Poker Face,release change 2,212.56,204.06,combined,1,1,45,0.0417,2.4809,1.2071,5.1052,3.4517,7.0721
+db-8a898b96c9,Poker Face,release change 3,64.54,59.54,combined,59,6,9,0.8872,3.1862,0.8282,7.4039,5.952,5.3328
+db-8a898b96c9,Poker Face,release change 4,49.27,44.27,combined,58,9,7,0.8788,3.4284,0.7732,8.3946,6.9535,2.532
+db-8a898b96c9,Poker Face,release change 1,40.96,35.96,edited,54,13,7,0.8438,3.0579,1.0861,8.819,6.3197,7.3154
+db-8a898b96c9,Poker Face,release change 2,212.56,204.06,edited,1,1,45,0.0417,2.4809,1.2071,5.1052,3.4517,7.0721
+db-8a898b96c9,Poker Face,release change 3,64.54,59.54,edited,59,6,11,0.8741,2.9976,0.8236,7.0731,4.2781,5.5459
+db-8a898b96c9,Poker Face,release change 4,49.27,44.27,edited,59,8,8,0.8806,3.291,0.7688,8.0115,5.4924,2.5226
+db-1a50f776e2,Closer,release change 1,147.82,142.82,earlier,55,4,6,0.9167,4.0826,0.7225,5.6048,4.7338,4.9718
+db-1a50f776e2,Closer,release change 2,121.45,116.45,earlier,30,24,20,0.5769,5.1968,1.4499,10.398,7.989,2.8512
+db-1a50f776e2,Closer,release change 3,94.09,89.09,earlier,59,8,11,0.8613,4.756,0.7401,6.0197,4.1386,2.9613
+db-1a50f776e2,Closer,release change 4,67.74,62.74,earlier,37,12,19,0.7048,3.9812,0.8277,5.1026,4.836,3.7147
+db-1a50f776e2,Closer,release change 1,147.82,142.82,space,52,7,6,0.8889,2.8485,0.6825,6.2681,3.8499,5.6386
+db-1a50f776e2,Closer,release change 2,121.45,116.45,space,29,25,20,0.5631,3.3191,1.2513,10.0085,7.5567,3.1844
+db-1a50f776e2,Closer,release change 3,94.09,89.09,space,59,8,11,0.8613,2.8757,0.6644,5.8426,3.8755,3.2294
+db-1a50f776e2,Closer,release change 4,67.74,62.74,space,38,11,16,0.7379,2.5657,0.7097,4.742,4.0515,3.184
+db-1a50f776e2,Closer,release change 1,147.82,142.82,layers,54,5,5,0.9153,3.6144,0.7097,5.6088,4.2507,4.8563
+db-1a50f776e2,Closer,release change 2,121.45,116.45,layers,36,18,15,0.6857,4.5769,1.2364,6.1478,6.085,3.1235
+db-1a50f776e2,Closer,release change 3,94.09,89.09,layers,59,8,8,0.8806,4.2754,0.7395,5.6627,3.9399,2.9654
+db-1a50f776e2,Closer,release change 4,67.74,62.74,layers,36,13,17,0.7059,3.5226,0.7992,4.6185,4.1113,2.6397
+db-1a50f776e2,Closer,release change 1,147.82,142.82,combined,51,8,6,0.8793,2.8294,0.6828,6.4874,3.5609,5.2112
+db-1a50f776e2,Closer,release change 2,121.45,116.45,combined,36,18,16,0.6792,3.1825,1.158,6.2337,5.8617,3.4107
+db-1a50f776e2,Closer,release change 3,94.09,89.09,combined,59,8,10,0.8676,2.8229,0.6613,5.8134,3.7461,3.2305
+db-1a50f776e2,Closer,release change 4,67.74,62.74,combined,39,10,16,0.75,2.4467,0.6982,4.7425,3.7864,2.3752
+db-1a50f776e2,Closer,release change 1,147.82,142.82,edited,50,9,3,0.8929,3.0776,0.6831,6.16,3.5672,4.9619
+db-1a50f776e2,Closer,release change 2,121.45,116.45,edited,36,18,16,0.6792,3.2949,1.1523,6.0781,5.4208,3.537
+db-1a50f776e2,Closer,release change 3,94.09,89.09,edited,58,9,10,0.8593,3.0316,0.6574,5.5334,3.5914,3.2494
+db-1a50f776e2,Closer,release change 4,67.74,62.74,edited,40,9,16,0.7619,2.4201,0.6975,4.5707,3.1923,2.3414
+db-71a98d569c,Bad Habit,release change 1,45.81,40.81,earlier,37,10,19,0.7184,4.501,0.7726,4.8017,5.2068,5.4696
+db-71a98d569c,Bad Habit,release change 2,7.8,2.8,earlier,33,6,11,0.7952,3.5298,1.0784,5.3853,4.1847,3.3971
+db-71a98d569c,Bad Habit,release change 3,71.16,66.16,earlier,53,6,17,0.8217,4.7184,0.7329,4.4688,6.0287,2.853
+db-71a98d569c,Bad Habit,release change 4,25.17,20.17,earlier,42,13,25,0.6885,4.5257,0.7699,4.8364,5.5936,2.9893
+db-71a98d569c,Bad Habit,release change 1,45.81,40.81,space,38,9,18,0.7379,2.6653,0.6229,4.9062,5.2634,5.4085
+db-71a98d569c,Bad Habit,release change 2,7.8,2.8,space,32,7,13,0.7619,2.2532,0.9738,5.4275,4.2778,3.3501
+db-71a98d569c,Bad Habit,release change 3,71.16,66.16,space,54,5,17,0.8308,2.9114,0.5166,4.574,6.3658,2.7727
+db-71a98d569c,Bad Habit,release change 4,25.17,20.17,space,41,14,26,0.6721,2.892,0.5847,4.9418,5.8717,3.0775
+db-71a98d569c,Bad Habit,release change 1,45.81,40.81,layers,37,10,17,0.7327,3.1251,0.7415,4.8921,5.3908,4.8026
+db-71a98d569c,Bad Habit,release change 2,7.8,2.8,layers,33,6,10,0.8049,2.5387,1.0456,5.0888,3.6301,3.4509
+db-71a98d569c,Bad Habit,release change 3,71.16,66.16,layers,53,6,10,0.8689,3.1869,0.6768,4.6777,5.7908,2.5101
+db-71a98d569c,Bad Habit,release change 4,25.17,20.17,layers,42,13,19,0.7241,3.1823,0.7077,4.9895,5.5815,2.6983
+db-71a98d569c,Bad Habit,release change 1,45.81,40.81,combined,38,9,16,0.7525,2.6744,0.6186,5.0244,5.468,4.8225
+db-71a98d569c,Bad Habit,release change 2,7.8,2.8,combined,32,7,12,0.7711,2.2858,0.9582,5.2155,3.7945,3.4022
+db-71a98d569c,Bad Habit,release change 3,71.16,66.16,combined,53,6,10,0.8689,3.1449,0.4998,4.8377,6.1286,2.4092
+db-71a98d569c,Bad Habit,release change 4,25.17,20.17,combined,41,14,18,0.7193,3.0951,0.5634,5.1432,5.868,2.6766
+db-71a98d569c,Bad Habit,release change 1,45.81,40.81,edited,38,9,16,0.7525,2.9174,0.6221,4.7804,5.4416,4.8518
+db-71a98d569c,Bad Habit,release change 2,7.8,2.8,edited,33,6,10,0.8049,2.4003,0.9586,5.1911,3.8665,3.4221
+db-71a98d569c,Bad Habit,release change 3,71.16,66.16,edited,53,6,9,0.876,3.3441,0.4988,4.5473,6.0655,2.4678
+db-71a98d569c,Bad Habit,release change 4,25.17,20.17,edited,42,13,16,0.7434,3.2658,0.5655,4.8793,5.5656,2.6258
+db-087f81441a,Viva La Vida,release change 1,81.0,76.0,earlier,56,8,4,0.9032,13.174,0.9163,6.8817,4.8575,3.2594
+db-087f81441a,Viva La Vida,release change 2,120.62,113.06,earlier,8,5,5,0.6154,5.6208,0.7644,4.3994,2.7818,9.1837
+db-087f81441a,Viva La Vida,release change 3,14.35,9.35,earlier,57,11,8,0.8571,12.7483,1.1233,6.5164,4.3225,6.6496
+db-087f81441a,Viva La Vida,release change 4,40.73,35.73,earlier,62,8,4,0.9118,12.5958,1.3278,7.4271,6.2407,5.6367
+db-087f81441a,Viva La Vida,release change 1,81.0,76.0,space,54,10,5,0.878,5.576,0.898,6.2132,4.9188,3.4861
+db-087f81441a,Viva La Vida,release change 2,120.62,113.06,space,8,5,5,0.6154,2.9907,0.7623,4.2288,2.8017,8.9932
+db-087f81441a,Viva La Vida,release change 3,14.35,9.35,space,56,12,6,0.8615,6.2533,1.1674,5.9257,4.4265,6.7959
+db-087f81441a,Viva La Vida,release change 4,40.73,35.73,space,62,8,5,0.9051,5.5528,1.2995,6.6654,4.976,5.6965
+db-087f81441a,Viva La Vida,release change 1,81.0,76.0,layers,56,8,3,0.9106,10.1677,0.8641,6.014,4.6143,3.6486
+db-087f81441a,Viva La Vida,release change 2,120.62,113.06,layers,10,3,5,0.7143,5.5655,0.7479,4.4648,2.9965,9.1838
+db-087f81441a,Viva La Vida,release change 3,14.35,9.35,layers,57,11,7,0.8636,10.1496,1.0776,5.9388,4.1769,6.7481
+db-087f81441a,Viva La Vida,release change 4,40.73,35.73,layers,62,8,2,0.9254,9.9516,1.2601,6.1994,5.57,5.7597
+db-087f81441a,Viva La Vida,release change 1,81.0,76.0,combined,54,10,4,0.8852,5.5084,0.865,5.6535,4.7094,3.9313
+db-087f81441a,Viva La Vida,release change 2,120.62,113.06,combined,10,3,5,0.7143,3.0546,0.7411,4.2269,3.0687,8.9932
+db-087f81441a,Viva La Vida,release change 3,14.35,9.35,combined,56,12,6,0.8615,6.2014,1.133,5.5971,4.3637,6.8692
+db-087f81441a,Viva La Vida,release change 4,40.73,35.73,combined,63,7,4,0.9197,5.5111,1.246,6.0925,4.6411,5.7341
+db-087f81441a,Viva La Vida,release change 1,81.0,76.0,edited,56,8,4,0.9032,5.3408,0.8428,5.3017,4.0278,3.5526
+db-087f81441a,Viva La Vida,release change 2,120.62,113.06,edited,10,3,5,0.7143,3.0546,0.7411,4.2269,3.0687,8.9932
+db-087f81441a,Viva La Vida,release change 3,14.35,9.35,edited,56,12,5,0.8682,6.0199,1.125,5.2138,3.6924,6.5304
+db-087f81441a,Viva La Vida,release change 4,40.73,35.73,edited,63,7,4,0.9197,5.2292,1.2346,5.8112,4.5606,5.5634
+db-731eb26433,Thương Nhau Đến Thế,release change 1,196.29,189.55,earlier,16,8,9,0.6531,5.1119,1.1185,3.9103,5.3087,6.1117
+db-731eb26433,Thương Nhau Đến Thế,release change 2,108.54,103.54,earlier,48,2,8,0.9057,7.1862,1.6724,9.9369,10.1689,2.6216
+db-731eb26433,Thương Nhau Đến Thế,release change 3,71.9,66.9,earlier,35,7,5,0.8537,5.5604,1.3308,8.7602,11.2893,6.856
+db-731eb26433,Thương Nhau Đến Thế,release change 4,177.28,172.28,earlier,28,1,19,0.7368,4.4537,1.0701,10.4246,8.3551,5.7567
+db-731eb26433,Thương Nhau Đến Thế,release change 1,196.29,189.55,space,16,8,9,0.6531,4.6877,1.1919,4.0785,5.4308,6.2821
+db-731eb26433,Thương Nhau Đến Thế,release change 2,108.54,103.54,space,48,2,8,0.9057,4.4225,1.6661,9.4923,9.5879,2.5497
+db-731eb26433,Thương Nhau Đến Thế,release change 3,71.9,66.9,space,35,7,5,0.8537,3.895,1.3183,8.4699,10.7726,7.8627
+db-731eb26433,Thương Nhau Đến Thế,release change 4,177.28,172.28,space,27,2,20,0.7105,3.2234,1.0718,10.0874,7.7871,5.8639
+db-731eb26433,Thương Nhau Đến Thế,release change 1,196.29,189.55,layers,16,8,9,0.6531,4.4787,1.0897,3.5959,4.8605,5.9217
+db-731eb26433,Thương Nhau Đến Thế,release change 2,108.54,103.54,layers,48,2,8,0.9057,5.4977,1.6533,7.6296,7.4173,4.026
+db-731eb26433,Thương Nhau Đến Thế,release change 3,71.9,66.9,layers,39,3,5,0.907,5.0593,1.3057,6.8052,8.515,4.4263
+db-731eb26433,Thương Nhau Đến Thế,release change 4,177.28,172.28,layers,28,1,19,0.7368,3.6548,1.0558,9.6716,7.6827,4.9468
+db-731eb26433,Thương Nhau Đến Thế,release change 1,196.29,189.55,combined,16,8,9,0.6531,4.6217,1.1781,3.794,5.0586,6.0818
+db-731eb26433,Thương Nhau Đến Thế,release change 2,108.54,103.54,combined,48,2,8,0.9057,4.0911,1.6556,7.3921,6.9982,3.8569
+db-731eb26433,Thương Nhau Đến Thế,release change 3,71.9,66.9,combined,39,3,5,0.907,3.9171,1.2908,6.5833,8.2416,5.477
+db-731eb26433,Thương Nhau Đến Thế,release change 4,177.28,172.28,combined,27,2,20,0.7105,3.1568,1.0595,9.4251,7.2108,5.095
+db-731eb26433,Thương Nhau Đến Thế,release change 1,196.29,189.55,edited,16,8,9,0.6531,4.6434,1.1703,3.7519,5.3627,6.0769
+db-731eb26433,Thương Nhau Đến Thế,release change 2,108.54,103.54,edited,48,2,8,0.9057,4.1764,1.647,7.1947,6.2362,4.5206
+db-731eb26433,Thương Nhau Đến Thế,release change 3,71.9,66.9,edited,39,3,5,0.907,3.9735,1.2804,6.4409,7.5228,4.9982
+db-731eb26433,Thương Nhau Đến Thế,release change 4,177.28,172.28,edited,27,2,20,0.7105,3.3226,1.0542,9.3842,5.5481,4.8555
+db-ef80c14546,Thành Đô,release change 1,6.74,1.74,earlier,11,3,28,0.4151,4.5672,2.486,8.5912,5.4554,10.3953
+db-ef80c14546,Thành Đô,release change 2,38.47,33.47,earlier,48,3,7,0.9057,9.4014,1.0239,7.3379,4.663,2.5415
+db-ef80c14546,Thành Đô,release change 3,18.57,13.57,earlier,34,2,30,0.68,8.6289,0.8132,11.7877,5.2855,4.6971
+db-ef80c14546,Thành Đô,release change 4,90.21,85.21,earlier,52,9,17,0.8,10.3795,0.7694,6.3825,5.994,4.6694
+db-ef80c14546,Thành Đô,release change 1,6.74,1.74,space,11,3,27,0.4231,3.473,2.3086,8.4788,5.3162,10.6608
+db-ef80c14546,Thành Đô,release change 2,38.47,33.47,space,47,4,6,0.9038,4.5261,0.9806,6.7995,4.3107,2.9379
+db-ef80c14546,Thành Đô,release change 3,18.57,13.57,space,34,2,28,0.6939,3.4383,0.8614,11.6326,4.83,4.7771
+db-ef80c14546,Thành Đô,release change 4,90.21,85.21,space,52,9,16,0.8062,3.2662,0.8142,5.7997,5.6797,4.9374
+db-ef80c14546,Thành Đô,release change 1,6.74,1.74,layers,11,3,26,0.4314,4.17,2.2591,7.4677,5.3416,9.5279
+db-ef80c14546,Thành Đô,release change 2,38.47,33.47,layers,49,2,7,0.9159,8.0017,0.9725,5.3415,4.4591,2.4203
+db-ef80c14546,Thành Đô,release change 3,18.57,13.57,layers,34,2,30,0.68,7.5668,0.8094,11.4803,5.0018,4.6971
+db-ef80c14546,Thành Đô,release change 4,90.21,85.21,layers,52,9,10,0.8455,7.5525,0.7564,4.6037,4.9128,2.7313
+db-ef80c14546,Thành Đô,release change 1,6.74,1.74,combined,11,3,26,0.4314,3.32,2.1591,7.3421,5.2665,9.758
+db-ef80c14546,Thành Đô,release change 2,38.47,33.47,combined,48,3,6,0.9143,4.205,0.9424,4.8826,4.1823,2.5227
+db-ef80c14546,Thành Đô,release change 3,18.57,13.57,combined,34,2,27,0.701,3.4026,0.8604,11.3861,4.5912,4.7771
+db-ef80c14546,Thành Đô,release change 4,90.21,85.21,combined,51,10,10,0.8361,3.0208,0.8016,4.2582,4.7406,3.0069
+db-ef80c14546,Thành Đô,release change 1,6.74,1.74,edited,11,3,26,0.4314,3.2867,2.1596,7.3214,5.3784,9.7578
+db-ef80c14546,Thành Đô,release change 2,38.47,33.47,edited,48,3,6,0.9143,4.1703,0.9291,4.58,2.6387,2.4843
+db-ef80c14546,Thành Đô,release change 3,18.57,13.57,edited,34,2,28,0.6939,3.3428,0.8599,11.1318,3.5975,5.1092
+db-ef80c14546,Thành Đô,release change 4,90.21,85.21,edited,51,10,11,0.8293,2.8696,0.7916,3.9739,3.4373,2.8667
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 1,52.23,47.23,earlier,48,2,11,0.8807,3.0242,0.6872,3.5769,3.1461,11.5695
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 2,105.21,100.21,earlier,48,3,13,0.8571,2.7659,0.6914,3.3708,2.8296,11.5605
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 3,147.3,139.43,earlier,39,2,7,0.8966,3.8961,0.9729,3.4416,3.9757,6.7382
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 4,93.51,88.51,earlier,53,2,4,0.9464,3.758,0.6004,4.1035,3.4493,9.5419
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 1,52.23,47.23,space,46,4,12,0.8519,2.3927,0.6891,3.8255,2.9657,11.5065
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 2,105.21,100.21,space,48,3,12,0.8649,2.2007,0.6636,3.6856,2.6951,11.5308
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 3,147.3,139.43,space,39,2,8,0.8864,3.0091,1.0186,3.2302,3.7511,6.7349
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 4,93.51,88.51,space,52,3,6,0.9204,2.203,0.613,4.3448,3.1191,9.3981
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 1,52.23,47.23,layers,48,2,12,0.8727,2.9552,0.6875,3.4563,2.9743,11.5602
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 2,105.21,100.21,layers,48,3,14,0.8496,2.6647,0.6885,3.3317,2.6605,11.5483
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 3,147.3,139.43,layers,37,4,6,0.881,3.5458,0.9634,3.2183,3.6093,6.7136
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 4,93.51,88.51,layers,52,3,4,0.9369,3.5034,0.6053,3.853,3.2144,9.2335
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 1,52.23,47.23,combined,46,4,12,0.8519,2.383,0.6893,3.7645,2.7905,11.4975
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 2,105.21,100.21,combined,48,3,13,0.8571,2.1721,0.6594,3.6782,2.5629,11.5208
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 3,147.3,139.43,combined,37,4,6,0.881,2.8412,1.0034,3.0732,3.3903,6.7511
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 4,93.51,88.51,combined,52,3,6,0.9204,2.1822,0.6153,4.111,2.9107,9.1292
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 1,52.23,47.23,edited,46,4,11,0.8598,2.2055,0.6915,3.7216,2.3507,11.5154
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 2,105.21,100.21,edited,48,3,13,0.8571,2.1691,0.6595,3.6025,2.2458,11.5911
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 3,147.3,139.43,edited,37,4,6,0.881,2.7756,1.01,3.0187,3.0254,6.7655
+db-6aee8c1604,"Có Công Mài ""Sắc""",release change 4,93.51,88.51,edited,52,3,6,0.9204,2.1155,0.6149,3.9861,3.0233,9.0001
+db-2b648888e9,Lo Người Ướt Áo,release change 1,136.66,131.66,earlier,48,5,8,0.8807,6.9029,1.0179,10.7538,9.1024,6.73
+db-2b648888e9,Lo Người Ướt Áo,release change 2,149.42,144.42,earlier,35,7,22,0.7071,4.6757,0.5628,11.2147,9.7871,3.422
+db-2b648888e9,Lo Người Ướt Áo,release change 3,45.2,40.2,earlier,45,4,9,0.8738,5.6347,0.8879,5.588,4.0967,1.5918
+db-2b648888e9,Lo Người Ướt Áo,release change 4,61.11,56.11,earlier,46,6,5,0.8932,8.4126,1.598,9.6477,9.8839,3.2686
+db-2b648888e9,Lo Người Ướt Áo,release change 1,136.66,131.66,space,48,5,8,0.8807,3.8239,0.9566,10.8576,8.9328,7.274
+db-2b648888e9,Lo Người Ướt Áo,release change 2,149.42,144.42,space,35,7,21,0.7143,2.7007,0.6583,11.0396,9.6656,3.4052
+db-2b648888e9,Lo Người Ướt Áo,release change 3,45.2,40.2,space,44,5,8,0.8713,2.7377,0.8798,5.2326,3.8596,1.4541
+db-2b648888e9,Lo Người Ướt Áo,release change 4,61.11,56.11,space,46,6,5,0.8932,3.5883,1.4254,9.7063,9.3475,2.9721
+db-2b648888e9,Lo Người Ướt Áo,release change 1,136.66,131.66,layers,49,4,8,0.8909,5.5584,0.9889,10.2214,8.0277,6.4401
+db-2b648888e9,Lo Người Ướt Áo,release change 2,149.42,144.42,layers,35,7,19,0.7292,3.7809,0.5509,10.0947,8.9054,3.1699
+db-2b648888e9,Lo Người Ướt Áo,release change 3,45.2,40.2,layers,43,6,6,0.8776,4.0215,0.8572,4.4147,3.5343,1.198
+db-2b648888e9,Lo Người Ướt Áo,release change 4,61.11,56.11,layers,49,3,4,0.9333,5.9619,1.5603,7.21,6.1957,3.459
+db-2b648888e9,Lo Người Ướt Áo,release change 1,136.66,131.66,combined,49,4,8,0.8909,3.6565,0.9278,10.4273,8.068,7.0601
+db-2b648888e9,Lo Người Ướt Áo,release change 2,149.42,144.42,combined,35,7,17,0.7447,2.7539,0.6434,10.0354,8.9657,3.1727
+db-2b648888e9,Lo Người Ướt Áo,release change 3,45.2,40.2,combined,43,6,5,0.8866,2.575,0.8589,4.3137,3.4666,1.183
+db-2b648888e9,Lo Người Ướt Áo,release change 4,61.11,56.11,combined,48,4,4,0.9231,3.3884,1.4076,7.4693,6.0329,3.1676
+db-2b648888e9,Lo Người Ướt Áo,release change 1,136.66,131.66,edited,47,6,10,0.8545,3.614,0.9221,9.9458,8.652,6.828
+db-2b648888e9,Lo Người Ướt Áo,release change 2,149.42,144.42,edited,33,9,18,0.7097,2.8028,0.6478,9.5161,8.8947,3.1209
+db-2b648888e9,Lo Người Ướt Áo,release change 3,45.2,40.2,edited,43,6,5,0.8866,2.44,0.8538,3.9099,2.4094,1.1755
+db-2b648888e9,Lo Người Ướt Áo,release change 4,61.11,56.11,edited,48,4,5,0.9143,3.1899,1.389,6.8821,4.7131,3.3967
+db-61abc16f7e,LAVIEM,release change 1,186.84,178.34,earlier,50,3,10,0.885,4.7881,0.6569,6.0669,4.6748,4.6161
+db-61abc16f7e,LAVIEM,release change 2,139.45,134.45,earlier,80,1,9,0.9412,5.7924,0.6912,4.0294,2.7528,1.888
+db-61abc16f7e,LAVIEM,release change 3,13.84,8.84,earlier,60,8,8,0.8824,9.0551,0.7623,5.6873,6.3961,2.2573
+db-61abc16f7e,LAVIEM,release change 4,74.28,69.28,earlier,40,2,6,0.9091,4.9065,0.7063,2.8483,1.864,1.0673
+db-61abc16f7e,LAVIEM,release change 1,186.84,178.34,space,50,3,10,0.885,3.3938,0.6309,5.9691,4.4054,4.3979
+db-61abc16f7e,LAVIEM,release change 2,139.45,134.45,space,80,1,8,0.9467,3.0746,0.867,3.7992,2.618,2.1042
+db-61abc16f7e,LAVIEM,release change 3,13.84,8.84,space,61,7,6,0.9037,3.3488,0.7944,5.5161,5.7442,2.2381
+db-61abc16f7e,LAVIEM,release change 4,74.28,69.28,space,39,3,6,0.8966,2.86,0.6619,2.5424,1.7115,1.2154
+db-61abc16f7e,LAVIEM,release change 1,186.84,178.34,layers,50,3,9,0.8929,3.9526,0.6546,5.1866,4.0488,3.8464
+db-61abc16f7e,LAVIEM,release change 2,139.45,134.45,layers,79,2,8,0.9405,4.9833,0.6911,4.0098,2.6528,2.0745
+db-61abc16f7e,LAVIEM,release change 3,13.84,8.84,layers,62,6,5,0.9185,5.9868,0.7531,5.103,4.6522,2.4273
+db-61abc16f7e,LAVIEM,release change 4,74.28,69.28,layers,40,2,6,0.9091,4.4256,0.6942,2.2725,1.7165,1.0666
+db-61abc16f7e,LAVIEM,release change 1,186.84,178.34,combined,50,3,9,0.8929,3.2822,0.6278,5.1383,3.8809,3.673
+db-61abc16f7e,LAVIEM,release change 2,139.45,134.45,combined,79,2,7,0.9461,2.9914,0.8581,3.8834,2.6207,2.3128
+db-61abc16f7e,LAVIEM,release change 3,13.84,8.84,combined,62,6,5,0.9185,3.0824,0.7841,5.043,4.2848,2.1058
+db-61abc16f7e,LAVIEM,release change 4,74.28,69.28,combined,39,3,6,0.8966,2.8121,0.6561,2.0228,1.59,1.2154
+db-61abc16f7e,LAVIEM,release change 1,186.84,178.34,edited,50,3,10,0.885,3.3162,0.6294,5.0048,4.151,3.8866
+db-61abc16f7e,LAVIEM,release change 2,139.45,134.45,edited,79,2,7,0.9461,2.9623,0.8574,3.6628,2.9304,2.3641
+db-61abc16f7e,LAVIEM,release change 3,13.84,8.84,edited,62,6,5,0.9185,3.0923,0.7829,4.7654,4.082,2.0739
+db-61abc16f7e,LAVIEM,release change 4,74.28,69.28,edited,39,3,6,0.8966,2.8099,0.655,2.0037,1.5517,1.2154

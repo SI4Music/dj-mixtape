@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151a1c"><title>Blind listening test · Drill Bench</title><link rel="stylesheet" href="listen.css"></head>
+<body><main><header><a id="back" href="index.html">Release reconstruction</a></header>
+<h1>Can you tell them apart?</h1><h2 id="name"></h2><p id="excerpt"></p>
+<p>A is the published mix. B is the reconstruction. Listen to A, B and X, then decide which recording you heard as X. The test uses ten independent assignments of the same level-matched passage.</p>
+<div class="deck">
+<p id="status" role="status">Loading both recordings…</p>
+<div class="row" aria-label="Listen"><button data-control data-side="A" disabled>A · Published</button><button data-control data-side="B" disabled>B · Reconstruction</button><button data-control data-side="X" disabled>X · Unknown</button></div>
+<div class="row modes"><button data-control id="play" disabled>Play</button><button data-control id="restart" disabled>Restart passage</button><span id="position" class="small"></span></div>
+</div>
+<div id="question"><p>Which recording is X?</p><div class="row"><button id="answer-a" disabled>X is A</button><button id="answer-b" disabled>X is B</button></div></div>
+<div id="result" hidden><p id="score"></p><a href="#" id="export" download="drill-bench-abx.json">Download responses</a></div>
+<script id="recordings" type="application/json">__DATA__</script><script src="recordings.js"></script><script src="abx.js"></script>
+</main></body></html>

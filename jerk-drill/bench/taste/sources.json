@@ -1,0 +1,67 @@
+{
+  "shards": [
+    {
+      "file": "train-00000-of-00012.parquet",
+      "sha256": "aec358fd4545f29fa3b18e4b5ccb6ce3c476f89a3847edf0eebf7dfc53c8b29b",
+      "index": 0
+    },
+    {
+      "file": "train-00001-of-00012.parquet",
+      "sha256": "32f0397e2b3d39e37c576f175e773d11dc3558405d71d48bfa826e01d19e8c8a",
+      "index": 1
+    },
+    {
+      "file": "train-00002-of-00012.parquet",
+      "sha256": "858a635f0a813d9219434ab39305e2c5f77c7b121ac36e5bf9bb450372371c8e",
+      "index": 2
+    },
+    {
+      "file": "train-00003-of-00012.parquet",
+      "sha256": "8d43fdfa17b2c7127a8ec12bbadfdd0fdba43bb388c8af8e7c8694d625e2772a",
+      "index": 3
+    },
+    {
+      "file": "train-00004-of-00012.parquet",
+      "sha256": "a44b019af15d4d1bd4049a718674597a7d0b3610e302c17b1ff37b2d87ca2e80",
+      "index": 4
+    },
+    {
+      "file": "train-00005-of-00012.parquet",
+      "sha256": "33ad9d1a639a7519071735f2513bb0a5c7618269772aed10111e83dcedad289b",
+      "index": 5
+    },
+    {
+      "file": "train-00006-of-00012.parquet",
+      "sha256": "6313d1276942417070651d52907545a3a5d1f83c6bacec5c43ce06846cf60972",
+      "index": 6
+    },
+    {
+      "file": "train-00007-of-00012.parquet",
+      "sha256": "aea973038d5a4b907bfa036cb907667a865560b8d6722cf9f990ba71db77a87c",
+      "index": 7
+    },
+    {
+      "file": "train-00008-of-00012.parquet",
+      "sha256": "08ef07c20f12a446b8f5522cc9a4d75e3a06c2f9c1babbb9a2b28ec98237af92",
+      "index": 8
+    },
+    {
+      "file": "train-00009-of-00012.parquet",
+      "sha256": "0491213d99bc11be42bc8f2b98ff07ea5732bf03fdb11acc0293a22818eb8613",
+      "index": 9
+    },
+    {
+      "file": "train-00010-of-00012.parquet",
+      "sha256": "e2f490020ba8b8e6ea1fc0060742ca21212506cef19bd089ce0e64ad53ac1a63",
+      "index": 10
+    },
+    {
+      "file": "train-00011-of-00012.parquet",
+      "sha256": "5ecfbe2b41b2be6af4146537f3f5944dfe917a4b8be8bbb326b181cd1c70ee3b",
+      "index": 11
+    }
+  ],
+  "musicprefs": "https://huggingface.co/datasets/i-need-sleep/musicprefs/tree/84b577959a31b2488dcf179c2f49d19ad41a32e5",
+  "same_brief": "https://huggingface.co/datasets/henry-raomusic/same-brief-text-to-music-eval/tree/c652c5b43ad13305ca4a4e293e2050a948c79a26",
+  "music_arena": "https://huggingface.co/datasets/music-arena/music-arena-dataset/tree/4dbe538410a1c14eb65270839c6fcd150c65c9fe"
+}

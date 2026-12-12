@@ -1,0 +1,41 @@
+work,case_id,context,decision,selected,alternative,musicality,fidelity,opposed,shift_flip,focus_seconds,test,new_votes
+Viva La Vida,db-087f81441a,returns,hold,current,suspension,-0.0584429,-0.0271101,False,False,140.49,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Viva La Vida,db-087f81441a,returns,hold,current,lift,-0.0240612,0.0040651,True,False,70.93,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Viva La Vida,db-087f81441a,song,hold,G,D,-0.0104719,0.0350651,True,False,150.2715,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Viva La Vida,db-087f81441a,song,hold,G,A,-0.0862404,-0.0384065,False,False,193.8987,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+The Perfect Pair,db-1890ef317b,song,hold,G,D,-0.0034923,0.0518071,True,True,142.0267,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+The Perfect Pair,db-1890ef317b,song,hold,G,A,0.0077795,0.0564823,False,True,30.1807,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Vết Thương,db-24c38e8e70,returns,hold,current,suspension,-0.0747562,-0.0418514,False,False,236.49,Keep the drums. Mute just the melodic reply. Does its last note help the vocal cadence?,0
+Vết Thương,db-24c38e8e70,returns,hold,current,lift,-0.041422,-0.0081277,False,True,75.55,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Vết Thương,db-24c38e8e70,song,switch,D,G,-0.0195069,-0.090441,False,True,50.4,Leave the singer fixed. Return the accompaniment under the pickup to its previous level. Check the words.,0
+Vết Thương,db-24c38e8e70,song,switch,D,A,-0.0401159,-0.1372129,False,True,50.4,Leave the singer fixed. Return the accompaniment under the pickup to its previous level. Check the words.,0
+Lo Người Ướt Áo,db-2b648888e9,returns,hold,current,lift,-0.0275129,-0.0059464,False,False,83.0,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Lo Người Ướt Áo,db-2b648888e9,returns,hold,current,suspension,-0.0821594,-0.049199,False,False,246.4,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Lo Người Ướt Áo,db-2b648888e9,song,hold,G,A,-0.1907022,-0.2090807,False,False,186.3957,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Lo Người Ướt Áo,db-2b648888e9,song,hold,G,D,-0.0999111,0.0636132,True,False,186.3957,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+LAVIEM,db-61abc16f7e,returns,hold,current,suspension,-0.0671335,-0.0222582,False,False,28.98,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+LAVIEM,db-61abc16f7e,returns,hold,current,lift,-0.0060613,0.0134287,True,True,28.98,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+LAVIEM,db-61abc16f7e,song,hold,G,D,-0.0921147,0.0128256,True,False,167.7844,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+LAVIEM,db-61abc16f7e,song,hold,G,A,-0.0012846,0.0096734,True,True,46.0054,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Chúc Phúc Cho Em,db-6bbc63b179,returns,hold,current,suspension,-0.0756102,0.0012138,True,False,244.32,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Chúc Phúc Cho Em,db-6bbc63b179,returns,hold,current,lift,-0.0212703,0.0137016,True,False,244.32,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Chúc Phúc Cho Em,db-6bbc63b179,song,hold,G,F,-0.0229614,-0.0173501,False,True,172.0886,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Chúc Phúc Cho Em,db-6bbc63b179,song,hold,G,D,-0.0483971,0.0178946,True,False,47.1856,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Chúc Phúc Cho Em,db-6bbc63b179,song,hold,G,A,-0.0081744,0.0400584,True,True,172.0886,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Thương Nhau Đến Thế,db-731eb26433,returns,hold,current,lift,0.0026767,0.016983,False,True,275.15,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Thương Nhau Đến Thế,db-731eb26433,returns,hold,current,suspension,-0.0510909,-0.0053709,False,False,275.15,Keep the drums. Mute just the melodic reply. Does its last note help the vocal cadence?,0
+Thương Nhau Đến Thế,db-731eb26433,song,hold,G,A,-0.1483345,-0.1690115,False,False,266.8293,Leave the singer fixed. Return the accompaniment under the pickup to its previous level. Check the words.,0
+Thương Nhau Đến Thế,db-731eb26433,song,hold,G,D,-0.080318,0.0577189,True,False,56.7012,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Sự Thật Đã Bỏ Quên,db-9d0201ae31,returns,hold,current,suspension,-0.0993795,-0.0215389,False,False,220.6902,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Sự Thật Đã Bỏ Quên,db-9d0201ae31,returns,hold,current,lift,-0.0191206,0.0179487,True,False,68.6953,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Sự Thật Đã Bỏ Quên,db-9d0201ae31,song,hold,G,A,-0.0895039,-0.0536182,False,False,167.0049,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Sự Thật Đã Bỏ Quên,db-9d0201ae31,song,hold,G,D,-0.0906369,0.0036528,True,False,167.0049,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Thành Đô,db-ef80c14546,returns,hold,current,lift,0.0345093,0.0530665,False,False,160.24,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Thành Đô,db-ef80c14546,returns,hold,current,suspension,-0.0600317,-0.0127789,False,False,274.6,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Thành Đô,db-ef80c14546,song,switch,F,G,-0.0654354,-0.0274794,False,False,187.3129,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Thành Đô,db-ef80c14546,song,switch,F,D,-0.1561956,-0.0285192,False,False,187.3129,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Thành Đô,db-ef80c14546,song,switch,F,A,-0.0887402,-0.0495757,False,False,187.3129,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Zeehale Muskin,db-f6e00ff6f5,returns,hold,current,suspension,0.0204487,0.0435968,False,True,186.78,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Zeehale Muskin,db-f6e00ff6f5,returns,hold,current,lift,-0.0124132,0.0315083,True,True,37.9,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0
+Zeehale Muskin,db-f6e00ff6f5,song,hold,G,D,7.9e-05,0.0382809,False,True,75.8245,Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?,0
+Zeehale Muskin,db-f6e00ff6f5,song,hold,G,A,-0.0289051,-0.0180859,False,True,356.8213,Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?,0

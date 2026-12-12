@@ -1,0 +1,9 @@
+source,channel_zero_based,offset,start_s,end_s,peak_band_hz,centroid_hz,energy_above_1800_pct,file,sha256
+bow,unchanged,0,0.89,1.2,441.43,617.59,1.427,latent/bow-unchanged.wav,a8a7d51d1773cb66d63761fe69dbd046d2e909bb826c9689efcb625b74275750
+bow,1,0.8,0.89,1.2,441.43,912.42,3.883,latent/bow-ch1.wav,dc24fa4daa87023af8bf90940cb62b7c2f9844081813b3be9252ea30a95828b6
+bow,3,1.2,0.89,1.2,441.43,453.63,0.013,latent/bow-ch3.wav,5ee398247774c070ad51b3cdf198c26fe2dc7c94169d55646bd941d837a68293
+bow,5,-1.4,0.89,1.2,441.43,507.86,0.684,latent/bow-ch5.wav,266b1c4e0aadf0d20203be5881070c55c173357677b2058f4cdc02a4c2857207
+reed,unchanged,0,0.89,1.2,441.43,666.0,1.59,latent/reed-unchanged.wav,084ea0e73fd8bed589453d02881fbcdb3adae29faa6650b3666716ca2eff42c7
+reed,1,0.8,0.89,1.2,1318.91,1129.67,4.839,latent/reed-ch1.wav,bf9e15d2200f726169f698dffffa9410bb7f9b1fb96ba2fb8daaa984342fbad3
+reed,3,1.2,0.89,1.2,441.43,452.09,0.018,latent/reed-ch3.wav,c1a0d4f81b2bf63a57f11a630291e958f39a16171d3a1408e87253ae66a15cbd
+reed,5,-1.4,0.89,1.2,441.43,528.36,0.705,latent/reed-ch5.wav,5591a2493561ca05328cf7b2ff37affbb07896d441f67bca56442383bd213391

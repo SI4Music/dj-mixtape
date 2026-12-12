@@ -1,0 +1,36 @@
+{
+  "model": "Beat This! small0",
+  "checkpoint_sha256": "6074be2c4d490c5f6101fcc374a1ec72ae93456e23bb6019783b849f5dc7d47b",
+  "upstream": "https://github.com/CPJKU/beat_this",
+  "runtime": "2.8.0+cpu",
+  "tracks": {
+    "release": {
+      "samples": 8888405,
+      "source_sha256": "1848ecdfdd02eca61616b505abe6a8b9f3dfb9252189e9516e0df28194a709e3",
+      "beat_count": 362,
+      "downbeat_count": 91,
+      "median_interval_s": 0.54,
+      "median_interval_bpm": 111.11
+    },
+    "revised": {
+      "samples": 8888405,
+      "source_sha256": "8fcf29110ca96cca1284521fe7072f356c99b359a1f58030f394770cbf93cd18",
+      "beat_count": 365,
+      "downbeat_count": 92,
+      "median_interval_s": 0.54,
+      "median_interval_bpm": 111.11
+    }
+  },
+  "beat_release_vs_revised": {
+    "tolerance_seconds": 0.07,
+    "matches": 362,
+    "pairwise_f1": 0.9959,
+    "median_abs_matched_seconds": 0.0
+  },
+  "downbeat_release_vs_revised": {
+    "tolerance_seconds": 0.07,
+    "matches": 91,
+    "pairwise_f1": 0.9945,
+    "median_abs_matched_seconds": 0.0
+  }
+}

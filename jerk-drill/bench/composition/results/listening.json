@@ -1,0 +1,306 @@
+{
+  "title": "Five notes · matched arrangements",
+  "pairs": [
+    {
+      "id": "p0",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 1,
+      "seconds": 13,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -17.99,
+          "true_peak_dbtp": -3.44,
+          "lra_lu": 10.2,
+          "sha256": "952511633c7dda000ded12f7e9388bc26d2a7c07cf74bda8c210664408fdb029"
+        },
+        {
+          "label": "Melodic parts",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -3.61,
+          "lra_lu": 7.7,
+          "sha256": "73b8630354b42b419e00e8d98bc3158c5ea431bc4fcc921bfc149d72bc738c96"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.02
+    },
+    {
+      "id": "p1",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 66,
+      "seconds": 16,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.3,
+          "lra_lu": 1.4,
+          "sha256": "b88034cf6fa985c89fc2a9d633c4ac069a70d40d1a879c4a3d7c44e943abadcc"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.08,
+          "lra_lu": 1.4,
+          "sha256": "4e1346849a842d4f0fb3d6134166585bc5401a1f6af2373b2b1b2fab3dd4ec38"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p2",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 88,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.79,
+          "lra_lu": 3.4,
+          "sha256": "81d16cb8fdbafb7bd5027d9de7cf7b4e6e8f7f0ead1c6b7fbcf19c30dbacd6b1"
+        },
+        {
+          "label": "Rhythm change",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.61,
+          "lra_lu": 2.3,
+          "sha256": "f66eaf1c278e525f3f9e71b804d469449ad1285216a31529f02d25abccd066d9"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p3",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 95,
+      "seconds": 12,
+      "sides": [
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -8.57,
+          "lra_lu": 2.1,
+          "sha256": "0d5fb821c6cc794332192481601deb220db66536409d50c1948b18ab007c7b79"
+        },
+        {
+          "label": "Late pocket",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.55,
+          "lra_lu": 2.1,
+          "sha256": "07788621d654f9713f57dace1ad6db7730e2b99fdd7b975924c36ff96f8bd509"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p4",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 117,
+      "seconds": 12,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.45,
+          "lra_lu": 0.6,
+          "sha256": "327a14aa1fb37b092d7b56cb0a2fe3a8be736b8801d9401e2a1e0d83553e448f"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.39,
+          "lra_lu": 0.8,
+          "sha256": "1f39247c77787d83dba3531d2e58a3aebb99ac7c3ad1bf2e5dca6e026e65514d"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p5",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 181,
+      "seconds": 13,
+      "sides": [
+        {
+          "label": "Late pocket",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.38,
+          "lra_lu": 1.5,
+          "sha256": "61b2a11a4aac2947060fe8fa5ed4b694e6ea64d4841e210eadb5468c42a06955"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.56,
+          "lra_lu": 1.6,
+          "sha256": "2be48b2e8a25608ab30e26837fde0966f78118feb0ea6ab3b3bfdc8cb269f5d4"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p6",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 206,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.65,
+          "lra_lu": 3.0,
+          "sha256": "216e8f8d014e30b8bdc253056522e3a266fa558648cd18feab721bd79cc2af1f"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -6.71,
+          "lra_lu": 3.5,
+          "sha256": "2807f987efa30a64056c04757ad0af0985a0c85497b36ea25c304670fcddee06"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p7",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 208,
+      "seconds": 13,
+      "sides": [
+        {
+          "label": "Rhythm change",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.09,
+          "lra_lu": 2.0,
+          "sha256": "2e1e673c9990482f6c627c3d1b4fce037cfa81b399c5c87c6534dea0e01a5397"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -7.14,
+          "lra_lu": 1.9,
+          "sha256": "7c9d985bfa8026d7eff972eb345260978a7e266e58a2170fa5dcb3b258e30afe"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p8",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 218,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "First draft",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.84,
+          "lra_lu": 3.3,
+          "sha256": "3d07d9aaf5987eb5238fff515592818d98d212f17b091a28be829b78eb96cf48"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.98,
+          "lra_lu": 3.3,
+          "sha256": "216a900ad0a6af84a5b2ca2e870777a7f9c5705cdee5b1bcd2f55dfd2f1c0ea1"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p9",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 228,
+      "seconds": 16,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.89,
+          "lra_lu": 2.6,
+          "sha256": "b126f2870fd1b899b4f8fa6488ad000c8a75a107d86f36f11d27b62c3d316390"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -9.22,
+          "lra_lu": 2.1,
+          "sha256": "285e44dff33212ea0ac590d634d5979db51eb73c74718d33abbdabe3e6b5f878"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p10",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 248,
+      "seconds": 12,
+      "sides": [
+        {
+          "label": "Melodic parts",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.31,
+          "lra_lu": 1.2,
+          "sha256": "36c34bad567f7cd9e06d13e58e1fab8271962922093d6c2932301e84e946d429"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -8.37,
+          "lra_lu": 2.9,
+          "sha256": "55b0f523a8bd147810f83c8d36cd77bc654f88e206b691315582fc31778a931e"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p11",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 164,
+      "seconds": 11,
+      "sides": [
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.58,
+          "lra_lu": 1.5,
+          "sha256": "9992164fe04c6ca825ea05ee9cfd3f7b6270e8455f0d5d923611f20d7d51d1ba"
+        },
+        {
+          "label": "New arrangement",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.58,
+          "lra_lu": 1.5,
+          "sha256": "9992164fe04c6ca825ea05ee9cfd3f7b6270e8455f0d5d923611f20d7d51d1ba"
+        }
+      ],
+      "identity": true,
+      "spread_lu": 0.0
+    }
+  ],
+  "study": "4c9cfb3c6686136fa0ff4557d73433397b9b049e21e3cf2dbf7c3d1088968edf"
+}

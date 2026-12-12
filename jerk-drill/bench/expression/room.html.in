@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drill Bench • Phrase studio</title><style>
+*{box-sizing:border-box}body{margin:0;background:#121714;color:#f2f2e8;font:16px/1.5 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:28px 5% 54px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}header,small{color:#a2baa9;font:600 12px/1.7 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}header{border-bottom:1px solid #35423d;padding-bottom:12px}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.04em;margin:21px 0 13px}h2{font:500 clamp(22px,3vw,32px)/1.22 Georgia,serif;margin:9px 0 14px}p{color:#bbc9bf;margin:6px 0 17px}button,select{font:500 15px system-ui;color:inherit;background:#202d28;border:1px solid #43554c;border-radius:7px;padding:11px;cursor:pointer;min-height:43px;max-width:100%}button:hover,select:hover{border-color:#d0f690}button[aria-pressed=true],#play{color:#19251a;background:#ccf598;border-color:#ccf598}#modes button{flex:1}#clock,#info{font-variant-numeric:tabular-nums}#clock{color:#c7ffaf}#line{display:flex;gap:2px;margin:22px 0 5px;height:62px;align-items:end}#line button{padding:0;min-width:0;min-height:12px;border:none;border-radius:2px;background:#64967e}#line button[aria-pressed=true]{background:#f1b575}input{width:100%;accent-color:#c7ffaf;margin:8px 0 13px}select{width:100%;margin-top:22px}article{margin:15px 0;background:#1a231e;border-top:3px solid #e3ab70;padding:19px;border-radius:3px}#info{color:#e7b984;overflow-wrap:anywhere}footer{font-size:14px;color:#a7b3aa}#play{min-width:82px}#error{color:#ffc080}@media(max-width:510px){main{padding:15px 4% 35px}#clock{width:100%}#line{gap:1px}#modes button{font-size:14px;padding:8px 4px}}
+</style><main>
+<header><span>Drill Bench &nbsp; / &nbsp; Phrase studio</span><span>Offline • Stereo</span></header>
+<h1 id="title"></h1>
+<p>Switch takes at the same song time. The chart below explains the Flow arrangement.</p>
+<div class="row" id="modes"><button>Earlier</button><button>Build</button><button>Flow</button></div>
+<div id="line" aria-label="Vocal activity by phrase"></div>
+<small>Vocal activity &nbsp; / &nbsp; Jump to a phrase</small>
+<input type="range" id="seek" min="0" step=".01" aria-label="Song time">
+<div class="row"><button id="play">Play</button><button id="prev" aria-label="Previous phrase">←</button><button id="next" aria-label="Next phrase">→</button><button id="loop" aria-pressed="false">Loop phrase</button><span id="clock"></span></div>
+<div id="error" role="status"></div>
+<select id="jump" aria-label="All phrases"></select>
+<article><small id="pos"></small><h2 id="decision"></h2><div id="info"></div><p id="details"></p><small>Closest alternative in the plan</small><p id="other"></p></article>
+<footer>Earlier uses the previous automatic writer. Build holds back the first kick and strengthens sustained roots. Flow keeps a lighter pulse under the singer through quiet sections. All three use the same processed lead. Full-track levels are matched. Local loudness can vary. The alternative above is a proposed action, not a fourth recording. A smaller score gap means the two plans were close under the rules. No listener ratings are implied.</footer>
+</main><script>
+const data=__PAYLOAD__;
+const el=id=>document.getElementById(id), {rows,duration}=data, buttons=[...el('modes').children];
+const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const goal=Math.min(...data.audio.map(x=>x.lu));
+const players=data.audio.map(x=>{const a=new Audio('data:audio/mpeg;base64,'+x.data);a.volume=10**((goal-x.lu)/20);a.onerror=()=>el('error').textContent='Audio decoding failed. Open this saved file in a current browser.';return a});
+let mode=2,idx=-1,loop=false;
+const player=()=>players[mode];
+el('title').textContent=data.title; el('seek').max=duration;
+function jump(i){idx=Math.min(Math.max(i,0),rows.length-1);player().currentTime=rows[idx].start;show()}
+function play(){el('error').textContent='';player().play().catch(e=>{if(e.name!=='AbortError')el('error').textContent=e.message})}
+buttons.forEach((b,i)=>b.onclick=()=>{if(i===mode)return;const a=player(), was=!a.paused,t=a.currentTime;a.pause();mode=i;player().currentTime=t;show();if(was)play()});
+rows.forEach((r,i)=>{const b=document.createElement('button');const text=fmt(r.start)+' · '+r.choice+' · bars '+r.bars;b.title=text;b.setAttribute('aria-label',text);b.style.flex=r.end-r.start;b.style.height=(19+77*r.voice)+'%';b.onclick=()=>jump(i);el('line').append(b);el('jump').add(new Option(text,i))});
+function show(){const r=rows[idx];buttons.forEach((b,i)=>b.setAttribute('aria-pressed',mode===i));el('line').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',idx===i));el('jump').value=idx;
+el('pos').textContent='Flow  /  '+r.choice+'  /  bars '+r.bars+'  /  '+fmt(r.start)+' – '+fmt(r.end);
+el('decision').textContent=r.why;el('info').textContent='Rhythm • '+r.layers.join(' → ')+(r.tones.length?'   /   Reply MIDI • '+r.tones.join('  '):'');
+el('details').textContent='Source drums '+r.drums.toFixed(1)+' dB and bass '+r.bass.toFixed(1)+' dB relative to their strong bars. Average vocal activity '+Math.round(r.voice*100)+'%.';
+el('other').textContent=r.other+'. Score gap '+r.gap.toFixed(3)+'.'}
+el('play').onclick=()=>player().paused?play():player().pause();
+el('jump').onchange=()=>jump(+el('jump').value);el('prev').onclick=()=>jump(idx-1);el('next').onclick=()=>jump(idx+1);
+el('loop').onclick=()=>{loop=!loop;el('loop').setAttribute('aria-pressed',loop)};
+el('seek').oninput=()=>{player().currentTime=+el('seek').value;idx=-1};
+function update(){const a=player();if(loop&&idx>=0&&a.currentTime>=rows[idx].end&&!a.paused)a.currentTime=rows[idx].start;
+const t=a.currentTime, i=Math.max(0,rows.findLastIndex(r=>r.start<=t));if(idx!==i){idx=i;show()}
+el('seek').value=t;el('clock').textContent=fmt(t)+' / '+fmt(duration);el('play').textContent=a.paused?'Play':'Pause'}
+update();setInterval(update,70);
+</script></html>

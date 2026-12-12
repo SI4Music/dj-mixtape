@@ -1,0 +1,8 @@
+{
+  "origin": "Exploratory rule designed after inspecting the six current V-pop ablations. Evaluate transport to 12 other songs without using their reshape comparison for design.",
+  "evidence": "Same three even-numbered 10-second blocks and published seed 17 as the original selector.",
+  "default": "Reshape the existing low-end attack and sustain when the original selector accepts a repair. Keep the old master when it abstains.",
+  "enable_synthesized_pulses_only_if": {"minimum_release_accents":8,"minimum_reduction_in_attack_tail_error_db":0.20,"maximum_increase_in_low_spectral_error_db":0.10,"maximum_increase_in_upper_error_db":0.10},
+  "final_grading": "The untouched odd blocks from the original split compare the resulting choice with both the earlier master and unconditional pulse synthesis. Six V-pop songs are exploratory. The 12 remaining songs are a subsequent test of this component choice.",
+  "timing": "MIDI-trained kick detections on commercial masters remain proxy labels."
+}

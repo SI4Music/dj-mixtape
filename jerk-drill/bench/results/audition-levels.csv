@@ -1,0 +1,58 @@
+trial,song,kind,audio_role,gain_db,integrated_lufs,true_peak_dbtp,trial_spread_lu
+db-1890ef317b,The Perfect Pair,Published drill vs harness,original.flac,-5.24,-16.4,-6.54,0.01
+db-1890ef317b,The Perfect Pair,Published drill vs harness,candidate.flac,0.0,-16.41,-1.5,0.01
+db-1890ef317b,The Perfect Pair,Published drill vs harness,reference.flac,-8.39,-16.41,-8.07,0.01
+db-731eb26433,Thương Nhau Đến Thế,Published drill vs harness,original.flac,-3.46,-13.99,-3.7,0.02
+db-731eb26433,Thương Nhau Đến Thế,Published drill vs harness,candidate.flac,0.0,-14.0,-1.73,0.02
+db-731eb26433,Thương Nhau Đến Thế,Published drill vs harness,reference.flac,-3.43,-14.01,-2.38,0.02
+db-6bbc63b179,Chúc Phúc Cho Em,Published drill vs harness,original.flac,-5.31,-14.01,-5.38,0.0
+db-6bbc63b179,Chúc Phúc Cho Em,Published drill vs harness,candidate.flac,0.0,-14.01,-2.27,0.0
+db-6bbc63b179,Chúc Phúc Cho Em,Published drill vs harness,reference.flac,-4.51,-14.01,-3.63,0.0
+db-2b648888e9,Lo Người Ướt Áo,Published drill vs harness,original.flac,-6.54,-14.14,-5.91,0.0
+db-2b648888e9,Lo Người Ướt Áo,Published drill vs harness,candidate.flac,0.0,-14.14,-1.5,0.0
+db-2b648888e9,Lo Người Ướt Áo,Published drill vs harness,reference.flac,-6.42,-14.14,-5.22,0.0
+db-61abc16f7e,LAVIEM,Published drill vs harness,original.flac,-8.39,-15.44,-7.71,0.0
+db-61abc16f7e,LAVIEM,Published drill vs harness,candidate.flac,0.0,-15.44,-1.5,0.0
+db-61abc16f7e,LAVIEM,Published drill vs harness,reference.flac,-4.83,-15.44,-3.21,0.0
+co-em-hook,Có Em,"Full-song calibration, two harness revisions",original.flac,-5.69,-14.8,-6.08,0.0
+co-em-hook,Có Em,"Full-song calibration, two harness revisions",left.flac,0.0,-14.8,-1.36,0.0
+co-em-hook,Có Em,"Full-song calibration, two harness revisions",right.flac,-1.02,-14.8,-2.37,0.0
+co-em-rap,Có Em,"Full-song calibration, two harness revisions",original.flac,-6.69,-17.37,-7.56,0.0
+co-em-rap,Có Em,"Full-song calibration, two harness revisions",left.flac,0.0,-17.37,-2.6,0.0
+co-em-rap,Có Em,"Full-song calibration, two harness revisions",right.flac,-1.65,-17.37,-3.48,0.0
+co-em-bridge,Có Em,"Full-song calibration, two harness revisions",original.flac,-7.44,-20.39,-8.26,0.0
+co-em-bridge,Có Em,"Full-song calibration, two harness revisions",left.flac,0.0,-20.39,-5.45,0.0
+co-em-bridge,Có Em,"Full-song calibration, two harness revisions",right.flac,-2.39,-20.39,-6.02,0.0
+co-em-outro,Có Em,"Full-song calibration, two harness revisions",original.flac,-9.71,-29.23,-14.38,0.01
+co-em-outro,Có Em,"Full-song calibration, two harness revisions",left.flac,0.0,-29.24,-13.04,0.01
+co-em-outro,Có Em,"Full-song calibration, two harness revisions",right.flac,-2.02,-29.23,-13.05,0.01
+co-em-full,Có Em,"Full-song calibration, two harness revisions",original.flac,-6.46,-17.38,-6.85,0.01
+co-em-full,Có Em,"Full-song calibration, two harness revisions",left.flac,0.0,-17.38,-1.35,0.01
+co-em-full,Có Em,"Full-song calibration, two harness revisions",right.flac,-1.78,-17.37,-3.13,0.01
+db-1890ef317b-bass,The Perfect Pair,808 gain experiment,original.flac,-5.24,-16.4,-6.54,0.01
+db-1890ef317b-bass,The Perfect Pair,808 gain experiment,left.flac,0.0,-16.41,-1.5,0.01
+db-1890ef317b-bass,The Perfect Pair,808 gain experiment,right.flac,-0.17,-16.41,-1.67,0.01
+db-6bbc63b179-bass,Chúc Phúc Cho Em,808 gain experiment,original.flac,-5.31,-14.01,-5.38,0.0
+db-6bbc63b179-bass,Chúc Phúc Cho Em,808 gain experiment,left.flac,0.0,-14.01,-2.27,0.0
+db-6bbc63b179-bass,Chúc Phúc Cho Em,808 gain experiment,right.flac,-0.01,-14.01,-2.2,0.0
+db-2b648888e9-bass,Lo Người Ướt Áo,808 gain experiment,original.flac,-6.67,-14.27,-6.04,0.0
+db-2b648888e9-bass,Lo Người Ướt Áo,808 gain experiment,left.flac,-0.13,-14.27,-1.63,0.0
+db-2b648888e9-bass,Lo Người Ướt Áo,808 gain experiment,right.flac,0.0,-14.27,-1.5,0.0
+db-61abc16f7e-bass,LAVIEM,808 gain experiment,original.flac,-8.47,-15.52,-7.79,0.01
+db-61abc16f7e-bass,LAVIEM,808 gain experiment,left.flac,-0.08,-15.51,-1.58,0.01
+db-61abc16f7e-bass,LAVIEM,808 gain experiment,right.flac,0.0,-15.52,-1.5,0.01
+db-731eb26433-bass,Thương Nhau Đến Thế,808 gain experiment,original.flac,-3.46,-13.99,-3.7,0.01
+db-731eb26433-bass,Thương Nhau Đến Thế,808 gain experiment,left.flac,0.0,-14.0,-1.73,0.01
+db-731eb26433-bass,Thương Nhau Đến Thế,808 gain experiment,right.flac,0.0,-14.0,-1.67,0.01
+db-1259d668a3-late,Silsila Ye Chahat Ka,Published drill vs harness,original.flac,-3.96,-14.01,-3.34,0.01
+db-1259d668a3-late,Silsila Ye Chahat Ka,Published drill vs harness,left.flac,0.0,-14.0,-1.61,0.01
+db-1259d668a3-late,Silsila Ye Chahat Ka,Published drill vs harness,right.flac,-3.01,-14.0,-4.28,0.01
+db-6aee8c1604-late,"Có Công Mài ""Sắc""",Published drill vs harness,original.flac,-5.76,-15.3,-5.65,0.0
+db-6aee8c1604-late,"Có Công Mài ""Sắc""",Published drill vs harness,left.flac,0.0,-15.3,-1.5,0.0
+db-6aee8c1604-late,"Có Công Mài ""Sắc""",Published drill vs harness,right.flac,-5.28,-15.3,-5.56,0.0
+db-6bbc63b179-kick,Chúc Phúc Cho Em,Vocal-guided kick experiment,original.flac,-5.31,-14.01,-5.38,0.0
+db-6bbc63b179-kick,Chúc Phúc Cho Em,Vocal-guided kick experiment,left.flac,0.0,-14.01,-2.27,0.0
+db-6bbc63b179-kick,Chúc Phúc Cho Em,Vocal-guided kick experiment,right.flac,0.0,-14.01,-2.26,0.0
+db-731eb26433-kick,Thương Nhau Đến Thế,Vocal-guided kick experiment,original.flac,-3.46,-13.99,-3.7,0.01
+db-731eb26433-kick,Thương Nhau Đến Thế,Vocal-guided kick experiment,left.flac,0.0,-14.0,-1.73,0.01
+db-731eb26433-kick,Thương Nhau Đến Thế,Vocal-guided kick experiment,right.flac,-0.01,-14.0,-1.74,0.01

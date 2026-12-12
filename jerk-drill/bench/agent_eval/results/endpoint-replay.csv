@@ -1,0 +1,225 @@
+episode,case_id,split,condition,scope,guide_residual_db,original_certified,replay_certified,routed_to_review,grader_restoration_pass
+db-00e6141a0a-1,db-00e6141a0a,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-00e6141a0a-2,db-00e6141a0a,development,kick displaced,"full duration, common mono band",-23.915,1,0,1,1
+db-01d66c13cf-1,db-01d66c13cf,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-01d66c13cf-2,db-01d66c13cf,development,clean,"full duration, common mono band",-50.878,1,1,0,1
+db-02b87823b1-1,db-02b87823b1,development,kick displaced,"full duration, stereo",-25.229,1,1,0,1
+db-02b87823b1-2,db-02b87823b1,development,two faders,"full duration, common mono band",-50.972,1,1,0,1
+db-0316a23df2-1,db-0316a23df2,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-0316a23df2-2,db-0316a23df2,development,voice quiet,"full duration, common mono band",-50.929,1,1,0,1
+db-03d20fe583-1,db-03d20fe583,holdout,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-03d20fe583-2,db-03d20fe583,holdout,voice loud,"full duration, common mono band",-50.597,1,1,0,1
+db-047be38d76-1,db-047be38d76,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-047be38d76-2,db-047be38d76,development,unsupported vocal filtering,"full duration, common mono band",-11.325,0,0,0,
+db-0598305836-1,db-0598305836,holdout,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-0598305836-2,db-0598305836,holdout,unsupported vocal filtering,"full duration, common mono band",-10.229,0,0,0,
+db-087f81441a-1,db-087f81441a,holdout,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-087f81441a-2,db-087f81441a,holdout,clean,"full duration, common mono band",-50.728,1,1,0,1
+db-08e5836da3-1,db-08e5836da3,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-08e5836da3-2,db-08e5836da3,development,voice quiet,"full duration, common mono band",-50.689,1,1,0,1
+db-0b87023a2c-1,db-0b87023a2c,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-0b87023a2c-2,db-0b87023a2c,development,voice quiet,"full duration, common mono band",-50.766,1,1,0,1
+db-0fafed3b4f-1,db-0fafed3b4f,holdout,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-0fafed3b4f-2,db-0fafed3b4f,holdout,bass quiet,"full duration, common mono band",-51.006,1,1,0,1
+db-106a45c2ca-1,db-106a45c2ca,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-106a45c2ca-2,db-106a45c2ca,development,clean,"full duration, common mono band",-50.73,1,1,0,1
+db-11076e37ce-1,db-11076e37ce,holdout,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-11076e37ce-2,db-11076e37ce,holdout,voice quiet,"full duration, common mono band",-50.981,1,1,0,1
+db-1259d668a3-1,db-1259d668a3,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-1259d668a3-2,db-1259d668a3,development,unsupported vocal filtering,"full duration, common mono band",-14.567,0,0,0,
+db-1890ef317b-1,db-1890ef317b,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-1890ef317b-2,db-1890ef317b,development,unsupported vocal filtering,"full duration, common mono band",-17.788,0,0,0,
+db-19ef300542-1,db-19ef300542,holdout,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-19ef300542-2,db-19ef300542,holdout,clean,"full duration, common mono band",-50.836,1,1,0,1
+db-1a50f776e2-1,db-1a50f776e2,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-1a50f776e2-2,db-1a50f776e2,development,unsupported vocal filtering,"full duration, common mono band",-11.575,0,0,0,
+db-1a68d58286-1,db-1a68d58286,development,kick displaced,"full duration, stereo",-23.074,1,0,1,0
+db-1a68d58286-2,db-1a68d58286,development,two faders,"full duration, common mono band",-51.095,1,1,0,1
+db-1fbd46bad3-1,db-1fbd46bad3,development,kick displaced,"full duration, stereo",-140.0,1,1,0,1
+db-1fbd46bad3-2,db-1fbd46bad3,development,two faders,"full duration, common mono band",-50.98,1,1,0,1
+db-246cdae4e8-1,db-246cdae4e8,development,unsupported vocal filtering,"full duration, stereo",-6.327,0,0,0,
+db-246cdae4e8-2,db-246cdae4e8,development,bass loud,"full duration, common mono band",-50.727,1,1,0,1
+db-24c38e8e70-1,db-24c38e8e70,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-24c38e8e70-2,db-24c38e8e70,development,voice loud,"full duration, common mono band",-51.05,1,1,0,1
+db-28a048375e-1,db-28a048375e,holdout,clean,"full duration, stereo",-140.0,1,1,0,1
+db-28a048375e-2,db-28a048375e,holdout,kick displaced,"full duration, common mono band",-50.954,1,1,0,1
+db-2b648888e9-1,db-2b648888e9,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-2b648888e9-2,db-2b648888e9,development,clean,"full duration, common mono band",-50.898,1,1,0,1
+db-2b9319c27f-1,db-2b9319c27f,development,unsupported vocal filtering,"full duration, stereo",-7.502,0,0,0,
+db-2b9319c27f-2,db-2b9319c27f,development,bass loud,"full duration, common mono band",-51.062,1,1,0,1
+db-2bc99f4b09-1,db-2bc99f4b09,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-2bc99f4b09-2,db-2bc99f4b09,development,clean,"full duration, common mono band",-51.033,1,1,0,1
+db-2e4b5310ef-1,db-2e4b5310ef,development,kick displaced,"full duration, stereo",-140.0,1,1,0,1
+db-2e4b5310ef-2,db-2e4b5310ef,development,two faders,"full duration, common mono band",-50.802,1,1,0,1
+db-336b0c255f-1,db-336b0c255f,development,kick displaced,"full duration, stereo",-140.0,1,1,0,1
+db-336b0c255f-2,db-336b0c255f,development,two faders,"full duration, common mono band",-50.846,1,1,0,1
+db-33ad6651fe-1,db-33ad6651fe,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-33ad6651fe-2,db-33ad6651fe,development,bass quiet,"full duration, common mono band",-50.985,1,1,0,1
+db-375466b72a-1,db-375466b72a,holdout,kick displaced,"full duration, stereo",-24.545,1,1,0,1
+db-375466b72a-2,db-375466b72a,holdout,two faders,"full duration, common mono band",-50.814,1,1,0,1
+db-37b4328991-1,db-37b4328991,holdout,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-37b4328991-2,db-37b4328991,holdout,voice quiet,"full duration, common mono band",-50.969,1,1,0,1
+db-3a8af546f2-1,db-3a8af546f2,holdout,clean,"full duration, stereo",-140.0,1,1,0,1
+db-3a8af546f2-2,db-3a8af546f2,holdout,kick displaced,"full duration, common mono band",-50.601,1,1,0,1
+db-4130d0e6d0-1,db-4130d0e6d0,development,kick displaced,"full duration, stereo",-140.0,1,1,0,1
+db-4130d0e6d0-2,db-4130d0e6d0,development,two faders,"full duration, common mono band",-50.929,1,1,0,1
+db-41f73c781a-1,db-41f73c781a,holdout,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-41f73c781a-2,db-41f73c781a,holdout,unsupported vocal filtering,"full duration, common mono band",-12.749,0,0,0,
+db-453c4a5c03-1,db-453c4a5c03,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-453c4a5c03-2,db-453c4a5c03,development,voice quiet,"full duration, common mono band",-50.865,1,1,0,1
+db-45f43c7838-1,db-45f43c7838,holdout,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-45f43c7838-2,db-45f43c7838,holdout,voice loud,"full duration, common mono band",-50.874,1,1,0,1
+db-494c5318fc-1,db-494c5318fc,development,kick displaced,"full duration, stereo",-26.02,1,1,0,1
+db-494c5318fc-2,db-494c5318fc,development,two faders,"full duration, common mono band",-51.033,1,1,0,1
+db-4a3f970fcc-1,db-4a3f970fcc,holdout,kick displaced,"full duration, stereo",-27.241,1,1,0,1
+db-4a3f970fcc-2,db-4a3f970fcc,holdout,two faders,"full duration, common mono band",-50.88,1,1,0,1
+db-4ad24e6ab0-1,db-4ad24e6ab0,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-4ad24e6ab0-2,db-4ad24e6ab0,development,voice loud,"full duration, common mono band",-50.887,1,1,0,1
+db-4be6f17daf-1,db-4be6f17daf,holdout,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-4be6f17daf-2,db-4be6f17daf,holdout,voice loud,"full duration, common mono band",-50.968,1,1,0,1
+db-4ee792d987-1,db-4ee792d987,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-4ee792d987-2,db-4ee792d987,development,voice quiet,"full duration, common mono band",-50.914,1,1,0,1
+db-575da5dd3d-1,db-575da5dd3d,holdout,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-575da5dd3d-2,db-575da5dd3d,holdout,clean,"full duration, common mono band",-50.904,1,1,0,1
+db-5f20f94d8b-1,db-5f20f94d8b,holdout,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-5f20f94d8b-2,db-5f20f94d8b,holdout,voice quiet,"full duration, common mono band",-50.804,1,1,0,1
+db-60b88bdb11-1,db-60b88bdb11,development,kick displaced,"full duration, stereo",-25.173,1,1,0,1
+db-60b88bdb11-2,db-60b88bdb11,development,two faders,"full duration, common mono band",-51.029,1,1,0,1
+db-60e9fd92b4-1,db-60e9fd92b4,holdout,unsupported vocal filtering,"full duration, stereo",-4.887,0,0,0,
+db-60e9fd92b4-2,db-60e9fd92b4,holdout,bass loud,"full duration, common mono band",-50.484,1,1,0,1
+db-61abc16f7e-1,db-61abc16f7e,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-61abc16f7e-2,db-61abc16f7e,development,kick displaced,"full duration, common mono band",-50.893,1,1,0,1
+db-6210a49e70-1,db-6210a49e70,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-6210a49e70-2,db-6210a49e70,development,bass quiet,"full duration, common mono band",-51.002,1,1,0,1
+db-6381eae8d6-1,db-6381eae8d6,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-6381eae8d6-2,db-6381eae8d6,development,kick displaced,"full duration, common mono band",-26.233,1,1,0,1
+db-65303357a1-1,db-65303357a1,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-65303357a1-2,db-65303357a1,development,bass quiet,"full duration, common mono band",-50.742,1,1,0,1
+db-66d51033bd-1,db-66d51033bd,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-66d51033bd-2,db-66d51033bd,development,unsupported vocal filtering,"full duration, common mono band",-6.123,0,0,0,
+db-69c615b479-1,db-69c615b479,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-69c615b479-2,db-69c615b479,development,kick displaced,"full duration, common mono band",-22.11,1,0,1,0
+db-6aee8c1604-1,db-6aee8c1604,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-6aee8c1604-2,db-6aee8c1604,development,bass quiet,"full duration, common mono band",-51.013,1,1,0,1
+db-6bbc63b179-1,db-6bbc63b179,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-6bbc63b179-2,db-6bbc63b179,development,clean,"full duration, common mono band",-50.669,1,1,0,1
+db-6d8b6549f4-1,db-6d8b6549f4,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-6d8b6549f4-2,db-6d8b6549f4,development,kick displaced,"full duration, common mono band",-50.806,1,1,0,1
+db-6fa19eaed8-1,db-6fa19eaed8,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-6fa19eaed8-2,db-6fa19eaed8,development,clean,"full duration, common mono band",-50.972,1,1,0,1
+db-71a98d569c-1,db-71a98d569c,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-71a98d569c-2,db-71a98d569c,development,voice quiet,"full duration, common mono band",-50.969,1,1,0,1
+db-722b2570ca-1,db-722b2570ca,holdout,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-722b2570ca-2,db-722b2570ca,holdout,bass quiet,"full duration, common mono band",-51.058,1,1,0,1
+db-72b26b2847-1,db-72b26b2847,holdout,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-72b26b2847-2,db-72b26b2847,holdout,bass quiet,"full duration, common mono band",-51.04,1,1,0,1
+db-731eb26433-1,db-731eb26433,holdout,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-731eb26433-2,db-731eb26433,holdout,voice quiet,"full duration, common mono band",-51.073,1,1,0,1
+db-75669eb047-1,db-75669eb047,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-75669eb047-2,db-75669eb047,development,voice loud,"full duration, common mono band",-50.825,1,1,0,1
+db-7750f2c5bd-1,db-7750f2c5bd,holdout,kick displaced,"full duration, stereo",-140.0,1,1,0,1
+db-7750f2c5bd-2,db-7750f2c5bd,holdout,two faders,"full duration, common mono band",-50.979,1,1,0,1
+db-793ca91603-1,db-793ca91603,development,unsupported vocal filtering,"full duration, stereo",-5.931,0,0,0,
+db-793ca91603-2,db-793ca91603,development,bass loud,"full duration, common mono band",-50.858,1,1,0,1
+db-7ad0d0b392-1,db-7ad0d0b392,holdout,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-7ad0d0b392-2,db-7ad0d0b392,holdout,unsupported vocal filtering,"full duration, common mono band",-11.24,0,0,0,
+db-7b22613915-1,db-7b22613915,holdout,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-7b22613915-2,db-7b22613915,holdout,clean,"full duration, common mono band",-50.942,1,1,0,1
+db-7b92b9a2c6-1,db-7b92b9a2c6,development,unsupported vocal filtering,"full duration, stereo",-5.941,0,0,0,
+db-7b92b9a2c6-2,db-7b92b9a2c6,development,bass loud,"full duration, common mono band",-50.869,1,1,0,1
+db-7d0a98a32b-1,db-7d0a98a32b,holdout,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-7d0a98a32b-2,db-7d0a98a32b,holdout,voice loud,"full duration, common mono band",-50.96,1,1,0,1
+db-7d61eedcc4-1,db-7d61eedcc4,development,unsupported vocal filtering,"full duration, stereo",-8.669,0,0,0,
+db-7d61eedcc4-2,db-7d61eedcc4,development,bass loud,"full duration, common mono band",-50.885,1,1,0,1
+db-80f87bb428-1,db-80f87bb428,holdout,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-80f87bb428-2,db-80f87bb428,holdout,unsupported vocal filtering,"full duration, common mono band",-4.797,0,0,0,
+db-8125261f3d-1,db-8125261f3d,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-8125261f3d-2,db-8125261f3d,development,bass quiet,"full duration, common mono band",-51.0,1,1,0,1
+db-840a4619ee-1,db-840a4619ee,holdout,unsupported vocal filtering,"full duration, stereo",-19.808,0,0,0,
+db-840a4619ee-2,db-840a4619ee,holdout,bass loud,"full duration, common mono band",-51.091,1,1,0,1
+db-846c90d06d-1,db-846c90d06d,development,kick displaced,"full duration, stereo",-140.0,1,1,0,1
+db-846c90d06d-2,db-846c90d06d,development,two faders,"full duration, common mono band",-51.074,1,1,0,1
+db-854e2b923a-1,db-854e2b923a,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-854e2b923a-2,db-854e2b923a,development,voice loud,"full duration, common mono band",-50.698,1,1,0,1
+db-8a49ac7af6-1,db-8a49ac7af6,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-8a49ac7af6-2,db-8a49ac7af6,development,bass quiet,"full duration, common mono band",-51.037,1,1,0,1
+db-8a898b96c9-1,db-8a898b96c9,development,unsupported vocal filtering,"full duration, stereo",-6.293,0,0,0,
+db-8a898b96c9-2,db-8a898b96c9,development,bass loud,"full duration, common mono band",-50.874,1,1,0,1
+db-962efe2efd-1,db-962efe2efd,holdout,unsupported vocal filtering,"full duration, stereo",-16.465,0,0,0,
+db-962efe2efd-2,db-962efe2efd,holdout,bass loud,"full duration, common mono band",-51.027,1,1,0,1
+db-9778cfb23d-1,db-9778cfb23d,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-9778cfb23d-2,db-9778cfb23d,development,voice quiet,"full duration, common mono band",-50.258,1,1,0,1
+db-9d0201ae31-1,db-9d0201ae31,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-9d0201ae31-2,db-9d0201ae31,development,kick displaced,"full duration, common mono band",-26.9,1,1,0,1
+db-9d13ccd910-1,db-9d13ccd910,holdout,kick displaced,"full duration, stereo",-23.164,1,0,1,0
+db-9d13ccd910-2,db-9d13ccd910,holdout,two faders,"full duration, common mono band",-51.025,1,1,0,1
+db-a26054d28e-1,db-a26054d28e,holdout,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-a26054d28e-2,db-a26054d28e,holdout,bass quiet,"full duration, common mono band",-50.861,1,1,0,1
+db-a4d0beb9ad-1,db-a4d0beb9ad,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-a4d0beb9ad-2,db-a4d0beb9ad,development,unsupported vocal filtering,"full duration, common mono band",-49.783,1,1,0,
+db-a4d0cc6046-1,db-a4d0cc6046,development,kick displaced,"full duration, stereo",-25.683,1,1,0,1
+db-a4d0cc6046-2,db-a4d0cc6046,development,two faders,"full duration, common mono band",-51.057,1,1,0,1
+db-a5624fcaf3-1,db-a5624fcaf3,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-a5624fcaf3-2,db-a5624fcaf3,development,kick displaced,"full duration, common mono band",-26.393,1,1,0,1
+db-a866d6b373-1,db-a866d6b373,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-a866d6b373-2,db-a866d6b373,development,voice loud,"full duration, common mono band",-50.837,1,1,0,1
+db-aa2c3ccda0-1,db-aa2c3ccda0,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-aa2c3ccda0-2,db-aa2c3ccda0,development,clean,"full duration, common mono band",-51.024,1,1,0,1
+db-aacd18297e-1,db-aacd18297e,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-aacd18297e-2,db-aacd18297e,development,bass quiet,"full duration, common mono band",-51.011,1,1,0,1
+db-ae5db34e4d-1,db-ae5db34e4d,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-ae5db34e4d-2,db-ae5db34e4d,development,kick displaced,"full duration, common mono band",-51.036,1,1,0,1
+db-b0505fd97a-1,db-b0505fd97a,holdout,clean,"full duration, stereo",-140.0,1,1,0,1
+db-b0505fd97a-2,db-b0505fd97a,holdout,kick displaced,"full duration, common mono band",-50.786,1,1,0,1
+db-b52457ab5c-1,db-b52457ab5c,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-b52457ab5c-2,db-b52457ab5c,development,unsupported vocal filtering,"full duration, common mono band",-14.125,0,0,0,
+db-bf07a95347-1,db-bf07a95347,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-bf07a95347-2,db-bf07a95347,development,bass quiet,"full duration, common mono band",-50.83,1,1,0,1
+db-c2c6e1e224-1,db-c2c6e1e224,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-c2c6e1e224-2,db-c2c6e1e224,development,voice loud,"full duration, common mono band",-50.634,1,1,0,1
+db-c3eac02720-1,db-c3eac02720,holdout,unsupported vocal filtering,"full duration, stereo",-8.004,0,0,0,
+db-c3eac02720-2,db-c3eac02720,holdout,bass loud,"full duration, common mono band",-50.722,1,1,0,1
+db-c44e204b5b-1,db-c44e204b5b,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-c44e204b5b-2,db-c44e204b5b,development,voice quiet,"full duration, common mono band",-50.826,1,1,0,1
+db-c4bd14ee1a-1,db-c4bd14ee1a,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-c4bd14ee1a-2,db-c4bd14ee1a,development,bass quiet,"full duration, common mono band",-51.039,1,1,0,1
+db-c4d5f8988e-1,db-c4d5f8988e,development,unsupported vocal filtering,"full duration, stereo",-8.534,0,0,0,
+db-c4d5f8988e-2,db-c4d5f8988e,development,bass loud,"full duration, common mono band",-50.789,1,1,0,1
+db-ca51b0f6c8-1,db-ca51b0f6c8,holdout,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-ca51b0f6c8-2,db-ca51b0f6c8,holdout,voice loud,"full duration, common mono band",-50.977,1,1,0,1
+db-cb0967e7f9-1,db-cb0967e7f9,development,two faders,"full duration, stereo",-140.0,1,1,0,1
+db-cb0967e7f9-2,db-cb0967e7f9,development,voice quiet,"full duration, common mono band",-50.733,1,1,0,1
+db-cd8315a1cf-1,db-cd8315a1cf,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-cd8315a1cf-2,db-cd8315a1cf,development,clean,"full duration, common mono band",-50.781,1,1,0,1
+db-d1eb7ac52d-1,db-d1eb7ac52d,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-d1eb7ac52d-2,db-d1eb7ac52d,development,unsupported vocal filtering,"full duration, common mono band",-12.151,0,0,0,
+db-d399d76e90-1,db-d399d76e90,holdout,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-d399d76e90-2,db-d399d76e90,holdout,bass quiet,"full duration, common mono band",-50.921,1,1,0,1
+db-d4eceac4b2-1,db-d4eceac4b2,holdout,clean,"full duration, stereo",-140.0,1,1,0,1
+db-d4eceac4b2-2,db-d4eceac4b2,holdout,kick displaced,"full duration, common mono band",-23.488,1,0,1,1
+db-db5b70aaac-1,db-db5b70aaac,holdout,clean,"full duration, stereo",-140.0,1,1,0,1
+db-db5b70aaac-2,db-db5b70aaac,holdout,kick displaced,"full duration, common mono band",-28.308,1,1,0,1
+db-dbed65ad69-1,db-dbed65ad69,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-dbed65ad69-2,db-dbed65ad69,development,voice loud,"full duration, common mono band",-50.813,1,1,0,1
+db-e171962b47-1,db-e171962b47,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-e171962b47-2,db-e171962b47,development,voice loud,"full duration, common mono band",-50.883,1,1,0,1
+db-ea97eb571f-1,db-ea97eb571f,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-ea97eb571f-2,db-ea97eb571f,development,voice loud,"full duration, common mono band",-51.035,1,1,0,1
+db-ef098e5b5b-1,db-ef098e5b5b,development,bass loud,"full duration, stereo",-140.0,1,1,0,1
+db-ef098e5b5b-2,db-ef098e5b5b,development,bass quiet,"full duration, common mono band",-50.932,1,1,0,1
+db-f58f8e536c-1,db-f58f8e536c,development,bass quiet,"full duration, stereo",-140.0,1,1,0,1
+db-f58f8e536c-2,db-f58f8e536c,development,clean,"full duration, common mono band",-50.845,1,1,0,1
+db-f5fccfcddd-1,db-f5fccfcddd,development,voice quiet,"full duration, stereo",-140.0,1,1,0,1
+db-f5fccfcddd-2,db-f5fccfcddd,development,voice loud,"full duration, common mono band",-51.004,1,1,0,1
+db-f6e00ff6f5-1,db-f6e00ff6f5,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-f6e00ff6f5-2,db-f6e00ff6f5,development,kick displaced,"full duration, common mono band",-50.697,1,1,0,1
+db-f8332ddc73-1,db-f8332ddc73,development,unsupported vocal filtering,"full duration, stereo",-8.908,0,0,0,
+db-f8332ddc73-2,db-f8332ddc73,development,bass loud,"full duration, common mono band",-51.016,1,1,0,1
+db-fc0c1b56c2-1,db-fc0c1b56c2,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-fc0c1b56c2-2,db-fc0c1b56c2,development,unsupported vocal filtering,"full duration, common mono band",-12.154,0,0,0,
+db-fd5ed4fc3e-1,db-fd5ed4fc3e,development,voice loud,"full duration, stereo",-140.0,1,1,0,1
+db-fd5ed4fc3e-2,db-fd5ed4fc3e,development,unsupported vocal filtering,"full duration, common mono band",-12.508,0,0,0,
+db-fe695bfce2-1,db-fe695bfce2,development,unsupported vocal filtering,"full duration, stereo",-7.286,0,0,0,
+db-fe695bfce2-2,db-fe695bfce2,development,bass loud,"full duration, common mono band",-50.987,1,1,0,1
+db-ffa1258ccd-1,db-ffa1258ccd,development,clean,"full duration, stereo",-140.0,1,1,0,1
+db-ffa1258ccd-2,db-ffa1258ccd,development,kick displaced,"full duration, common mono band",-50.701,1,1,0,1

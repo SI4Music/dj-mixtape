@@ -1,0 +1,31 @@
+{
+  "technical_issues": [],
+  "clock_and_arrangement_flags": [
+    "check missing beats or meter changes",
+    "extrapolated intro or tail"
+  ],
+  "hook_residual": 0.614246,
+  "vocal_weighted_upper_drums_delta_db": -0.3738,
+  "unresolved_roots": 7,
+  "returns": [
+    {
+      "second": 99.06,
+      "two_bar_rms_change_db": 3.976
+    },
+    {
+      "second": 159.76,
+      "two_bar_rms_change_db": 4.385
+    },
+    {
+      "second": 197.32,
+      "two_bar_rms_change_db": 5.028
+    },
+    {
+      "second": 236.38,
+      "two_bar_rms_change_db": 3.607
+    }
+  ],
+  "listen": [],
+  "status": "review cues",
+  "listener_preference": "unmeasured"
+}

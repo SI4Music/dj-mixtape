@@ -1,0 +1,16 @@
+{
+  "frames": 8888405,
+  "gain_db": -0.010000000000001563,
+  "max_sum_error_pcm24": 2,
+  "stems": [
+    "01-vocal-estimate",
+    "02-edited-accompaniment",
+    "03-transcribed-upper-line",
+    "04-authored-fx"
+  ],
+  "master_meters": {
+    "lufs_i": -20.48,
+    "true_peak_dbtp": -2.36,
+    "lra_lu": 8.4
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "sections": [
+    [
+      0,
+      "rest"
+    ],
+    [
+      8,
+      "verse"
+    ],
+    [
+      20,
+      "space"
+    ],
+    [
+      24,
+      "verse"
+    ],
+    [
+      38,
+      "rise"
+    ],
+    [
+      40,
+      "crest"
+    ],
+    [
+      44,
+      "answer"
+    ],
+    [
+      52,
+      "verse"
+    ],
+    [
+      78,
+      "rise"
+    ],
+    [
+      80,
+      "call"
+    ],
+    [
+      84,
+      "answer"
+    ],
+    [
+      92,
+      "verse"
+    ],
+    [
+      96,
+      "space"
+    ],
+    [
+      97,
+      "rest"
+    ],
+    [
+      101,
+      "air"
+    ],
+    [
+      104,
+      "verse"
+    ],
+    [
+      110,
+      "rise"
+    ],
+    [
+      112,
+      "call"
+    ],
+    [
+      116,
+      "crest"
+    ],
+    [
+      124,
+      "verse"
+    ],
+    [
+      125,
+      "rest"
+    ]
+  ],
+  "cuts": [
+    [
+      39,
+      11.75
+    ],
+    [
+      43,
+      12
+    ],
+    [
+      79,
+      11.75
+    ],
+    [
+      83,
+      12
+    ],
+    [
+      103,
+      13.75
+    ],
+    [
+      111,
+      11.75
+    ],
+    [
+      115,
+      12
+    ]
+  ],
+  "statements": [
+    {
+      "lane": "pluck",
+      "bar": 7,
+      "slots": [
+        0.0,
+        1.0,
+        5.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 3.25,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "pluck",
+      "bar": 19,
+      "slots": [
+        9.5,
+        10.5,
+        14.5
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 1.45,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "pluck",
+      "bar": 35,
+      "slots": [
+        5.5,
+        7.25,
+        12.75
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.2,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "sub",
+      "bar": 51,
+      "slots": [
+        5.0,
+        6.5,
+        12.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": -2,
+      "gain": 0.86,
+      "end": 3.25,
+      "reason": "Let the 808 carry the cell in place of its stock notes"
+    },
+    {
+      "lane": "pluck",
+      "bar": 59,
+      "slots": [
+        0.0,
+        1.75,
+        7.25
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "sub",
+      "bar": 91,
+      "slots": [
+        5.0,
+        6.5,
+        12.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": -2,
+      "gain": 0.86,
+      "end": 3.25,
+      "reason": "Let the 808 carry the cell in place of its stock notes"
+    },
+    {
+      "lane": "pluck",
+      "bar": 97,
+      "slots": [
+        7.0,
+        8.75,
+        14.25
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 1.7,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "sub",
+      "bar": 123,
+      "slots": [
+        5.0,
+        6.5,
+        12.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": -2,
+      "gain": 0.86,
+      "end": 3.25,
+      "reason": "Let the 808 carry the cell in place of its stock notes"
+    },
+    {
+      "lane": "pluck",
+      "bar": 129,
+      "slots": [
+        1.5,
+        3.0,
+        8.5,
+        11.5,
+        14.5
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 1.45,
+      "reason": "Bring the full cell back at a broader pace"
+    }
+  ],
+  "strings": [
+    [
+      84,
+      88,
+      0.53
+    ],
+    [
+      116,
+      120,
+      0.72
+    ]
+  ],
+  "brief": "3a3d5961125a4c32604082ce310b63e46118eebf98824d0f94ae7f3092401825"
+}

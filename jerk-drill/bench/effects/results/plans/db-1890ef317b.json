@@ -1,0 +1,243 @@
+{
+  "schema": "drill-fx-1",
+  "inputs": {
+    "brief": "2f46ebc522da7d178fc7e129c7d6247587edf0f7b91666cea0ddf09fa2ebc5ad",
+    "master": "a4acc900cd804316313432bc3d2858f15c35e7c17a8d4e9b486b8ca05c631841",
+    "stems": {
+      "lead": "05cba93930d6dba39b7db864c52e6cc103037ca3fac6dcc01c4a17688d62924d",
+      "music": "bdcf60b285731a4ed6ff9d909f19475ff5dfcda1605fbe9c01baf01adcc58fff",
+      "motif": "1140d3712a36cb737c7394988f612f5a91ab9885c0610c5925cf84e9fc869805",
+      "sends": "35206f6dba239e4bd41ea124d94ea93a0f1d22338a68c5d3aa16e6d8b488182d",
+      "kick": "6eb88763e3bab98d48ce520ffad1e11b8a68921f8098d401f7393fe865724194",
+      "sub": "2f3588a3932824381a019415f3343b1d6068deea467912176fae65cc579deae4",
+      "drums": "3e03fff81318d389e473b17d2a87934698897aa0973fc262dfb132f47eea51e5"
+    },
+    "bank": "d19f37719a6c4f23e99a5fd17731787c58ceb6fefa56e219639257141d97d699"
+  },
+  "version": "edit",
+  "seed": 401,
+  "intent": "Keep the pickup, vary the return, let the lead finish each word.",
+  "guard_db": 14.0,
+  "old_send_db": -3.0,
+  "events": [
+    {
+      "kind": "throw",
+      "at": 12.275,
+      "seconds": 0.665,
+      "beat_s": 0.415,
+      "bar": 7,
+      "db": -13,
+      "pan": 0.46,
+      "reason": "Return only the last voiced slice",
+      "seed": 125260198,
+      "source_s": 12.04,
+      "variant": 0,
+      "id": "cue-001"
+    },
+    {
+      "kind": "rake",
+      "at": 25.635,
+      "seconds": 0.345,
+      "beat_s": 0.41,
+      "bar": 15,
+      "db": -13,
+      "pan": -0.34,
+      "reason": "Punctuate a short breath",
+      "seed": 1497830054,
+      "variant": 1,
+      "asset": "latch",
+      "id": "cue-002"
+    },
+    {
+      "kind": "reverse",
+      "at": 41.706,
+      "seconds": 0.761,
+      "beat_s": 0.41,
+      "bar": 25,
+      "db": -12,
+      "pan": 0.34,
+      "reason": "Move the suppressed effect to an earlier opening",
+      "seed": 1489024145,
+      "source_s": 43.35,
+      "id": "cue-003"
+    },
+    {
+      "kind": "pull",
+      "at": 42.7925,
+      "seconds": 0.3075,
+      "beat_s": 0.41,
+      "bar": 25,
+      "db": -8,
+      "pan": 0,
+      "reason": "Thin the backing before the downbeat",
+      "seed": 922900161,
+      "arrival": 43.1,
+      "id": "cue-004"
+    },
+    {
+      "kind": "throw",
+      "at": 68.59,
+      "seconds": 0.85075,
+      "beat_s": 0.415,
+      "bar": 41,
+      "db": -13,
+      "pan": 0.46,
+      "reason": "Return only the last voiced slice",
+      "seed": 1835057581,
+      "source_s": 68.25,
+      "variant": 0,
+      "id": "cue-005"
+    },
+    {
+      "kind": "throw",
+      "at": 78.3375,
+      "seconds": 0.8405,
+      "beat_s": 0.41,
+      "bar": 47,
+      "db": -13,
+      "pan": -0.46,
+      "reason": "Return only the last voiced slice",
+      "seed": 1092495811,
+      "source_s": 78.02,
+      "variant": 1,
+      "id": "cue-006"
+    },
+    {
+      "kind": "throw",
+      "at": 88.20625,
+      "seconds": 0.49375,
+      "beat_s": 0.415,
+      "bar": 53,
+      "db": -13,
+      "pan": 0.46,
+      "reason": "Return only the last voiced slice",
+      "seed": 1957200639,
+      "source_s": 88.01,
+      "variant": 0,
+      "id": "cue-007"
+    },
+    {
+      "kind": "reverse",
+      "at": 102.6285,
+      "seconds": 0.761,
+      "beat_s": 0.41,
+      "bar": 62,
+      "db": -12,
+      "pan": -0.34,
+      "reason": "Move the suppressed effect to an earlier opening",
+      "seed": 825978997,
+      "source_s": 104.07,
+      "id": "cue-008"
+    },
+    {
+      "kind": "pull",
+      "at": 103.305,
+      "seconds": 0.615,
+      "beat_s": 0.41,
+      "bar": 62,
+      "db": -14,
+      "pan": 0,
+      "reason": "Thin the backing before the downbeat",
+      "seed": 447102255,
+      "arrival": 103.92,
+      "id": "cue-009"
+    },
+    {
+      "kind": "rake",
+      "at": 103.5018,
+      "seconds": 0.3772,
+      "beat_s": 0.41,
+      "bar": 62,
+      "db": -10,
+      "pan": 0.35,
+      "reason": "Displaced reply before the missing beat",
+      "seed": 2040422235,
+      "variant": 1,
+      "asset": "coins",
+      "id": "cue-010",
+      "bypass": true
+    },
+    {
+      "kind": "throw",
+      "at": 118.5125,
+      "seconds": 0.85075,
+      "beat_s": 0.415,
+      "bar": 71,
+      "db": -13,
+      "pan": -0.46,
+      "reason": "Return only the last voiced slice",
+      "seed": 402425833,
+      "source_s": 118.25,
+      "variant": 1,
+      "id": "cue-011"
+    },
+    {
+      "kind": "rake",
+      "at": 133.6225,
+      "seconds": 0.2575,
+      "beat_s": 0.41,
+      "bar": 81,
+      "db": -13,
+      "pan": 0.34,
+      "reason": "Punctuate a short breath",
+      "seed": 1273888294,
+      "variant": 0,
+      "asset": "coins",
+      "id": "cue-012"
+    },
+    {
+      "kind": "rake",
+      "at": 151.2925,
+      "seconds": 0.2275,
+      "beat_s": 0.41,
+      "bar": 91,
+      "db": -13,
+      "pan": -0.34,
+      "reason": "Punctuate a short breath",
+      "seed": 1157543212,
+      "variant": 1,
+      "asset": "latch",
+      "id": "cue-013"
+    }
+  ],
+  "abstentions": [],
+  "analysis": {
+    "voice_rms": 0.123363,
+    "openings": 14,
+    "hook_bars": [
+      26,
+      63
+    ],
+    "clock_flags": []
+  },
+  "changes": [
+    {
+      "id": "cue-003",
+      "kind": "reverse",
+      "action": "moved",
+      "original_s": 42.321,
+      "after_s": 41.706,
+      "guard_before_db": -10.501,
+      "guard_after_db": -4.157
+    },
+    {
+      "id": "cue-008",
+      "kind": "reverse",
+      "action": "moved",
+      "original_s": 103.141,
+      "after_s": 102.6285,
+      "guard_before_db": -11.132,
+      "guard_after_db": -5.788
+    },
+    {
+      "id": "cue-010",
+      "kind": "rake",
+      "action": "bypassed",
+      "original_s": 103.5018,
+      "after_s": null,
+      "guard_before_db": -13.481,
+      "guard_after_db": null
+    }
+  ],
+  "parent_sha256": "c73ec1422b077dfac107f4b3144e5b2f82a125feae5e84a5a9d7f8cc3ad523d3"
+}

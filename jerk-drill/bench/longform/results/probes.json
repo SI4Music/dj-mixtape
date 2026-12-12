@@ -1,0 +1,76 @@
+{
+  "items": 86,
+  "melodies": 30,
+  "responses": 2049,
+  "groups": {
+    "all": {
+      "listeners": 24,
+      "distance": [
+        0.39908,
+        0.20643,
+        0.5895
+      ],
+      "pop_prior": [
+        0.58029,
+        0.41337,
+        0.7078
+      ],
+      "published_probability_bits": [
+        0.74179,
+        0.60618,
+        0.83803
+      ],
+      "pop_minus_distance": [
+        0.18121,
+        -0.02319,
+        0.3966
+      ]
+    },
+    "A": {
+      "listeners": 12,
+      "distance": [
+        0.42626,
+        0.24023,
+        0.59662
+      ],
+      "pop_prior": [
+        0.48584,
+        0.28825,
+        0.64572
+      ],
+      "published_probability_bits": [
+        0.5729,
+        0.38825,
+        0.71764
+      ],
+      "pop_minus_distance": [
+        0.05958,
+        -0.14254,
+        0.26145
+      ]
+    },
+    "C": {
+      "listeners": 12,
+      "distance": [
+        0.36322,
+        0.1539,
+        0.55669
+      ],
+      "pop_prior": [
+        0.57975,
+        0.41835,
+        0.70312
+      ],
+      "published_probability_bits": [
+        0.75714,
+        0.6506,
+        0.83999
+      ],
+      "pop_minus_distance": [
+        0.21652,
+        0.02574,
+        0.43196
+      ]
+    }
+  }
+}

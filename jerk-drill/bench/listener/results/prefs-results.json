@@ -1,0 +1,100 @@
+{
+  "matched": 208,
+  "audio": 420,
+  "musicality": {
+    "n": 185,
+    "workers": 9,
+    "CE": {
+      "accuracy": 0.65946,
+      "interval": [
+        0.61486,
+        0.6963
+      ]
+    },
+    "PQ": {
+      "accuracy": 0.58919,
+      "interval": [
+        0.53704,
+        0.62759
+      ]
+    },
+    "PC": {
+      "accuracy": 0.48649,
+      "interval": [
+        0.43902,
+        0.52486
+      ]
+    },
+    "CU": {
+      "accuracy": 0.66486,
+      "interval": [
+        0.60638,
+        0.70518
+      ]
+    }
+  },
+  "fidelity": {
+    "n": 166,
+    "workers": 9,
+    "CE": {
+      "accuracy": 0.56024,
+      "interval": [
+        0.50968,
+        0.63248
+      ]
+    },
+    "PQ": {
+      "accuracy": 0.59639,
+      "interval": [
+        0.56291,
+        0.64801
+      ]
+    },
+    "PC": {
+      "accuracy": 0.41566,
+      "interval": [
+        0.35193,
+        0.5
+      ]
+    },
+    "CU": {
+      "accuracy": 0.58434,
+      "interval": [
+        0.53289,
+        0.64616
+      ]
+    }
+  },
+  "opposed": {
+    "n": 48,
+    "workers": 9,
+    "CE": {
+      "accuracy": 0.64583,
+      "interval": [
+        0.48273,
+        0.74468
+      ]
+    },
+    "PQ": {
+      "accuracy": 0.45833,
+      "interval": [
+        0.27586,
+        0.561
+      ]
+    },
+    "PC": {
+      "accuracy": 0.5625,
+      "interval": [
+        0.38775,
+        0.73913
+      ]
+    },
+    "CU": {
+      "accuracy": 0.60417,
+      "interval": [
+        0.35482,
+        0.7206
+      ]
+    }
+  }
+}

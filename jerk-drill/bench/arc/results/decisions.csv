@@ -1,0 +1,11 @@
+work,id,current,status,selected,provisional,final_current,final_lift,lift_direction,delay_direction,suspension_ms,kick_checks,shifted_false_accepts,new_replies,listener_votes
+Thành Đô,db-ef80c14546,F,hold,current,lift,-0.3949,-0.3746,False,True,700.0,3,0,3,0
+Chúc Phúc Cho Em,db-6bbc63b179,G,hold,current,suspension,-0.0155,0.0307,True,True,720.0,3,0,4,0
+Viva La Vida,db-087f81441a,G,hold,current,suspension,0.5414,0.5679,True,True,870.0,3,0,0,0
+The Perfect Pair,db-1890ef317b,G,ineligible,current,,,,,,,,,,
+Vết Thương,db-24c38e8e70,D,hold,current,suspension,0.4083,0.4197,True,True,710.0,3,0,2,0
+Lo Người Ướt Áo,db-2b648888e9,G,hold,current,current,0.446,0.4523,True,True,640.0,2,0,2,0
+LAVIEM,db-61abc16f7e,G,hold,current,current,0.2006,0.2295,True,True,830.0,3,0,0,0
+Thương Nhau Đến Thế,db-731eb26433,G,hold,current,lift,0.5549,0.5666,True,True,730.0,3,0,2,0
+Sự Thật Đã Bỏ Quên,db-9d0201ae31,G,hold,current,suspension,0.3807,0.4135,True,True,666.64,3,0,2,0
+Zeehale Muskin,db-f6e00ff6f5,G,hold,current,suspension,-0.2103,-0.0971,False,True,890.0,3,0,0,0

@@ -1,0 +1,480 @@
+{
+  "study": "f33788ed673611e40db70fad332030297a7ba9c14c23f71683ab480c2172e1ef",
+  "primary": "fit / change_minus_repeat",
+  "included": 0,
+  "excluded": {},
+  "cells": {
+    "00": {
+      "n": 0,
+      "means": null
+    },
+    "01": {
+      "n": 0,
+      "means": null
+    },
+    "02": {
+      "n": 0,
+      "means": null
+    },
+    "10": {
+      "n": 0,
+      "means": null
+    },
+    "11": {
+      "n": 0,
+      "means": null
+    },
+    "12": {
+      "n": 0,
+      "means": null
+    },
+    "20": {
+      "n": 0,
+      "means": null
+    },
+    "21": {
+      "n": 0,
+      "means": null
+    },
+    "22": {
+      "n": 0,
+      "means": null
+    },
+    "30": {
+      "n": 0,
+      "means": null
+    },
+    "31": {
+      "n": 0,
+      "means": null
+    },
+    "32": {
+      "n": 0,
+      "means": null
+    },
+    "40": {
+      "n": 0,
+      "means": null
+    },
+    "41": {
+      "n": 0,
+      "means": null
+    },
+    "42": {
+      "n": 0,
+      "means": null
+    }
+  },
+  "contrasts": {
+    "change_minus_repeat": {
+      "missing": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "change_minus_space": {
+      "missing": [
+        "01",
+        "02",
+        "10",
+        "12"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "repeat_minus_space": {
+      "missing": [
+        "00",
+        "02",
+        "11",
+        "12"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "change_gain_over_short": {
+      "missing": [
+        "01",
+        "02",
+        "10",
+        "12",
+        "20",
+        "21",
+        "22"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "any_reply_gain_over_short": {
+      "missing": [
+        "00",
+        "01",
+        "02",
+        "10",
+        "11",
+        "12",
+        "20",
+        "21",
+        "22"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "short_end_bias": {
+      "missing": [
+        "20",
+        "21"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "same_answer_0_changed_cue": {
+      "missing": [
+        "00",
+        "10"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "same_answer_1_changed_cue": {
+      "missing": [
+        "01",
+        "11"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "space_cue_difference": {
+      "missing": [
+        "02",
+        "12"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "latest_minus_first_once_each": {
+      "missing": [
+        "30",
+        "31",
+        "40",
+        "41"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "first_cue_match_holding_second": {
+      "missing": [
+        "00",
+        "01",
+        "10",
+        "11",
+        "30",
+        "31",
+        "40",
+        "41"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "second_cue_match_holding_first": {
+      "missing": [
+        "00",
+        "01",
+        "10",
+        "11",
+        "30",
+        "31",
+        "40",
+        "41"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    },
+    "mixed_space_difference": {
+      "missing": [
+        "32",
+        "42"
+      ],
+      "minimum_n": 0,
+      "by_question": {
+        "fit": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "recognition": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "surprise": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "release": {
+          "mean_difference": null,
+          "interval": null
+        },
+        "enjoyment": {
+          "mean_difference": null,
+          "interval": null
+        }
+      }
+    }
+  },
+  "decision": null
+}

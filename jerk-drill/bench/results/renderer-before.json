@@ -1,0 +1,21 @@
+{
+  "plain": {
+    "exit": 0,
+    "seconds": 4.0,
+    "sha256": "651f693e4bd2836562ad75156907ee3e2b7c75cb406f4c3c608a1543b28210b1"
+  },
+  "meter": {
+    "exit": 0,
+    "seconds": 4.0,
+    "sha256": "651f693e4bd2836562ad75156907ee3e2b7c75cb406f4c3c608a1543b28210b1"
+  },
+  "tempo-map": {
+    "exit": 0,
+    "seconds": 4.0,
+    "sha256": "651f693e4bd2836562ad75156907ee3e2b7c75cb406f4c3c608a1543b28210b1"
+  },
+  "raw_audio_argument": {
+    "exit": 2,
+    "message": "render.py: error: the following arguments are required: --plan"
+  }
+}

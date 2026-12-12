@@ -1,0 +1,12 @@
+{
+  "frames": 8888405,
+  "input_sha256": "84068cd03175959dd0f3fa83474255e95362debfd13410596431a64f6d7ebea7",
+  "checkpoint_sha256": "a004b2790d73ffeaa535db458a1a79b539dfdbafbccc31f275d07e632ebd7816",
+  "torchaudio": "2.8.0+cpu",
+  "files": {
+    "drums": "2d62d775922d558227ad188ca47c8a9944320ac757f10c3367bfbe7bdd8b02ce",
+    "bass": "0ae422f975414212e6cae1677e5c6158ba074de00b5862b8bba9faa84eb27c36",
+    "other": "d824c0836b75ab3df0b5b39e1e2ef277e8a6a67ae564e0ddef63d38b462d9928",
+    "vocals": "faece76973506efb6f915897cdcd6b2f31e9e658a991b34b5ed5ecc8cef99157"
+  }
+}

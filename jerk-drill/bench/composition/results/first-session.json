@@ -1,0 +1,411 @@
+{
+  "previous": {
+    "occupied_bars": 180,
+    "unique_patterns": 22,
+    "bass_notes": 374,
+    "glides": 46,
+    "sub_onsets_near_kicks": 361,
+    "crowded_hits": 4,
+    "long_slides": 8,
+    "overlap": 0,
+    "bass_seconds": 106.119,
+    "events_by_lane": {
+      "clap": 22,
+      "hat": 1247,
+      "kick": 436,
+      "snare": 358,
+      "sub": 374,
+      "swell": 4
+    }
+  },
+  "composition": {
+    "occupied_bars": 156,
+    "unique_patterns": 55,
+    "bass_notes": 340,
+    "glides": 64,
+    "sub_onsets_near_kicks": 174,
+    "crowded_hits": 0,
+    "long_slides": 0,
+    "overlap": 0,
+    "bass_seconds": 139.784,
+    "events_by_lane": {
+      "clap": 38,
+      "hat": 1148,
+      "kick": 478,
+      "pluck": 74,
+      "snare": 296,
+      "strings": 89,
+      "sub": 340
+    }
+  },
+  "levels": {
+    "before": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.4,
+      "lra_lu": 5.5
+    },
+    "mix": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.6,
+      "lra_lu": 7.5
+    },
+    "rhythm": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.7,
+      "lra_lu": 7.5
+    },
+    "melody": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.4,
+      "lra_lu": 5.5
+    }
+  },
+  "stems": {
+    "same_lead": true,
+    "relative_rms_db": -132.257
+  },
+  "motives": [
+    {
+      "id": 0,
+      "time": 2.3825,
+      "lane": "pluck",
+      "pitches": [
+        71,
+        74,
+        76,
+        78,
+        79
+      ],
+      "matches_intent": true,
+      "reason": "State the singer’s pickup on a plucked string"
+    },
+    {
+      "id": 1,
+      "time": 5.37375,
+      "lane": "pluck",
+      "pitches": [
+        78,
+        76,
+        74,
+        71
+      ],
+      "matches_intent": true,
+      "reason": "Fold down to B while the bass is absent"
+    },
+    {
+      "id": 2,
+      "time": 10.95,
+      "lane": "pluck",
+      "pitches": [
+        79,
+        78,
+        74,
+        71
+      ],
+      "matches_intent": true,
+      "reason": "Omit E and hold the third of G"
+    },
+    {
+      "id": 3,
+      "time": 15.83,
+      "lane": "pluck",
+      "pitches": [
+        76,
+        74,
+        71
+      ],
+      "matches_intent": true,
+      "reason": "Shorten to three attacks"
+    },
+    {
+      "id": 4,
+      "time": 29.813125,
+      "lane": "pluck",
+      "pitches": [
+        78,
+        76,
+        74
+      ],
+      "matches_intent": true,
+      "reason": "Answer the line before the old vocal chop enters"
+    },
+    {
+      "id": 5,
+      "time": 47.064375,
+      "lane": "pluck",
+      "pitches": [
+        71,
+        74,
+        76,
+        74
+      ],
+      "matches_intent": true,
+      "reason": "Turn back to D before the second verse"
+    },
+    {
+      "id": 6,
+      "time": 58.94,
+      "lane": "pluck",
+      "pitches": [
+        79,
+        78,
+        76,
+        74
+      ],
+      "matches_intent": true,
+      "reason": "End on the fifth of G"
+    },
+    {
+      "id": 7,
+      "time": 68.79,
+      "lane": "sub",
+      "pitches": [
+        35,
+        38,
+        40,
+        42,
+        43
+      ],
+      "matches_intent": true,
+      "reason": "Give the pickup to the 808 before the first unaccompanied call"
+    },
+    {
+      "id": 8,
+      "time": 79.495,
+      "lane": "pluck",
+      "pitches": [
+        78,
+        76,
+        74
+      ],
+      "matches_intent": true,
+      "reason": "Two quick passing tones into D"
+    },
+    {
+      "id": 9,
+      "time": 91.975,
+      "lane": "sub",
+      "pitches": [
+        35,
+        38,
+        40,
+        43
+      ],
+      "matches_intent": true,
+      "reason": "Compress the call into the long held E"
+    },
+    {
+      "id": 10,
+      "time": 112.51625,
+      "lane": "pluck",
+      "pitches": [
+        79,
+        78,
+        76
+      ],
+      "matches_intent": true,
+      "reason": "Play the high descent in the breath"
+    },
+    {
+      "id": 11,
+      "time": 128.325,
+      "lane": "pluck",
+      "pitches": [
+        71,
+        74,
+        78,
+        79
+      ],
+      "matches_intent": true,
+      "reason": "A short refrain between denser lines"
+    },
+    {
+      "id": 12,
+      "time": 138.9925,
+      "lane": "pluck",
+      "pitches": [
+        71,
+        74,
+        76,
+        78,
+        79
+      ],
+      "matches_intent": true,
+      "reason": "Let the notes cross a bar line into the return"
+    },
+    {
+      "id": 13,
+      "time": 158.828125,
+      "lane": "pluck",
+      "pitches": [
+        79,
+        78,
+        76
+      ],
+      "matches_intent": true,
+      "reason": "A descending response on A minor"
+    },
+    {
+      "id": 14,
+      "time": 172.74,
+      "lane": "sub",
+      "pitches": [
+        43,
+        42,
+        38,
+        35
+      ],
+      "matches_intent": true,
+      "reason": "Invert the register of the answer on G"
+    },
+    {
+      "id": 15,
+      "time": 181.87625,
+      "lane": "pluck",
+      "pitches": [
+        79,
+        78,
+        76
+      ],
+      "matches_intent": true,
+      "reason": "Recall the first chorus"
+    },
+    {
+      "id": 16,
+      "time": 184.436875,
+      "lane": "sub",
+      "pitches": [
+        35,
+        38,
+        40,
+        42,
+        43
+      ],
+      "matches_intent": true,
+      "reason": "Restore the five-note ascent before silence"
+    },
+    {
+      "id": 17,
+      "time": 207.62,
+      "lane": "pluck",
+      "pitches": [
+        79,
+        76,
+        74,
+        76
+      ],
+      "matches_intent": true,
+      "reason": "Open the bridge with a wider fall"
+    },
+    {
+      "id": 18,
+      "time": 212.025,
+      "lane": "pluck",
+      "pitches": [
+        59,
+        62,
+        64,
+        67
+      ],
+      "matches_intent": true,
+      "reason": "Light ascending answer over the exposed singer"
+    },
+    {
+      "id": 19,
+      "time": 219.11,
+      "lane": "pluck",
+      "pitches": [
+        67,
+        66,
+        62,
+        59
+      ],
+      "matches_intent": true,
+      "reason": "Echo the opening in the softer register"
+    },
+    {
+      "id": 20,
+      "time": 223.63,
+      "lane": "pluck",
+      "pitches": [
+        71,
+        74,
+        76,
+        78
+      ],
+      "matches_intent": true,
+      "reason": "Stop short of G so the vocal can finish it"
+    },
+    {
+      "id": 21,
+      "time": 230.69,
+      "lane": "sub",
+      "pitches": [
+        35,
+        38,
+        40,
+        42,
+        43
+      ],
+      "matches_intent": true,
+      "reason": "Last low statement in E minor"
+    },
+    {
+      "id": 22,
+      "time": 235.12,
+      "lane": "pluck",
+      "pitches": [
+        73,
+        76,
+        78,
+        81
+      ],
+      "matches_intent": true,
+      "reason": "Answer in the new key, omitting the passing tone"
+    },
+    {
+      "id": 23,
+      "time": 241.305,
+      "lane": "pluck",
+      "pitches": [
+        80,
+        78,
+        76
+      ],
+      "matches_intent": true,
+      "reason": "Resolve to E on the major chord"
+    },
+    {
+      "id": 24,
+      "time": 253.72,
+      "lane": "sub",
+      "pitches": [
+        37,
+        40,
+        42,
+        44,
+        45
+      ],
+      "matches_intent": true,
+      "reason": "End the bass phrase one whole tone higher"
+    },
+    {
+      "id": 25,
+      "time": 264.08,
+      "lane": "pluck",
+      "pitches": [
+        80,
+        78,
+        76
+      ],
+      "matches_intent": true,
+      "reason": "Last pickup before the singer holds F sharp"
+    }
+  ],
+  "clock_flags": [
+    "check missing beats or meter changes",
+    "extrapolated intro or tail"
+  ],
+  "review": [],
+  "listener_status": "unrated"
+}

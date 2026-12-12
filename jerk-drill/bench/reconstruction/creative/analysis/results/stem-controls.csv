@@ -1,0 +1,7 @@
+case,seconds,active_mix_sisdr_db,estimated_vocal_sisdr_db,sisdr_improvement_db,positive_frames,quiet_tp,quiet_fp,quiet_fn,inactive_control_quiet_frames,inactive_control_total_frames,inactive_vocal_over_backing_median_db
+AM Contra - Heart Peripheral.stem,6.803,-3.79,12.5,16.29,252,30,6,1,252,252,-52.38
+Al James - Schoolboy Facination.stem,6.803,-0.88,10.78,11.66,252,56,3,0,252,252,-48.09
+Angels In Amplifiers - I'm Alright.stem,6.803,-2.26,13.2,15.46,252,56,5,0,252,252,-63.79
+Arise - Run Run Run.stem,6.803,-8.44,11.35,19.79,252,41,3,1,252,252,-52.63
+BKS - Bulldozer.stem,6.803,-5.78,7.39,13.17,252,11,19,0,252,252,-64.59
+BKS - Too Much.stem,6.803,-3.08,13.21,16.29,252,38,5,0,252,252,-60.4

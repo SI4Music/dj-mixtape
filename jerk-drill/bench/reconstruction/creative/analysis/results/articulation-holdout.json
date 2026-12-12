@@ -1,0 +1,214 @@
+{
+  "model_sha256": "2c3c1d144bfa61ad236e92e169c13535c880469a12a047d4e73451f2c059a0ec",
+  "protocol": {
+    "register_midi": [
+      79,
+      96
+    ],
+    "salience_threshold": 0.4,
+    "pitch_class_floor": "At least half the baseline count of correct scouting pitch classes.",
+    "selection": "Prefer candidates that strictly improve exact top-note count and strictly reduce surplus frames relative to Score. Within this set, or among all eligible candidates if it is empty, maximize exact multipitch-bin F1, then top-note count, then fewer surplus frames. Ordered tie break: score, short, fundamental, combined.",
+    "holdout": "Choose using the first 18 notes. Freeze the chosen candidate before opening audio from the last 18. Each window spans one note onset to the next, including its trailing rest. The final window ends at the last specified note stop.",
+    "context": "For each phase, decode only the admitted time interval into a 25 s buffer starting at 99 s. Other times contain zero. Match each edition's mono RMS to the reference over the same phase only."
+  },
+  "score_sha256": "cc2676f77ec3a88ad84fa2f9d0d0345896dfdcc5be25ea05d365734ee43e33a8",
+  "choice": "combined",
+  "scout_sha256": "2d2dafe73fcca73fcc7cdd52a830d804e06fee96721f171c6bcf590430beff9b",
+  "holdout": {
+    "start_s": 104.17,
+    "end_s": 109.066,
+    "decoded_inputs": {
+      "release": {
+        "decoded_mono_phase_sha256": "104ea189cebeadc11405815b64d85b72c80b216a20a3bface77c4862b0fd5cb3",
+        "phase_gain_db": 0.0
+      },
+      "score": {
+        "decoded_mono_phase_sha256": "e92fe1df7876c0f49fb427b2d7f36aa98ac2b9b5f1b9f0cba90a2b5dd09c13f5",
+        "phase_gain_db": -2.1608
+      },
+      "combined": {
+        "decoded_mono_phase_sha256": "14ce895dc175db654fe451dae9b692662587a356f79b4482efc9bb4fa9866633",
+        "phase_gain_db": -1.6241
+      }
+    },
+    "scores": {
+      "release": {
+        "frames": 424,
+        "pitch_bins": 18,
+        "mean_abs_error": 0.0,
+        "root_mean_square_error": 0.0,
+        "soft_jaccard": 1.0,
+        "salience_cosine": 1.0,
+        "candidate_over_reference_summed_salience": 1.0,
+        "thresholds": {
+          "0.40": {
+            "release_active_frames": 100,
+            "candidate_active_frames": 100,
+            "jointly_active_frames": 100,
+            "candidate_active_with_reference_below_threshold": 0,
+            "same_top_note_frames": 100,
+            "same_top_note_fraction_of_release_active": 1.0,
+            "same_top_pitch_class_frames": 100,
+            "same_top_pitch_class_fraction_of_release_active": 1.0,
+            "one_octave_high_frames": 0,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 108,
+            "candidate_active_note_bins": 108,
+            "coincident_active_note_bins": 108,
+            "multipitch_bin_f1": 1.0
+          },
+          "0.25": {
+            "release_active_frames": 219,
+            "candidate_active_frames": 219,
+            "jointly_active_frames": 219,
+            "candidate_active_with_reference_below_threshold": 0,
+            "same_top_note_frames": 219,
+            "same_top_note_fraction_of_release_active": 1.0,
+            "same_top_pitch_class_frames": 219,
+            "same_top_pitch_class_fraction_of_release_active": 1.0,
+            "one_octave_high_frames": 0,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 241,
+            "candidate_active_note_bins": 241,
+            "coincident_active_note_bins": 241,
+            "multipitch_bin_f1": 1.0
+          },
+          "0.55": {
+            "release_active_frames": 44,
+            "candidate_active_frames": 44,
+            "jointly_active_frames": 44,
+            "candidate_active_with_reference_below_threshold": 0,
+            "same_top_note_frames": 44,
+            "same_top_note_fraction_of_release_active": 1.0,
+            "same_top_pitch_class_frames": 44,
+            "same_top_pitch_class_fraction_of_release_active": 1.0,
+            "one_octave_high_frames": 0,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 44,
+            "candidate_active_note_bins": 44,
+            "coincident_active_note_bins": 44,
+            "multipitch_bin_f1": 1.0
+          }
+        }
+      },
+      "score": {
+        "frames": 424,
+        "pitch_bins": 18,
+        "mean_abs_error": 0.029414,
+        "root_mean_square_error": 0.088947,
+        "soft_jaccard": 0.78917,
+        "salience_cosine": 0.86667,
+        "candidate_over_reference_summed_salience": 1.11142,
+        "thresholds": {
+          "0.40": {
+            "release_active_frames": 100,
+            "candidate_active_frames": 371,
+            "jointly_active_frames": 95,
+            "candidate_active_with_reference_below_threshold": 276,
+            "same_top_note_frames": 61,
+            "same_top_note_fraction_of_release_active": 0.61,
+            "same_top_pitch_class_frames": 91,
+            "same_top_pitch_class_fraction_of_release_active": 0.91,
+            "one_octave_high_frames": 30,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 108,
+            "candidate_active_note_bins": 378,
+            "coincident_active_note_bins": 66,
+            "multipitch_bin_f1": 0.2716
+          },
+          "0.25": {
+            "release_active_frames": 219,
+            "candidate_active_frames": 419,
+            "jointly_active_frames": 219,
+            "candidate_active_with_reference_below_threshold": 200,
+            "same_top_note_frames": 155,
+            "same_top_note_fraction_of_release_active": 0.70776,
+            "same_top_pitch_class_frames": 206,
+            "same_top_pitch_class_fraction_of_release_active": 0.94064,
+            "one_octave_high_frames": 51,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 241,
+            "candidate_active_note_bins": 470,
+            "coincident_active_note_bins": 183,
+            "multipitch_bin_f1": 0.51477
+          },
+          "0.55": {
+            "release_active_frames": 44,
+            "candidate_active_frames": 244,
+            "jointly_active_frames": 28,
+            "candidate_active_with_reference_below_threshold": 216,
+            "same_top_note_frames": 25,
+            "same_top_note_fraction_of_release_active": 0.56818,
+            "same_top_pitch_class_frames": 28,
+            "same_top_pitch_class_fraction_of_release_active": 0.63636,
+            "one_octave_high_frames": 3,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 44,
+            "candidate_active_note_bins": 244,
+            "coincident_active_note_bins": 25,
+            "multipitch_bin_f1": 0.17361
+          }
+        }
+      },
+      "combined": {
+        "frames": 424,
+        "pitch_bins": 18,
+        "mean_abs_error": 0.018149,
+        "root_mean_square_error": 0.04998,
+        "soft_jaccard": 0.85478,
+        "salience_cosine": 0.92808,
+        "candidate_over_reference_summed_salience": 0.96073,
+        "thresholds": {
+          "0.40": {
+            "release_active_frames": 100,
+            "candidate_active_frames": 96,
+            "jointly_active_frames": 47,
+            "candidate_active_with_reference_below_threshold": 49,
+            "same_top_note_frames": 37,
+            "same_top_note_fraction_of_release_active": 0.37,
+            "same_top_pitch_class_frames": 46,
+            "same_top_pitch_class_fraction_of_release_active": 0.46,
+            "one_octave_high_frames": 9,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 108,
+            "candidate_active_note_bins": 100,
+            "coincident_active_note_bins": 41,
+            "multipitch_bin_f1": 0.39423
+          },
+          "0.25": {
+            "release_active_frames": 219,
+            "candidate_active_frames": 199,
+            "jointly_active_frames": 137,
+            "candidate_active_with_reference_below_threshold": 62,
+            "same_top_note_frames": 112,
+            "same_top_note_fraction_of_release_active": 0.51142,
+            "same_top_pitch_class_frames": 131,
+            "same_top_pitch_class_fraction_of_release_active": 0.59817,
+            "one_octave_high_frames": 19,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 241,
+            "candidate_active_note_bins": 224,
+            "coincident_active_note_bins": 124,
+            "multipitch_bin_f1": 0.53333
+          },
+          "0.55": {
+            "release_active_frames": 44,
+            "candidate_active_frames": 37,
+            "jointly_active_frames": 13,
+            "candidate_active_with_reference_below_threshold": 24,
+            "same_top_note_frames": 13,
+            "same_top_note_fraction_of_release_active": 0.29545,
+            "same_top_pitch_class_frames": 13,
+            "same_top_pitch_class_fraction_of_release_active": 0.29545,
+            "one_octave_high_frames": 0,
+            "one_octave_low_frames": 0,
+            "release_active_note_bins": 44,
+            "candidate_active_note_bins": 37,
+            "coincident_active_note_bins": 13,
+            "multipitch_bin_f1": 0.32099
+          }
+        }
+      }
+    }
+  }
+}

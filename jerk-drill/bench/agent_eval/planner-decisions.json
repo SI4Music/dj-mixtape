@@ -1,0 +1,16 @@
+[
+  {"card":"P16F468","action":"bass_short","reason":"The lead already carries the phrase. Shorten the bass endings near 6.88 and 9.33 s, where the voice enters sharply, and preserve the kick accents."},
+  {"card":"P303AD5","action":"bed","reason":"The lead trails the accompaniment by more than 7 dB at 3.94 and 5.62 s. Try a local accompaniment ride on those words."},
+  {"card":"P64E278","action":"kick","reason":"The lead is well forward across most active frames. The alternative kick positions near 0.71, 8.41 and 12.26 s leave substantially less presence-band vocal energy under those attacks."},
+  {"card":"P67FF13","action":"bed","reason":"The vocal falls about 10 dB behind the bed twice in the middle of this passage. Reduce the accompaniment only at those two timestamps."},
+  {"card":"P697296","action":"bed","reason":"The local margins around 7.60 and 10.84 s are much weaker than the typical line. A short accompaniment dip targets both events."},
+  {"card":"P6E7750","action":"keep","reason":"The lower-percentile lead margin is positive and both flagged accompaniment windows retain almost 5 dB of lead advantage. The timing evidence alone is too weak to justify changing this phrase."},
+  {"card":"P73786D","action":"bed","reason":"The typical vocal margin is already negative and the two flagged words fall below minus 13 dB. Keep the performance intact and reduce the competing accompaniment locally."},
+  {"card":"P74CB56","action":"bass_short","reason":"The vocal rises strongly on two bass note endings near 5.25 and 11.74 s. Give those entrances room while retaining the original kick timing."},
+  {"card":"P8AB7B6","action":"kick","reason":"The accompaniment dips are shallow. Move the three secondary kicks into lower-vocal-energy subdivisions and preserve the backbeat."},
+  {"card":"P9E2F54","action":"bed","reason":"The clearest local imbalance is around 9.76 s. Try the short accompaniment rides and retain the kick and the 808 note lengths."},
+  {"card":"PA22856","action":"bed","reason":"The lead sits several dB behind the accompaniment on two interior words at 3.64 and 5.20 s despite a positive median. Ride the bed across those words."},
+  {"card":"PCB51CB","action":"kick","reason":"Three offbeat kick moves clear measured vocal activity, including reductions of roughly 12 and 11 dB near 3.95 and 5.78 s. Leave the vocal gain alone."},
+  {"card":"PF26884","action":"kick","reason":"The lead margin is positive. The 4.26 and 12.26 s kick alternatives clear particularly exposed vocal attacks without changing the sung line."},
+  {"card":"PF369F1","action":"bass_short","reason":"Two bass tails run through vocal rises at 1.28 and 2.85 s. Trim one sixteenth from each ending and keep the drum rhythm in place."}
+]

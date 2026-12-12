@@ -1,0 +1,8 @@
+case_id,song,split,action,stock_low_drum_peaks,stock_low_share_pct,stock_width_db,stock_vocal_p10_db,agent_low_drum_peaks,agent_low_share_pct,agent_width_db,agent_vocal_p10_db,release_low_drum_peaks,release_low_share_pct,release_width_db,release_vocal_p10_db,change_in_abs_error_low_share_pct,change_in_abs_error_width_db,change_in_abs_error_vocal_p10_db,stock_attack_distance_phrase_fraction,agent_attack_distance_phrase_fraction
+db-1890ef317b,The Perfect Pair,development,bed,27,60.323,-13.1954,-2.725,27,60.436,-13.2582,-2.713,25,77.186,-14.2913,-9.164,-0.113,-0.0628,0.012,0.06108,0.06108
+db-731eb26433,Thương Nhau Đến Thế,holdout,bed,27,33.842,-11.1973,5.545,27,33.872,-11.2516,5.825,2,30.748,-8.0262,-3.802,0.03,0.0543,0.28,,
+db-6bbc63b179,Chúc Phúc Cho Em,development,bass_short,27,29.092,-11.2869,10.999,27,28.724,-11.2868,10.999,29,35.868,-6.8631,-3.523,0.368,-0.0001,0.0,0.04641,0.04641
+db-2b648888e9,Lo Người Ướt Áo,development,bass_short,27,24.509,-9.8338,5.316,27,24.181,-9.8338,5.354,14,46.099,-6.4912,-3.322,0.328,0.0,0.038,0.04987,0.04987
+db-61abc16f7e,LAVIEM,development,kick,27,26.973,-10.8402,13.429,27,26.882,-10.8402,13.425,23,64.057,-7.9134,-4.155,0.091,0.0,-0.004,0.08941,0.08896
+db-1259d668a3,Silsila Ye Chahat Ka,development,keep,27,47.305,-9.6032,7.041,27,47.305,-9.6032,7.041,22,51.678,-11.1842,-9.968,0.0,0.0,0.0,0.06345,0.06345
+db-6aee8c1604,"Có Công Mài ""Sắc""",development,bed,27,44.865,-7.1306,2.922,27,44.945,-7.154,3.237,14,66.009,-4.6889,-6.781,-0.08,0.0235,0.315,0.23466,0.23466

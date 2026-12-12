@@ -1,0 +1,4 @@
+case_id,song,change,selected,before_mel_db,before_master_low_attack_f1,before_isolated_drum_f1,after_mel_db,after_master_low_attack_f1,after_isolated_drum_f1
+db-1890ef317b,The Perfect Pair,square kick velocity,True,6.264,0.425,0.6048,6.248,0.428,0.6964
+db-453c4a5c03,Mr. Saxobeat,square kick velocity,False,8.83,0.9041,0.9167,8.837,0.9,0.9167
+db-6bbc63b179,Chúc Phúc Cho Em,square kick velocity,True,4.313,0.3425,0.6058,4.302,0.349,0.6643

@@ -1,0 +1,12 @@
+[
+  {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -6.21,
+    "lra_lu": 7.1
+  },
+  {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -6.0,
+    "lra_lu": 6.0
+  }
+]

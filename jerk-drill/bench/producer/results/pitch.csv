@@ -1,0 +1,17 @@
+take,role,section,target_voiced_frames,jointly_voiced_frames,within_semitone_on_target_voiced_pct
+skip,vocals,full,3444,3336,89.31
+skip,vocals,hook,379,367,85.75
+skip,vocals,return,382,371,88.74
+skip,vocals,last,394,386,91.12
+balance,vocals,full,3444,3334,89.17
+balance,vocals,hook,379,366,85.49
+balance,vocals,return,382,369,87.43
+balance,vocals,last,394,388,91.37
+skip,bass,full,2740,2604,87.12
+skip,bass,hook,244,237,89.75
+skip,bass,return,246,236,86.99
+skip,bass,last,241,237,87.97
+balance,bass,full,2740,2602,87.12
+balance,bass,hook,244,236,89.75
+balance,bass,return,246,235,86.99
+balance,bass,last,241,237,87.55

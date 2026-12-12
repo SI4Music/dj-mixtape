@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drill Bench · Voice and space</title>
+<style>
+:root{color-scheme:dark;--bg:#111414;--ink:#f4f2e9;--soft:#babfbb;--dim:#333b39;--mint:#adf3cf;--amber:#f5bc8b}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 system-ui,sans-serif}main{width:min(1120px,92%);margin:auto;padding:30px 0 80px}
+header,.row,.actions,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.row{justify-content:space-between}header{border-bottom:1px solid var(--dim);padding-bottom:18px}
+header strong,.meta,small,nav{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em;color:var(--mint)}
+a{color:var(--mint);text-underline-offset:.23em}h1,h2,h3{letter-spacing:-.04em;line-height:1.08}
+h1{font-size:clamp(3rem,7.4vw,6.4rem);margin:48px 0 18px;max-width:940px}
+h2{margin:1.9em 0 .5em;font-size:clamp(1.8rem,4vw,2.4rem)}h3{margin:12px 0 18px;font-size:1.6rem}
+p,li,details{color:var(--soft);max-width:84ch}p.lead{font-size:1.17rem;max-width:68ch}
+li{margin:.85em 0}strong{color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,286px),1fr));gap:12px;margin:24px 0}
+.pad{background:#1b211f;border:1px solid var(--dim);border-radius:15px;padding:20px}.pad:has([aria-pressed=true]){border-color:var(--mint)}
+button,select{color:var(--ink);font:600 15px system-ui;border:1px solid #4b5751;border-radius:8px;cursor:pointer;background:#252d2a;padding:12px 15px;max-width:100%}
+button{flex:1}button span{color:var(--mint);margin-right:5px}button[aria-pressed=true],button:hover{background:var(--mint);color:var(--bg)}button[aria-pressed=true] span,button:hover span{color:var(--bg)}
+summary{cursor:pointer}details{font-size:14px;margin-top:14px}#status{min-height:1.6em}
+.scroll,pre{max-width:100%;overflow:auto}table{border-collapse:collapse;font-size:15px;width:100%;margin:12px 0 24px;font-variant-numeric:tabular-nums}
+td,th{padding:10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--dim)}td:first-child,th:first-child{text-align:left;padding-left:0}th{color:var(--soft)}
+.closer{color:var(--mint)}.farther{color:var(--amber)}.file{font-weight:600}pre{padding:16px;background:#1b211f;font-size:13px}
+article{border-top:1px solid var(--dim);max-width:880px;margin:52px auto}article h2{font-size:1.85rem}
+article p{max-width:none}article li{max-width:none}footer{color:var(--soft);font-size:.9em}
+@media(max-width:660px){.row{display:block}.row select{width:100%}main{width:90%}td,th{font-size:14px}nav{gap:18px}}
+</style></head><body><main>
+<header><strong>Drill Bench &nbsp; / &nbsp; Studio studies</strong><nav><a href="#samples">Sounds</a><a href="#gaps">Mix changes</a><a href="#study">Methods</a></nav></header>
+<h1>Voice and space</h1>
+<p class="lead">What changes when a producer moves a fill, writes a melodic answer or opens up the drums? Explore six sounds and the results of nine full-song experiments.</p>
+<section id="samples"><h2>Audition the source sounds</h2>
+<p>Switch between an AudioLDM cut and a synthesized alternative for the same role. Each cut peaks at −6 dBFS. Start low, especially with metal attacks. The frequency shown is the model cut’s spectral centroid. Names come from the prompt.</p>
+<div class="grid">BANK_PADS</div><div id="status" role="status">Choose a sound to play locally.</div>
+<p>AudioLDM by Haohe Liu and collaborators · <a href="https://huggingface.co/cvssp/audioldm-s-full-v2">Model card</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · Noncommercial research.</p></section>
+<section id="gaps"><div class="row"><h2>What changed in the mix?</h2><select id="work" aria-label="Choose a song"></select></div>
+<p>Each gap is an absolute distance from the median of the available releases. Lower values mean closer measurements. The columns compare the effects pass with the same score after backing automation. The center row uses percentage points. All other rows use dB.</p>
+<div id="count" class="meta"></div><div class="scroll"><table><thead><tr><th>Measure</th><th>FX only</th><th>Revised</th><th>Change</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Check the less successful changes first. A narrower gap on one descriptor does not establish listener preference. The written version shares the same five-song experiment and is excluded from the aggregate.</p></section>
+<article id="study"><h2>Study notes</h2><p>Files and scripts mentioned in these notes are in the accompanying jerk-drill skill package. External paper links require a network connection.</p>RESEARCH_TEXT</article>
+<footer>Drill Bench · 12 December 2026 · Offline playback · No response tracking</footer></main>
+<script>
+const results=GAP_DATA;
+const el=id=>document.getElementById(id),work=el('work');
+const labels={low_db:'30–120 Hz',mud_db:'180–420 Hz',presence_db:'1.5–4.5 kHz',high_db:'6–10 kHz',mid_pct:'Stereo center',crest_db:'Crest',dyn_db:'Energy range',bass_motion:'Bass movement',top_motion:'High movement'};
+for(const k of [...new Set(results.map(r=>r.case_id))].reverse()){
+ const r=results.find(x=>x.case_id===k);work.add(new Option(r.song+(k==='authored'?' · written':' · automatic'),k))
+}
+function show(){const selected=results.filter(x=>x.case_id===work.value);el('count').textContent=selected[0].versions+' release'+(selected[0].versions==='1'?'':'s')+' · '+selected.filter(x=>+x.error_change<0).length+' of 9 measures closer';
+el('rows').replaceChildren(...selected.map(x=>{const row=document.createElement('tr'),d=+x.error_change;const values=[labels[x.feature],Math.abs(+x.earlier_gap).toFixed(2),Math.abs(+x.new_gap).toFixed(2),(d>0?'+':'')+d.toFixed(2)];
+for(const y of values){row.insertCell().textContent=y}row.lastChild.className=d>0?'farther':'closer';return row}))}
+work.onchange=show;show();
+let last=null;const player=new Audio();
+function stop(){if(last)last.setAttribute('aria-pressed','false');last=null}
+player.onended=()=>{stop();el('status').textContent='Playback finished.'};
+for(const b of document.querySelectorAll('[data-src]'))b.onclick=async()=>{player.pause();stop();last=b;b.setAttribute('aria-pressed','true');player.src=b.dataset.src;
+el('status').textContent=b.closest('.pad').querySelector('h3').textContent+' · '+b.textContent;
+try{await player.play()}catch(e){if(last===b){stop();el('status').textContent='Save the HTML file and open it in a browser with WAV playback.'}}};
+</script></body></html>

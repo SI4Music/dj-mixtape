@@ -1,0 +1,20 @@
+{
+  "measurement_controls_passed": 4,
+  "waveform_and_trace_hashes_verified": 224,
+  "heldout_episode_replays_matching_audio_and_decisions": [
+    "db-375466b72a-1",
+    "db-375466b72a-2",
+    "db-80f87bb428-1",
+    "db-80f87bb428-2",
+    "db-60e9fd92b4-1",
+    "db-60e9fd92b4-2",
+    "db-5f20f94d8b-1",
+    "db-5f20f94d8b-2"
+  ],
+  "audition_sets": 21,
+  "audition_tracks": 63,
+  "largest_loudness_spread_lu": 0.02,
+  "highest_true_peak_dbtp": -1.5,
+  "identical_audio_trial": "db-1259d668a3-agent-stock",
+  "whole_arrangement_questions_omitted": true
+}

@@ -1,0 +1,408 @@
+{
+  "panels": 645,
+  "available": 647,
+  "songs": 20,
+  "people": 210,
+  "base": {
+    "artist": {
+      "mean": 0.58794,
+      "blocks": 16,
+      "interval": [
+        0.541364,
+        0.640038
+      ]
+    },
+    "listener": {
+      "mean": 0.586691,
+      "blocks": 179,
+      "interval": [
+        0.571034,
+        0.601547
+      ]
+    }
+  },
+  "one": {
+    "own": {
+      "artist": {
+        "mean": 0.58456,
+        "blocks": 16,
+        "interval": [
+          0.540734,
+          0.634894
+        ]
+      },
+      "listener": {
+        "mean": 0.584226,
+        "blocks": 179,
+        "interval": [
+          0.568757,
+          0.599532
+        ]
+      }
+    },
+    "other": {
+      "artist": {
+        "mean": 0.581906,
+        "blocks": 16,
+        "interval": [
+          0.540341,
+          0.630425
+        ]
+      },
+      "listener": {
+        "mean": 0.584924,
+        "blocks": 179,
+        "interval": [
+          0.569671,
+          0.600039
+        ]
+      }
+    },
+    "gain": {
+      "artist": {
+        "mean": -0.00338,
+        "blocks": 16,
+        "interval": [
+          -0.012879,
+          0.004186
+        ]
+      },
+      "listener": {
+        "mean": -0.002465,
+        "blocks": 179,
+        "interval": [
+          -0.006449,
+          0.001719
+        ]
+      }
+    },
+    "advantage": {
+      "artist": {
+        "mean": 0.002654,
+        "blocks": 16,
+        "interval": [
+          -0.001461,
+          0.008496
+        ]
+      },
+      "listener": {
+        "mean": -0.000698,
+        "blocks": 179,
+        "interval": [
+          -0.00418,
+          0.002649
+        ]
+      }
+    },
+    "own_alone": {
+      "artist": {
+        "mean": 0.507051,
+        "blocks": 16,
+        "interval": [
+          0.47914,
+          0.535069
+        ]
+      },
+      "listener": {
+        "mean": 0.505801,
+        "blocks": 179,
+        "interval": [
+          0.492103,
+          0.519137
+        ]
+      }
+    },
+    "control_alone": {
+      "artist": {
+        "mean": 0.510837,
+        "blocks": 16,
+        "interval": [
+          0.48255,
+          0.540854
+        ]
+      },
+      "listener": {
+        "mean": 0.504612,
+        "blocks": 179,
+        "interval": [
+          0.490893,
+          0.518687
+        ]
+      }
+    },
+    "advantage_alone": {
+      "artist": {
+        "mean": -0.003785,
+        "blocks": 16,
+        "interval": [
+          -0.039049,
+          0.028923
+        ]
+      },
+      "listener": {
+        "mean": 0.001189,
+        "blocks": 179,
+        "interval": [
+          -0.016015,
+          0.018925
+        ]
+      }
+    }
+  },
+  "four": {
+    "own": {
+      "artist": {
+        "mean": 0.586605,
+        "blocks": 16,
+        "interval": [
+          0.539726,
+          0.638811
+        ]
+      },
+      "listener": {
+        "mean": 0.585709,
+        "blocks": 179,
+        "interval": [
+          0.56992,
+          0.600937
+        ]
+      }
+    },
+    "other": {
+      "artist": {
+        "mean": 0.585611,
+        "blocks": 16,
+        "interval": [
+          0.540505,
+          0.636082
+        ]
+      },
+      "listener": {
+        "mean": 0.585494,
+        "blocks": 179,
+        "interval": [
+          0.569937,
+          0.600273
+        ]
+      }
+    },
+    "gain": {
+      "artist": {
+        "mean": -0.001334,
+        "blocks": 16,
+        "interval": [
+          -0.004412,
+          0.001148
+        ]
+      },
+      "listener": {
+        "mean": -0.000982,
+        "blocks": 179,
+        "interval": [
+          -0.002833,
+          0.000906
+        ]
+      }
+    },
+    "advantage": {
+      "artist": {
+        "mean": 0.000995,
+        "blocks": 16,
+        "interval": [
+          -0.002932,
+          0.00569
+        ]
+      },
+      "listener": {
+        "mean": 0.000215,
+        "blocks": 179,
+        "interval": [
+          -0.001822,
+          0.00226
+        ]
+      }
+    },
+    "own_alone": {
+      "artist": {
+        "mean": 0.521246,
+        "blocks": 16,
+        "interval": [
+          0.491106,
+          0.55125
+        ]
+      },
+      "listener": {
+        "mean": 0.518292,
+        "blocks": 179,
+        "interval": [
+          0.505224,
+          0.531702
+        ]
+      }
+    },
+    "control_alone": {
+      "artist": {
+        "mean": 0.541041,
+        "blocks": 16,
+        "interval": [
+          0.509434,
+          0.581189
+        ]
+      },
+      "listener": {
+        "mean": 0.519336,
+        "blocks": 179,
+        "interval": [
+          0.505133,
+          0.533568
+        ]
+      }
+    },
+    "advantage_alone": {
+      "artist": {
+        "mean": -0.019796,
+        "blocks": 16,
+        "interval": [
+          -0.053507,
+          0.005704
+        ]
+      },
+      "listener": {
+        "mean": -0.001044,
+        "blocks": 179,
+        "interval": [
+          -0.016979,
+          0.014337
+        ]
+      }
+    }
+  },
+  "panel": {
+    "own": {
+      "artist": {
+        "mean": 0.587972,
+        "blocks": 16,
+        "interval": [
+          0.541498,
+          0.639659
+        ]
+      },
+      "listener": {
+        "mean": 0.586916,
+        "blocks": 179,
+        "interval": [
+          0.571185,
+          0.60205
+        ]
+      }
+    },
+    "other": {
+      "artist": {
+        "mean": 0.588132,
+        "blocks": 16,
+        "interval": [
+          0.541828,
+          0.639926
+        ]
+      },
+      "listener": {
+        "mean": 0.58656,
+        "blocks": 179,
+        "interval": [
+          0.57082,
+          0.601603
+        ]
+      }
+    },
+    "gain": {
+      "artist": {
+        "mean": 3.2e-05,
+        "blocks": 16,
+        "interval": [
+          -0.000598,
+          0.000674
+        ]
+      },
+      "listener": {
+        "mean": 0.000225,
+        "blocks": 179,
+        "interval": [
+          -0.000771,
+          0.001283
+        ]
+      }
+    },
+    "advantage": {
+      "artist": {
+        "mean": -0.00016,
+        "blocks": 16,
+        "interval": [
+          -0.00106,
+          0.000392
+        ]
+      },
+      "listener": {
+        "mean": 0.000356,
+        "blocks": 179,
+        "interval": [
+          -0.000951,
+          0.001648
+        ]
+      }
+    },
+    "own_alone": {
+      "artist": {
+        "mean": 0.543946,
+        "blocks": 16,
+        "interval": [
+          0.514321,
+          0.576144
+        ]
+      },
+      "listener": {
+        "mean": 0.541042,
+        "blocks": 179,
+        "interval": [
+          0.526164,
+          0.55556
+        ]
+      }
+    },
+    "control_alone": {
+      "artist": {
+        "mean": 0.547308,
+        "blocks": 16,
+        "interval": [
+          0.52147,
+          0.581959
+        ]
+      },
+      "listener": {
+        "mean": 0.529359,
+        "blocks": 179,
+        "interval": [
+          0.516216,
+          0.542926
+        ]
+      }
+    },
+    "advantage_alone": {
+      "artist": {
+        "mean": -0.003362,
+        "blocks": 16,
+        "interval": [
+          -0.032894,
+          0.021546
+        ]
+      },
+      "listener": {
+        "mean": 0.011682,
+        "blocks": 179,
+        "interval": [
+          -0.005586,
+          0.029103
+        ]
+      }
+    }
+  }
+}

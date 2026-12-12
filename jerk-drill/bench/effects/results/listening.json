@@ -1,0 +1,356 @@
+{
+  "title": "Jerk drill • Voice and space",
+  "pairs": [
+    {
+      "id": "p0",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 193,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -8.55,
+          "lra_lu": 2.9,
+          "sha256": "14f8eaf18377a6687a08ab1c4becab5cda3017c37ab9f59992d2f10893da72a5"
+        },
+        {
+          "label": "Backing revision",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -8.77,
+          "lra_lu": 3.5,
+          "sha256": "570bbb63cc537038bc263cf2f125bb17cff3a360a65a9107bc96042f529618e5"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p1",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 195,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Written answer",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.94,
+          "lra_lu": 2.1,
+          "sha256": "858cabf999b683264836917dea33c6e5469a1395fd1fa524734ca4ae6a9e6116"
+        },
+        {
+          "label": "Backing revision",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.27,
+          "lra_lu": 2.1,
+          "sha256": "6b92dd4fdd76535036f1bf2d3dc0b20d1a5ac4345b0e2dc791f235e07ab0deff"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p2",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 234,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Written answer",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.11,
+          "lra_lu": 1.2,
+          "sha256": "353ff046f24d3efa3a842ad9939263d1c6912b7bc113f5b7f585ccea0321df76"
+        },
+        {
+          "label": "Backing revision",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.84,
+          "lra_lu": 1.4,
+          "sha256": "4bb8dd3400c1ee5a574ea1d35e894156c9767060cd7df78536854af990c1403c"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p3",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 266,
+      "seconds": 11.4,
+      "sides": [
+        {
+          "label": "Answer muted",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.82,
+          "lra_lu": 21.1,
+          "sha256": "c387efd1086335b2a13463ab6e3bf89404dd2b513c5bbd02cf57347ef4105af9"
+        },
+        {
+          "label": "Written answer",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.46,
+          "lra_lu": 23.8,
+          "sha256": "180d82f3eabdc4557f3593bbe58a2a63f0e90db388324167c9313460b09774c5"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p4",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 192.5,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -8.37,
+          "lra_lu": 3.1,
+          "sha256": "3beca4a99b1ad91cc6f09f0935ad1d6b19d6aa9aa2aa806d447d90a607745141"
+        },
+        {
+          "label": "Written answer",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.4,
+          "lra_lu": 3.1,
+          "sha256": "849f58555de01e148d1f3e83abc60d3959cee96b3b234cbc87c7eadb2c083cfa"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p5",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 203,
+      "seconds": 16,
+      "sides": [
+        {
+          "label": "Answer muted",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -7.81,
+          "lra_lu": 3.0,
+          "sha256": "aa11769629c9260a8ad9c04a9446f2936847fe52e0d63076692df65455b6d502"
+        },
+        {
+          "label": "Written answer",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -7.78,
+          "lra_lu": 2.9,
+          "sha256": "dff96f6d3bfb4c7ec95a8c4def46171c087b7220a9a248ce683ec31fae6142bd"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p6",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 155,
+      "seconds": 10,
+      "sides": [
+        {
+          "label": "First cue score",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.95,
+          "lra_lu": 2.8,
+          "sha256": "209aec52662d09c49e4d58315d0075a690fdf6523f5ad4584ed85d73e65607a7"
+        },
+        {
+          "label": "Revised score",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.91,
+          "lra_lu": 2.8,
+          "sha256": "2fe89d7d1a7c01f3ed640aab7f01913e6facce0f0ead998c865236f14ba379d7"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p7",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 248,
+      "seconds": 15,
+      "sides": [
+        {
+          "label": "Answer muted",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -8.52,
+          "lra_lu": 1.6,
+          "sha256": "996b5a9e95b78b27dccde6e3742606873b940972e8d2eed7f421cc69e1089ca8"
+        },
+        {
+          "label": "Written answer",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -8.67,
+          "lra_lu": 1.5,
+          "sha256": "6c9dcdbc45d0ed8405b12ddff6de96808f8464bbdce4dea81fc86f061e489eb5"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p8",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 50,
+      "seconds": 8,
+      "sides": [
+        {
+          "label": "Synthesized sources",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.32,
+          "lra_lu": 0.7,
+          "sha256": "83334504fa86ff134d19a39e261a6881315fb3dd9a88f443447a5998cbc82004"
+        },
+        {
+          "label": "AudioLDM sources",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.32,
+          "lra_lu": 0.7,
+          "sha256": "2563295496a5557369f872da9971b0cbbc830da343a1b3dfd112cc86184dccdc"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p9",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 156,
+      "seconds": 8,
+      "sides": [
+        {
+          "label": "Synthesized sources",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -7.66,
+          "lra_lu": 2.7,
+          "sha256": "80870d18a7740426e9643a9b84f37cab6b4be954da6ea27ae9b52510cb55b3ef"
+        },
+        {
+          "label": "AudioLDM sources",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.71,
+          "lra_lu": 2.8,
+          "sha256": "7b0899e752dbe673f2303eec63fba66199e13bec59448ae4f43a62ee31a8de5d"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p10",
+      "artist": "Gia Huy",
+      "song": "Thương Nhau Đến Thế",
+      "start": 69,
+      "seconds": 11,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -7.44,
+          "lra_lu": 3.4,
+          "sha256": "bd380e2ce770bbc27f15d57cea364e008238fe505f60402cd3194ceb7851afa2"
+        },
+        {
+          "label": "Revised score",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -7.36,
+          "lra_lu": 3.5,
+          "sha256": "1a90ba72c5620cb7285beacda3a5135676f51a5af66f662c1a53e3723678f173"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p11",
+      "artist": "Hoàng Khang",
+      "song": "Vết Thương",
+      "start": 139,
+      "seconds": 12,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.28,
+          "lra_lu": 5.1,
+          "sha256": "898764ae8461e5a172957b143f3717f0fc3d9d6221110a2f616a094365eeb211"
+        },
+        {
+          "label": "Revised score",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.31,
+          "lra_lu": 5.1,
+          "sha256": "8a927ef31e4457ea66d9c7b99a9057f62bb8597baee4b1e610013fbaf4c390a9"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p12",
+      "artist": "Nguyễn Thạc Bảo Ngọc",
+      "song": "Lo Người Ướt Áo",
+      "start": 209,
+      "seconds": 12,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -8.05,
+          "lra_lu": 2.3,
+          "sha256": "500d12f35238c187c46596754647acca8e694421b619c40f716705fa63bb24ed"
+        },
+        {
+          "label": "Revised score",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -8.08,
+          "lra_lu": 2.3,
+          "sha256": "41a8916eeac5113882e626bc1ed5ed38063c065bd843f22b87fd6ad0166c74a4"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p13",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 220,
+      "seconds": 10,
+      "sides": [
+        {
+          "label": "Written answer",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.4,
+          "lra_lu": 0.6,
+          "sha256": "5bb943ba0a06d8686aa30ec8df4a48298c55dbac44387efc13b10c78bcfd1ff3"
+        },
+        {
+          "label": "Written answer",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.4,
+          "lra_lu": 0.6,
+          "sha256": "5bb943ba0a06d8686aa30ec8df4a48298c55dbac44387efc13b10c78bcfd1ff3"
+        }
+      ],
+      "identity": true,
+      "spread_lu": 0.0
+    }
+  ],
+  "study": "d8b556d5294250c1e83e296909de642c2f97403b60720d93152029a1a6d09eef"
+}

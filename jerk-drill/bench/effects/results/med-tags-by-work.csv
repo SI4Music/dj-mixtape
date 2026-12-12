@@ -1,0 +1,73 @@
+tag,metric,song_id,artist,panels,pairs,directional_agreement
+vocal/reverb,persistence_db,InTheMeantime,Fredy V,7,8,0.7142857
+vocal/reverb,persistence_db,LeadMe,The DoneFors,6,12,0.5833333
+vocal/reverb,persistence_db,MyFunnyValentine,Joshua Bell,4,7,0.625
+vocal/reverb,persistence_db,NewSkin,Torres,1,1,1.0
+vocal/reverb,persistence_db,NoPrize,Dawn Langstroth,4,6,0.5
+vocal/reverb,persistence_db,NotAlone,Fredy V,6,15,0.3611111
+vocal/reverb,persistence_db,PouringRoom,The DoneFors,14,23,0.6785714
+vocal/reverb,persistence_db,RedToBlue,Broken Crank,2,4,1.0
+vocal/reverb,persistence_db,UnderACoveredSky,The DoneFors,1,1,0.0
+vocal/reverb,persistence_db,Vermont,The Districts,2,3,0.0
+vocal/reverb,persistence_db,YouAndMeAndTheRadio,Human Radio,1,1,0.0
+vocal/reverb,side_pct,InTheMeantime,Fredy V,7,8,0.7142857
+vocal/reverb,side_pct,LeadMe,The DoneFors,6,12,0.7083333
+vocal/reverb,side_pct,MyFunnyValentine,Joshua Bell,4,7,0.625
+vocal/reverb,side_pct,NewSkin,Torres,1,1,1.0
+vocal/reverb,side_pct,NoPrize,Dawn Langstroth,4,6,0.625
+vocal/reverb,side_pct,NotAlone,Fredy V,6,15,0.3333333
+vocal/reverb,side_pct,PouringRoom,The DoneFors,14,23,0.9285714
+vocal/reverb,side_pct,RedToBlue,Broken Crank,2,4,1.0
+vocal/reverb,side_pct,UnderACoveredSky,The DoneFors,1,1,1.0
+vocal/reverb,side_pct,Vermont,The Districts,2,3,0.75
+vocal/reverb,side_pct,YouAndMeAndTheRadio,Human Radio,1,1,0.0
+general/reverb,persistence_db,HighBloodPressure,unknown,2,3,0.5
+general/reverb,persistence_db,InTheMeantime,Fredy V,17,38,0.6862745
+general/reverb,persistence_db,LeadMe,The DoneFors,13,20,0.4615385
+general/reverb,persistence_db,MyFunnyValentine,Joshua Bell,4,6,0.875
+general/reverb,persistence_db,NewSkin,Torres,8,10,0.625
+general/reverb,persistence_db,NoPrize,Dawn Langstroth,3,4,0.6666667
+general/reverb,persistence_db,NotAlone,Fredy V,10,29,0.5305556
+general/reverb,persistence_db,PouringRoom,The DoneFors,5,6,1.0
+general/reverb,persistence_db,RedToBlue,Broken Crank,2,2,1.0
+general/reverb,persistence_db,Vermont,The Districts,2,4,0.1666667
+general/reverb,side_pct,HighBloodPressure,unknown,2,3,0.75
+general/reverb,side_pct,InTheMeantime,Fredy V,17,38,0.5588235
+general/reverb,side_pct,LeadMe,The DoneFors,13,20,0.6282051
+general/reverb,side_pct,MyFunnyValentine,Joshua Bell,4,6,0.625
+general/reverb,side_pct,NewSkin,Torres,8,10,0.625
+general/reverb,side_pct,NoPrize,Dawn Langstroth,3,4,1.0
+general/reverb,side_pct,NotAlone,Fredy V,10,29,0.4583333
+general/reverb,side_pct,PouringRoom,The DoneFors,5,6,1.0
+general/reverb,side_pct,RedToBlue,Broken Crank,2,2,1.0
+general/reverb,side_pct,Vermont,The Districts,2,4,1.0
+vocal/level,presence_db,GoodTime,J Kirk Band,1,2,1.0
+vocal/level,presence_db,HighBloodPressure,unknown,6,13,0.75
+vocal/level,presence_db,InTheMeantime,Fredy V,9,16,0.8055556
+vocal/level,presence_db,LeadMe,The DoneFors,10,21,0.8833333
+vocal/level,presence_db,MyFunnyValentine,Joshua Bell,9,14,0.6481481
+vocal/level,presence_db,NewSkin,Torres,2,3,0.5
+vocal/level,presence_db,NoPrize,Dawn Langstroth,1,2,0.5
+vocal/level,presence_db,NotAlone,Fredy V,1,3,1.0
+vocal/level,presence_db,PouringRoom,The DoneFors,10,27,0.7972222
+vocal/level,presence_db,RedToBlue,Broken Crank,4,16,0.2083333
+vocal/level,presence_db,RightOnTime,unknown,7,11,0.2142857
+vocal/level,presence_db,SeaOfLeaves,"Jokers, Jacks & Kings",1,2,0.0
+vocal/level,presence_db,UnderACoveredSky,The DoneFors,9,18,0.9722222
+vocal/level,presence_db,Vermont,The Districts,14,26,0.8095238
+vocal/level,presence_db,YouAndMeAndTheRadio,Human Radio,1,2,1.0
+vocal/level,mid_pct,GoodTime,J Kirk Band,1,2,0.5
+vocal/level,mid_pct,HighBloodPressure,unknown,6,13,0.6666667
+vocal/level,mid_pct,InTheMeantime,Fredy V,9,16,0.4722222
+vocal/level,mid_pct,LeadMe,The DoneFors,10,21,0.4
+vocal/level,mid_pct,MyFunnyValentine,Joshua Bell,9,14,0.7407407
+vocal/level,mid_pct,NewSkin,Torres,2,3,0.5
+vocal/level,mid_pct,NoPrize,Dawn Langstroth,1,2,0.0
+vocal/level,mid_pct,NotAlone,Fredy V,1,3,1.0
+vocal/level,mid_pct,PouringRoom,The DoneFors,10,27,0.5055556
+vocal/level,mid_pct,RedToBlue,Broken Crank,4,16,0.1458333
+vocal/level,mid_pct,RightOnTime,unknown,7,11,0.8571429
+vocal/level,mid_pct,SeaOfLeaves,"Jokers, Jacks & Kings",1,2,1.0
+vocal/level,mid_pct,UnderACoveredSky,The DoneFors,9,18,0.1666667
+vocal/level,mid_pct,Vermont,The Districts,14,26,0.7857143
+vocal/level,mid_pct,YouAndMeAndTheRadio,Human Radio,1,2,0.5

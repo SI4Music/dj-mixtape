@@ -1,0 +1,115 @@
+case_id,song,mode,variant,spread_lu,lufs_i,true_peak_dbtp,lra_lu
+db-6bbc63b179,Chúc Phúc Cho Em,clip,target,0.03,-21.15,-7.55,1.8
+db-6bbc63b179,Chúc Phúc Cho Em,clip,foil,0.03,-21.18,-7.56,1.7
+db-6bbc63b179,Chúc Phúc Cho Em,clip,earlier,0.03,-21.16,-2.15,2.0
+db-6bbc63b179,Chúc Phúc Cho Em,clip,revised,0.03,-21.18,-1.61,1.9
+db-6bbc63b179,Chúc Phúc Cho Em,clip,with_pulses,0.03,-21.18,-1.61,1.9
+db-6bbc63b179,Chúc Phúc Cho Em,clip,pulse,0.03,-21.17,-2.15,2.0
+db-6bbc63b179,Chúc Phúc Cho Em,full,target,0.03,-19.26,-9.05,4.7
+db-6bbc63b179,Chúc Phúc Cho Em,full,earlier,0.03,-19.27,-2.08,5.9
+db-6bbc63b179,Chúc Phúc Cho Em,full,revised,0.03,-19.24,-1.87,5.7
+db-1890ef317b,The Perfect Pair,clip,target,0.03,-21.28,-10.98,2.7
+db-1890ef317b,The Perfect Pair,clip,foil,0.03,-21.29,-6.8,2.8
+db-1890ef317b,The Perfect Pair,clip,earlier,0.03,-21.29,-3.63,2.6
+db-1890ef317b,The Perfect Pair,clip,revised,0.03,-21.26,-1.88,2.2
+db-1890ef317b,The Perfect Pair,clip,with_pulses,0.03,-21.27,-1.92,2.2
+db-453c4a5c03,Mr. Saxobeat,clip,target,0.1,-26.66,-12.93,17.4
+db-453c4a5c03,Mr. Saxobeat,clip,foil,0.1,-26.72,-8.96,17.3
+db-453c4a5c03,Mr. Saxobeat,clip,earlier,0.1,-26.69,-5.94,19.7
+db-453c4a5c03,Mr. Saxobeat,clip,revised,0.1,-26.76,-2.38,17.7
+db-453c4a5c03,Mr. Saxobeat,clip,with_pulses,0.1,-26.76,-2.38,17.7
+db-f6e00ff6f5,Zeehale Muskin,clip,target,0.03,-21.79,-12.6,3.6
+db-f6e00ff6f5,Zeehale Muskin,clip,foil,0.03,-21.81,-9.17,3.4
+db-f6e00ff6f5,Zeehale Muskin,clip,earlier,0.03,-21.82,-3.13,4.0
+db-f6e00ff6f5,Zeehale Muskin,clip,revised,0.03,-21.81,-1.79,3.1
+db-f6e00ff6f5,Zeehale Muskin,clip,with_pulses,0.03,-21.81,-1.79,3.1
+db-a4d0beb9ad,Kya Khoob Lagti Ho,clip,target,0.01,-17.84,-9.13,3.6
+db-a4d0beb9ad,Kya Khoob Lagti Ho,clip,foil,0.01,-17.85,-6.05,3.4
+db-a4d0beb9ad,Kya Khoob Lagti Ho,clip,earlier,0.01,-17.85,-1.99,4.1
+db-a4d0beb9ad,Kya Khoob Lagti Ho,clip,revised,0.01,-17.85,-2.51,3.9
+db-a4d0beb9ad,Kya Khoob Lagti Ho,clip,with_pulses,0.01,-17.85,-2.51,3.9
+db-1259d668a3,Silsila Ye Chahat Ka,clip,target,0.02,-16.9,-8.64,1.7
+db-1259d668a3,Silsila Ye Chahat Ka,clip,foil,0.02,-16.91,-4.38,1.5
+db-1259d668a3,Silsila Ye Chahat Ka,clip,earlier,0.02,-16.89,-2.21,1.7
+db-1259d668a3,Silsila Ye Chahat Ka,clip,revised,0.02,-16.91,-1.73,2.4
+db-1259d668a3,Silsila Ye Chahat Ka,clip,with_pulses,0.02,-16.91,-1.73,2.4
+db-66d51033bd,Cookie,clip,target,0.02,-18.98,-11.17,1.0
+db-66d51033bd,Cookie,clip,foil,0.02,-18.98,-6.75,0.8
+db-66d51033bd,Cookie,clip,earlier,0.02,-18.99,-1.62,1.0
+db-66d51033bd,Cookie,clip,revised,0.02,-18.97,-2.03,0.6
+db-66d51033bd,Cookie,clip,with_pulses,0.02,-18.97,-2.03,0.6
+db-ffa1258ccd,Ditto,clip,target,0.02,-21.76,-12.5,1.5
+db-ffa1258ccd,Ditto,clip,foil,0.02,-21.75,-8.29,1.8
+db-ffa1258ccd,Ditto,clip,earlier,0.02,-21.75,-2.85,1.1
+db-ffa1258ccd,Ditto,clip,revised,0.02,-21.77,-1.88,0.8
+db-ffa1258ccd,Ditto,clip,with_pulses,0.02,-21.75,-1.93,0.7
+db-db5b70aaac,Shape of You,clip,target,0.02,-18.11,-7.97,1.0
+db-db5b70aaac,Shape of You,clip,foil,0.02,-18.13,-4.18,1.3
+db-db5b70aaac,Shape of You,clip,earlier,0.02,-18.13,-3.47,1.5
+db-db5b70aaac,Shape of You,clip,revised,0.02,-18.12,-2.57,1.2
+db-db5b70aaac,Shape of You,clip,with_pulses,0.02,-18.12,-2.57,1.2
+db-8a898b96c9,Poker Face,clip,target,0.01,-22.46,-13.12,2.1
+db-8a898b96c9,Poker Face,clip,foil,0.01,-22.47,-9.21,2.1
+db-8a898b96c9,Poker Face,clip,earlier,0.01,-22.46,-2.21,1.9
+db-8a898b96c9,Poker Face,clip,revised,0.01,-22.46,-1.67,1.7
+db-8a898b96c9,Poker Face,clip,with_pulses,0.01,-22.46,-1.67,1.7
+db-1a50f776e2,Closer,clip,target,0.03,-20.23,-8.38,2.3
+db-1a50f776e2,Closer,clip,foil,0.03,-20.23,-5.91,2.7
+db-1a50f776e2,Closer,clip,earlier,0.03,-20.2,-3.24,2.7
+db-1a50f776e2,Closer,clip,revised,0.03,-20.22,-2.38,2.1
+db-1a50f776e2,Closer,clip,with_pulses,0.03,-20.22,-2.38,2.1
+db-71a98d569c,Bad Habit,clip,target,0.02,-21.02,-10.61,1.2
+db-71a98d569c,Bad Habit,clip,foil,0.02,-21.03,-6.7,1.2
+db-71a98d569c,Bad Habit,clip,earlier,0.02,-21.02,-3.44,2.3
+db-71a98d569c,Bad Habit,clip,revised,0.02,-21.01,-1.89,2.1
+db-71a98d569c,Bad Habit,clip,with_pulses,0.02,-21.01,-1.89,2.1
+db-087f81441a,Viva La Vida,clip,target,0.03,-22.51,-7.05,5.0
+db-087f81441a,Viva La Vida,clip,foil,0.03,-22.48,-7.48,5.0
+db-087f81441a,Viva La Vida,clip,earlier,0.03,-22.48,-2.57,5.1
+db-087f81441a,Viva La Vida,clip,revised,0.03,-22.49,-2.08,5.1
+db-087f81441a,Viva La Vida,clip,with_pulses,0.03,-22.49,-2.08,5.1
+db-731eb26433,Thương Nhau Đến Thế,clip,target,0.02,-16.5,-6.62,1.3
+db-731eb26433,Thương Nhau Đến Thế,clip,foil,0.02,-16.51,-2.1,1.3
+db-731eb26433,Thương Nhau Đến Thế,clip,earlier,0.02,-16.49,-2.31,1.8
+db-731eb26433,Thương Nhau Đến Thế,clip,revised,0.02,-16.51,-2.49,1.6
+db-731eb26433,Thương Nhau Đến Thế,clip,with_pulses,0.02,-16.5,-2.49,1.6
+db-731eb26433,Thương Nhau Đến Thế,clip,pulse,0.02,-16.49,-2.31,1.9
+db-731eb26433,Thương Nhau Đến Thế,full,target,0.01,-20.48,-9.01,7.4
+db-731eb26433,Thương Nhau Đến Thế,full,earlier,0.01,-20.49,-1.78,8.4
+db-731eb26433,Thương Nhau Đến Thế,full,revised,0.01,-20.49,-2.0,8.4
+db-ef80c14546,Thành Đô,clip,target,0.02,-18.94,-9.14,1.5
+db-ef80c14546,Thành Đô,clip,foil,0.02,-18.94,-4.81,1.4
+db-ef80c14546,Thành Đô,clip,earlier,0.02,-18.95,-1.59,2.1
+db-ef80c14546,Thành Đô,clip,revised,0.02,-18.93,-2.06,2.1
+db-ef80c14546,Thành Đô,clip,with_pulses,0.02,-18.93,-2.06,2.1
+db-ef80c14546,Thành Đô,clip,pulse,0.02,-18.95,-1.59,2.1
+db-ef80c14546,Thành Đô,full,target,0.03,-22.42,-11.38,7.4
+db-ef80c14546,Thành Đô,full,earlier,0.03,-22.42,-2.45,6.6
+db-ef80c14546,Thành Đô,full,revised,0.03,-22.45,-1.83,6.0
+db-6aee8c1604,"Có Công Mài ""Sắc""",clip,target,0.03,-16.51,-4.82,1.1
+db-6aee8c1604,"Có Công Mài ""Sắc""",clip,foil,0.03,-16.51,-4.68,1.2
+db-6aee8c1604,"Có Công Mài ""Sắc""",clip,earlier,0.03,-16.48,-4.79,1.5
+db-6aee8c1604,"Có Công Mài ""Sắc""",clip,revised,0.03,-16.5,-4.74,1.5
+db-6aee8c1604,"Có Công Mài ""Sắc""",clip,with_pulses,0.03,-16.5,-4.74,1.5
+db-6aee8c1604,"Có Công Mài ""Sắc""",clip,pulse,0.03,-16.48,-4.79,1.5
+db-6aee8c1604,"Có Công Mài ""Sắc""",full,target,0.02,-18.69,-7.68,5.8
+db-6aee8c1604,"Có Công Mài ""Sắc""",full,earlier,0.02,-18.69,-2.15,6.2
+db-6aee8c1604,"Có Công Mài ""Sắc""",full,revised,0.02,-18.67,-2.2,6.0
+db-2b648888e9,Lo Người Ướt Áo,clip,target,0.02,-17.83,-6.7,2.1
+db-2b648888e9,Lo Người Ướt Áo,clip,foil,0.02,-17.85,-4.11,2.0
+db-2b648888e9,Lo Người Ướt Áo,clip,earlier,0.02,-17.85,-3.74,2.5
+db-2b648888e9,Lo Người Ướt Áo,clip,revised,0.02,-17.85,-1.99,2.7
+db-2b648888e9,Lo Người Ướt Áo,clip,with_pulses,0.02,-17.85,-1.99,2.7
+db-2b648888e9,Lo Người Ướt Áo,clip,pulse,0.02,-17.85,-3.74,2.5
+db-2b648888e9,Lo Người Ướt Áo,full,target,0.01,-26.24,-15.64,3.8
+db-2b648888e9,Lo Người Ướt Áo,full,earlier,0.01,-26.24,-2.02,5.0
+db-2b648888e9,Lo Người Ướt Áo,full,revised,0.01,-26.25,-1.44,5.2
+db-61abc16f7e,LAVIEM,clip,target,0.02,-16.49,-5.34,0.8
+db-61abc16f7e,LAVIEM,clip,foil,0.02,-16.51,-4.35,0.7
+db-61abc16f7e,LAVIEM,clip,earlier,0.02,-16.5,-3.83,0.9
+db-61abc16f7e,LAVIEM,clip,revised,0.02,-16.5,-3.78,0.8
+db-61abc16f7e,LAVIEM,clip,with_pulses,0.02,-16.5,-3.85,0.9
+db-61abc16f7e,LAVIEM,clip,pulse,0.02,-16.49,-3.62,0.8
+db-61abc16f7e,LAVIEM,full,target,0.04,-22.99,-9.56,5.7
+db-61abc16f7e,LAVIEM,full,earlier,0.04,-23.0,-2.02,6.0
+db-61abc16f7e,LAVIEM,full,revised,0.04,-22.96,-2.0,6.0

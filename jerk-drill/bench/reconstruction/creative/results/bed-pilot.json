@@ -1,0 +1,313 @@
+{
+  "note_count": 36,
+  "first_note_at": 99.26,
+  "last_note_at": 108.805,
+  "outcomes": {
+    "release": {
+      "median_note_prominence_error_db": 0.0,
+      "mean_note_prominence_error_db": 0.0,
+      "median_low_contrast_error_db": 0.0
+    },
+    "previous": {
+      "median_note_prominence_error_db": 11.194,
+      "mean_note_prominence_error_db": 13.006,
+      "median_low_contrast_error_db": 2.32
+    },
+    "space": {
+      "median_note_prominence_error_db": 11.194,
+      "mean_note_prominence_error_db": 13.016,
+      "median_low_contrast_error_db": 3.34
+    },
+    "score": {
+      "median_note_prominence_error_db": 6.94,
+      "mean_note_prominence_error_db": 9.513,
+      "median_low_contrast_error_db": 3.34
+    },
+    "glass": {
+      "median_note_prominence_error_db": 10.661,
+      "mean_note_prominence_error_db": 12.515,
+      "median_low_contrast_error_db": 3.34
+    },
+    "straight": {
+      "median_note_prominence_error_db": 10.661,
+      "mean_note_prominence_error_db": 12.182,
+      "median_low_contrast_error_db": 3.34
+    }
+  },
+  "landmarks": {
+    "release": {
+      "72.0": {
+        "low": -14.69,
+        "mid": -0.03,
+        "air": -10.33,
+        "side": -3.23
+      },
+      "74.18": {
+        "low": 16.36,
+        "mid": 10.96,
+        "air": 12.56,
+        "side": 4.78
+      },
+      "106.9": {
+        "low": -15.0,
+        "mid": 5.06,
+        "air": -14.82,
+        "side": -4.36
+      },
+      "109.09": {
+        "low": 25.58,
+        "mid": 4.77,
+        "air": 2.35,
+        "side": -5.79
+      },
+      "117.81": {
+        "low": 24.94,
+        "mid": 3.52,
+        "air": -3.17,
+        "side": -4.54
+      },
+      "144.0": {
+        "low": -0.03,
+        "mid": 0.42,
+        "air": -2.46,
+        "side": 1.71
+      },
+      "176.72": {
+        "low": 24.5,
+        "mid": 2.49,
+        "air": 17.38,
+        "side": 0.23
+      }
+    },
+    "previous": {
+      "72.0": {
+        "low": 0.26,
+        "mid": 2.79,
+        "air": -25.58,
+        "side": -2.95
+      },
+      "74.18": {
+        "low": 13.18,
+        "mid": 10.66,
+        "air": 25.04,
+        "side": 1.4
+      },
+      "106.9": {
+        "low": 1.19,
+        "mid": 2.89,
+        "air": -1.22,
+        "side": 0.77
+      },
+      "109.09": {
+        "low": 23.63,
+        "mid": 4.45,
+        "air": -4.51,
+        "side": -5.59
+      },
+      "117.81": {
+        "low": 22.62,
+        "mid": 6.38,
+        "air": -5.44,
+        "side": -1.01
+      },
+      "144.0": {
+        "low": 1.54,
+        "mid": -0.71,
+        "air": -16.58,
+        "side": 0.71
+      },
+      "176.72": {
+        "low": 26.69,
+        "mid": 1.88,
+        "air": -3.63,
+        "side": -0.04
+      }
+    },
+    "space": {
+      "72.0": {
+        "low": -7.71,
+        "mid": 1.73,
+        "air": -17.81,
+        "side": -2.86
+      },
+      "74.18": {
+        "low": 13.02,
+        "mid": 11.1,
+        "air": 20.49,
+        "side": 0.6
+      },
+      "106.9": {
+        "low": -7.36,
+        "mid": 3.87,
+        "air": -8.88,
+        "side": 0.96
+      },
+      "109.09": {
+        "low": 24.47,
+        "mid": 4.32,
+        "air": -2.81,
+        "side": -5.57
+      },
+      "117.81": {
+        "low": 23.28,
+        "mid": 5.43,
+        "air": -5.85,
+        "side": -2.05
+      },
+      "144.0": {
+        "low": 0.26,
+        "mid": -0.84,
+        "air": -11.33,
+        "side": 1.0
+      },
+      "176.72": {
+        "low": 29.49,
+        "mid": 2.07,
+        "air": -6.15,
+        "side": 0.68
+      }
+    },
+    "score": {
+      "72.0": {
+        "low": -7.71,
+        "mid": 1.73,
+        "air": -17.81,
+        "side": -2.86
+      },
+      "74.18": {
+        "low": 13.02,
+        "mid": 11.1,
+        "air": 20.49,
+        "side": 0.6
+      },
+      "106.9": {
+        "low": -7.37,
+        "mid": 3.03,
+        "air": -7.06,
+        "side": 1.25
+      },
+      "109.09": {
+        "low": 24.47,
+        "mid": 2.48,
+        "air": -4.98,
+        "side": -5.61
+      },
+      "117.81": {
+        "low": 23.28,
+        "mid": 5.43,
+        "air": -5.85,
+        "side": -2.05
+      },
+      "144.0": {
+        "low": 0.26,
+        "mid": -0.84,
+        "air": -11.33,
+        "side": 1.0
+      },
+      "176.72": {
+        "low": 29.49,
+        "mid": 2.07,
+        "air": -6.15,
+        "side": 0.68
+      }
+    },
+    "glass": {
+      "72.0": {
+        "low": -7.71,
+        "mid": 1.73,
+        "air": -17.81,
+        "side": -2.86
+      },
+      "74.18": {
+        "low": 13.02,
+        "mid": 11.1,
+        "air": 20.49,
+        "side": 0.6
+      },
+      "106.9": {
+        "low": -7.36,
+        "mid": 2.33,
+        "air": -9.71,
+        "side": 0.96
+      },
+      "109.09": {
+        "low": 24.46,
+        "mid": 3.44,
+        "air": -5.35,
+        "side": -5.84
+      },
+      "117.81": {
+        "low": 23.23,
+        "mid": 3.22,
+        "air": -5.86,
+        "side": -2.28
+      },
+      "144.0": {
+        "low": 0.26,
+        "mid": -0.84,
+        "air": -12.96,
+        "side": 0.76
+      },
+      "176.72": {
+        "low": 29.49,
+        "mid": 2.06,
+        "air": -11.1,
+        "side": 0.26
+      }
+    },
+    "straight": {
+      "72.0": {
+        "low": -7.09,
+        "mid": 2.11,
+        "air": -17.8,
+        "side": -2.89
+      },
+      "74.18": {
+        "low": 13.02,
+        "mid": 11.1,
+        "air": 20.49,
+        "side": 0.6
+      },
+      "106.9": {
+        "low": -7.36,
+        "mid": 2.33,
+        "air": -9.71,
+        "side": 0.96
+      },
+      "109.09": {
+        "low": 24.47,
+        "mid": 6.08,
+        "air": -2.76,
+        "side": -3.79
+      },
+      "117.81": {
+        "low": 23.28,
+        "mid": 5.79,
+        "air": -5.81,
+        "side": -1.75
+      },
+      "144.0": {
+        "low": 0.26,
+        "mid": -0.29,
+        "air": -1.54,
+        "side": 1.43
+      },
+      "176.72": {
+        "low": 29.49,
+        "mid": 2.6,
+        "air": 5.04,
+        "side": 1.8
+      }
+    }
+  },
+  "effect_energy": {
+    "effects": {
+      "share_in_active_vocal": 0.5983,
+      "share_in_sung_run": 0.0
+    },
+    "straight-effects": {
+      "share_in_active_vocal": 0.896,
+      "share_in_sung_run": 0.15856
+    }
+  }
+}

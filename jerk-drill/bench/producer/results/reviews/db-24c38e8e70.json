@@ -1,0 +1,67 @@
+{
+  "technical_issues": [],
+  "clock_and_arrangement_flags": [
+    "check missing beats or meter changes",
+    "extrapolated intro or tail"
+  ],
+  "hook_residual": 0.692326,
+  "vocal_weighted_upper_drums_delta_db": -0.1803,
+  "unresolved_roots": 6,
+  "returns": [
+    {
+      "second": 93.18,
+      "two_bar_rms_change_db": 3.654
+    },
+    {
+      "second": 144.02,
+      "two_bar_rms_change_db": 10.944
+    },
+    {
+      "second": 183.54,
+      "two_bar_rms_change_db": 4.312
+    },
+    {
+      "second": 234.38,
+      "two_bar_rms_change_db": 4.021
+    }
+  ],
+  "listen": [
+    {
+      "second": 0.04,
+      "section": "intro",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 282.18,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 283.58,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 284.98,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 286.38,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 287.78,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 289.18,
+      "section": "break",
+      "review": "Check side cancellation on a mono speaker"
+    }
+  ],
+  "status": "review cues",
+  "listener_preference": "unmeasured"
+}

@@ -1,0 +1,3 @@
+case_id,song,candidate_p10_db,candidate_median_db,candidate_active_frames,reference_p10_db,reference_median_db,reference_active_frames,delta_p10_db,delta_median_db
+db-1259d668a3,Silsila Ye Chahat Ka,7.041,17.321,155,-9.954,4.942,151,16.995,12.379
+db-6aee8c1604,"Có Công Mài ""Sắc""",2.922,14.772,189,-6.776,1.607,187,9.698,13.165

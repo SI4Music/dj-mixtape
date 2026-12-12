@@ -1,0 +1,44 @@
+{
+  "schema": "composition-print-1",
+  "score": "8cdb8ec8a9e992665bcd521dd26c29c06839a5d2280d47b53f6fb6eb4f9f0248",
+  "lead": "45b22e34d3ee3862902e4d39cd30df6cf2855e83a181fb03a60edcbce3700e53",
+  "previous": "c61ccbb6210230531fb577e69d67f0b3b488b08a06173b219f05d87509b15a5a",
+  "effects": "488a1e8eef07b3df855646fd009b4f5a827037b0322acd215f7d693149cc13f3",
+  "baseline_reconstruction": {
+    "residual_db": -122.553,
+    "gain": 0.7852356
+  },
+  "frames": 12240495,
+  "levels": {
+    "before": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.4,
+      "lra_lu": 5.5,
+      "sha256": "c61ccbb6210230531fb577e69d67f0b3b488b08a06173b219f05d87509b15a5a",
+      "gain_db": 0.0
+    },
+    "mix": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.6,
+      "lra_lu": 7.5,
+      "sha256": "254d679c025b57abe7a2377a0493dd4cf024217a9c1d62a860a75569eee7eb90",
+      "gain_db": -2.3
+    },
+    "rhythm": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.7,
+      "lra_lu": 7.5,
+      "sha256": "09344b5a596f9d1c89d0225e3b72117bc683cb5638e5d4be62d779382b3e37f9",
+      "gain_db": -2.4
+    },
+    "melody": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.3,
+      "lra_lu": 5.5,
+      "sha256": "823b517c125a8578baaaa57e3ee3d572b2cc08e53eebb7af7b6375c6f6de051c",
+      "gain_db": -2.1
+    }
+  },
+  "stem_order": "lead + bed + kit + (kick + 808) + pluck + strings",
+  "listener_status": "unrated"
+}

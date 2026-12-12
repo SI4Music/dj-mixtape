@@ -1,0 +1,91 @@
+{
+  "model_sha256": "2c3c1d144bfa61ad236e92e169c13535c880469a12a047d4e73451f2c059a0ec",
+  "exact_notes": 12,
+  "count": 12,
+  "notes": [
+    {
+      "semitone_shift": 0,
+      "start_s": 0.6,
+      "target": 55,
+      "estimate": 55,
+      "salience": 0.7976
+    },
+    {
+      "semitone_shift": 0,
+      "start_s": 1.48,
+      "target": 58,
+      "estimate": 58,
+      "salience": 0.8118
+    },
+    {
+      "semitone_shift": 0,
+      "start_s": 2.39,
+      "target": 60,
+      "estimate": 60,
+      "salience": 0.7823
+    },
+    {
+      "semitone_shift": 0,
+      "start_s": 3.26,
+      "target": 62,
+      "estimate": 62,
+      "salience": 0.7797
+    },
+    {
+      "semitone_shift": 0,
+      "start_s": 4.16,
+      "target": 67,
+      "estimate": 67,
+      "salience": 0.8268
+    },
+    {
+      "semitone_shift": 0,
+      "start_s": 5.07,
+      "target": 65,
+      "estimate": 65,
+      "salience": 0.8084
+    },
+    {
+      "semitone_shift": 3,
+      "start_s": 0.6,
+      "target": 58,
+      "estimate": 58,
+      "salience": 0.809
+    },
+    {
+      "semitone_shift": 3,
+      "start_s": 1.48,
+      "target": 61,
+      "estimate": 61,
+      "salience": 0.7835
+    },
+    {
+      "semitone_shift": 3,
+      "start_s": 2.39,
+      "target": 63,
+      "estimate": 63,
+      "salience": 0.7936
+    },
+    {
+      "semitone_shift": 3,
+      "start_s": 3.26,
+      "target": 65,
+      "estimate": 65,
+      "salience": 0.8102
+    },
+    {
+      "semitone_shift": 3,
+      "start_s": 4.16,
+      "target": 70,
+      "estimate": 70,
+      "salience": 0.8239
+    },
+    {
+      "semitone_shift": 3,
+      "start_s": 5.07,
+      "target": 68,
+      "estimate": 68,
+      "salience": 0.8046
+    }
+  ]
+}

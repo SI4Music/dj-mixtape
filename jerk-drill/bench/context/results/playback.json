@@ -1,0 +1,167 @@
+[
+  {
+    "tail_after_first_sha": "a3261cebb5f1ef46948b5a6a2e08dc055a4541687036ceed671175df099ec77f",
+    "history": 0,
+    "ending": 0,
+    "seconds": 261.0,
+    "first_part_sha": "a0d0cd510145a0a1b775ffe290648eb8caeae7c8c090347d3253a5d7eb74b4c9",
+    "last_eight_sha": "78389bcc3026a54a07329045c11fa48ea8bfd38946b54349efbbca4dfa36a802",
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "10d84fb2719d6b4dbc090e22aac26b020f1e58e31fba46da1372e6e5df3964fa",
+    "history": 0,
+    "ending": 1,
+    "seconds": 261.0,
+    "first_part_sha": "a0d0cd510145a0a1b775ffe290648eb8caeae7c8c090347d3253a5d7eb74b4c9",
+    "last_eight_sha": "5097202d0790bff0527254070602154871e81f245c1e9506d485486df42d6905",
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "dcb0c3390aa90936ee9136c84c03b4e1b0e6cc76f6fc979539587497f21a69d0",
+    "history": 0,
+    "ending": 2,
+    "seconds": 261.0,
+    "first_part_sha": "a0d0cd510145a0a1b775ffe290648eb8caeae7c8c090347d3253a5d7eb74b4c9",
+    "last_eight_sha": "bd70625fa4392cddb7b0aa5353af52472ae26fe55d7412433b411502abb275c7",
+    "lufs_i": -19.44,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "c74ff9542b9b3bf1ad3a122658c346389471afaa76c2c546de0cf912a31d7dde",
+    "history": 1,
+    "ending": 0,
+    "seconds": 261.0,
+    "first_part_sha": "0bf2daf2396e78db1ffbb8b2c86adbca504708a9fae3bc7af314bd56f4817172",
+    "last_eight_sha": "78389bcc3026a54a07329045c11fa48ea8bfd38946b54349efbbca4dfa36a802",
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "b045055771ccf1bc47f8307d61c7181af4ab2136db8e0e24f921371e80431dd5",
+    "history": 1,
+    "ending": 1,
+    "seconds": 261.0,
+    "first_part_sha": "0bf2daf2396e78db1ffbb8b2c86adbca504708a9fae3bc7af314bd56f4817172",
+    "last_eight_sha": "5097202d0790bff0527254070602154871e81f245c1e9506d485486df42d6905",
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "18ab20a777c9c2212b8fadca095e7d54ae3a4def0b7078cf29e05362b2686bbf",
+    "history": 1,
+    "ending": 2,
+    "seconds": 261.0,
+    "first_part_sha": "0bf2daf2396e78db1ffbb8b2c86adbca504708a9fae3bc7af314bd56f4817172",
+    "last_eight_sha": "bd70625fa4392cddb7b0aa5353af52472ae26fe55d7412433b411502abb275c7",
+    "lufs_i": -19.44,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": null,
+    "history": 2,
+    "ending": 0,
+    "seconds": 13.0,
+    "first_part_sha": "7249c09842554baad3c2dcfc814903fbe758603bee4d28d655d1200f9b282984",
+    "last_eight_sha": "78389bcc3026a54a07329045c11fa48ea8bfd38946b54349efbbca4dfa36a802",
+    "lufs_i": -19.89,
+    "true_peak_dbtp": -8.78,
+    "lra_lu": 7.6
+  },
+  {
+    "tail_after_first_sha": null,
+    "history": 2,
+    "ending": 1,
+    "seconds": 13.0,
+    "first_part_sha": "7249c09842554baad3c2dcfc814903fbe758603bee4d28d655d1200f9b282984",
+    "last_eight_sha": "5097202d0790bff0527254070602154871e81f245c1e9506d485486df42d6905",
+    "lufs_i": -19.89,
+    "true_peak_dbtp": -8.78,
+    "lra_lu": 7.6
+  },
+  {
+    "tail_after_first_sha": null,
+    "history": 2,
+    "ending": 2,
+    "seconds": 13.0,
+    "first_part_sha": "7249c09842554baad3c2dcfc814903fbe758603bee4d28d655d1200f9b282984",
+    "last_eight_sha": "bd70625fa4392cddb7b0aa5353af52472ae26fe55d7412433b411502abb275c7",
+    "lufs_i": -19.82,
+    "true_peak_dbtp": -8.78,
+    "lra_lu": 7.8
+  },
+  {
+    "tail_after_first_sha": "c74ff9542b9b3bf1ad3a122658c346389471afaa76c2c546de0cf912a31d7dde",
+    "history": 3,
+    "ending": 0,
+    "seconds": 261.0,
+    "first_part_sha": "c2b2e08832a5c872b387a62c5d12e39c49cd28811ad34fbda3e88f9102888452",
+    "last_eight_sha": "78389bcc3026a54a07329045c11fa48ea8bfd38946b54349efbbca4dfa36a802",
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "b045055771ccf1bc47f8307d61c7181af4ab2136db8e0e24f921371e80431dd5",
+    "history": 3,
+    "ending": 1,
+    "seconds": 261.0,
+    "first_part_sha": "c2b2e08832a5c872b387a62c5d12e39c49cd28811ad34fbda3e88f9102888452",
+    "last_eight_sha": "5097202d0790bff0527254070602154871e81f245c1e9506d485486df42d6905",
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "18ab20a777c9c2212b8fadca095e7d54ae3a4def0b7078cf29e05362b2686bbf",
+    "history": 3,
+    "ending": 2,
+    "seconds": 261.0,
+    "first_part_sha": "c2b2e08832a5c872b387a62c5d12e39c49cd28811ad34fbda3e88f9102888452",
+    "last_eight_sha": "bd70625fa4392cddb7b0aa5353af52472ae26fe55d7412433b411502abb275c7",
+    "lufs_i": -19.44,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "a3261cebb5f1ef46948b5a6a2e08dc055a4541687036ceed671175df099ec77f",
+    "history": 4,
+    "ending": 0,
+    "seconds": 261.0,
+    "first_part_sha": "db287151bb34bb3b58c1da8945abcb1b5c962d9dfab5bb75043b52b616e816e4",
+    "last_eight_sha": "78389bcc3026a54a07329045c11fa48ea8bfd38946b54349efbbca4dfa36a802",
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "10d84fb2719d6b4dbc090e22aac26b020f1e58e31fba46da1372e6e5df3964fa",
+    "history": 4,
+    "ending": 1,
+    "seconds": 261.0,
+    "first_part_sha": "db287151bb34bb3b58c1da8945abcb1b5c962d9dfab5bb75043b52b616e816e4",
+    "last_eight_sha": "5097202d0790bff0527254070602154871e81f245c1e9506d485486df42d6905",
+    "lufs_i": -19.45,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  },
+  {
+    "tail_after_first_sha": "dcb0c3390aa90936ee9136c84c03b4e1b0e6cc76f6fc979539587497f21a69d0",
+    "history": 4,
+    "ending": 2,
+    "seconds": 261.0,
+    "first_part_sha": "db287151bb34bb3b58c1da8945abcb1b5c962d9dfab5bb75043b52b616e816e4",
+    "last_eight_sha": "bd70625fa4392cddb7b0aa5353af52472ae26fe55d7412433b411502abb275c7",
+    "lufs_i": -19.44,
+    "true_peak_dbtp": -8.57,
+    "lra_lu": 10.4
+  }
+]

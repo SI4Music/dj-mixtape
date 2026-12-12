@@ -1,0 +1,197 @@
+[
+  {
+    "no": "01",
+    "title": "Vowel into reverse reverb",
+    "at": 35.4,
+    "length": 14,
+    "text": "The short repeat at 0:37.67 and the swell into 0:46.58 come from the same singer. Listen for the consonant at the entrance.",
+    "meter": {
+      "before": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -5.3,
+        "lra_lu": 7.6,
+        "sha256": "cc2ebcabc7b3c26f715c672e237b8864284792eabef4535762c0925e7b73c1cb"
+      },
+      "space": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -5.11,
+        "lra_lu": 6.8,
+        "sha256": "cdc2987da424efd376678dcf6079abdea49a01702fdb4f6be00089d973a2aa80"
+      },
+      "returns": {
+        "lufs_i": -19.02,
+        "true_peak_dbtp": -5.5,
+        "lra_lu": 7.6,
+        "sha256": "b15df446bf371d765b50681d0decb5a21032073e3792f6d36ac29d3f60e87ed9"
+      },
+      "mix": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -5.17,
+        "lra_lu": 6.8,
+        "sha256": "a4e9cfe74191f3d3725350a120dcdfac94b48a8f66881fdac40d4311db0a3cb4"
+      },
+      "wet": {
+        "lufs_i": -24.99,
+        "true_peak_dbtp": -11.76,
+        "lra_lu": 22.6,
+        "sha256": "01af3abb052d29bba9952cccfff066c27bccd56eb62997f44e9859f6751a1bbe"
+      }
+    }
+  },
+  {
+    "no": "02",
+    "title": "Space before impact",
+    "at": 66.55,
+    "length": 14,
+    "text": "At 1:10.60 the kick recedes for four bars. Does the pulsing chord fill the pause or make the return too busy?",
+    "meter": {
+      "before": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -9.06,
+        "lra_lu": 0.8,
+        "sha256": "47628839970f1a8fc6e980abe17b3cea2a95739ef704831173571ff14053a960"
+      },
+      "space": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -8.36,
+        "lra_lu": 1.0,
+        "sha256": "22f9a57261791e5ffd82a95fb8502941dcfb26f2d3ec4b9ac087c81149525e8c"
+      },
+      "returns": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -9.09,
+        "lra_lu": 0.8,
+        "sha256": "77eed311917c1dac3aee76c604f1912186358d45bede0307976b7cb16ad4eec6"
+      },
+      "mix": {
+        "lufs_i": -19.0,
+        "true_peak_dbtp": -8.41,
+        "lra_lu": 1.1,
+        "sha256": "5cb885c5fe3385bed89338c9c976fc923b3c4cef9833fba94447bf2fd5f8e2cd"
+      },
+      "wet": {
+        "lufs_i": -25.02,
+        "true_peak_dbtp": -10.24,
+        "lra_lu": 9.3,
+        "sha256": "320799066bbcc501f5d337ea089f1bea01bfa2f2301071d14e5aa875ed358617"
+      }
+    }
+  },
+  {
+    "no": "03",
+    "title": "The heavier return",
+    "at": 150.2,
+    "length": 17,
+    "text": "At 2:33.26 a flipped snare leads to a short room. At 2:40.94 the same vocal line meets a firmer kick and 808 harmonics.",
+    "meter": {
+      "before": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -9.4,
+        "lra_lu": 1.8,
+        "sha256": "7c9b10762cf99fe894ba7ca9f2bf3eb6eec7a60d3f6e8f246d6e8e9647425718"
+      },
+      "space": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -8.78,
+        "lra_lu": 1.7,
+        "sha256": "ebea563d7337dee2f114fe86d64510c9fdce46da588ba01223535080d8fc2604"
+      },
+      "returns": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -9.45,
+        "lra_lu": 1.8,
+        "sha256": "bd16418fb1e4fac754d410f91a40a9ce3751d754daea8c64e02ab9f2e0ff6238"
+      },
+      "mix": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -8.98,
+        "lra_lu": 1.8,
+        "sha256": "2add61e2378b76abb6b327484ea90ebae20f012fa9700e0241a1fe4766a6c85f"
+      },
+      "wet": {
+        "lufs_i": -25.02,
+        "true_peak_dbtp": -10.37,
+        "lra_lu": 8.9,
+        "sha256": "99bc8288a536e52996c98fa7013ddec904ba008199be3f33932a660eff25f41f"
+      }
+    }
+  },
+  {
+    "no": "04",
+    "title": "The vocal tail",
+    "at": 190.4,
+    "length": 8,
+    "text": "Follow the ending across 3:13.34. The last tap yields to the next word. Check the centre in mono.",
+    "meter": {
+      "before": {
+        "lufs_i": -19.02,
+        "true_peak_dbtp": -9.01,
+        "lra_lu": 1.5,
+        "sha256": "06714170005ba0b99cc3f42c1e83b0c2578261259bfe5d738546659c8f6dc180"
+      },
+      "space": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -8.18,
+        "lra_lu": 1.9,
+        "sha256": "1c33834f9e08a0017c9f16e75debcac272920eaaebe83358d535ae480b6ebff0"
+      },
+      "returns": {
+        "lufs_i": -19.02,
+        "true_peak_dbtp": -9.01,
+        "lra_lu": 1.5,
+        "sha256": "e775381e9a6c03a19ed227a37f99cdeb272b85ae67bdb621d519f616b3567e32"
+      },
+      "mix": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -8.32,
+        "lra_lu": 1.9,
+        "sha256": "71ed70c08aed114b224113d250f7fb4cbd0d1ede8e41ca0b37931844380530d6"
+      },
+      "wet": {
+        "lufs_i": -25.01,
+        "true_peak_dbtp": -11.46,
+        "lra_lu": 6.8,
+        "sha256": "65781c3896f861fa0b2a23a469d842f1c6d93b38eb04e52275c198785b489f7c"
+      }
+    }
+  },
+  {
+    "no": "05",
+    "title": "Leave the answer alone",
+    "at": 253.65,
+    "length": 14,
+    "text": "The two halves of the pluck answer at 4:16 stay clear. The fill waits until 4:17.79. In FX solo, silence here is intentional.",
+    "meter": {
+      "before": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -9.94,
+        "lra_lu": 8.8,
+        "sha256": "b29aa3f91e3ac6927cf8a4d74f0f27d23467a62b6a2d6d97f9a29989d8699e56"
+      },
+      "space": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -9.36,
+        "lra_lu": 8.7,
+        "sha256": "8b9ba9d6cad3c8892bed7e0c89732103e741a9c56711f82f81852352df6d8c73"
+      },
+      "returns": {
+        "lufs_i": -19.01,
+        "true_peak_dbtp": -10.1,
+        "lra_lu": 8.9,
+        "sha256": "ecc8c4700411e0beae370f6557239d80f7efa1d26b87749b653f1bbba6a8c60e"
+      },
+      "mix": {
+        "lufs_i": -19.02,
+        "true_peak_dbtp": -9.4,
+        "lra_lu": 8.6,
+        "sha256": "571eae4005cc5c156408e27addbeabe8375f3374d24f4cae70a8c05372aa8902"
+      },
+      "wet": {
+        "lufs_i": -25.01,
+        "true_peak_dbtp": -10.66,
+        "lra_lu": 1.6,
+        "sha256": "6d50faf44847c9052c26811e912956c27afe358c14903b0ef9fe9e8a003eb7ef"
+      }
+    }
+  }
+]

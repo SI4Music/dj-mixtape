@@ -1,0 +1,1498 @@
+{
+  "discovery": {
+    "critique": {
+      "model": "dff02a81799bc8fd9f2ed39f349a4012ca1c08afa0f07c1df434899f8ef70126",
+      "selection": "current",
+      "decision": "hold",
+      "listener_votes": 0,
+      "mode": "diagnostic",
+      "gaps": {
+        "current": [],
+        "suspension": [],
+        "lift": []
+      },
+      "shifts": [
+        -1.5,
+        0,
+        1.5
+      ],
+      "scope": "three song passages",
+      "challenges": {
+        "suspension": {
+          "passages": [
+            {
+              "centre": 28.98,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.0762891,
+                  "sound": 0.0104003,
+                  "parts": {
+                    "rhythm": -0.0692779,
+                    "pitch": 0.0142458,
+                    "texture": -0.021257
+                  },
+                  "cue": "lock",
+                  "coherence": 0.99078,
+                  "span_db": 0.526,
+                  "repeat": 0.22391,
+                  "lag": 0.25883,
+                  "flags": []
+                },
+                {
+                  "music": -0.0251761,
+                  "sound": 0.0068545,
+                  "parts": {
+                    "rhythm": -0.022603,
+                    "pitch": 0.0043709,
+                    "texture": -0.006944
+                  },
+                  "cue": "lock",
+                  "coherence": 0.9923,
+                  "span_db": 0.582,
+                  "repeat": 0.25244,
+                  "lag": 0.30567,
+                  "flags": []
+                },
+                {
+                  "music": -0.0439232,
+                  "sound": 0.0041309,
+                  "parts": {
+                    "rhythm": -0.0493249,
+                    "pitch": 0.0013342,
+                    "texture": 0.0040675
+                  },
+                  "cue": "lock",
+                  "coherence": 0.99393,
+                  "span_db": 0.439,
+                  "repeat": 0.23426,
+                  "lag": 0.30567,
+                  "flags": []
+                }
+              ],
+              "voice_db": 0.005,
+              "sign_change": false,
+              "disagree": true,
+              "parts": {
+                "rhythm": -0.0470686,
+                "pitch": 0.0066503,
+                "texture": -0.0080445
+              },
+              "focus": "rhythm",
+              "question": "Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?",
+              "music": -0.0484628,
+              "sound": 0.0071286
+            },
+            {
+              "centre": 95.18,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.1136943,
+                  "sound": -0.1079321,
+                  "parts": {
+                    "rhythm": -0.1097539,
+                    "pitch": 0.0125224,
+                    "texture": -0.0164628
+                  },
+                  "cue": "cycle",
+                  "coherence": 0.98765,
+                  "span_db": 0.359,
+                  "repeat": 0.33119,
+                  "lag": 0.25875,
+                  "flags": []
+                },
+                {
+                  "music": -0.0772946,
+                  "sound": -0.0690046,
+                  "parts": {
+                    "rhythm": -0.0786992,
+                    "pitch": 0.0104179,
+                    "texture": -0.0090133
+                  },
+                  "cue": "cycle",
+                  "coherence": 0.98669,
+                  "span_db": 0.514,
+                  "repeat": 0.37963,
+                  "lag": 0.306,
+                  "flags": []
+                },
+                {
+                  "music": -0.058856,
+                  "sound": -0.0385898,
+                  "parts": {
+                    "rhythm": -0.0756956,
+                    "pitch": 0.0065301,
+                    "texture": 0.0103095
+                  },
+                  "cue": "cycle",
+                  "coherence": 0.99577,
+                  "span_db": 0.474,
+                  "repeat": 0.35645,
+                  "lag": 0.30608,
+                  "flags": []
+                }
+              ],
+              "voice_db": 0.051,
+              "sign_change": false,
+              "disagree": false,
+              "parts": {
+                "rhythm": -0.0880496,
+                "pitch": 0.0098235,
+                "texture": -0.0050555
+              },
+              "focus": "rhythm",
+              "question": "Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?",
+              "music": -0.0832816,
+              "sound": -0.0718422
+            },
+            {
+              "centre": 229.25,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.1629902,
+                  "sound": -0.0673553,
+                  "parts": {
+                    "rhythm": -0.1088139,
+                    "pitch": 0.0236466,
+                    "texture": -0.077823
+                  },
+                  "cue": "top_loop",
+                  "coherence": 0.93308,
+                  "span_db": 1.316,
+                  "repeat": 0.21633,
+                  "lag": 0.25933,
+                  "flags": []
+                },
+                {
+                  "music": -0.0590336,
+                  "sound": 0.0113008,
+                  "parts": {
+                    "rhythm": -0.0457095,
+                    "pitch": 0.0176772,
+                    "texture": -0.0310013
+                  },
+                  "cue": "lock",
+                  "coherence": 0.9416,
+                  "span_db": 1.088,
+                  "repeat": 0.21789,
+                  "lag": 0.71767,
+                  "flags": []
+                },
+                {
+                  "music": 0.0130555,
+                  "sound": 0.0498717,
+                  "parts": {
+                    "rhythm": 3.22e-05,
+                    "pitch": 0.0265698,
+                    "texture": -0.0135466
+                  },
+                  "cue": "cycle",
+                  "coherence": 0.94565,
+                  "span_db": 1.186,
+                  "repeat": 0.22938,
+                  "lag": 0.77608,
+                  "flags": []
+                }
+              ],
+              "voice_db": -0.062,
+              "sign_change": true,
+              "disagree": false,
+              "parts": {
+                "rhythm": -0.0514971,
+                "pitch": 0.0226312,
+                "texture": -0.0407903
+              },
+              "focus": "rhythm",
+              "question": "Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?",
+              "music": -0.0696561,
+              "sound": -0.0020609
+            }
+          ],
+          "usable": true,
+          "shift_margins": [
+            -0.1176579,
+            -0.0538348,
+            -0.0299079
+          ],
+          "shift_flip": false,
+          "music": -0.0671335,
+          "sound": -0.0222582,
+          "focus": 28.98,
+          "question": "Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?"
+        },
+        "lift": {
+          "passages": [
+            {
+              "centre": 28.98,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.0173417,
+                  "sound": 0.0077404,
+                  "parts": {
+                    "rhythm": 0.0198332,
+                    "pitch": 0.0240126,
+                    "texture": -0.0611875
+                  },
+                  "cue": "timbre_turn",
+                  "coherence": 0.99169,
+                  "span_db": 1.082,
+                  "repeat": 0.22391,
+                  "lag": 0.25883,
+                  "flags": []
+                },
+                {
+                  "music": -0.0010929,
+                  "sound": 0.026581,
+                  "parts": {
+                    "rhythm": 0.0263164,
+                    "pitch": 0.0314928,
+                    "texture": -0.058902
+                  },
+                  "cue": "timbre_turn",
+                  "coherence": 0.98757,
+                  "span_db": 1.261,
+                  "repeat": 0.25244,
+                  "lag": 0.30567,
+                  "flags": []
+                },
+                {
+                  "music": 0.0052098,
+                  "sound": 0.0500704,
+                  "parts": {
+                    "rhythm": 0.0246525,
+                    "pitch": 0.0374317,
+                    "texture": -0.0568744
+                  },
+                  "cue": "cycle",
+                  "coherence": 0.98744,
+                  "span_db": 1.351,
+                  "repeat": 0.23426,
+                  "lag": 0.30567,
+                  "flags": []
+                }
+              ],
+              "voice_db": 0.276,
+              "sign_change": true,
+              "disagree": true,
+              "parts": {
+                "rhythm": 0.0236007,
+                "pitch": 0.030979,
+                "texture": -0.058988
+              },
+              "focus": "texture",
+              "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?",
+              "music": -0.0044083,
+              "sound": 0.0281306
+            },
+            {
+              "centre": 95.18,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.0708105,
+                  "sound": -0.014363,
+                  "parts": {
+                    "rhythm": -0.0524941,
+                    "pitch": 0.0330945,
+                    "texture": -0.0514108
+                  },
+                  "cue": "top_loop",
+                  "coherence": 0.97468,
+                  "span_db": 1.446,
+                  "repeat": 0.33119,
+                  "lag": 0.25875,
+                  "flags": []
+                },
+                {
+                  "music": -0.0186867,
+                  "sound": 0.0071951,
+                  "parts": {
+                    "rhythm": -0.014427,
+                    "pitch": 0.0209199,
+                    "texture": -0.0251796
+                  },
+                  "cue": "pitch_focus",
+                  "coherence": 0.98334,
+                  "span_db": 0.701,
+                  "repeat": 0.37963,
+                  "lag": 0.306,
+                  "flags": []
+                },
+                {
+                  "music": 0.0021221,
+                  "sound": 0.007688,
+                  "parts": {
+                    "rhythm": 0.002542,
+                    "pitch": 0.0085657,
+                    "texture": -0.0089857
+                  },
+                  "cue": "pitch_focus",
+                  "coherence": 0.99972,
+                  "span_db": 0.238,
+                  "repeat": 0.35645,
+                  "lag": 0.30608,
+                  "flags": []
+                }
+              ],
+              "voice_db": 0.35,
+              "sign_change": true,
+              "disagree": true,
+              "parts": {
+                "rhythm": -0.0214597,
+                "pitch": 0.02086,
+                "texture": -0.0285254
+              },
+              "focus": "texture",
+              "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?",
+              "music": -0.029125,
+              "sound": 0.0001734
+            },
+            {
+              "centre": 229.25,
+              "flags": [],
+              "view": [
+                {
+                  "music": 0.0321582,
+                  "sound": 0.0324386,
+                  "parts": {
+                    "rhythm": -0.0090683,
+                    "pitch": 0.0097758,
+                    "texture": 0.0314507
+                  },
+                  "cue": "top_loop",
+                  "coherence": 0.97029,
+                  "span_db": 0.686,
+                  "repeat": 0.21776,
+                  "lag": 0.73167,
+                  "flags": []
+                },
+                {
+                  "music": 0.0011696,
+                  "sound": 0.0013984,
+                  "parts": {
+                    "rhythm": -0.0318569,
+                    "pitch": 0.0017833,
+                    "texture": 0.0312432
+                  },
+                  "cue": "pulse",
+                  "coherence": 0.9756,
+                  "span_db": 0.401,
+                  "repeat": 0.22003,
+                  "lag": 0.71767,
+                  "flags": []
+                },
+                {
+                  "music": 0.0127203,
+                  "sound": 0.0021093,
+                  "parts": {
+                    "rhythm": -0.0049164,
+                    "pitch": -0.0072415,
+                    "texture": 0.0248782
+                  },
+                  "cue": "timbre_turn",
+                  "coherence": 0.99948,
+                  "span_db": 0.268,
+                  "repeat": 0.23218,
+                  "lag": 0.77608,
+                  "flags": []
+                }
+              ],
+              "voice_db": 0.31,
+              "sign_change": false,
+              "disagree": false,
+              "parts": {
+                "rhythm": -0.0152805,
+                "pitch": 0.0014392,
+                "texture": 0.0291907
+              },
+              "focus": "texture",
+              "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?",
+              "music": 0.0153494,
+              "sound": 0.0119821
+            }
+          ],
+          "usable": true,
+          "shift_margins": [
+            -0.0186647,
+            -0.0062033,
+            0.0066841
+          ],
+          "shift_flip": true,
+          "music": -0.0060613,
+          "sound": 0.0134287,
+          "focus": 28.98,
+          "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?"
+        }
+      }
+    },
+    "tests": [
+      {
+        "centre": 28.98,
+        "probes": {
+          "half": {
+            "music": 0.0,
+            "sound": 0.0,
+            "parts": {
+              "rhythm": 0.0,
+              "pitch": 0.0,
+              "texture": 0.0
+            },
+            "cue": "pulse",
+            "coherence": 1.0,
+            "span_db": 0.0,
+            "repeat": 0.25244,
+            "lag": 0.30567,
+            "flags": [
+              "same"
+            ]
+          },
+          "reverse": {
+            "music": -0.2729562,
+            "sound": -0.209359,
+            "parts": {
+              "rhythm": -0.2731353,
+              "pitch": -1.83e-05,
+              "texture": 0.0001975
+            },
+            "cue": "lock",
+            "coherence": 0.00776,
+            "span_db": 0.882,
+            "repeat": 0.25245,
+            "lag": 0.30567,
+            "flags": []
+          },
+          "loop_1": {
+            "music": 0.3838171,
+            "sound": 0.3982418,
+            "parts": {
+              "rhythm": 0.5139193,
+              "pitch": 0.1952034,
+              "texture": -0.3253056
+            },
+            "cue": "top_loop",
+            "coherence": 0.04481,
+            "span_db": 9.32,
+            "repeat": 1.0,
+            "lag": 1.0,
+            "flags": [
+              "copy"
+            ]
+          },
+          "lowpass_1400": {
+            "music": 0.2871506,
+            "sound": 0.3515958,
+            "parts": {
+              "rhythm": 0.0100875,
+              "pitch": 0.0506731,
+              "texture": 0.22639
+            },
+            "cue": "flatness",
+            "coherence": 0.99986,
+            "span_db": 45.408,
+            "repeat": 0.26556,
+            "lag": 0.30567,
+            "flags": [
+              "filter"
+            ]
+          }
+        }
+      },
+      {
+        "centre": 95.18,
+        "probes": {
+          "half": {
+            "music": 0.0,
+            "sound": 0.0,
+            "parts": {
+              "rhythm": 0.0,
+              "pitch": 0.0,
+              "texture": 0.0
+            },
+            "cue": "pulse",
+            "coherence": 1.0,
+            "span_db": 0.0,
+            "repeat": 0.37963,
+            "lag": 0.306,
+            "flags": [
+              "same"
+            ]
+          },
+          "reverse": {
+            "music": -0.1747814,
+            "sound": -0.1516532,
+            "parts": {
+              "rhythm": -0.1747626,
+              "pitch": 4.3e-06,
+              "texture": -2.31e-05
+            },
+            "cue": "lock",
+            "coherence": 0.01993,
+            "span_db": 1.108,
+            "repeat": 0.37965,
+            "lag": 0.306,
+            "flags": []
+          },
+          "loop_1": {
+            "music": 0.5927989,
+            "sound": 0.5566588,
+            "parts": {
+              "rhythm": 0.591118,
+              "pitch": 0.2761292,
+              "texture": -0.2744482
+            },
+            "cue": "top_loop",
+            "coherence": 0.03061,
+            "span_db": 7.824,
+            "repeat": 1.0,
+            "lag": 1.0,
+            "flags": [
+              "copy"
+            ]
+          },
+          "lowpass_1400": {
+            "music": 0.2523302,
+            "sound": 0.3274364,
+            "parts": {
+              "rhythm": 0.0008698,
+              "pitch": 0.0391543,
+              "texture": 0.2123061
+            },
+            "cue": "flatness",
+            "coherence": 0.99987,
+            "span_db": 45.404,
+            "repeat": 0.39714,
+            "lag": 0.306,
+            "flags": [
+              "filter"
+            ]
+          }
+        }
+      },
+      {
+        "centre": 229.25,
+        "probes": {
+          "half": {
+            "music": 0.0,
+            "sound": 0.0,
+            "parts": {
+              "rhythm": 0.0,
+              "pitch": 0.0,
+              "texture": 0.0
+            },
+            "cue": "pulse",
+            "coherence": 1.0,
+            "span_db": 0.0,
+            "repeat": 0.21789,
+            "lag": 0.71767,
+            "flags": [
+              "same"
+            ]
+          },
+          "reverse": {
+            "music": -0.1305489,
+            "sound": -0.0750659,
+            "parts": {
+              "rhythm": -0.1304835,
+              "pitch": 4.54e-05,
+              "texture": -0.0001108
+            },
+            "cue": "top_loop",
+            "coherence": 0.01194,
+            "span_db": 0.739,
+            "repeat": 0.21789,
+            "lag": 0.71767,
+            "flags": []
+          },
+          "loop_1": {
+            "music": 0.6411148,
+            "sound": 0.5067614,
+            "parts": {
+              "rhythm": 0.5923979,
+              "pitch": 0.2292654,
+              "texture": -0.1805485
+            },
+            "cue": "cycle",
+            "coherence": 0.04655,
+            "span_db": 7.827,
+            "repeat": 1.0,
+            "lag": 1.0,
+            "flags": [
+              "copy"
+            ]
+          },
+          "lowpass_1400": {
+            "music": 0.3020009,
+            "sound": 0.3951113,
+            "parts": {
+              "rhythm": -0.0406497,
+              "pitch": 0.0569379,
+              "texture": 0.2857127
+            },
+            "cue": "flatness",
+            "coherence": 0.99987,
+            "span_db": 45.394,
+            "repeat": 0.2399,
+            "lag": 0.71767,
+            "flags": [
+              "filter"
+            ]
+          }
+        }
+      }
+    ],
+    "reference": "4fa2d35f7833639fa4e45d4eb80b0c5763903c2fc5053bc316ab6cd91a76891f"
+  },
+  "stress": {
+    "critique": {
+      "model": "dff02a81799bc8fd9f2ed39f349a4012ca1c08afa0f07c1df434899f8ef70126",
+      "selection": "G",
+      "decision": "hold",
+      "listener_votes": 0,
+      "mode": "diagnostic",
+      "gaps": {
+        "G": [],
+        "D": [],
+        "A": []
+      },
+      "shifts": [
+        -1.5,
+        0,
+        1.5
+      ],
+      "scope": "three song passages",
+      "challenges": {
+        "D": {
+          "passages": [
+            {
+              "centre": 46.0054,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.2158128,
+                  "sound": -0.0565047,
+                  "parts": {
+                    "rhythm": -0.0430788,
+                    "pitch": 0.0763141,
+                    "texture": -0.2490482
+                  },
+                  "cue": "timbre_turn",
+                  "coherence": 0.81762,
+                  "span_db": 2.93,
+                  "repeat": 0.46353,
+                  "lag": 0.308,
+                  "flags": []
+                },
+                {
+                  "music": -0.2169994,
+                  "sound": -0.024248,
+                  "parts": {
+                    "rhythm": -0.0508305,
+                    "pitch": 0.0394076,
+                    "texture": -0.2055765
+                  },
+                  "cue": "cycle",
+                  "coherence": 0.90786,
+                  "span_db": 1.822,
+                  "repeat": 0.50541,
+                  "lag": 0.30833,
+                  "flags": []
+                },
+                {
+                  "music": -0.1444592,
+                  "sound": -0.0237701,
+                  "parts": {
+                    "rhythm": 0.0242152,
+                    "pitch": 0.0348507,
+                    "texture": -0.2035251
+                  },
+                  "cue": "body",
+                  "coherence": 0.85618,
+                  "span_db": 2.653,
+                  "repeat": 0.46123,
+                  "lag": 0.30875,
+                  "flags": []
+                }
+              ],
+              "voice_db": -0.057,
+              "sign_change": false,
+              "disagree": false,
+              "parts": {
+                "rhythm": -0.0232314,
+                "pitch": 0.0501908,
+                "texture": -0.2193833
+              },
+              "focus": "texture",
+              "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?",
+              "music": -0.1924238,
+              "sound": -0.0348409
+            },
+            {
+              "centre": 167.7844,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.0397541,
+                  "sound": 0.0413057,
+                  "parts": {
+                    "rhythm": -0.011627,
+                    "pitch": 0.012143,
+                    "texture": -0.0402701
+                  },
+                  "cue": "body",
+                  "coherence": 0.99926,
+                  "span_db": 0.172,
+                  "repeat": 0.19862,
+                  "lag": 0.31117,
+                  "flags": []
+                },
+                {
+                  "music": -0.0311545,
+                  "sound": 0.078668,
+                  "parts": {
+                    "rhythm": -0.0263869,
+                    "pitch": 0.0185693,
+                    "texture": -0.0233369
+                  },
+                  "cue": "timbre_turn",
+                  "coherence": 0.99854,
+                  "span_db": 0.218,
+                  "repeat": 0.25741,
+                  "lag": 0.3885,
+                  "flags": []
+                },
+                {
+                  "music": -0.0311522,
+                  "sound": 0.0370431,
+                  "parts": {
+                    "rhythm": -0.0029553,
+                    "pitch": 0.0178725,
+                    "texture": -0.0460695
+                  },
+                  "cue": "body",
+                  "coherence": 0.9984,
+                  "span_db": 0.215,
+                  "repeat": 0.28312,
+                  "lag": 0.32625,
+                  "flags": []
+                }
+              ],
+              "voice_db": 0.178,
+              "sign_change": false,
+              "disagree": true,
+              "parts": {
+                "rhythm": -0.0136564,
+                "pitch": 0.0161949,
+                "texture": -0.0365588
+              },
+              "focus": "texture",
+              "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?",
+              "music": -0.0340203,
+              "sound": 0.0523389
+            },
+            {
+              "centre": 216.496,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.0598818,
+                  "sound": -0.0058874,
+                  "parts": {
+                    "rhythm": -0.0357574,
+                    "pitch": 0.0118962,
+                    "texture": -0.0360206
+                  },
+                  "cue": "top_loop",
+                  "coherence": 0.9755,
+                  "span_db": 0.413,
+                  "repeat": 0.17867,
+                  "lag": 0.289,
+                  "flags": []
+                },
+                {
+                  "music": -0.0426389,
+                  "sound": 0.0343112,
+                  "parts": {
+                    "rhythm": -0.0216066,
+                    "pitch": 0.0197283,
+                    "texture": -0.0407606
+                  },
+                  "cue": "pitch_focus",
+                  "coherence": 0.99855,
+                  "span_db": 0.227,
+                  "repeat": 0.15632,
+                  "lag": 0.43292,
+                  "flags": []
+                },
+                {
+                  "music": -0.0471789,
+                  "sound": 0.0345125,
+                  "parts": {
+                    "rhythm": -0.0187293,
+                    "pitch": 0.0167456,
+                    "texture": -0.0451952
+                  },
+                  "cue": "presence",
+                  "coherence": 0.9988,
+                  "span_db": 0.183,
+                  "repeat": 0.25145,
+                  "lag": 0.37358,
+                  "flags": []
+                }
+              ],
+              "voice_db": 0.177,
+              "sign_change": false,
+              "disagree": true,
+              "parts": {
+                "rhythm": -0.0253644,
+                "pitch": 0.0161234,
+                "texture": -0.0406588
+              },
+              "focus": "texture",
+              "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?",
+              "music": -0.0498999,
+              "sound": 0.0209788
+            }
+          ],
+          "usable": true,
+          "shift_margins": [
+            -0.1051496,
+            -0.0969309,
+            -0.0742634
+          ],
+          "shift_flip": false,
+          "music": -0.0921147,
+          "sound": 0.0128256,
+          "focus": 167.7844,
+          "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?"
+        },
+        "A": {
+          "passages": [
+            {
+              "centre": 46.0054,
+              "flags": [],
+              "view": [
+                {
+                  "music": 0.0102666,
+                  "sound": 0.0332089,
+                  "parts": {
+                    "rhythm": 0.0205808,
+                    "pitch": -0.0497667,
+                    "texture": 0.0394525
+                  },
+                  "cue": "timbre_turn",
+                  "coherence": 0.25986,
+                  "span_db": 7.76,
+                  "repeat": 0.46353,
+                  "lag": 0.308,
+                  "flags": []
+                },
+                {
+                  "music": -0.0536695,
+                  "sound": 0.0248208,
+                  "parts": {
+                    "rhythm": -0.0745116,
+                    "pitch": -0.0625248,
+                    "texture": 0.083367
+                  },
+                  "cue": "timbre_turn",
+                  "coherence": 0.3359,
+                  "span_db": 7.779,
+                  "repeat": 0.50541,
+                  "lag": 0.30833,
+                  "flags": []
+                },
+                {
+                  "music": 0.0433752,
+                  "sound": 0.0287252,
+                  "parts": {
+                    "rhythm": 0.0137487,
+                    "pitch": -0.0632902,
+                    "texture": 0.0929166
+                  },
+                  "cue": "timbre_turn",
+                  "coherence": 0.35331,
+                  "span_db": 6.549,
+                  "repeat": 0.46123,
+                  "lag": 0.30875,
+                  "flags": []
+                }
+              ],
+              "voice_db": -0.154,
+              "sign_change": true,
+              "disagree": true,
+              "parts": {
+                "rhythm": -0.013394,
+                "pitch": -0.0585272,
+                "texture": 0.071912
+              },
+              "focus": "texture",
+              "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?",
+              "music": -9.2e-06,
+              "sound": 0.0289183
+            },
+            {
+              "centre": 167.7844,
+              "flags": [],
+              "view": [
+                {
+                  "music": -0.0355316,
+                  "sound": -0.0660114,
+                  "parts": {
+                    "rhythm": -0.0350385,
+                    "pitch": 0.0193071,
+                    "texture": -0.0198002
+                  },
+                  "cue": "lock",
+                  "coherence": 0.66209,
+                  "span_db": 1.738,
+                  "repeat": 0.19862,
+                  "lag": 0.31117,
+                  "flags": []
+                },
+                {
+                  "music": 0.0280105,
+                  "sound": 0.0437852,
+                  "parts": {
+                    "rhythm": -0.019961,
+                    "pitch": 0.0082292,
+                    "texture": 0.0397422
+                  },
+                  "cue": "lock",
+                  "coherence": 0.63135,
+                  "span_db": 1.395,
+                  "repeat": 0.25741,
+                  "lag": 0.3885,
+                  "flags": []
+                },
+                {
+                  "music": -0.0146942,
+                  "sound": -0.0282143,
+                  "parts": {
+                    "rhythm": -0.0334975,
+                    "pitch": 0.0167911,
+                    "texture": 0.0020122
+                  },
+                  "cue": "lock",
+                  "coherence": 0.56542,
+                  "span_db": 1.702,
+                  "repeat": 0.28312,
+                  "lag": 0.32625,
+                  "flags": []
+                }
+              ],
+              "voice_db": 0.185,
+              "sign_change": true,
+              "disagree": false,
+              "parts": {
+                "rhythm": -0.029499,
+                "pitch": 0.0147758,
+                "texture": 0.0073181
+              },
+              "focus": "rhythm",
+              "question": "Check the chart. Undo one changed kick attack while keeping the bass fixed. Does the next sung line still land?",
+              "music": -0.0074051,
+              "sound": -0.0168135
+            },
+            {
+              "centre": 216.496,
+              "flags": [],
+              "view": [
+                {
+                  "music": 0.0922974,
+                  "sound": 0.0066894,
+                  "parts": {
+                    "rhythm": 0.0659281,
+                    "pitch": 0.019001,
+                    "texture": 0.0073683
+                  },
+                  "cue": "cycle",
+                  "coherence": 0.73766,
+                  "span_db": 1.281,
+                  "repeat": 0.17867,
+                  "lag": 0.289,
+                  "flags": []
+                },
+                {
+                  "music": 0.0269283,
+                  "sound": 0.0488211,
+                  "parts": {
+                    "rhythm": 0.0279292,
+                    "pitch": 0.0193735,
+                    "texture": -0.0203744
+                  },
+                  "cue": "cycle",
+                  "coherence": 0.70354,
+                  "span_db": 1.326,
+                  "repeat": 0.15632,
+                  "lag": 0.43292,
+                  "flags": []
+                },
+                {
+                  "music": -0.1085438,
+                  "sound": -0.004764,
+                  "parts": {
+                    "rhythm": -0.0507325,
+                    "pitch": 0.0228824,
+                    "texture": -0.0806937
+                  },
+                  "cue": "top_loop",
+                  "coherence": 0.72442,
+                  "span_db": 1.198,
+                  "repeat": 0.25145,
+                  "lag": 0.37358,
+                  "flags": []
+                }
+              ],
+              "voice_db": -0.09,
+              "sign_change": true,
+              "disagree": false,
+              "parts": {
+                "rhythm": 0.0143749,
+                "pitch": 0.020419,
+                "texture": -0.0312333
+              },
+              "focus": "texture",
+              "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?",
+              "music": 0.0035606,
+              "sound": 0.0169155
+            }
+          ],
+          "usable": true,
+          "shift_margins": [
+            0.0223441,
+            0.0004231,
+            -0.0266209
+          ],
+          "shift_flip": true,
+          "music": -0.0012846,
+          "sound": 0.0096734,
+          "focus": 46.0054,
+          "question": "Keep the score. Bypass the last timbre change at matched level. Are the consonants still distinct?"
+        }
+      }
+    },
+    "tests": [
+      {
+        "centre": 46.0054,
+        "probes": {
+          "half": {
+            "music": 0.0,
+            "sound": 0.0,
+            "parts": {
+              "rhythm": 0.0,
+              "pitch": 0.0,
+              "texture": 0.0
+            },
+            "cue": "pulse",
+            "coherence": 1.0,
+            "span_db": 0.0,
+            "repeat": 0.50541,
+            "lag": 0.30833,
+            "flags": [
+              "same"
+            ]
+          },
+          "reverse": {
+            "music": -0.3737723,
+            "sound": -0.2552038,
+            "parts": {
+              "rhythm": -0.3742076,
+              "pitch": 3.26e-05,
+              "texture": 0.0004027
+            },
+            "cue": "top_loop",
+            "coherence": 0.00589,
+            "span_db": 1.154,
+            "repeat": 0.50541,
+            "lag": 0.30833,
+            "flags": []
+          },
+          "loop_0.5": {
+            "music": 1.4383353,
+            "sound": 1.5843348,
+            "parts": {
+              "rhythm": 0.8030759,
+              "pitch": 0.4012604,
+              "texture": 0.233999
+            },
+            "cue": "pitch_return",
+            "coherence": 0.00574,
+            "span_db": 13.772,
+            "repeat": 1.0,
+            "lag": 0.5,
+            "flags": [
+              "copy"
+            ]
+          },
+          "loop_1.25": {
+            "music": 0.8895111,
+            "sound": 0.9933039,
+            "parts": {
+              "rhythm": 0.5259776,
+              "pitch": 0.2790938,
+              "texture": 0.0844397
+            },
+            "cue": "pitch_return",
+            "coherence": 0.00562,
+            "span_db": 8.535,
+            "repeat": 1.0,
+            "lag": 1.25,
+            "flags": [
+              "copy"
+            ]
+          },
+          "loop_2": {
+            "music": 0.4017508,
+            "sound": 0.4971452,
+            "parts": {
+              "rhythm": 0.2249067,
+              "pitch": 0.2365625,
+              "texture": -0.0597185
+            },
+            "cue": "pitch_return",
+            "coherence": 0.00457,
+            "span_db": 6.699,
+            "repeat": 1.0,
+            "lag": 2.0,
+            "flags": [
+              "copy"
+            ]
+          },
+          "lowpass_1000": {
+            "music": 0.2890683,
+            "sound": 0.3668303,
+            "parts": {
+              "rhythm": 0.0616094,
+              "pitch": 0.0656028,
+              "texture": 0.1618561
+            },
+            "cue": "flatness",
+            "coherence": 0.99977,
+            "span_db": 46.611,
+            "repeat": 0.51711,
+            "lag": 0.30833,
+            "flags": [
+              "filter"
+            ]
+          },
+          "lowpass_2400": {
+            "music": 0.1227978,
+            "sound": 0.1726169,
+            "parts": {
+              "rhythm": 0.0135312,
+              "pitch": 0.0056762,
+              "texture": 0.1035904
+            },
+            "cue": "flatness",
+            "coherence": 0.99992,
+            "span_db": 26.453,
+            "repeat": 0.51011,
+            "lag": 0.30833,
+            "flags": [
+              "filter"
+            ]
+          },
+          "lowpass_3600": {
+            "music": 0.0522451,
+            "sound": 0.0801049,
+            "parts": {
+              "rhythm": 0.0009166,
+              "pitch": 0.0002667,
+              "texture": 0.0510618
+            },
+            "cue": "flatness",
+            "coherence": 0.99996,
+            "span_db": 12.194,
+            "repeat": 0.50787,
+            "lag": 0.30833,
+            "flags": [
+              "filter"
+            ]
+          }
+        }
+      },
+      {
+        "centre": 167.7844,
+        "probes": {
+          "half": {
+            "music": 0.0,
+            "sound": 0.0,
+            "parts": {
+              "rhythm": 0.0,
+              "pitch": 0.0,
+              "texture": 0.0
+            },
+            "cue": "pulse",
+            "coherence": 1.0,
+            "span_db": 0.0,
+            "repeat": 0.25741,
+            "lag": 0.3885,
+            "flags": [
+              "same"
+            ]
+          },
+          "reverse": {
+            "music": -0.2878035,
+            "sound": -0.179404,
+            "parts": {
+              "rhythm": -0.2879489,
+              "pitch": 2.47e-05,
+              "texture": 0.0001206
+            },
+            "cue": "lock",
+            "coherence": 0.00744,
+            "span_db": 0.851,
+            "repeat": 0.25741,
+            "lag": 0.3885,
+            "flags": []
+          },
+          "loop_0.5": {
+            "music": 0.8244963,
+            "sound": 0.7255739,
+            "parts": {
+              "rhythm": 0.7930291,
+              "pitch": 0.3627671,
+              "texture": -0.3312999
+            },
+            "cue": "top_loop",
+            "coherence": 0.00521,
+            "span_db": 12.512,
+            "repeat": 1.0,
+            "lag": 0.5,
+            "flags": [
+              "copy"
+            ]
+          },
+          "loop_1.25": {
+            "music": 0.8475774,
+            "sound": 0.9722581,
+            "parts": {
+              "rhythm": 0.5388547,
+              "pitch": 0.3052991,
+              "texture": 0.0034235
+            },
+            "cue": "cycle",
+            "coherence": 0.0045,
+            "span_db": 11.991,
+            "repeat": 1.0,
+            "lag": 1.25,
+            "flags": [
+              "copy"
+            ]
+          },
+          "loop_2": {
+            "music": 0.5979048,
+            "sound": 0.6582392,
+            "parts": {
+              "rhythm": 0.4433705,
+              "pitch": 0.2019498,
+              "texture": -0.0474156
+            },
+            "cue": "cycle",
+            "coherence": 0.00486,
+            "span_db": 7.785,
+            "repeat": 1.0,
+            "lag": 2.0,
+            "flags": [
+              "copy"
+            ]
+          },
+          "lowpass_1000": {
+            "music": 0.3647311,
+            "sound": 0.419535,
+            "parts": {
+              "rhythm": -0.0008769,
+              "pitch": 0.0679208,
+              "texture": 0.2976872
+            },
+            "cue": "flatness",
+            "coherence": 0.99974,
+            "span_db": 53.35,
+            "repeat": 0.29282,
+            "lag": 0.38833,
+            "flags": [
+              "filter"
+            ]
+          },
+          "lowpass_2400": {
+            "music": 0.1717009,
+            "sound": 0.2246206,
+            "parts": {
+              "rhythm": -0.0045906,
+              "pitch": 0.0077348,
+              "texture": 0.1685567
+            },
+            "cue": "flatness",
+            "coherence": 0.99992,
+            "span_db": 26.469,
+            "repeat": 0.26692,
+            "lag": 0.3885,
+            "flags": [
+              "filter"
+            ]
+          },
+          "lowpass_3600": {
+            "music": 0.0745614,
+            "sound": 0.1027741,
+            "parts": {
+              "rhythm": -0.0068296,
+              "pitch": 0.0003867,
+              "texture": 0.0810043
+            },
+            "cue": "flatness",
+            "coherence": 0.99996,
+            "span_db": 12.207,
+            "repeat": 0.26215,
+            "lag": 0.3885,
+            "flags": [
+              "filter"
+            ]
+          }
+        }
+      },
+      {
+        "centre": 216.49599999999998,
+        "probes": {
+          "half": {
+            "music": 0.0,
+            "sound": 0.0,
+            "parts": {
+              "rhythm": 0.0,
+              "pitch": 0.0,
+              "texture": 0.0
+            },
+            "cue": "pulse",
+            "coherence": 1.0,
+            "span_db": 0.0,
+            "repeat": 0.15632,
+            "lag": 0.43292,
+            "flags": [
+              "same"
+            ]
+          },
+          "reverse": {
+            "music": -0.2179369,
+            "sound": -0.1680945,
+            "parts": {
+              "rhythm": -0.2181638,
+              "pitch": -5.1e-06,
+              "texture": 0.000232
+            },
+            "cue": "lock",
+            "coherence": 0.00912,
+            "span_db": 0.903,
+            "repeat": 0.15632,
+            "lag": 0.43292,
+            "flags": []
+          },
+          "loop_0.5": {
+            "music": 1.3625237,
+            "sound": 1.4950921,
+            "parts": {
+              "rhythm": 1.312753,
+              "pitch": 0.4845662,
+              "texture": -0.4347955
+            },
+            "cue": "top_loop",
+            "coherence": 0.00571,
+            "span_db": 12.75,
+            "repeat": 1.0,
+            "lag": 0.5,
+            "flags": [
+              "copy"
+            ]
+          },
+          "loop_1.25": {
+            "music": 1.1392581,
+            "sound": 1.3370947,
+            "parts": {
+              "rhythm": 0.7808527,
+              "pitch": 0.4124026,
+              "texture": -0.0539972
+            },
+            "cue": "cycle",
+            "coherence": 0.00367,
+            "span_db": 8.334,
+            "repeat": 1.0,
+            "lag": 1.25,
+            "flags": [
+              "copy"
+            ]
+          },
+          "loop_2": {
+            "music": 0.7564695,
+            "sound": 0.8530391,
+            "parts": {
+              "rhythm": 0.5200966,
+              "pitch": 0.2846551,
+              "texture": -0.0482823
+            },
+            "cue": "cycle",
+            "coherence": 0.006,
+            "span_db": 7.382,
+            "repeat": 1.0,
+            "lag": 2.0,
+            "flags": [
+              "copy"
+            ]
+          },
+          "lowpass_1000": {
+            "music": 0.4225787,
+            "sound": 0.48792,
+            "parts": {
+              "rhythm": -0.0030951,
+              "pitch": 0.086057,
+              "texture": 0.3396167
+            },
+            "cue": "flatness",
+            "coherence": 0.99973,
+            "span_db": 54.344,
+            "repeat": 0.1755,
+            "lag": 0.43308,
+            "flags": [
+              "filter"
+            ]
+          },
+          "lowpass_2400": {
+            "music": 0.2027021,
+            "sound": 0.2627449,
+            "parts": {
+              "rhythm": -0.0008469,
+              "pitch": 0.0080616,
+              "texture": 0.1954874
+            },
+            "cue": "flatness",
+            "coherence": 0.99993,
+            "span_db": 26.467,
+            "repeat": 0.16419,
+            "lag": 0.433,
+            "flags": [
+              "filter"
+            ]
+          },
+          "lowpass_3600": {
+            "music": 0.0919541,
+            "sound": 0.1225084,
+            "parts": {
+              "rhythm": -0.0044596,
+              "pitch": 0.0004837,
+              "texture": 0.09593
+            },
+            "cue": "flatness",
+            "coherence": 0.99996,
+            "span_db": 12.206,
+            "repeat": 0.16016,
+            "lag": 0.433,
+            "flags": [
+              "filter"
+            ]
+          }
+        }
+      }
+    ],
+    "reference": "4fa2d35f7833639fa4e45d4eb80b0c5763903c2fc5053bc316ab6cd91a76891f"
+  }
+}

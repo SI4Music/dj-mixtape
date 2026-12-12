@@ -1,0 +1,34 @@
+{
+  "replay": {
+    "space": true,
+    "score": true,
+    "glass": true,
+    "straight": true,
+    "effects": true,
+    "line": true,
+    "straight-effects": true
+  },
+  "frames": 8888405,
+  "print_seconds": 201.55113378684808,
+  "identical_outside_score": true,
+  "excluded_seconds": 138.2594784580499,
+  "seconds_above_minus80": 58.26566893424036,
+  "no_new_effect_in_sung_run": [
+    109.08,
+    116.16
+  ],
+  "previously_transcribed_windows": {
+    "score": {
+      "start": 99,
+      "end": 124,
+      "same_pcm": true,
+      "sha256": "c3c8a30a7e546ac57b590dda338cf37038af9eb03b987e9e3ab16059d9f63110"
+    },
+    "glass": {
+      "start": 106.6,
+      "end": 123.5,
+      "same_pcm": true,
+      "sha256": "fd3909622bd22aeaf85b3872455a387aa4626c2eac6838e817141ad1525b0dd5"
+    }
+  }
+}

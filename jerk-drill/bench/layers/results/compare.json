@@ -1,0 +1,398 @@
+{
+  "before": {
+    "lufs_i": -15.01,
+    "true_peak_dbtp": -4.5,
+    "lra_lu": 11.0,
+    "sha256": "605811ab45cdfd2b248dce70b95a9ab3b62fbf82997244152dbceda0b91a0d30",
+    "spectrum": {
+      "active_pairs": 145,
+      "low": [
+        0.691,
+        2.024,
+        9.388
+      ],
+      "air": [
+        -15.24,
+        1.786,
+        6.78
+      ],
+      "presence": [
+        -8.413,
+        1.726,
+        5.336
+      ],
+      "width": [
+        -4.845,
+        1.615,
+        4.69
+      ]
+    }
+  },
+  "space": {
+    "lufs_i": -15.04,
+    "true_peak_dbtp": -3.86,
+    "lra_lu": 11.4,
+    "sha256": "dc71d878e1b8815e15711dceb5197dab70bfa3e4cd04dff12380be117c90247b",
+    "spectrum": {
+      "active_pairs": 145,
+      "low": [
+        2.12,
+        2.01,
+        10.022
+      ],
+      "air": [
+        -13.959,
+        1.55,
+        6.95
+      ],
+      "presence": [
+        -7.784,
+        1.664,
+        5.902
+      ],
+      "width": [
+        -7.615,
+        1.363,
+        3.543
+      ]
+    }
+  },
+  "returns": {
+    "lufs_i": -15.07,
+    "true_peak_dbtp": -4.61,
+    "lra_lu": 11.0,
+    "sha256": "d317667f66f40f4184725d51b449d9f11f608a5c09ce3aa0b6a30715dc6c172a",
+    "spectrum": {
+      "active_pairs": 145,
+      "low": [
+        0.743,
+        2.033,
+        9.472
+      ],
+      "air": [
+        -15.201,
+        1.824,
+        6.479
+      ],
+      "presence": [
+        -8.413,
+        1.743,
+        5.233
+      ],
+      "width": [
+        -4.761,
+        1.614,
+        4.459
+      ]
+    }
+  },
+  "mix": {
+    "lufs_i": -15.01,
+    "true_peak_dbtp": -3.88,
+    "lra_lu": 11.4,
+    "sha256": "6f06db18a2acc62b2342c6418c4e281b251861de3a81bbbc22a9bc0e019c87b8",
+    "spectrum": {
+      "active_pairs": 145,
+      "low": [
+        2.182,
+        1.991,
+        10.207
+      ],
+      "air": [
+        -13.959,
+        1.642,
+        6.91
+      ],
+      "presence": [
+        -7.784,
+        1.667,
+        5.941
+      ],
+      "width": [
+        -7.595,
+        1.243,
+        3.408
+      ]
+    }
+  },
+  "active_s": 63.32,
+  "cues": [
+    {
+      "bus": "glass",
+      "start_s": 16.92,
+      "lead_db": -90.25,
+      "all_returns_db": -30.26,
+      "max_presence_db": null
+    },
+    {
+      "bus": "echo",
+      "start_s": 37.673,
+      "lead_db": -30.07,
+      "all_returns_db": -39.01,
+      "max_presence_db": null
+    },
+    {
+      "bus": "bloom",
+      "start_s": 45.26,
+      "lead_db": -47.79,
+      "all_returns_db": -28.64,
+      "max_presence_db": -4.2
+    },
+    {
+      "bus": "double",
+      "start_s": 49.27,
+      "lead_db": -22.53,
+      "all_returns_db": -36.05,
+      "max_presence_db": -6.66
+    },
+    {
+      "bus": "bloom",
+      "start_s": 60.91,
+      "lead_db": -21.88,
+      "all_returns_db": -34.85,
+      "max_presence_db": -4.73
+    },
+    {
+      "bus": "double",
+      "start_s": 64.13,
+      "lead_db": -19.35,
+      "all_returns_db": -32.28,
+      "max_presence_db": -8.44
+    },
+    {
+      "bus": "double",
+      "start_s": 67.08,
+      "lead_db": -17.12,
+      "all_returns_db": -33.67,
+      "max_presence_db": -13.23
+    },
+    {
+      "bus": "glass",
+      "start_s": 70.57,
+      "lead_db": -19.81,
+      "all_returns_db": -38.35,
+      "max_presence_db": -5.12
+    },
+    {
+      "bus": "room",
+      "start_s": 79.035,
+      "lead_db": -20.4,
+      "all_returns_db": -42.8,
+      "max_presence_db": 0.59
+    },
+    {
+      "bus": "double",
+      "start_s": 88.44,
+      "lead_db": -19.69,
+      "all_returns_db": -33.97,
+      "max_presence_db": -11.61
+    },
+    {
+      "bus": "grit",
+      "start_s": 95.96,
+      "lead_db": -19.56,
+      "all_returns_db": -30.37,
+      "max_presence_db": -42.36
+    },
+    {
+      "bus": "echo",
+      "start_s": 112.49,
+      "lead_db": -30.38,
+      "all_returns_db": -45.48,
+      "max_presence_db": -11.28
+    },
+    {
+      "bus": "glass",
+      "start_s": 124.19,
+      "lead_db": -91.88,
+      "all_returns_db": -31.31,
+      "max_presence_db": null
+    },
+    {
+      "bus": "room",
+      "start_s": 129.81,
+      "lead_db": -90.43,
+      "all_returns_db": -38.38,
+      "max_presence_db": null
+    },
+    {
+      "bus": "bloom",
+      "start_s": 137.0,
+      "lead_db": -52.99,
+      "all_returns_db": -29.93,
+      "max_presence_db": null
+    },
+    {
+      "bus": "double",
+      "start_s": 145.87,
+      "lead_db": -21.56,
+      "all_returns_db": -35.3,
+      "max_presence_db": -8.98
+    },
+    {
+      "bus": "echo",
+      "start_s": 152.468,
+      "lead_db": -24.5,
+      "all_returns_db": -34.64,
+      "max_presence_db": -6.2
+    },
+    {
+      "bus": "brush",
+      "start_s": 153.26,
+      "lead_db": -24.23,
+      "all_returns_db": -39.61,
+      "max_presence_db": 2.62
+    },
+    {
+      "bus": "room",
+      "start_s": 153.85,
+      "lead_db": -19.62,
+      "all_returns_db": -31.34,
+      "max_presence_db": 2.81
+    },
+    {
+      "bus": "double",
+      "start_s": 154.01,
+      "lead_db": -18.11,
+      "all_returns_db": -31.78,
+      "max_presence_db": 2.17
+    },
+    {
+      "bus": "double",
+      "start_s": 157.24,
+      "lead_db": -16.54,
+      "all_returns_db": -32.98,
+      "max_presence_db": -8.03
+    },
+    {
+      "bus": "grit",
+      "start_s": 160.89,
+      "lead_db": -21.13,
+      "all_returns_db": -29.73,
+      "max_presence_db": 2.81
+    },
+    {
+      "bus": "double",
+      "start_s": 160.975,
+      "lead_db": -20.3,
+      "all_returns_db": -29.12,
+      "max_presence_db": -7.41
+    },
+    {
+      "bus": "brush",
+      "start_s": 174.52,
+      "lead_db": -20.09,
+      "all_returns_db": -41.46,
+      "max_presence_db": -7.77
+    },
+    {
+      "bus": "echo",
+      "start_s": 193.338,
+      "lead_db": -32.32,
+      "all_returns_db": -39.99,
+      "max_presence_db": -26.03
+    },
+    {
+      "bus": "bloom",
+      "start_s": 211.62,
+      "lead_db": -20.88,
+      "all_returns_db": -33.59,
+      "max_presence_db": -5.53
+    },
+    {
+      "bus": "grit",
+      "start_s": 213.12,
+      "lead_db": -19.44,
+      "all_returns_db": -28.94,
+      "max_presence_db": -11.65
+    },
+    {
+      "bus": "double",
+      "start_s": 214.2,
+      "lead_db": -18.95,
+      "all_returns_db": -28.37,
+      "max_presence_db": -11.65
+    },
+    {
+      "bus": "room",
+      "start_s": 220.175,
+      "lead_db": -19.89,
+      "all_returns_db": -42.84,
+      "max_presence_db": -1.62
+    },
+    {
+      "bus": "echo",
+      "start_s": 226.897,
+      "lead_db": -23.05,
+      "all_returns_db": -34.24,
+      "max_presence_db": -11.73
+    },
+    {
+      "bus": "glass",
+      "start_s": 237.17,
+      "lead_db": -20.18,
+      "all_returns_db": -45.4,
+      "max_presence_db": -9.22
+    },
+    {
+      "bus": "double",
+      "start_s": 245.145,
+      "lead_db": -20.05,
+      "all_returns_db": -34.75,
+      "max_presence_db": -9.09
+    },
+    {
+      "bus": "brush",
+      "start_s": 257.785,
+      "lead_db": -20.68,
+      "all_returns_db": -39.88,
+      "max_presence_db": -8.36
+    },
+    {
+      "bus": "grit",
+      "start_s": 258.31,
+      "lead_db": -19.25,
+      "all_returns_db": -30.31,
+      "max_presence_db": 5.15
+    },
+    {
+      "bus": "room",
+      "start_s": 258.335,
+      "lead_db": -19.26,
+      "all_returns_db": -30.32,
+      "max_presence_db": 5.15
+    },
+    {
+      "bus": "double",
+      "start_s": 258.545,
+      "lead_db": -20.11,
+      "all_returns_db": -28.0,
+      "max_presence_db": -3.01
+    },
+    {
+      "bus": "double",
+      "start_s": 264.08,
+      "lead_db": -19.78,
+      "all_returns_db": -29.5,
+      "max_presence_db": 0.46
+    },
+    {
+      "bus": "echo",
+      "start_s": 286.142,
+      "lead_db": -34.93,
+      "all_returns_db": -38.84,
+      "max_presence_db": null
+    },
+    {
+      "bus": "glass",
+      "start_s": 295.63,
+      "lead_db": -34.74,
+      "all_returns_db": -41.09,
+      "max_presence_db": null
+    }
+  ],
+  "protected": {
+    "baseline": -42.31,
+    "final": -140.0
+  }
+}

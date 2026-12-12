@@ -1,0 +1,82 @@
+{
+  "skip": {
+    "lufs_i": -20.0,
+    "true_peak_dbtp": -8.8,
+    "lra_lu": 7.3
+  },
+  "release": {
+    "lufs_i": -20.0,
+    "true_peak_dbtp": -7.1,
+    "lra_lu": 7.5
+  },
+  "reprise": {
+    "lufs_i": -20.0,
+    "true_peak_dbtp": -9.3,
+    "lra_lu": 8.5,
+    "sha256": "63b47f8f36bc6a3afaf1b6249bd41cda2adaa69094a77202533a6e909fd699b5",
+    "frames": 8888405
+  },
+  "chuc": {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -6.8,
+    "lra_lu": 5.3,
+    "sha256": "a3eb32de716066bd76a6a6af5bacb8975b3ee2b7adb4978326cca3e35dea95bf",
+    "frames": 12240495
+  },
+  "chuc-variant": {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -7.1,
+    "lra_lu": 5.1,
+    "sha256": "f74e1967cfeab80592e48573e15ff8f28453a98780cb001cb9ff4ec7eb454837",
+    "frames": 12240495
+  },
+  "thuong": {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -6.4,
+    "lra_lu": 6.5,
+    "sha256": "0467cb881583494813b6c48d9a677234bbaf67790052120bea0cf30d08369db5",
+    "frames": 14708965
+  },
+  "lo": {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -6.4,
+    "lra_lu": 6.0,
+    "sha256": "2bd56e43a61864e8a60146ec7e3a7ead6c6767a05a4831aa2893ee7e8ff45850",
+    "frames": 13258147
+  },
+  "laviem": {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -7.0,
+    "lra_lu": 4.9,
+    "sha256": "0f04e0eec2e15568b0d36c4b4a764f455e8e3508faa54d8a80a8aa3eb612c786",
+    "frames": 11934342
+  },
+  "perfect": {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -6.3,
+    "lra_lu": 4.6,
+    "sha256": "d9572ed4cea0b78c428aef84ac31e22a0fd6137675d0695ff993ef32d99eae2e",
+    "frames": 7829220
+  },
+  "viva": {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -7.1,
+    "lra_lu": 5.4,
+    "sha256": "5dd7ee2cf81c03e778380a248e4fbbba29b9355bd7a57810d9bd3f27c4efde0f",
+    "frames": 10688664
+  },
+  "zeehale": {
+    "lufs_i": -18.0,
+    "true_peak_dbtp": -6.2,
+    "lra_lu": 4.0,
+    "sha256": "175eb83346fe7b33d1ebe2a251b7ff2d9234800cfb5b84e5756d089634571549",
+    "frames": 19669776
+  },
+  "balance": {
+    "lufs_i": -20.0,
+    "true_peak_dbtp": -8.3,
+    "lra_lu": 7.4,
+    "sha256": "8572f1e8815ca9d63258126184e7ffc722e46bc85750839a4a5741bd7d17c05c",
+    "frames": 8888405
+  }
+}

@@ -1,0 +1,1759 @@
+{
+  "db-087f81441a": {
+    "master": "3f34c73c2c87c6f4383c1ebf8f4140f6901a670cddceaa58a3bfd9d042e31cb9",
+    "score": "9c372dabf364fe5b7bc1e8b51afed4ddbe810a3bd784dbcd7c2ecf739b7a5515",
+    "prior_effects": true,
+    "cues": {
+      "focus": 1,
+      "echo": 11,
+      "bloom": 2,
+      "motion": 4,
+      "double": 3,
+      "glass": 1,
+      "room": 2,
+      "brush": 2,
+      "grit": 2
+    },
+    "withheld": [],
+    "checks": {
+      "edit": {
+        "residual_db": -122.079,
+        "gain": 0.7852356
+      },
+      "parent": {
+        "residual_db": -122.4,
+        "gain": 0.7673615
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 133.88,
+        "returns_above_minus50_s": 31.96,
+        "together_s": 23.32,
+        "returns_near_direct_s": 1.56,
+        "inspect_s": [
+          200.96,
+          145.28,
+          151.44,
+          207.08,
+          201.84,
+          208.76,
+          204.48,
+          145.32,
+          69.76,
+          208.72,
+          197.48,
+          141.84
+        ],
+        "returns_to_direct_db": [
+          -61.884,
+          -27.119,
+          -7.964
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -6.98,
+              0.031,
+              8.695
+            ],
+            "with_fx_margin_db": [
+              -6.699,
+              0.901,
+              8.032
+            ],
+            "fold_db": -0.553
+          },
+          "space": {
+            "margin_db": [
+              -5.398,
+              1.952,
+              10.651
+            ],
+            "with_fx_margin_db": [
+              -5.171,
+              3.137,
+              10.282
+            ],
+            "fold_db": -0.532
+          },
+          "returns": {
+            "margin_db": [
+              -6.985,
+              0.021,
+              8.66
+            ],
+            "with_fx_margin_db": [
+              -6.9,
+              0.758,
+              7.555
+            ],
+            "fold_db": -0.552
+          },
+          "mix": {
+            "margin_db": [
+              -5.427,
+              1.929,
+              10.569
+            ],
+            "with_fx_margin_db": [
+              -5.341,
+              2.813,
+              9.683
+            ],
+            "fold_db": -0.532
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 133.88,
+        "returns_above_minus50_s": 31.84,
+        "together_s": 23.2,
+        "returns_near_direct_s": 0.92,
+        "inspect_s": [
+          69.76,
+          200.96,
+          201.84,
+          145.28,
+          204.48,
+          151.44,
+          208.76,
+          207.08,
+          145.32,
+          141.84,
+          208.72,
+          197.48
+        ],
+        "returns_to_direct_db": [
+          -62.9,
+          -30.505,
+          -10.83
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -6.98,
+              0.031,
+              8.695
+            ],
+            "with_fx_margin_db": [
+              -6.724,
+              0.954,
+              8.038
+            ],
+            "fold_db": -0.553
+          },
+          "space": {
+            "margin_db": [
+              -5.398,
+              1.952,
+              10.651
+            ],
+            "with_fx_margin_db": [
+              -5.193,
+              3.142,
+              10.287
+            ],
+            "fold_db": -0.532
+          },
+          "returns": {
+            "margin_db": [
+              -6.985,
+              0.029,
+              8.66
+            ],
+            "with_fx_margin_db": [
+              -6.806,
+              0.866,
+              7.673
+            ],
+            "fold_db": -0.552
+          },
+          "mix": {
+            "margin_db": [
+              -5.413,
+              1.93,
+              10.579
+            ],
+            "with_fx_margin_db": [
+              -5.178,
+              3.03,
+              9.766
+            ],
+            "fold_db": -0.532
+          }
+        },
+        "quiet": {}
+      }
+    }
+  },
+  "db-24c38e8e70": {
+    "master": "8884424264343eef2582d83c849d84ee10fde85dd857b9b2b52f4017b0c928a4",
+    "score": "9c992a15c6a7e9c7b0127c9bf642bbca117b4be092ddfc5a34acf4f00d5a690b",
+    "prior_effects": true,
+    "cues": {
+      "focus": 1,
+      "echo": 9,
+      "bloom": 3,
+      "motion": 5,
+      "double": 4,
+      "glass": 1,
+      "room": 3,
+      "brush": 3,
+      "grit": 3
+    },
+    "withheld": [],
+    "checks": {
+      "edit": {
+        "residual_db": -122.763,
+        "gain": 0.8035261
+      },
+      "parent": {
+        "residual_db": -122.414,
+        "gain": 0.8317637
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 145.72,
+        "returns_above_minus50_s": 35.52,
+        "together_s": 23.6,
+        "returns_near_direct_s": 4.16,
+        "inspect_s": [
+          147.96,
+          147.92,
+          243.96,
+          154.24,
+          241.08,
+          144.44,
+          145.76,
+          243.2,
+          151.48,
+          240.44,
+          243.24,
+          186.76
+        ],
+        "returns_to_direct_db": [
+          -53.808,
+          -17.18,
+          -2.517
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -5.291,
+              5.579,
+              17.469
+            ],
+            "with_fx_margin_db": [
+              -7.35,
+              3.655,
+              12.709
+            ],
+            "fold_db": -0.25
+          },
+          "space": {
+            "margin_db": [
+              -4.351,
+              7.175,
+              19.143
+            ],
+            "with_fx_margin_db": [
+              -6.591,
+              4.988,
+              14.761
+            ],
+            "fold_db": -0.247
+          },
+          "returns": {
+            "margin_db": [
+              -5.376,
+              5.413,
+              17.136
+            ],
+            "with_fx_margin_db": [
+              -7.727,
+              2.855,
+              11.885
+            ],
+            "fold_db": -0.252
+          },
+          "mix": {
+            "margin_db": [
+              -4.442,
+              7.027,
+              18.836
+            ],
+            "with_fx_margin_db": [
+              -7.091,
+              3.96,
+              13.093
+            ],
+            "fold_db": -0.248
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 145.72,
+        "returns_above_minus50_s": 34.92,
+        "together_s": 23.08,
+        "returns_near_direct_s": 2.32,
+        "inspect_s": [
+          147.96,
+          147.92,
+          243.96,
+          154.24,
+          151.48,
+          241.08,
+          243.2,
+          243.24,
+          144.44,
+          145.76,
+          151.44,
+          240.44
+        ],
+        "returns_to_direct_db": [
+          -53.869,
+          -19.588,
+          -6.013
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -5.291,
+              5.579,
+              17.469
+            ],
+            "with_fx_margin_db": [
+              -7.397,
+              3.676,
+              12.836
+            ],
+            "fold_db": -0.25
+          },
+          "space": {
+            "margin_db": [
+              -4.351,
+              7.175,
+              19.143
+            ],
+            "with_fx_margin_db": [
+              -6.619,
+              5.028,
+              15.007
+            ],
+            "fold_db": -0.247
+          },
+          "returns": {
+            "margin_db": [
+              -5.34,
+              5.462,
+              17.146
+            ],
+            "with_fx_margin_db": [
+              -7.631,
+              3.208,
+              12.075
+            ],
+            "fold_db": -0.251
+          },
+          "mix": {
+            "margin_db": [
+              -4.386,
+              7.042,
+              18.836
+            ],
+            "with_fx_margin_db": [
+              -6.732,
+              4.504,
+              13.373
+            ],
+            "fold_db": -0.247
+          }
+        },
+        "quiet": {}
+      }
+    }
+  },
+  "db-2b648888e9": {
+    "master": "5f81adbe96377486842aec3ea247c80619e1735a7d8610145a5416a69051573d",
+    "score": "90573d10190396f703095d1789c8514672c93bc8f7de355e79bcffd4a8918af7",
+    "prior_effects": true,
+    "cues": {
+      "focus": 1,
+      "echo": 14,
+      "bloom": 3,
+      "motion": 5,
+      "glass": 1,
+      "room": 3,
+      "brush": 3,
+      "grit": 3,
+      "double": 3
+    },
+    "withheld": [
+      {
+        "bus": "echo",
+        "start": 68.795,
+        "reason": "The composed pluck already answers here."
+      },
+      {
+        "bus": "double",
+        "start": 98.94,
+        "reason": "The composed pluck already answers here."
+      }
+    ],
+    "checks": {
+      "edit": {
+        "residual_db": -122.46,
+        "gain": 0.8413951
+      },
+      "parent": {
+        "residual_db": -122.894,
+        "gain": 0.8035261
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 140.24,
+        "returns_above_minus50_s": 35.6,
+        "together_s": 21.48,
+        "returns_near_direct_s": 2.2,
+        "inspect_s": [
+          221.84,
+          191.92,
+          182.96,
+          183.56,
+          253.08,
+          191.88,
+          254.4,
+          191.24,
+          216.08,
+          184.2,
+          188.64,
+          223.12
+        ],
+        "returns_to_direct_db": [
+          -64.134,
+          -19.578,
+          -5.943
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -3.939,
+              5.856,
+              17.059
+            ],
+            "with_fx_margin_db": [
+              -4.007,
+              4.912,
+              13.674
+            ],
+            "fold_db": -0.614
+          },
+          "space": {
+            "margin_db": [
+              -3.148,
+              7.299,
+              18.398
+            ],
+            "with_fx_margin_db": [
+              -3.314,
+              6.235,
+              15.392
+            ],
+            "fold_db": -0.608
+          },
+          "returns": {
+            "margin_db": [
+              -3.961,
+              5.79,
+              16.893
+            ],
+            "with_fx_margin_db": [
+              -4.385,
+              4.24,
+              12.096
+            ],
+            "fold_db": -0.614
+          },
+          "mix": {
+            "margin_db": [
+              -3.257,
+              7.22,
+              18.341
+            ],
+            "with_fx_margin_db": [
+              -3.689,
+              5.702,
+              13.827
+            ],
+            "fold_db": -0.608
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 140.24,
+        "returns_above_minus50_s": 35.16,
+        "together_s": 21.08,
+        "returns_near_direct_s": 1.0,
+        "inspect_s": [
+          221.84,
+          182.96,
+          191.92,
+          253.08,
+          183.56,
+          191.88,
+          191.24,
+          188.64,
+          254.4,
+          214.84,
+          184.2,
+          216.08
+        ],
+        "returns_to_direct_db": [
+          -64.324,
+          -21.977,
+          -9.64
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -3.939,
+              5.856,
+              17.059
+            ],
+            "with_fx_margin_db": [
+              -4.104,
+              4.911,
+              13.489
+            ],
+            "fold_db": -0.614
+          },
+          "space": {
+            "margin_db": [
+              -3.148,
+              7.299,
+              18.398
+            ],
+            "with_fx_margin_db": [
+              -3.533,
+              6.221,
+              15.249
+            ],
+            "fold_db": -0.608
+          },
+          "returns": {
+            "margin_db": [
+              -3.961,
+              5.839,
+              16.922
+            ],
+            "with_fx_margin_db": [
+              -4.252,
+              4.61,
+              12.213
+            ],
+            "fold_db": -0.614
+          },
+          "mix": {
+            "margin_db": [
+              -3.174,
+              7.244,
+              18.35
+            ],
+            "with_fx_margin_db": [
+              -3.717,
+              5.949,
+              13.912
+            ],
+            "fold_db": -0.607
+          }
+        },
+        "quiet": {}
+      }
+    }
+  },
+  "db-61abc16f7e": {
+    "master": "3d25c2c388b6c5a32a224f5b942eaf48cc80399aa5f7f1f0d1c971138cd226ac",
+    "score": "f0d8dab84863cd29d487b4ac73aa2ba50b430d8f411ff835f264b16a37e14d50",
+    "prior_effects": true,
+    "cues": {
+      "focus": 1,
+      "echo": 6,
+      "bloom": 3,
+      "motion": 5,
+      "double": 4,
+      "glass": 1,
+      "room": 3,
+      "brush": 3,
+      "grit": 3
+    },
+    "withheld": [],
+    "checks": {
+      "edit": {
+        "residual_db": -122.278,
+        "gain": 0.7498942
+      },
+      "parent": {
+        "residual_db": -122.91,
+        "gain": 0.7328245
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 167.88,
+        "returns_above_minus50_s": 38.4,
+        "together_s": 26.64,
+        "returns_near_direct_s": 1.64,
+        "inspect_s": [
+          228.92,
+          101.48,
+          99.76,
+          169.32,
+          170.16,
+          233.84,
+          98.96,
+          171.72,
+          238.0,
+          238.84,
+          179.2,
+          93.2
+        ],
+        "returns_to_direct_db": [
+          -56.17,
+          -24.4,
+          -8.615
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -4.048,
+              6.111,
+              16.64
+            ],
+            "with_fx_margin_db": [
+              -5.874,
+              3.253,
+              11.91
+            ],
+            "fold_db": -0.421
+          },
+          "space": {
+            "margin_db": [
+              -2.895,
+              7.852,
+              18.496
+            ],
+            "with_fx_margin_db": [
+              -4.569,
+              5.157,
+              13.808
+            ],
+            "fold_db": -0.403
+          },
+          "returns": {
+            "margin_db": [
+              -4.142,
+              6.082,
+              16.48
+            ],
+            "with_fx_margin_db": [
+              -6.103,
+              2.925,
+              10.689
+            ],
+            "fold_db": -0.421
+          },
+          "mix": {
+            "margin_db": [
+              -2.929,
+              7.776,
+              18.284
+            ],
+            "with_fx_margin_db": [
+              -4.825,
+              4.92,
+              12.479
+            ],
+            "fold_db": -0.403
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 167.88,
+        "returns_above_minus50_s": 37.96,
+        "together_s": 26.28,
+        "returns_near_direct_s": 1.08,
+        "inspect_s": [
+          101.48,
+          228.92,
+          99.76,
+          233.84,
+          169.32,
+          171.72,
+          179.2,
+          170.16,
+          93.2,
+          238.0,
+          179.24,
+          99.8
+        ],
+        "returns_to_direct_db": [
+          -56.23,
+          -26.862,
+          -11.589
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -4.048,
+              6.111,
+              16.64
+            ],
+            "with_fx_margin_db": [
+              -5.94,
+              3.226,
+              11.835
+            ],
+            "fold_db": -0.421
+          },
+          "space": {
+            "margin_db": [
+              -2.895,
+              7.852,
+              18.496
+            ],
+            "with_fx_margin_db": [
+              -4.6,
+              5.128,
+              13.743
+            ],
+            "fold_db": -0.403
+          },
+          "returns": {
+            "margin_db": [
+              -4.114,
+              6.099,
+              16.48
+            ],
+            "with_fx_margin_db": [
+              -5.99,
+              3.008,
+              10.681
+            ],
+            "fold_db": -0.421
+          },
+          "mix": {
+            "margin_db": [
+              -2.918,
+              7.8,
+              18.285
+            ],
+            "with_fx_margin_db": [
+              -4.863,
+              4.957,
+              12.497
+            ],
+            "fold_db": -0.403
+          }
+        },
+        "quiet": {}
+      }
+    }
+  },
+  "db-6bbc63b179": {
+    "master": "2c4089fc4498056d465f2c8e82bbdc8d69bae0590b58ae5286b9385744dabe37",
+    "score": "a1fdbb737a4ecf5dabb506a1bbb4bae2dd801e0688e5bc892d5bb568040e194c",
+    "prior_effects": true,
+    "cues": {
+      "focus": 1,
+      "echo": 16,
+      "bloom": 2,
+      "motion": 5,
+      "double": 4,
+      "glass": 1,
+      "room": 3,
+      "grit": 3,
+      "brush": 2
+    },
+    "withheld": [
+      {
+        "bus": "echo",
+        "start": 66.355,
+        "reason": "The composed pluck already answers here."
+      },
+      {
+        "bus": "echo",
+        "start": 158.825,
+        "reason": "The composed pluck already answers here."
+      },
+      {
+        "bus": "bloom",
+        "start": 158.824,
+        "reason": "The composed pluck already answers here."
+      },
+      {
+        "bus": "brush",
+        "start": 159.2452,
+        "reason": "The composed pluck already answers here."
+      }
+    ],
+    "checks": {
+      "edit": {
+        "residual_db": -122.552,
+        "gain": 0.7852356
+      },
+      "parent": {
+        "residual_db": -123.015,
+        "gain": 0.7413102
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 140.56,
+        "returns_above_minus50_s": 40.96,
+        "together_s": 26.24,
+        "returns_near_direct_s": 1.52,
+        "inspect_s": [
+          246.88,
+          206.4,
+          200.68,
+          236.8,
+          98.84,
+          246.92,
+          237.48,
+          206.44,
+          197.76,
+          236.76,
+          236.84,
+          168.04
+        ],
+        "returns_to_direct_db": [
+          -59.572,
+          -23.727,
+          -9.183
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -0.441,
+              9.557,
+              20.516
+            ],
+            "with_fx_margin_db": [
+              -2.985,
+              6.763,
+              16.435
+            ],
+            "fold_db": -0.26
+          },
+          "space": {
+            "margin_db": [
+              0.687,
+              11.067,
+              22.175
+            ],
+            "with_fx_margin_db": [
+              -1.99,
+              8.599,
+              18.333
+            ],
+            "fold_db": -0.255
+          },
+          "returns": {
+            "margin_db": [
+              -0.494,
+              9.323,
+              20.369
+            ],
+            "with_fx_margin_db": [
+              -3.33,
+              6.346,
+              14.991
+            ],
+            "fold_db": -0.261
+          },
+          "mix": {
+            "margin_db": [
+              0.552,
+              10.878,
+              22.03
+            ],
+            "with_fx_margin_db": [
+              -2.382,
+              7.955,
+              16.753
+            ],
+            "fold_db": -0.256
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 140.56,
+        "returns_above_minus50_s": 40.8,
+        "together_s": 26.08,
+        "returns_near_direct_s": 0.72,
+        "inspect_s": [
+          98.84,
+          246.88,
+          98.76,
+          200.68,
+          206.4,
+          197.76,
+          168.04,
+          246.92,
+          236.8,
+          237.48,
+          206.44,
+          236.76
+        ],
+        "returns_to_direct_db": [
+          -60.071,
+          -25.661,
+          -12.043
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -0.441,
+              9.557,
+              20.516
+            ],
+            "with_fx_margin_db": [
+              -2.948,
+              6.763,
+              16.41
+            ],
+            "fold_db": -0.26
+          },
+          "space": {
+            "margin_db": [
+              0.687,
+              11.067,
+              22.175
+            ],
+            "with_fx_margin_db": [
+              -1.955,
+              8.599,
+              18.35
+            ],
+            "fold_db": -0.255
+          },
+          "returns": {
+            "margin_db": [
+              -0.47,
+              9.466,
+              20.369
+            ],
+            "with_fx_margin_db": [
+              -3.205,
+              6.48,
+              15.187
+            ],
+            "fold_db": -0.26
+          },
+          "mix": {
+            "margin_db": [
+              0.669,
+              10.958,
+              22.03
+            ],
+            "with_fx_margin_db": [
+              -2.206,
+              8.172,
+              16.933
+            ],
+            "fold_db": -0.255
+          }
+        },
+        "quiet": {}
+      }
+    }
+  },
+  "db-731eb26433": {
+    "master": "2bdafd447868048819a13ab8e6edd88f29e2debefcad2471e848cd3c8b212f5a",
+    "score": "85cd7c2f5116db4707f9113fc54d10d8fc0d7b5babf35aa1dacdff308519aac5",
+    "prior_effects": true,
+    "cues": {
+      "focus": 1,
+      "echo": 6,
+      "bloom": 3,
+      "motion": 5,
+      "double": 4,
+      "glass": 1,
+      "room": 3,
+      "brush": 3,
+      "grit": 3
+    },
+    "withheld": [],
+    "checks": {
+      "edit": {
+        "residual_db": -123.086,
+        "gain": 0.8413951
+      },
+      "parent": {
+        "residual_db": -123.336,
+        "gain": 0.7943282
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 139.56,
+        "returns_above_minus50_s": 35.16,
+        "together_s": 26.08,
+        "returns_near_direct_s": 4.44,
+        "inspect_s": [
+          121.12,
+          277.76,
+          223.6,
+          220.6,
+          223.64,
+          116.76,
+          113.84,
+          113.88,
+          222.12,
+          219.96,
+          285.72,
+          226.52
+        ],
+        "returns_to_direct_db": [
+          -48.449,
+          -17.525,
+          -2.425
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -5.662,
+              3.602,
+              14.518
+            ],
+            "with_fx_margin_db": [
+              -6.371,
+              1.631,
+              10.696
+            ],
+            "fold_db": -0.202
+          },
+          "space": {
+            "margin_db": [
+              -4.826,
+              5.03,
+              16.235
+            ],
+            "with_fx_margin_db": [
+              -5.827,
+              3.193,
+              12.818
+            ],
+            "fold_db": -0.197
+          },
+          "returns": {
+            "margin_db": [
+              -5.835,
+              3.512,
+              14.403
+            ],
+            "with_fx_margin_db": [
+              -6.806,
+              1.042,
+              9.919
+            ],
+            "fold_db": -0.202
+          },
+          "mix": {
+            "margin_db": [
+              -5.052,
+              4.941,
+              16.018
+            ],
+            "with_fx_margin_db": [
+              -6.331,
+              2.54,
+              11.266
+            ],
+            "fold_db": -0.197
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 139.56,
+        "returns_above_minus50_s": 34.88,
+        "together_s": 25.8,
+        "returns_near_direct_s": 2.44,
+        "inspect_s": [
+          121.12,
+          277.76,
+          116.76,
+          223.6,
+          220.6,
+          223.64,
+          222.12,
+          222.16,
+          217.08,
+          113.84,
+          113.88,
+          285.72
+        ],
+        "returns_to_direct_db": [
+          -48.77,
+          -20.853,
+          -6.39
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -5.662,
+              3.602,
+              14.518
+            ],
+            "with_fx_margin_db": [
+              -6.371,
+              1.674,
+              10.764
+            ],
+            "fold_db": -0.202
+          },
+          "space": {
+            "margin_db": [
+              -4.826,
+              5.03,
+              16.235
+            ],
+            "with_fx_margin_db": [
+              -5.826,
+              3.198,
+              12.818
+            ],
+            "fold_db": -0.197
+          },
+          "returns": {
+            "margin_db": [
+              -5.744,
+              3.523,
+              14.403
+            ],
+            "with_fx_margin_db": [
+              -6.521,
+              1.244,
+              10.186
+            ],
+            "fold_db": -0.202
+          },
+          "mix": {
+            "margin_db": [
+              -4.917,
+              4.999,
+              16.025
+            ],
+            "with_fx_margin_db": [
+              -5.974,
+              2.813,
+              11.617
+            ],
+            "fold_db": -0.197
+          }
+        },
+        "quiet": {}
+      }
+    }
+  },
+  "db-9d0201ae31": {
+    "master": "80d4ae8e208622fd2fd825ff2fb2eee41d08eeae037d881d20d9469011a8620c",
+    "score": "4d801291b47b5d4a6b6c526c67d06be8286a5b2eb4a6fa703538d53b342e5091",
+    "prior_effects": true,
+    "cues": {
+      "focus": 1,
+      "echo": 6,
+      "bloom": 2,
+      "motion": 4,
+      "double": 3,
+      "glass": 1,
+      "room": 2,
+      "brush": 2,
+      "grit": 2
+    },
+    "withheld": [],
+    "checks": {
+      "edit": {
+        "residual_db": -122.399,
+        "gain": 0.7585776
+      },
+      "parent": {
+        "residual_db": -123.065,
+        "gain": 0.724436
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 115.84,
+        "returns_above_minus50_s": 24.4,
+        "together_s": 15.92,
+        "returns_near_direct_s": 2.04,
+        "inspect_s": [
+          181.08,
+          176.4,
+          223.76,
+          183.76,
+          227.08,
+          180.4,
+          84.96,
+          224.36,
+          223.08,
+          226.44,
+          183.72,
+          181.76
+        ],
+        "returns_to_direct_db": [
+          -57.566,
+          -20.63,
+          -4.043
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -7.487,
+              4.175,
+              16.12
+            ],
+            "with_fx_margin_db": [
+              -11.224,
+              -0.963,
+              13.5
+            ],
+            "fold_db": -0.533
+          },
+          "space": {
+            "margin_db": [
+              -6.323,
+              5.689,
+              17.885
+            ],
+            "with_fx_margin_db": [
+              -10.435,
+              0.715,
+              15.604
+            ],
+            "fold_db": -0.526
+          },
+          "returns": {
+            "margin_db": [
+              -7.607,
+              4.143,
+              16.089
+            ],
+            "with_fx_margin_db": [
+              -11.419,
+              -1.116,
+              10.985
+            ],
+            "fold_db": -0.533
+          },
+          "mix": {
+            "margin_db": [
+              -6.426,
+              5.615,
+              17.842
+            ],
+            "with_fx_margin_db": [
+              -10.642,
+              0.128,
+              12.425
+            ],
+            "fold_db": -0.526
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 115.84,
+        "returns_above_minus50_s": 24.28,
+        "together_s": 15.92,
+        "returns_near_direct_s": 1.44,
+        "inspect_s": [
+          176.4,
+          181.08,
+          84.96,
+          223.76,
+          84.92,
+          183.76,
+          180.4,
+          224.36,
+          227.08,
+          223.08,
+          181.8,
+          181.76
+        ],
+        "returns_to_direct_db": [
+          -57.846,
+          -23.987,
+          -7.743
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -7.487,
+              4.175,
+              16.12
+            ],
+            "with_fx_margin_db": [
+              -11.224,
+              -0.963,
+              13.5
+            ],
+            "fold_db": -0.533
+          },
+          "space": {
+            "margin_db": [
+              -6.323,
+              5.689,
+              17.885
+            ],
+            "with_fx_margin_db": [
+              -10.435,
+              0.715,
+              15.604
+            ],
+            "fold_db": -0.526
+          },
+          "returns": {
+            "margin_db": [
+              -7.564,
+              4.155,
+              16.116
+            ],
+            "with_fx_margin_db": [
+              -11.376,
+              -1.011,
+              11.199
+            ],
+            "fold_db": -0.532
+          },
+          "mix": {
+            "margin_db": [
+              -6.355,
+              5.639,
+              17.854
+            ],
+            "with_fx_margin_db": [
+              -10.462,
+              0.424,
+              12.616
+            ],
+            "fold_db": -0.525
+          }
+        },
+        "quiet": {}
+      }
+    }
+  },
+  "db-ef80c14546": {
+    "master": "f3a7d0a312e7622752abdeda9e66b9901ee6872fb35d80387741ce762b6587ba",
+    "score": "1f9275e80a30a1ceb77dd4020685e3521b8e7032c6a0127d4fbcfb5a04f54067",
+    "prior_effects": false,
+    "cues": {
+      "focus": 1,
+      "echo": 5,
+      "bloom": 3,
+      "motion": 5,
+      "double": 4,
+      "glass": 1,
+      "room": 3,
+      "brush": 3,
+      "grit": 3
+    },
+    "withheld": [
+      {
+        "bus": "echo",
+        "start": 256.005,
+        "reason": "The composed pluck already answers here."
+      }
+    ],
+    "checks": {
+      "edit": {
+        "residual_db": -124.314,
+        "gain": 1.0
+      },
+      "parent": {
+        "residual_db": -122.411,
+        "gain": 0.7762471
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 151.64,
+        "returns_above_minus50_s": 34.04,
+        "together_s": 26.84,
+        "returns_near_direct_s": 2.68,
+        "inspect_s": [
+          154.96,
+          260.88,
+          164.16,
+          213.64,
+          213.6,
+          221.28,
+          162.72,
+          155.0,
+          162.76,
+          164.2,
+          155.72,
+          219.92
+        ],
+        "returns_to_direct_db": [
+          -61.85,
+          -20.236,
+          -6.062
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -5.928,
+              2.167,
+              11.112
+            ],
+            "with_fx_margin_db": [
+              -6.582,
+              1.397,
+              9.639
+            ],
+            "fold_db": -0.87
+          },
+          "space": {
+            "margin_db": [
+              -4.847,
+              3.755,
+              12.835
+            ],
+            "with_fx_margin_db": [
+              -5.27,
+              3.073,
+              11.275
+            ],
+            "fold_db": -0.858
+          },
+          "returns": {
+            "margin_db": [
+              -5.962,
+              2.096,
+              11.011
+            ],
+            "with_fx_margin_db": [
+              -6.896,
+              1.021,
+              8.787
+            ],
+            "fold_db": -0.869
+          },
+          "mix": {
+            "margin_db": [
+              -4.882,
+              3.701,
+              12.773
+            ],
+            "with_fx_margin_db": [
+              -5.467,
+              2.7,
+              10.524
+            ],
+            "fold_db": -0.856
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 151.64,
+        "returns_above_minus50_s": 33.76,
+        "together_s": 26.64,
+        "returns_near_direct_s": 1.04,
+        "inspect_s": [
+          154.96,
+          260.88,
+          164.16,
+          152.52,
+          213.64,
+          152.56,
+          221.28,
+          164.2,
+          213.6,
+          155.0,
+          152.48,
+          162.72
+        ],
+        "returns_to_direct_db": [
+          -61.878,
+          -23.124,
+          -9.342
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              -5.928,
+              2.167,
+              11.112
+            ],
+            "with_fx_margin_db": [
+              -6.539,
+              1.395,
+              9.58
+            ],
+            "fold_db": -0.87
+          },
+          "space": {
+            "margin_db": [
+              -4.847,
+              3.755,
+              12.835
+            ],
+            "with_fx_margin_db": [
+              -5.262,
+              3.07,
+              11.254
+            ],
+            "fold_db": -0.858
+          },
+          "returns": {
+            "margin_db": [
+              -5.931,
+              2.116,
+              11.037
+            ],
+            "with_fx_margin_db": [
+              -6.691,
+              1.269,
+              8.924
+            ],
+            "fold_db": -0.868
+          },
+          "mix": {
+            "margin_db": [
+              -4.852,
+              3.72,
+              12.773
+            ],
+            "with_fx_margin_db": [
+              -5.322,
+              2.796,
+              10.558
+            ],
+            "fold_db": -0.856
+          }
+        },
+        "quiet": {}
+      }
+    }
+  },
+  "db-f6e00ff6f5": {
+    "master": "df54334382f789eff09026147703c32f2f05fdcc0ccef2c0820813b9019a8a22",
+    "score": "f5f15ebe10af3e279985a0197694f97d2b398cbf3df5852b8e58601e446a2735",
+    "prior_effects": true,
+    "cues": {
+      "focus": 1,
+      "echo": 7,
+      "bloom": 3,
+      "motion": 5,
+      "double": 4,
+      "glass": 1,
+      "room": 3,
+      "brush": 3,
+      "grit": 3
+    },
+    "withheld": [],
+    "checks": {
+      "edit": {
+        "residual_db": -121.891,
+        "gain": 0.8810489
+      },
+      "parent": {
+        "residual_db": -122.395,
+        "gain": 0.8317637
+      }
+    },
+    "trials": {
+      "draft": {
+        "window_s": 0.04,
+        "direct_active_s": 242.28,
+        "returns_above_minus50_s": 41.44,
+        "together_s": 30.76,
+        "returns_near_direct_s": 1.4,
+        "inspect_s": [
+          366.84,
+          415.76,
+          260.48,
+          256.84,
+          374.96,
+          412.24,
+          366.8,
+          255.08,
+          256.88,
+          408.68,
+          374.92,
+          417.56
+        ],
+        "returns_to_direct_db": [
+          -65.926,
+          -26.715,
+          -8.698
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              2.141,
+              15.445,
+              25.83
+            ],
+            "with_fx_margin_db": [
+              0.565,
+              14.482,
+              25.656
+            ],
+            "fold_db": -0.115
+          },
+          "space": {
+            "margin_db": [
+              2.97,
+              16.725,
+              27.721
+            ],
+            "with_fx_margin_db": [
+              1.56,
+              15.696,
+              27.622
+            ],
+            "fold_db": -0.114
+          },
+          "returns": {
+            "margin_db": [
+              2.065,
+              15.063,
+              25.73
+            ],
+            "with_fx_margin_db": [
+              -0.169,
+              12.416,
+              23.971
+            ],
+            "fold_db": -0.117
+          },
+          "mix": {
+            "margin_db": [
+              2.831,
+              16.264,
+              27.526
+            ],
+            "with_fx_margin_db": [
+              0.704,
+              13.395,
+              25.798
+            ],
+            "fold_db": -0.116
+          }
+        },
+        "quiet": {}
+      },
+      "deeper": {
+        "window_s": 0.04,
+        "direct_active_s": 242.28,
+        "returns_above_minus50_s": 41.24,
+        "together_s": 30.56,
+        "returns_near_direct_s": 0.56,
+        "inspect_s": [
+          366.84,
+          260.48,
+          415.76,
+          366.8,
+          256.84,
+          374.96,
+          412.24,
+          363.28,
+          363.24,
+          255.08,
+          256.88,
+          365.04
+        ],
+        "returns_to_direct_db": [
+          -66.015,
+          -30.273,
+          -12.733
+        ],
+        "conditions": {
+          "parent": {
+            "margin_db": [
+              2.141,
+              15.445,
+              25.83
+            ],
+            "with_fx_margin_db": [
+              0.562,
+              14.485,
+              25.662
+            ],
+            "fold_db": -0.115
+          },
+          "space": {
+            "margin_db": [
+              2.97,
+              16.725,
+              27.721
+            ],
+            "with_fx_margin_db": [
+              1.553,
+              15.721,
+              27.642
+            ],
+            "fold_db": -0.114
+          },
+          "returns": {
+            "margin_db": [
+              2.118,
+              15.159,
+              25.734
+            ],
+            "with_fx_margin_db": [
+              0.219,
+              12.969,
+              24.284
+            ],
+            "fold_db": -0.116
+          },
+          "mix": {
+            "margin_db": [
+              2.92,
+              16.363,
+              27.535
+            ],
+            "with_fx_margin_db": [
+              1.101,
+              14.053,
+              25.935
+            ],
+            "fold_db": -0.115
+          }
+        },
+        "quiet": {}
+      }
+    }
+  }
+}

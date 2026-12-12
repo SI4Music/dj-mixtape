@@ -1,0 +1,41 @@
+{
+  "technical_issues": [],
+  "clock_and_arrangement_flags": [],
+  "hook_residual": 0.769683,
+  "vocal_weighted_upper_drums_delta_db": -0.0439,
+  "unresolved_roots": 3,
+  "returns": [
+    {
+      "second": 43.1,
+      "two_bar_rms_change_db": 4.226
+    },
+    {
+      "second": 103.92,
+      "two_bar_rms_change_db": 4.81
+    }
+  ],
+  "listen": [
+    {
+      "second": 153.24,
+      "section": "verse",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 166.4,
+      "section": "verse",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 169.68,
+      "section": "verse",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 174.62,
+      "section": "tail",
+      "review": "Check side cancellation on a mono speaker"
+    }
+  ],
+  "status": "review cues",
+  "listener_preference": "unmeasured"
+}

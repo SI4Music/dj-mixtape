@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151a1c"><title>Release reconstruction · Drill Bench</title>
+<link rel="stylesheet" href="listen.css"></head><body><main><header>__HOME__</header>
+<h1>Release reconstruction</h1><p>Switch between the published drill mix and its reconstruction at the same point and playback loudness.</p>
+__LAYERS_LINK__
+__RESEARCH_LINK__
+<label for="songs">Recording</label><select id="songs"></select>
+<h2 id="name"></h2><p id="artist"></p>
+<div class="deck"><div class="row" aria-label="Recording version"><button type="button" data-side="target">Published target</button><button type="button" data-side="reconstruction">Reconstruction</button></div>
+<audio id="audio" preload="metadata" controls></audio><div id="state" role="status" class="small"></div>
+<div class="row modes"><button type="button" data-mode="excerpt">Excerpt</button><button type="button" data-mode="full">Full track</button><span class="small" id="cue"></span></div>
+</div><p id="edition" class="small"></p><p class="links"><a id="source" target="_blank" rel="noopener">Original recording</a><a id="release" target="_blank" rel="noopener">Catalogue drill release</a><a id="media-page" target="_blank" rel="noopener">Audio edition used</a><a id="direct">Open selected MP3</a><a id="blind">Blind listening test</a></p>
+<details id="edit-map"><summary>How the release uses the original</summary>
+<p id="transform"></p><p id="counts"></p>
+<div id="original-context" hidden><p id="original-times"></p><audio id="original-player" aria-label="Matching original passage at its original speed and pitch" controls preload="none"></audio></div>
+<table><caption>Estimated vocal edit map</caption><thead><tr><th>In the drill release</th><th>In the original</th></tr></thead><tbody id="spans"></tbody></table>
+<p class="small">Cuts and repeated lyrics are estimated from the separated vocals. The transcribed score also includes drum hits, 808 pitch curves and mix automation.</p><a id="arrangement">Download the arrangement score</a></details>
+<dl aria-label="Full-track reconstruction measurements"><div><dt>Time-aligned spectral error</dt><dd id="mel"></dd></div><div><dt>Low-attack F1 within 50 ms</dt><dd id="attack"></dd></div><div><dt>Vocal frames within one semitone</dt><dd id="pitch"></dd></div></dl>
+<p id="difference"></p><button type="button" hidden id="jump">Hear this passage</button>
+<footer><p id="coverage"></p><p class="links"><a id="report" href="assessment.html" hidden>Assessment</a><a href="full-recordings.csv">Full-track measurements</a><a id="segments" hidden href="passages.csv">Measurements by passage</a><a href="coverage.csv">Recording sources</a><a id="skill" href="jerk-drill.zip" download hidden>Download the skill</a></p></footer>
+<script id="recordings" type="application/json">__DATA__</script><script src="recordings.js"></script>
+<script>
+"use strict";
+const by=id=>document.getElementById(id),room=JSON.parse(by("recordings").textContent),audio=by("audio");
+const assets=createRecordingSources(),sourceAssets=createRecordingSources(),select=by("songs"),entries=new Map(room.songs.map(s=>[s.case_id,s]));
+let song,side="target",mode="excerpt",serial=0,pending=null,originalSerial=0;
+const clock=s=>(s<0?"−":"")+Math.floor(Math.abs(s)/60)+":"+String(Math.floor(Math.abs(s)%60)).padStart(2,"0");
+for(const s of room.songs){const o=document.createElement("option");o.value=s.case_id;o.textContent=s.song+" · "+s.artist;select.append(o)}
+function path(version){return "audio/"+song.case_id+"/"+mode+"/"+version+".mp3"}
+function switchTo(reset,at=null){
+ const when=at!==null?at:reset?0:pending?pending.when:audio.currentTime||0;
+ const play=!reset&&(pending?pending.play:!audio.paused);
+ const token=++serial;pending={when,play};audio.pause();audio.onloadedmetadata=null;audio.onerror=null;
+ audio.removeAttribute("src");audio.load();
+ const selected=path(side),other=path(side==="target"?"reconstruction":"target");
+ by("direct").href=selected;by("state").textContent="Loading audio…";
+ document.querySelectorAll("[data-side]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.side===side)));
+ document.querySelectorAll("[data-mode]").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.mode===mode));b.hidden=b.dataset.mode==="full"&&!song.full});
+ by("cue").textContent=mode==="excerpt"?clock(song.cue_s)+"–"+clock(song.cue_s+song.excerpt_s)+" in the target":clock(song.duration_s);
+ assets.retain([selected,other]);
+ const fail=()=>{if(token!==serial)return;pending=null;by("state").textContent="Audio could not load. Use Open selected MP3 to retry."};
+ assets.load(selected).then(url=>{
+  if(token!==serial)return;
+  audio.onloadedmetadata=()=>{if(token!==serial)return;audio.currentTime=Math.min(when,Math.max(0,audio.duration-.02));const resume=pending&&pending.play;pending=null;by("state").textContent="";if(resume)audio.play().catch(()=>{})};
+  audio.onerror=fail;audio.src=url;audio.load();
+ }).catch(fail);
+ assets.load(other).catch(()=>{});
+}
+function loadOriginal(){
+ if(!song.original_phrase||!by("edit-map").open)return;
+ const token=originalSerial,path="audio/"+song.case_id+"/original.mp3",original=by("original-player");
+ sourceAssets.retain([path]);sourceAssets.load(path).then(url=>{if(token===originalSerial&&original.getAttribute("src")!==url){original.src=url;original.load()}}).catch(()=>{});
+}
+function choose(locationId){
+ const [id,time]=locationId.split("@");song=entries.get(id)||room.songs[0];
+ const at=entries.has(id)&&song.full&&time&&/^\d+(\.\d+)?$/.test(time)?Math.min(Number(time),song.duration_s-.1):null;
+ select.value=song.case_id;side="target";mode=at===null?"excerpt":"full";
+ by("name").textContent=song.song;by("artist").textContent=song.artist;by("edition").textContent="Target edition · "+song.target_edition+(song.upload_credit?" · Catalogue upload by "+song.upload_credit:"");
+ by("mel").textContent=song.mel_db?Number(song.mel_db).toFixed(2)+" dB":"Unavailable";
+ by("attack").textContent=song.attack_f1?Number(song.attack_f1).toFixed(2):"Unavailable";
+ by("pitch").textContent=song.vocal_pct?Number(song.vocal_pct).toFixed(1)+"%":"Unavailable";
+ by("transform").textContent=song.speed.toFixed(3)+" seconds of original vocal per release second, with a global pitch shift of "+(song.pitch>0?"+":"")+song.pitch+" semitones.";
+ by("counts").textContent="Estimated score · "+song.hits.kick+" kick hits, "+song.hits.snare+" snares, "+song.hits.hat+" hi-hats and "+song.bass_notes+" bass notes.";
+ const original=by("original-player"),phrase=song.original_phrase;originalSerial++;sourceAssets.retain([]);original.pause();original.removeAttribute("src");
+ by("original-context").hidden=!phrase;
+ if(phrase){by("original-times").textContent="Original recording at "+clock(phrase.original_start_s)+"–"+clock(phrase.original_end_s)+", corresponding to "+clock(phrase.target_start_s)+"–"+clock(phrase.target_end_s)+" in the release. Original speed and pitch."}
+ original.load();loadOriginal();
+ by("spans").replaceChildren(...song.spans.map(([a,b,c,d])=>{const row=document.createElement("tr");for(const x of [[a,b],[c,d]]){const cell=document.createElement("td");cell.textContent=clock(x[0])+"–"+clock(x[1]);row.append(cell)}return row}));
+ by("arrangement").href="scores/"+song.case_id+"/arrangement.json";by("arrangement").download=song.case_id+"-arrangement.json";
+ const p=song.error_passage;
+ by("difference").textContent=p?"Largest measured spectral difference · "+clock(p.start_s)+"–"+clock(p.end_s)+" ("+p.spectral_error_db.toFixed(2)+" dB).":"";
+ by("jump").hidden=!song.full||!p;
+ by("segments").hidden=!room.songs.some(s=>s.error_passage);
+ by("blind").href="abx.html#"+song.case_id;by("source").href=song.original_url;by("release").href=song.release_url;
+ by("media-page").href=song.target_media_url;by("media-page").hidden=song.target_media_url===song.release_url;switchTo(true,at);
+}
+select.onchange=()=>{const id=select.value;try{history.replaceState(null,"","#"+id)}catch{}choose(id)};
+document.querySelectorAll("[data-side]").forEach(b=>b.onclick=()=>{if(side!==b.dataset.side){side=b.dataset.side;switchTo(false)}});
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{if(mode!==b.dataset.mode){mode=b.dataset.mode;switchTo(true)}});
+by("jump").onclick=()=>{mode="full";switchTo(false,song.error_passage.start_s)};
+by("edit-map").ontoggle=loadOriginal;
+by("original-player").onplay=()=>{if(pending)pending.play=false;audio.pause()};audio.onplay=()=>by("original-player").pause();
+window.addEventListener("hashchange",()=>choose(location.hash.slice(1)));
+by("coverage").textContent=room.songs.length+" full reconstructions evaluated. The catalogue contains "+room.corpus+" original-to-drill pairs.";
+by("report").hidden=!room.has_report;
+by("skill").hidden=!room.has_skill;
+choose(location.hash.slice(1));
+</script></main></body></html>

@@ -1,0 +1,459 @@
+{
+  "comparisons": [
+    {
+      "cut": "hook",
+      "alternative": "turn",
+      "start_s": 17,
+      "end_s": 35,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 458112,
+          "same": false,
+          "gain_fitted_residual_db": -2.172
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 198712,
+          "same": false,
+          "gain_fitted_residual_db": -0.023
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "hook",
+      "alternative": "even",
+      "start_s": 17,
+      "end_s": 35,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 427061,
+          "same": false,
+          "gain_fitted_residual_db": -0.659
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 160279,
+          "same": false,
+          "gain_fitted_residual_db": -0.002
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "hook",
+      "alternative": "skip",
+      "start_s": 17,
+      "end_s": 35,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 793800,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 793800,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        }
+      },
+      "changed": [],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": false
+    },
+    {
+      "cut": "break",
+      "alternative": "turn",
+      "start_s": 70,
+      "end_s": 88,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 556171,
+          "same": false,
+          "gain_fitted_residual_db": -1.398
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 735105,
+          "same": false,
+          "gain_fitted_residual_db": -1.654
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "break",
+      "alternative": "even",
+      "start_s": 70,
+      "end_s": 88,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 425285,
+          "same": false,
+          "gain_fitted_residual_db": -0.238
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 180063,
+          "same": false,
+          "gain_fitted_residual_db": -0.009
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "break",
+      "alternative": "skip",
+      "start_s": 70,
+      "end_s": 88,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 793800,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 793800,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        }
+      },
+      "changed": [],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": false
+    },
+    {
+      "cut": "return",
+      "alternative": "turn",
+      "start_s": 102,
+      "end_s": 120,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 447450,
+          "same": false,
+          "gain_fitted_residual_db": -1.895
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 367721,
+          "same": false,
+          "gain_fitted_residual_db": -0.035
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "return",
+      "alternative": "even",
+      "start_s": 102,
+      "end_s": 120,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 403785,
+          "same": false,
+          "gain_fitted_residual_db": -0.562
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 163011,
+          "same": false,
+          "gain_fitted_residual_db": -0.001
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "return",
+      "alternative": "skip",
+      "start_s": 102,
+      "end_s": 120,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 793800,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 793800,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        }
+      },
+      "changed": [],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": false
+    },
+    {
+      "cut": "last",
+      "alternative": "turn",
+      "start_s": 169,
+      "end_s": 187,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 582534,
+          "same": false,
+          "gain_fitted_residual_db": -3.258
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 470117,
+          "same": false,
+          "gain_fitted_residual_db": -0.283
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "last",
+      "alternative": "even",
+      "start_s": 169,
+      "end_s": 187,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 543240,
+          "same": false,
+          "gain_fitted_residual_db": -0.922
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 385345,
+          "same": false,
+          "gain_fitted_residual_db": -0.041
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "last",
+      "alternative": "skip",
+      "start_s": 169,
+      "end_s": 187,
+      "roles": {
+        "drums": {
+          "frames": 793800,
+          "identical_frames": 793800,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        },
+        "bass": {
+          "frames": 793800,
+          "identical_frames": 793800,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        }
+      },
+      "changed": [],
+      "lead": {
+        "frames": 793800,
+        "identical_frames": 793800,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": false
+    },
+    {
+      "cut": "full",
+      "alternative": "turn",
+      "start_s": 0,
+      "end_s": null,
+      "roles": {
+        "drums": {
+          "frames": 8888405,
+          "identical_frames": 5682968,
+          "same": false,
+          "gain_fitted_residual_db": -2.538
+        },
+        "bass": {
+          "frames": 8888405,
+          "identical_frames": 4589981,
+          "same": false,
+          "gain_fitted_residual_db": -0.135
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 8888405,
+        "identical_frames": 8888405,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "full",
+      "alternative": "even",
+      "start_s": 0,
+      "end_s": null,
+      "roles": {
+        "drums": {
+          "frames": 8888405,
+          "identical_frames": 5137035,
+          "same": false,
+          "gain_fitted_residual_db": -0.77
+        },
+        "bass": {
+          "frames": 8888405,
+          "identical_frames": 2695677,
+          "same": false,
+          "gain_fitted_residual_db": -0.005
+        }
+      },
+      "changed": [
+        "drums",
+        "bass"
+      ],
+      "lead": {
+        "frames": 8888405,
+        "identical_frames": 8888405,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": true
+    },
+    {
+      "cut": "full",
+      "alternative": "skip",
+      "start_s": 0,
+      "end_s": null,
+      "roles": {
+        "drums": {
+          "frames": 8888405,
+          "identical_frames": 8888405,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        },
+        "bass": {
+          "frames": 8888405,
+          "identical_frames": 8888405,
+          "same": true,
+          "gain_fitted_residual_db": -150.0
+        }
+      },
+      "changed": [],
+      "lead": {
+        "frames": 8888405,
+        "identical_frames": 8888405,
+        "same": true,
+        "gain_fitted_residual_db": -150.0
+      },
+      "valid_rhythm_contrast": false
+    }
+  ],
+  "stem_replay_max_abs": {
+    "skip": 7.562339305877686e-07,
+    "turn": 7.748603820800781e-07,
+    "even": 7.450580596923828e-07
+  }
+}

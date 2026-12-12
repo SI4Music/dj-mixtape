@@ -1,0 +1,47 @@
+{
+  "audio": "audio",
+  "duration_seconds": 25.0,
+  "prompts": [
+    "timestamp",
+    "downbeat_meter",
+    "structure",
+    "key",
+    "chord_full",
+    "melody_full"
+  ],
+  "preset": "default",
+  "melody_only": false,
+  "dtype": "fp32",
+  "window_seconds": 25.0,
+  "overlap_seconds": 0.0,
+  "lookahead_seconds": 0.0,
+  "windows": [
+    {
+      "start": 0.0,
+      "end": 25.0,
+      "accept_start": 0.0,
+      "accept_end": 25.0,
+      "prefix_end": 0.0,
+      "generation_stop": null,
+      "window_index": 0,
+      "prefix_tokens": 0,
+      "tokens": 370,
+      "events": 86,
+      "accepted_events": 86,
+      "elapsed_seconds": 128.96193445800054
+    }
+  ],
+  "elapsed_seconds": 129.01950266400036,
+  "warnings": [],
+  "peak_gpu_mib": 0,
+  "melody_notes": 83,
+  "vocal_notes": 47,
+  "instrumental_notes": 36,
+  "events": 86,
+  "abc_measures": 12,
+  "abc_error": null,
+  "diagnostics": [
+    "measure 0: inferred 2/4 from downbeat span; declared numerators were [4, 4]",
+    "measure 0: padded leading 2/4 span to 4/4 with preceding rest"
+  ]
+}

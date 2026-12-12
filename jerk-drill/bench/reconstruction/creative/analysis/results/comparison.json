@@ -1,0 +1,98 @@
+{
+  "note": "Pairwise model agreement on one song. No MIDI beat or vocal ground truth exists for these mixes.",
+  "median_eight_beat_bpm": {
+    "release": 110.09,
+    "revised": 110.09,
+    "original": 81.91
+  },
+  "beat_this_release_vs_revised": {
+    "beats": {
+      "left_count": 362,
+      "right_count": 365,
+      "matched": 362,
+      "window_ms": 70,
+      "f1": 0.9959,
+      "median_abs_ms": 0.0
+    },
+    "downbeats": {
+      "left_count": 91,
+      "right_count": 92,
+      "matched": 91,
+      "window_ms": 70,
+      "f1": 0.9945,
+      "median_abs_ms": 0.0
+    }
+  },
+  "beat_this_release_vs_mapped_original": {
+    "beats": {
+      "left_count": 358,
+      "right_count": 365,
+      "matched": 358,
+      "window_ms": 70,
+      "f1": 0.9903,
+      "median_abs_ms": 9.1
+    },
+    "downbeats": {
+      "left_count": 90,
+      "right_count": 92,
+      "matched": 90,
+      "window_ms": 70,
+      "f1": 0.989,
+      "median_abs_ms": 8.6
+    }
+  },
+  "cross_model_madmom_vs_beat_this": {
+    "release": {
+      "beats": {
+        "left_count": 362,
+        "right_count": 362,
+        "matched": 362,
+        "window_ms": 70,
+        "f1": 1.0,
+        "median_abs_ms": 10.0
+      },
+      "downbeats": {
+        "left_count": 91,
+        "right_count": 91,
+        "matched": 91,
+        "window_ms": 70,
+        "f1": 1.0,
+        "median_abs_ms": 10.0
+      }
+    },
+    "revised": {
+      "beats": {
+        "left_count": 365,
+        "right_count": 365,
+        "matched": 365,
+        "window_ms": 70,
+        "f1": 1.0,
+        "median_abs_ms": 10.0
+      },
+      "downbeats": {
+        "left_count": 92,
+        "right_count": 92,
+        "matched": 92,
+        "window_ms": 70,
+        "f1": 1.0,
+        "median_abs_ms": 10.0
+      }
+    }
+  },
+  "vocal_estimate_release_vs": {
+    "mapped original": {
+      "activity_pearson_r": 0.681,
+      "median_abs_vocal_level_discrepancy_db_relative_to_own_p90": 1.39,
+      "pitch_admitted_100ms_samples": 1141,
+      "all_100ms_samples": 1992,
+      "same_semitone_fraction_when_admitted": 0.878
+    },
+    "revised": {
+      "activity_pearson_r": 0.948,
+      "median_abs_vocal_level_discrepancy_db_relative_to_own_p90": 1.94,
+      "pitch_admitted_100ms_samples": 1115,
+      "all_100ms_samples": 1992,
+      "same_semitone_fraction_when_admitted": 0.979
+    }
+  }
+}

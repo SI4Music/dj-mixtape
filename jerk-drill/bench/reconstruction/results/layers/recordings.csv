@@ -1,0 +1,91 @@
+case_id,song,source_genre,catalogue_split,variant,accent_matches,accent_misses,accent_extras,accent_f1,width_db,pan_db,air_db,tail_db,transition_db,pitch_class_distance,old_mel_db,low_f1
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,earlier,685,57,221,0.8313,5.578,1.2887,6.5137,5.1707,5.3765,0.04211,4.302,0.349
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,space,682,60,250,0.8148,3.3778,1.2168,5.9814,4.9287,5.4545,0.04211,,
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,layers,692,50,128,0.886,4.1024,1.1838,4.4746,3.3122,3.1615,0.04169,,
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,combined,693,49,155,0.8717,3.1424,1.1305,4.3564,3.3777,3.2726,0.04169,4.088,0.349
+db-6bbc63b179,Chúc Phúc Cho Em,V-pop,development,edited,693,49,158,0.8701,3.0784,1.1237,4.1862,2.9594,3.2925,0.04169,4.041,0.349
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,earlier,441,52,79,0.8707,4.8841,0.4892,5.3106,4.8555,3.4385,0.10603,6.248,0.428
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,space,442,51,78,0.8727,3.8585,0.4757,5.2314,4.8175,3.4282,0.10603,,
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,layers,443,50,67,0.8833,4.6767,0.4581,4.624,4.3362,3.5273,0.10388,,
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,combined,443,50,67,0.8833,4.4795,0.4528,4.583,4.3352,3.5157,0.10388,6.032,0.4298
+db-1890ef317b,The Perfect Pair,Alternative / indie,development,edited,447,46,61,0.8931,4.4859,0.4522,4.5094,4.0924,3.5378,0.10388,6.029,0.4298
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,earlier,725,300,273,0.7168,11.5532,1.1218,10.5086,10.4911,7.2579,0.03662,8.83,0.9041
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,space,734,291,279,0.7203,4.3107,1.1592,10.7966,9.5971,7.4078,0.03662,,
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,layers,777,248,194,0.7786,9.0566,1.0805,9.5346,8.4072,7.6907,0.03654,,
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,combined,773,252,203,0.7726,4.1809,1.1228,9.9222,7.8312,7.9194,0.03654,8.535,0.9041
+db-453c4a5c03,Mr. Saxobeat,Dance / electronic,development,edited,780,245,234,0.7651,4.119,1.1137,9.5451,6.5048,8.6307,0.03654,8.375,0.9041
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,earlier,613,236,108,0.7809,7.8712,0.8062,6.2082,8.3663,8.3902,0.05835,6.216,0.7432
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,space,615,234,115,0.779,4.2719,0.6036,6.4319,7.7986,8.8417,0.05835,,
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,layers,656,193,92,0.8215,6.7455,0.7937,5.6725,7.5072,6.4441,0.05699,,
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,combined,646,203,102,0.809,4.1827,0.5938,6.0692,7.2321,6.9647,0.05699,6.077,0.7432
+db-f6e00ff6f5,Zeehale Muskin,Indian film,development,edited,647,202,110,0.8057,4.0679,0.5961,5.3573,6.2477,6.9049,0.05699,5.886,0.7432
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,earlier,742,65,138,0.8797,20.2877,0.6286,6.9064,7.0351,4.681,0.04683,5.329,0.5834
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,space,740,67,127,0.8841,5.3304,0.6288,6.8374,6.9482,4.6085,0.04683,,
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,layers,738,69,120,0.8865,17.0856,0.6291,6.2696,6.5534,4.1827,0.04669,,
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,combined,735,72,116,0.8866,5.2663,0.631,6.2878,6.5213,4.1625,0.04669,5.264,0.5834
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Indian film,development,edited,738,69,125,0.8838,5.238,0.6215,5.7624,4.8172,3.989,0.04669,5.059,0.5834
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,earlier,575,123,125,0.8226,8.6601,1.3339,5.2375,6.1734,7.5382,0.06894,6.607,0.6449
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,space,569,129,128,0.8158,3.0753,1.3565,5.1953,5.7871,7.8287,0.06894,,
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,layers,570,128,122,0.8201,7.7295,1.3002,5.0041,5.8068,6.7683,0.06824,,
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,combined,565,133,125,0.8141,2.9982,1.3286,5.0251,5.4686,7.0795,0.06824,6.515,0.6449
+db-1259d668a3,Silsila Ye Chahat Ka,Indian film,development,edited,567,131,124,0.8164,2.9357,1.322,4.5645,4.5388,7.0243,0.06824,6.337,0.6449
+db-66d51033bd,Cookie,K-pop,development,earlier,996,118,157,0.8787,5.1128,0.5862,4.6292,5.0426,6.6662,0.05686,6.705,0.703
+db-66d51033bd,Cookie,K-pop,development,space,997,117,157,0.8792,3.9538,0.5994,4.5503,4.908,6.6647,0.05686,,
+db-66d51033bd,Cookie,K-pop,development,layers,994,120,121,0.8919,4.5421,0.5861,3.6172,4.1626,6.5927,0.05614,,
+db-66d51033bd,Cookie,K-pop,development,combined,995,119,118,0.8936,3.8485,0.5949,3.6047,4.1049,6.5926,0.05614,6.472,0.703
+db-66d51033bd,Cookie,K-pop,development,edited,997,117,115,0.8958,3.8164,0.595,3.3107,3.5089,6.578,0.05614,6.383,0.703
+db-ffa1258ccd,Ditto,K-pop,development,earlier,724,122,156,0.8389,7.8836,1.2042,5.2528,4.5729,5.7242,0.06233,5.58,0.5019
+db-ffa1258ccd,Ditto,K-pop,development,space,725,121,149,0.843,3.7022,1.0463,5.0509,4.4264,5.6957,0.06233,,
+db-ffa1258ccd,Ditto,K-pop,development,layers,729,117,145,0.8477,6.1552,1.2006,4.849,4.1019,5.6184,0.05889,,
+db-ffa1258ccd,Ditto,K-pop,development,combined,731,115,143,0.85,3.4062,1.0442,4.679,3.9944,5.6032,0.05889,5.483,0.5019
+db-ffa1258ccd,Ditto,K-pop,development,edited,736,110,153,0.8484,3.2842,1.0393,4.4036,3.2732,5.6187,0.05889,5.368,0.5019
+db-db5b70aaac,Shape of You,Pop,holdout,earlier,780,74,171,0.8643,6.4819,0.937,4.4883,5.4325,2.1347,0.04881,5.074,0.4045
+db-db5b70aaac,Shape of You,Pop,holdout,space,773,81,166,0.8622,3.6047,0.764,4.6008,5.2293,2.3844,0.04881,,
+db-db5b70aaac,Shape of You,Pop,holdout,layers,787,67,151,0.8783,6.0293,0.9325,4.1606,5.0541,2.2036,0.04824,,
+db-db5b70aaac,Shape of You,Pop,holdout,combined,780,74,150,0.8744,3.6114,0.7637,4.3407,4.9071,2.4408,0.04824,5.001,0.4045
+db-db5b70aaac,Shape of You,Pop,holdout,edited,784,70,155,0.8745,3.5607,0.768,3.9201,4.0863,2.5767,0.04824,4.791,0.4045
+db-8a898b96c9,Poker Face,Pop,development,earlier,925,128,219,0.8421,9.3896,0.9036,8.7613,7.3778,5.0903,0.05953,5.864,0.6917
+db-8a898b96c9,Poker Face,Pop,development,space,927,126,216,0.8443,3.2204,0.9403,8.1975,6.5626,5.3179,0.05953,,
+db-8a898b96c9,Poker Face,Pop,development,layers,935,118,199,0.8551,7.2576,0.8832,7.514,6.372,5.0313,0.05732,,
+db-8a898b96c9,Poker Face,Pop,development,combined,931,122,200,0.8526,3.0774,0.9212,7.2056,5.7905,5.2712,0.05732,5.723,0.6917
+db-8a898b96c9,Poker Face,Pop,development,edited,932,121,216,0.8469,2.9299,0.9159,6.9436,4.6469,5.3412,0.05732,5.605,0.6917
+db-1a50f776e2,Closer,R&B / soul / funk,development,earlier,797,228,198,0.7891,3.6157,0.8412,6.0157,4.4302,3.6328,0.03055,3.937,0.8452
+db-1a50f776e2,Closer,R&B / soul / funk,development,space,791,234,186,0.7902,2.5296,0.7551,6.0725,4.1058,3.8142,0.03055,,
+db-1a50f776e2,Closer,R&B / soul / funk,development,layers,825,200,155,0.8229,3.2391,0.7886,5.0076,3.9853,3.4035,0.03004,,
+db-1a50f776e2,Closer,R&B / soul / funk,development,combined,816,209,155,0.8176,2.4616,0.7244,5.2883,3.7641,3.5621,0.03004,3.795,0.8452
+db-1a50f776e2,Closer,R&B / soul / funk,development,edited,815,210,150,0.8191,2.6219,0.7237,5.0787,3.5104,3.5254,0.03004,3.684,0.8452
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,earlier,337,63,129,0.7783,4.2099,0.8102,4.8411,5.3566,3.3501,0.06475,5.136,0.4606
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,space,338,62,125,0.7833,2.4509,0.6519,4.9252,5.5185,3.327,0.06475,,
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,layers,337,63,101,0.8043,3.0274,0.7675,4.9073,5.1538,3.0126,0.06396,,
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,combined,337,63,99,0.8062,2.7126,0.639,5.0383,5.356,2.9765,0.06396,4.986,0.4606
+db-71a98d569c,Bad Habit,R&B / soul / funk,development,edited,338,62,96,0.8106,2.8192,0.6397,4.8529,5.2071,2.9887,0.06396,4.953,0.4606
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,earlier,565,89,57,0.8856,11.9232,0.9891,6.8377,4.6025,5.8282,0.04128,5.719,0.8846
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,space,559,95,54,0.8824,5.2048,0.9731,6.3065,4.4259,5.889,0.04128,,
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,layers,566,88,48,0.8927,9.4244,0.9579,5.9942,4.2805,5.9917,0.04111,,
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,combined,562,92,45,0.8914,5.1518,0.9471,5.8133,4.209,6.0287,0.04111,5.659,0.8846
+db-087f81441a,Viva La Vida,Rock / alternative,holdout,edited,564,90,43,0.8945,4.9584,0.9382,5.5478,3.8796,5.7893,0.04111,5.507,0.8846
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,earlier,729,54,193,0.8551,6.2773,1.2514,8.5788,8.2595,5.1451,0.04988,5.339,0.5848
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,space,720,63,185,0.8531,3.769,1.2638,8.3453,7.8868,5.444,0.04988,,
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,layers,738,45,182,0.8667,4.8092,1.2136,7.2595,6.6876,4.7244,0.04905,,
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,combined,729,54,175,0.8643,3.569,1.2369,7.1547,6.4665,5.0188,0.04905,5.206,0.5848
+db-731eb26433,Thương Nhau Đến Thế,V-pop,holdout,edited,729,54,175,0.8643,3.5991,1.2312,7.0138,5.6435,5.0016,0.04905,5.086,0.5848
+db-ef80c14546,Thành Đô,V-pop,holdout,earlier,534,40,121,0.869,9.977,0.835,6.2505,5.1403,4.7748,0.02679,5.441,0.5682
+db-ef80c14546,Thành Đô,V-pop,holdout,space,530,44,119,0.8667,3.4862,0.8654,5.8158,4.7616,5.004,0.02679,,
+db-ef80c14546,Thành Đô,V-pop,holdout,layers,538,36,101,0.8871,7.8293,0.8198,5.235,4.4836,4.059,0.02625,,
+db-ef80c14546,Thành Đô,V-pop,holdout,combined,533,41,96,0.8861,3.3908,0.8489,4.9128,4.1963,4.2455,0.02625,5.274,0.5682
+db-ef80c14546,Thành Đô,V-pop,holdout,edited,530,44,106,0.876,3.2977,0.8416,4.6904,3.0567,4.2934,0.02625,5.147,0.5682
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,earlier,594,36,166,0.8547,3.7719,0.748,3.5765,3.2567,10.2923,0.03148,4.253,0.5846
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,space,589,41,166,0.8505,2.4657,0.7487,3.8362,3.0139,10.2561,0.03148,,
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,layers,589,41,155,0.8574,3.543,0.7468,3.4111,2.9381,10.2185,0.03125,,
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,combined,584,46,156,0.8526,2.4198,0.7461,3.7178,2.7569,10.2017,0.03125,4.189,0.5869
+db-6aee8c1604,"Có Công Mài ""Sắc""",V-pop,development,edited,585,45,160,0.8509,2.3761,0.7475,3.632,2.4721,10.1874,0.03125,4.155,0.5869
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,earlier,644,71,131,0.8644,7.0001,1.0845,7.2614,6.62,3.7038,0.03915,4.802,0.356
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,space,640,75,123,0.866,3.327,1.0601,7.0175,6.1048,3.7293,0.03915,,
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,layers,656,59,105,0.8889,5.1314,1.0347,5.9128,5.2953,3.5113,0.03877,,
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,combined,648,67,97,0.8877,3.1348,1.0181,5.8983,5.0303,3.5925,0.03877,4.563,0.356
+db-2b648888e9,Lo Người Ướt Áo,V-pop,development,edited,644,71,97,0.8846,3.0127,1.0091,5.3868,3.9433,3.5772,0.03877,4.467,0.356
+db-61abc16f7e,LAVIEM,V-pop,development,earlier,967,86,112,0.9071,5.8916,0.6918,4.8254,4.0338,2.4615,0.03883,4.636,0.6687
+db-61abc16f7e,LAVIEM,V-pop,development,space,965,88,109,0.9074,3.1459,0.7082,4.6152,3.8468,2.485,0.03883,,
+db-61abc16f7e,LAVIEM,V-pop,development,layers,965,88,93,0.9143,4.7047,0.6841,4.3051,3.6933,2.3564,0.03856,,
+db-61abc16f7e,LAVIEM,V-pop,development,combined,964,89,91,0.9146,3.0095,0.7012,4.1692,3.577,2.323,0.03856,4.485,0.6687
+db-61abc16f7e,LAVIEM,V-pop,development,edited,964,89,93,0.9137,2.9623,0.7002,3.938,3.564,2.3802,0.03856,4.438,0.6687

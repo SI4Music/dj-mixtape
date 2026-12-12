@@ -1,0 +1,558 @@
+case_id,video,title,channel,duration,date_text,artist_evidence,query_round,rank,anchor,selected
+db-8a49ac7af6,htyO0z2Ss1M,Shakira - Waka Waka (OFFICIAL DRILL REMIX | World Cup SONG/ANTHEM),Qantajo Music Channel,139,2021/12/12,title,video,1,1,1
+db-8a49ac7af6,1YGJJCikcEk,Shakira Waka Waka Remix Drill {prodByEvanBeats},Evan Beats,181,2022/05/11,title,video,3,0,1
+db-8a49ac7af6,zaJXRhdmg_k,Waka waka-UKG students Drill,Rhythm 'n' Health (Sathish Poojary),200,2017/11/21,song only,video,5,0,1
+db-8a49ac7af6,sU7rGctDi8Y,Drill Gimnástico 2023 - Promoción 5 años - Mix: Waka Waka / Let's Get Loud FINAL CUT,Miss Anita Quiroz,283,2023/10/02,song only,video,8,0,1
+db-41f73c781a,SbMmBfFs9MY,CKay - Love Nwantiti [DRILL REMIX] Drill Remix 2025 | Prod. T808.wav,Prod. By TiagoBeatss,294,,catalogue,catalogue,,1,1
+db-41f73c781a,7ZY_iqdUa5c,Ckay - Love Nwantiti [DRILL REMIX] / Eternal Love (PROD.DRILLINGER),Drillinger,241,2022/03/03,title,video,1,0,1
+db-41f73c781a,9NC46dCyJFU,love nwantiti x drill,cypz beatz - Topic,154,2025/08/26,snippet or channel,video,2,0,1
+db-41f73c781a,ZLOAOhdeiKQ,MAMI-NICE FLACO (Prod.SSinghh Beatzz) (Ckay-Love Nwantiti DRILL Remix),Nice Flaco,164,2021/08/31,title,video,5,0,1
+db-41f73c781a,DK7sk8tUcuY,Dj Dirty Fingerz - Love Nwantiti (Drill Remix) [Audio],Dj Dirty Fingerz,169,2021/10/25,song only,video,3,0,1
+db-1890ef317b,Ir2nPCk4qDc,the perfect pair by beabadoobee but it's drill (prod. jalenrekt) OUT NOW,jalenrekt,97,2024/07/05,title,video,1,1,1
+db-1890ef317b,bMSCIljw5Mg,The Perfect Pair - Beabadoobee | Drill Remix,AhoroBuchok,158,2024/02/24,title,video,3,0,1
+db-1890ef317b,a4iJQKB95vo,the perfect pair but it's drill,kizzibeatz,140,2025/09/14,snippet or channel,video,7,0,1
+db-c44e204b5b,ILnWMbCqXHc,Alan Walker (Official DRILL Remix) - Alone,ic Beats,146,2023/04/03,title,video,1,1,1
+db-c44e204b5b,VzxOJlypd5o,Alone - (Official DRILL Remix),Alan Melloz,149,2025/02/25,snippet or channel,video,2,0,1
+db-c44e204b5b,yI4MvVjoyA0,ALONE(Drill Remix)_-_Prodby. Beatzbyfrank,beatzbyfrank,111,2024/10/15,snippet or channel,video,6,0,1
+db-c44e204b5b,NSmCPCK4P7Y,Alan Walker alone DRILL REMIX PROD BY AUBREY MALICIOUS,MALICIOUS LIX,209,2026/05/04,title,video,7,0,1
+db-c44e204b5b,og_5-zzrjQE,ALONE (Official Drill Remix) prod by KC3LEE (ME ) #drillremix,KC3LEE,173,2025/05/17,song only,video,5,0,1
+db-01d66c13cf,itHhhJRIVDQ,Faded - Alan Walker (Official DRILL Remix),ic Beats,142,2022/07/08,title,video,1,1,1
+db-01d66c13cf,jw54DLj-9NY,ALAN WALKER FADED (OFFICIAL DRILL TRAP REMIX) - YOUNGRIAN,Trap Music Now,186,2022/06/28,title,video,2,0,1
+db-01d66c13cf,hjnYVCYnDfs,Alan Walker - Faded (Official Drill Remix) Prod. By Dj T.B,Dj T.B,148,2022/05/08,title,video,3,0,1
+db-01d66c13cf,_FzKn3XI6Yg,Alan Walker - Faded (Drill Remix),TorontoRaptors77,191,2026/06/09,title,video,5,0,1
+db-01d66c13cf,6_mRrkOebT0,Control - Zoe Wees / Faded - Alan Walker (Official DRILL Remix),ic Beats,154,2025/08/15,title,video,6,0,1
+db-0fafed3b4f,T682TJVWJfs,Avicii - The Nights (Drill Remix) Prod.ChantzRm,Prod.ChantzRm,144,,catalogue,catalogue,,1,1
+db-0fafed3b4f,X5FnKdpC3Io,Avicii - The Nights (OFFICIAL DRILL REMIX) Prod. BeatsByFelix,Restart Music,158,2022/11/30,title,video,1,0,1
+db-0fafed3b4f,1yK34Yig79U,AVICII THE NIGHTS (OFFICIAL DRILL TRAP REMIX) - CHANTZRM,Trap Music Now,144,2022/07/08,title,video,4,0,1
+db-0fafed3b4f,iw6Pw1N7OVo,THE NIGHTS DRILL,DRILL GATES - Topic,115,2022/12/15,song only,video,15,0,1
+db-0fafed3b4f,Ku_5pxx3hng,THE NIGHTS ( DRILL ) Prod By Egnx,EGNXMUSIC,127,2026/08/19,song only,targeted,5,0,1
+db-0fafed3b4f,aQ1ufH7VC_8,Drill The Nights,EGNXMUSIC - Topic,127,2026/08/14,song only,targeted,12,0,1
+db-4be6f17daf,p6x6uVO7U2E,"Avicii, Aloe Blacc - Wake Me Up (DRILL REMIX) prod. A Sirius",prod. A Sirius,211,,catalogue,catalogue,,1,1
+db-4be6f17daf,c8QXyNdfABk,Avicii - Wake Me Up DRILL REMIX,NB Productions,184,2023/01/05,title,video,1,0,1
+db-dbed65ad69,xS39F7CEaaQ,Calvin Harris ft. Ellie Goulding - Outside (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,226,2021/11/08,title,video,1,1,1
+db-dbed65ad69,w6ZzlrExt88,OUTSIDE DRILL,DRILL GATES - Topic,143,2022/11/03,snippet or channel,video,20,0,1
+db-c4d5f8988e,4Hdo4OsODgk,Clean Bandit - Rather Be (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,146,2021/11/04,title,video,1,1,0
+db-6d8b6549f4,yE8yuAyXGAw,"Clean Bandit, Sean Paul, Anne-Marie - Rockabye (OFFICIAL DRILL REMIX) Prod. BeatsByFelix",Restart Music,,,catalogue,catalogue,,1,0
+db-65303357a1,oiysHsiR4tU,Zara Larsson - Symphony (drill remix) prod. @lidrima,Lidrima,131,2022/10/09,snippet or channel,video,2,1,1
+db-65303357a1,5X9MlgBAxxM,Clean Bandit - Symphony (OFFICIAL DRILL REMIX) Prod. @Woke Beats,2Lane,189,2022/05/28,title,video,1,0,1
+db-65303357a1,UiwaB9A-ORs,Clean Bandit - Symphony [Drill Remix] (feat Zara Larsson),SRGprod,199,2022/10/18,title,video,3,0,1
+db-7b92b9a2c6,ma0cbfb6Iaw,"Justin Bieber - ""LET ME LOVE YOU"" - (DRILL REMIX) - Prod. 2xZ",Witee,174,,catalogue,catalogue,,1,1
+db-7b92b9a2c6,S_xCRvaZtko,Ariana Grande x Pop Smoke x Lil Wayne - 'LET ME LOVE YOU' | Drill Remix,Sheikh Sai,247,2021/05/12,song only,targeted,1,0,1
+db-a866d6b373,GQaB8a8hYcQ,Stereo Love - Edward Maya & Vika Jigulina (Official DRILL Remix),ic Beats,154,2026/01/10,title,video,2,1,1
+db-a866d6b373,VJlqQ58j0VM,Edward Maya - Stereo Love (drill remix) prod. @lidrima,Lidrima,164,2023/06/17,title,video,1,0,1
+db-a866d6b373,vunv9BIOi0o,Edward Maya Stereo Love drill remix prod @lidrima 1,PROJECT MUSIC,164,4日前,title,video,4,0,1
+db-a866d6b373,FWYPp9ZoXJ0,Stereo Love (Melodic Drill),Drill Demon - Topic,126,2026/03/24,snippet or channel,video,5,0,1
+db-bf07a95347,zOJWTaT-AIM,La La La - Naughty Boy (ft. Sam Smith) OFFICIAL DRILL REMIX (prodbyJM remix),prodbyJM,178,2022/03/01,title,video,1,1,1
+db-bf07a95347,ZJheaf5rW3g,La La La (Drill x House),Lazy Beyn - Topic,224,2024/02/09,snippet or channel,video,5,0,1
+db-bf07a95347,gCkJAYBrVSc,SAM SMITH - LA LA LA DRILL REMIX | Prod.HugooBeats,hbeatsss,151,2022/08/08,song only,video,4,0,1
+db-bf07a95347,Q675RLmU0GA,"Central Cee, M1zz - La La La Remix (Music Video) | Drill Mixes",DrillLab TV,177,2023/10/07,song only,specific,19,0,1
+db-bf07a95347,V9sUCKNC3ns,Can't buy me loving (La La La Drill Remix),Ogoh Precious - Topic,139,2026/04/17,song only,targeted,2,0,1
+db-bf07a95347,WYR_rk8pPW4,Kosfinger - Around The World / Lalala (Drill Remix),Trap City,162,2022/06/15,song only,targeted,3,0,1
+db-19ef300542,iQPg4QY169Y,Calvin Harris ft. Rihanna - We Found Love (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,182,2021/11/02,title,video,2,1,1
+db-19ef300542,GRGF4Uj_Xxw,We Found Love - Rihanna (Official DRILL Remix),ic Beats,127,2024/09/21,title,video,1,0,1
+db-19ef300542,vKJzt4h33eo,We Found Love - Rihanna ft. Calvin Harris (OFFICIAL DRILL REMIX) [ prod : @prodbyjm206 ],prodbyJM,142,2022/03/06,title,video,3,0,1
+db-7b22613915,3zRBJmdkM5Y,"The Chainsmokers - ""DON'T LET ME DOWN"" - (DRILL REMIX) - Prod. 2xZ",Witee,182,2022/01/13,title,video,1,1,1
+db-7b22613915,mfGaAa50uBI,[Free] Don't Let Me Down - The Chainsmokers ft. Daya (Official DRILL Remix),ic Beats,143,2022/04/10,title,video,2,0,1
+db-7b22613915,0D81X1VoGGA,Don't Let Me Down [Drill Remix] (Lyrics) Ic Beats,M13ZR4,142,2025/04/17,snippet or channel,video,5,0,1
+db-7b22613915,H3TQhBo5S4A,Don't Let me Down (Official Drill Remix) prod by KC3LEE X @Grove_hunco #drillremix,KC3LEE,176,2025/02/25,song only,video,3,0,1
+db-60e9fd92b4,QDmlHmopAqE,She Doesn't Mind - Sean Paul (Official DRILL Remix),ic Beats,163,2024/05/17,title,video,1,1,0
+db-ae5db34e4d,Y74VGuX2PYM,Can We Kiss Forever - Kina (Official DRILL Remix)  ,ic Beats,140,2022/06/17,title,video,1,1,0
+db-f8332ddc73,OggNAfHiUSQ,Let Her Go - Passenger (Official DRILL Remix),ic Beats,179,2025/03/22,title,video,1,1,1
+db-f8332ddc73,b-GvX5W6hn8,Passenger - Let Her Go DRILL REMIX,NB Productions,139,2022/04/12,title,video,2,0,1
+db-f8332ddc73,hp35u4VhSRY,Let Her Go - Passenger (Official DRILL Remix),ic Beats,120,2022/06/02,title,video,3,0,1
+db-f8332ddc73,Hd-i_dxtleQ,Central Cee - Let Her Go (Drill Remix),CJ Sounds,158,2022/12/01,snippet or channel,video,4,0,1
+db-f8332ddc73,NuWRUDKhzVY,PASSENGER LET HER GO (OFFICIAL DRILL TRAP REMIX) - NOA,Trap Music Now,139,2023/10/27,title,video,5,0,1
+db-f8332ddc73,MzKXIurONVc,Passenger | Let Her Go (NOA DRILL TRAP REMIX),TrapFly,140,2024/07/30,title,video,6,0,1
+db-f8332ddc73,seQujAlD2iQ,PASSENGER LET HER GO (OFFICIAL DRILL TRAP REMIX) - NBPROD,Trap Music Now,139,2022/06/10,title,video,7,0,0
+db-ef098e5b5b,Umu9yAPPZ30,Indila - Dernière Danse [DRILL REMIX] [prod by @ymadzz],Young Madz,206,2021/12/11,title,video,1,1,1
+db-ef098e5b5b,DPVJ8FhCLFI,Indila | Dernière Danse | prod by @ymadzz | drill remix,Wolfman Nation,206,2022/06/01,title,video,3,0,1
+db-ef098e5b5b,qzRReEJBKAM,Derniere Danse UK Drill Remix ( Prod. Lemuel J. Sianipar ),Lemuel J Sianipar,126,2021/11/27,snippet or channel,video,4,0,1
+db-ef098e5b5b,l8h8uVcKG3w,"Indila ""Dernière Danse"" Drill Remix Derbouka",Mehdi Ryan Officiel,123,2022/07/27,title,video,5,0,1
+db-0316a23df2,ljACLap6L-w,Indila - Tourner Dans Le Vide (OFFICIAL DRILL REMIX) Prod. Kosfinger,Kosfinger Beats,149,2022/08/16,title,video,1,1,1
+db-0316a23df2,QQw523qBV8E,INDILA FT ZIAK TOURNER DANS LE VIDE [LEFAB DRILL REMIX],KRØNØS,140,2024/04/18,title,video,2,0,1
+db-7750f2c5bd,f9PDGXW2QxA,Oceans [Spirit lead me] (Drill Remix) | Hillsong UNITED,ESA,193,2022/05/15,title,video,1,1,1
+db-7750f2c5bd,3arMevYbK1Y,Spirit Lead Me (Oceans Drill Remix) Lyric Video,YELUM,159,2024/06/25,song only,video,3,0,1
+db-7750f2c5bd,x6QFJUUDfSc,Oceans by Hillsong but it's drill,Manlikebenj,195,2022/06/24,song only,video,4,0,1
+db-7750f2c5bd,Zw41fv3uFtw,Oceans - (piano + drill version) song by #hillsong prod. By Odyssybeatz #uk,ODYSSYBEATZ,143,2022/06/30,song only,video,6,0,1
+db-7750f2c5bd,E212eBMeCPE,Oceans Drill,Esa - Topic,193,2023/01/25,song only,specific,8,0,1
+db-7750f2c5bd,dBhq8RuF2bU,Lil OCP- oceans drill remix,LiLOCP,195,10 時間前,song only,targeted,7,0,1
+db-71c57cca04,3hWAFEbNMz8,"Mighty to save by Hillsong, the drill mix prod. by Holydrill",Holy Drill,138,2022/06/17,snippet or channel,video,1,1,1
+db-71c57cca04,BTTRuNmHNGc,Mich Blue X Holy Drill - Mighty To Save (Official Music Video),Mich Blue,148,2024/09/08,snippet or channel,video,2,0,1
+db-f2e7c1d7b4,WJFF72trgfw,What a beautiful name by Hillsong (the drill version) prod. by Holydrill,Holy Drill,178,2022/06/10,snippet or channel,video,1,1,1
+db-f2e7c1d7b4,Nbf8rmyCGT8,What A Beautiful Name (Piano drill Remix),ODYSSYBEATZ - Topic,231,2023/04/12,song only,video,4,0,1
+db-a503a6010e,LXdu8IdGVFk,"10,000 reasons (bless the Lord) the drill version, prod.by Holydrill",Holy Drill,96,2022/06/04,snippet or channel,video,2,1,1
+db-a503a6010e,VqW0K3E4hlk,10.000 REASONS ( DRILL REMIX ),Dona Explains,264,2024/05/05,snippet or channel,video,1,0,1
+db-a503a6010e,uXculp81Elc,"10,000 Reasons (Bless the Lord) - Drill Remix | Drill Version | HOLY DRILL [Prod. Drey Mathu]",Drey Mathu,141,2022/06/15,song only,targeted,2,0,1
+db-a5624fcaf3,uNUtSa-njyQ,Excess love by mercy chinwo but it's drill prod. by Holydrill,Holy Drill,94,2022/05/26,title,video,1,1,1
+db-a5624fcaf3,Om6j-mN41w4,Excess Love x Drill Remix - Mercy Chinwo (Prod. By Rhonnybeatz),Rhonnybeatz,220,2022/11/07,title,video,2,0,1
+db-a5624fcaf3,Rm29AMfXaxw,Excess Love - Drill Remix by @holydrill_prod,Music4Everyone,95,2022/06/09,snippet or channel,video,6,0,1
+db-a5624fcaf3,UVzQ_lmHG3s,"""Jesus You Love Me Too Much"" (Excess Love) Holly Drill (official lyric video)",Wolf Lyrics,94,2022/10/03,snippet or channel,video,7,0,1
+db-a5624fcaf3,Vs22YUNCIRs,African Drill Chior - Excess Love ( Official Music Video),African Drill Choir,331,2026/02/21,snippet or channel,video,8,0,1
+db-a5624fcaf3,bf-X3qTEfwM,Excess Love - Drill Remix by Holy Drill_Official Music Audio,Keyla Vibes ZM,95,2023/01/14,song only,video,3,0,1
+db-7d0a98a32b,Ta7yCQgg9aY,"Awesome God - Holydrill, Telman, The Excentric (Lyric video)",Holy Drill,148,2022/09/03,song only,targeted,2,0,1
+db-7d0a98a32b,Ed3satgP7ck,Awesome God Drill Remix Like You've NEVER Heard Before! || THY Beats,THY Beats 🎶,218,2024/10/03,song only,targeted,3,0,1
+db-7d0a98a32b,wkTcYsvvY4Q,Awesome GOD afro drill remix | Phil Wickham,PIKOOO7 HQ,162,2025/12/28,song only,targeted,5,0,1
+db-7d0a98a32b,XarFdi8IvVE,Awesome God - Mich Blue & Holy Drill (Official Music Video),Mich Blue,123,2024/05/03,song only,targeted,6,0,1
+db-c4bd14ee1a,7fcDO-bRpEk,Way maker (Drill version) super bass!!! prod. by Holydrill,Holy Drill,120,2022/05/17,snippet or channel,video,1,1,1
+db-c4bd14ee1a,McfgOasEKpI,Sinach (Way maker drill remix) - Joe Kay,Kloutse Studios,93,2023/04/28,title,video,2,0,1
+db-c4bd14ee1a,BrFJSkkRbi4,Way Maker ⚔️ Gospel Drill Version (Powerful Worship Remix),EmDaFa Music,166,2026/01/22,snippet or channel,video,4,0,1
+db-c4bd14ee1a,VQu2Gsp8VRw,Way Maker - Drill Remix by @holydrill_prod,Music4Everyone,121,2022/06/09,song only,video,3,0,1
+db-c4bd14ee1a,eooK3ou1NZA,Way Maker (Drill Version),Baruch - Topic,129,2024/04/18,song only,video,7,0,1
+db-c4bd14ee1a,oH5RTm3TZ1Y,Baruch - Way Maker (Drill Version) Official Video,Baruch,129,2024/01/16,song only,video,10,0,1
+db-c4bd14ee1a,IWZ8S0H2kAo,Waymaker remix _holly drill _Stephen Godwin ( official music video ),gospel forever,218,5日前,song only,video,13,0,0
+db-cd8315a1cf,KCgTygntm_I,Here I am to worship the drill version prod. by Holydrill,Holy Drill,126,2022/05/30,song only,targeted,1,1,1
+db-cd8315a1cf,4-7dxVI_X-0,Here i am to worship - Drill Remix by @holydrill_prod,Music4Everyone,126,2022/06/09,song only,targeted,2,0,1
+db-cd8315a1cf,93QjMdLKsyo,Here I Am to worship - Holy drill ( Lyrics ),Gabriel HBG,142,2023/05/17,song only,targeted,5,0,1
+db-cd8315a1cf,n7ErvSAqwPs,Here I Am To Worship Drill Version Lyrics,iDervieydour Lens,127,2022/05/31,song only,targeted,6,0,1
+db-ff1ed1730e,-N3KXbKtj4M,Dhak Dhak Karne Laga (FarooqGotAudio Remix) | Beta | Hip Hop/Trap/Drill Mix,Farooq,173,2022/03/10,snippet or channel,video,2,1,0
+db-96b1440049,pRW5uaWp5ao,Koi Sehri Babu - Drill Mix | Knockwell | Loafer | Classic Bollywood Song,Saregama Mix Station,109,2023/11/27,song only,video,1,1,1
+db-96b1440049,95ZM-N5ZHaQ,Koi Sehri Babu (Drill Mix By @Knockwell) | Loafer | Asha bhosle | Hip Hop Beats,Trap Maharaja,94,2024/09/27,title,video,2,0,1
+db-96b1440049,pe_gs6aUbck,Koi Sehri Babu - Drill Mix,Knockwell - Topic,94,2023/11/10,snippet or channel,video,3,0,1
+db-cd4d80f8ac,uVBhqsYbaoQ,Paani Paani - Drill X LoFi Mix,Badshah - Topic,177,2022/01/28,snippet or channel,video,2,1,0
+db-6210a49e70,sHMUfcG-8cA,Aaja Sanam Madhur Chandni Men - Knockwell Drill Mix,Knockwell - Topic,185,,catalogue,catalogue,,1,0
+db-f6e00ff6f5,5zbX7yD4_VQ,Zeehale Muskin (Drill Mix),Farooq Got Audio - Topic,141,,catalogue,catalogue,,1,0
+db-a4d0beb9ad,ofkpquc8jBk,Kya Khoob Lagti Ho - Knockwell Drill Mix,Knockwell - Topic,163,2023/08/14,snippet or channel,video,1,1,1
+db-a4d0beb9ad,fHdR80HPWc4,Kya Khoob Lagti Ho Drill Mix | Knockwell | Dharmatma | Bollywood Romantic Song,Saregama Mix Station,177,2023/08/25,snippet or channel,video,2,0,1
+db-840a4619ee,E-grht_VfCk,Pakaliravukal - Drill Mix,Neha Nair - Topic,95,,catalogue,catalogue,,1,1
+db-840a4619ee,HuLlfsQIpZ0,Pakaliravukal - Drill Mix | Kurup | Sushin Shyam | Neha Nair | The Independeners,Saregama Malayalam,104,2025/02/07,title,video,1,0,1
+db-2bb9751c56,jgTzPLBVfMo,Nooran Sisters - Patakha Guddi (Trinix Drill remix) /India,palmtherapysounds.com,185,2023/01/14,title,video,2,0,1
+db-2bb9751c56,EEJ4J5rCnD8,nooran sisters - patakha guddi (drill remix) prod. mide naike,reekz,123,2022/05/21,title,video,3,0,1
+db-2bb9751c56,WWFB4PqKIuo,Nooran Sisters - patakha Guddi Drill Remix By Giggz,Giggz Music,92,2022/07/02,title,video,5,0,1
+db-2bb9751c56,iFsYtpwlGv0,Nooran Sisters - Patakha Guddi (Mide Naike Drill Remix),Album Nation T&T,151,2025/01/17,title,video,6,0,1
+db-2bb9751c56,i7XXxhSITIc,Patakha Guddi (Drill Remix) - Nooran Sisters (Trinix Remix),EURODANCE IS BACK,128,2022/07/22,title,video,7,0,1
+db-2bb9751c56,0Wwyno6XSwI,"Nooran Sisters - Patakha Guddi (Drill TikTok Remix) [Lyrics] "" ali ali ali "" (TIKTOK SONG)",Unique Song,173,2022/08/07,title,video,8,0,1
+db-2bb9751c56,QDmwdENsxLE,Drake - Patakha Guddi Drill Remix | Nooran Sisters | Prod. @zaidibeatz,Zaidi Beats II,143,2023/05/28,title,video,10,0,0
+db-2bb9751c56,-d2V8cN7Juc,Patakha Guddi (Drill Remix) - Midé Naike,Midé Naike,151,2022/05/23,snippet or channel,video,12,0,0
+db-2bb9751c56,GfUZDkWhYrM,Nooran Sisters & Midé Naike - Patakha Guddi (Drill Remix) | TikTok Songs,Taspa,151,2022/05/27,title,video,16,0,0
+db-2bb9751c56,Oak7d1jZmVY,Patakha Guddi (Drill Remix),Midé Naike - Topic,151,2022/05/25,snippet or channel,video,17,0,0
+db-1259d668a3,Wa7q_x3lZiE,Silsila Ye Chahat Ka (FarooqGotAudio Remix) | Devdas | Hip Hop/Trap/Drill Mix,Farooq,148,2023/01/10,song only,video,3,1,1
+db-1259d668a3,orrUnm6YMhs,Silsila Ye Chahat Ka (Drill Mix),Farooq Got Audio - Topic,144,2023/11/14,song only,video,1,0,1
+db-1259d668a3,gTf4KfjIxJE,Silsila Ye Chahat Ka | Hip Hop/Trap/Drill Mix | (Dushyant Khairwal Remix) | Devdas,Dushyant Khairwal Official,181,2024/03/17,song only,video,2,0,1
+db-1259d668a3,HWPE3TTdDtY,Silsila Ye Chahat Ka (FarooqGotAudio Remix) | Devdas | Hip Hop/Trap/Drill Mix,FOREVER SONG,148,2023/10/03,song only,video,11,0,1
+db-1259d668a3,VzxzH1iNrLU,Silsila Ye Chahat Ka (Remix) | Devdas | Trap | Drill Mix | 2026 Beat Mix,Midj Melody Music,172,2026/02/24,song only,targeted,2,0,1
+db-1259d668a3,E-l7SS1-lGU,Silsila Ye Chahat Ka | Devdas | Hip Hop/Trap/Drill Mix,10D Beats,148,2024/02/22,song only,targeted,5,0,1
+db-e64906bd47,fuTPxl-h_FQ,Ramta Jogi (FarooqGotAudio Remix) | Taal | Hip Hop/Trap/Drill Mix,Farooq,187,2022/03/25,snippet or channel,video,1,1,1
+db-e64906bd47,FmIVZQLFK8c,Ramta Jogi (Hip Hop /Trap /Drill Mix) | Taal | Bollywood Retro Remix 2026,DJ Roy in The House,191,1か月前,snippet or channel,video,4,0,1
+db-e64906bd47,rcTtRk-7_uo,"""RAMTA JOGI"" X ""JERSEY DRILL"" || melody jersey drill || @KaranAujlaOfficial @raftaarmusic",Beats_For_u,146,2024/11/27,snippet or channel,video,8,0,1
+db-e64906bd47,uXXA-AWAAzg,Ramta Jogi (FarooqGotAudio Remix) | Taal | Hip Hop/Trap/Drill Mix,ST MUSIC,187,2023/11/17,snippet or channel,video,14,0,1
+db-66d51033bd,SVAKZVqH7D8,NewJeans (뉴진스) 'Cookie' Drill Remix (Prod. LCH),LCH,225,2022/08/30,title,video,1,1,0
+db-ffa1258ccd,RUqX27Adv-E,NewJeans - Ditto (Pluggnb X JerseyClub X Drill X K-pop Remix),ryyanp,195,2023/02/08,title,video,1,1,1
+db-ffa1258ccd,huVv1n6H9K0,Ditto Drill Rap Remix,Ja Mezz,159,2023/02/08,snippet or channel,video,2,0,1
+db-106a45c2ca,7tTK92CpXwE,NewJeans (뉴진스) - OMG Drill Remix,Felixx,215,,catalogue,catalogue,,1,0
+db-f007e90f90,QFdljpljzSA,MANU CHAO - ME GUSTAS TU DRILL REMIX | prod. nephew,nephew,,,catalogue,catalogue,,1,0
+db-9630099a15,vjTLG1a3HVI,Adele - Hello (Official DRILL Remix),ic Beats,155,2023/03/20,title,video,1,1,1
+db-9630099a15,KzQ2eLnsURo,Adele - Hello Drill Remix (Music Video),Vibe Creators Records,281,2024/02/29,title,video,2,0,1
+db-9630099a15,RDKuzH_B-4Y,"I Put a Drill Beat Over ""Hello"" by Adele",F:8,148,2020/11/05,title,video,3,0,1
+db-9630099a15,y0zvlVWiiEg,Adele - Hello | Drill Remix (Memories),NightFall UK,112,1週間前,title,video,4,0,1
+db-e4880dd537,xrbqhCtL2h0,"I Put a Drill Beat Over ""Rolling In The Deep"" by Adele",sanebeatz,176,,catalogue,catalogue,,1,1
+db-e4880dd537,cyxBlDiw1nk,"I Put A Drill Beat Over Adele's Song ""Rolling In The Deep""",Prod. Cenzo,148,2021/04/16,title,video,1,0,1
+db-a26054d28e,Lit3NbmPtDs,Set Fire to the Rain - Adele (OFFICIAL DRILL REMIX) prodbyJM,prodbyJM,202,2022/05/22,title,video,1,1,1
+db-a26054d28e,TYc4oB3kkFI,Adele - Set Fire To The Rain (DRILL 808 CLINTON & Tazzy Remix),Trap Nation,144,2023/05/29,title,video,2,0,1
+db-a26054d28e,Z0gNjWOvwAE,Set Fire To The Rain - Adele (Official Drill Remix) prod. ic Beats,ic Beats,157,2022/02/11,title,video,3,0,1
+db-a26054d28e,X2Qv2oVOlNg,[FREE] Adele - Set Fire To The Rain Official Drill Remix 2022 (Prod. Slayer & Pol),Slayer,156,2022/12/04,title,video,4,0,1
+db-a26054d28e,k0oMkGznGxw,Set Fire to the Rain - Adele (OFFICIAL DRILL REMIX) | Seon Music Edits,Seon Music,238,2024/03/19,title,video,5,0,1
+db-722b2570ca,KJ4uuiKbAO4,"I Put a Drill Beat Over ""Skyfall"" by Adele",F:8,206,2021/02/10,title,specific,4,1,1
+db-722b2570ca,6vbZZzGjG3E,Adele - Skyfall DRILL REMIX (prod. Double-U Beats),Double-U Beats,134,2024/01/05,title,video,1,0,1
+db-722b2570ca,YkrsVWh9MDE,Adele - Skyfall (DRILL REMIX),prodbynik,181,2021/05/13,title,video,2,0,1
+db-722b2570ca,S70XTZdrulE,SKYFALL (Official Drill Remix) Prod. DeekWav,DEEKWAV,138,2025/04/15,song only,specific,7,0,1
+db-2bc99f4b09,OEKsQHV5Bxc,Let Me Down Slowly - Drill Remix Prod. thatkidfrosty_,prodthatkidfrosty,168,,catalogue,catalogue,,1,1
+db-2bc99f4b09,UEIDAsMEzks,Let Me Down Slowly - Alec Benjamin (Official DRILL Remix),ic Beats,163,2026/02/21,title,video,1,0,1
+db-2bc99f4b09,siHMl2D6g_M,Alec Benjamin - Let Me Down Slowly (OFFICIAL DRILL REMIX),Starbxy Music,177,2022/01/15,title,video,2,0,1
+db-2bc99f4b09,5AH31XMHfCY,Alec Benjamin - Let Me Down Slowly (OFFICIAL DRILL REMIX),H2H Remix,142,2023/02/13,title,video,3,0,1
+db-aacd18297e,yAnoKF3sQ8Q,"Ariana Grande - ""ONE LAST TIME"" - (DRILL REMIX) - Prod. 2xZ",Witee,152,2022/01/30,title,video,1,1,1
+db-aacd18297e,_UKLSyMbfQY,Ariana Grande - One Last Time (OFFICIAL DRILL REMIX) Prod. @h2hbeats69,H2H Remix,138,2023/02/06,title,video,2,0,1
+db-aacd18297e,Z1tYEaloBXM,One Last Time - Ariana Grande OFFICIAL DRILL REMIX ( prod. @prodbyjm206 ),prodbyJM,169,2022/03/04,title,video,3,0,1
+db-fe695bfce2,tYyo3eX4PE8,Billie Eilish (Official DRILL Remix) - Lovely,ic Beats,147,2024/11/09,title,video,2,1,1
+db-fe695bfce2,rm-8bKMUAiY,Billie Eilish - Lovely (OFFICIAL DRILL REMIX) Prod. Kosfinger,Kosfinger Beats,190,2021/11/05,title,video,1,0,1
+db-fe695bfce2,gJmuMgivktA,Billie Eilish - Lovely (OFFICIAL DRILL REMIX 2) Prod. Kosfinger,Kosfinger Beats,223,2022/01/03,title,video,3,0,1
+db-fe695bfce2,dFD25ENu8Tk,Billie Eilish - Lovely (OFFICIAL DRILL REMIX 3) Prod. Kosfinger,Kosfinger Beats,191,2022/02/20,title,video,4,0,1
+db-fe695bfce2,iKqBYaEc7zI,[FREE] Billie Eilish - Lovely (Ft. Khalid) | Official Drill Remix [Prod. Slayer & K4pel],Slayer,137,2023/03/11,title,video,5,0,1
+db-fe695bfce2,WllO0ZvfI-0,billie eilish - lovely [DRILL REMIX] | Prod by T.C.,ETHURIAL,171,2020/12/24,title,video,6,0,1
+db-fe695bfce2,QzITqgHPlEE,Central Cee ft. Billie Eilish & Khaled - Ungrateful (LOVELY DRILL REMIX) Prod. Capxn,AyAy Capxn,174,2022/06/07,title,video,7,0,0
+db-fe695bfce2,mopEKW8_8PI,"Billie Eilish as a drill beat - ""Lovely"" | Lofi Drill",ME13 Beats,185,2021/08/25,title,video,10,0,0
+db-fe695bfce2,tEyLIOcrjOA,Lovely (Drill Beat),DJ M - Topic,185,2022/05/26,snippet or channel,video,11,0,0
+db-b52457ab5c,2p-Uw8dnHqc,Billie Eilish - ocean eyes [DRILL REMIX] | Prod by T.C.,ETHURIAL,210,,catalogue,catalogue,,1,1
+db-b52457ab5c,J2OqQhXks-w,BILLIE EILISH OCEAN EYES (OFFICIAL DRILL TRAP REMIX) - NOA,Trap Music Now,183,2023/10/22,title,video,2,0,1
+db-b52457ab5c,Obyccnnc6Tc,JVS - Ocean Eyes (Drill Remix) Official Video | Pure Urban Music,Pure Urban Music,107,2022/03/24,song only,video,3,0,1
+db-b52457ab5c,bPg5EQWeaBE,JVS - Ocean Eyes (Drill Remix) Official Video,JVS,107,2022/03/05,song only,video,6,0,1
+db-8125261f3d,TYJ4M0NOZoo,Bruno Mars - Grenade (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,158,2021/10/23,title,video,1,1,1
+db-8125261f3d,orHPeLHOdFY,Bruno Mars (Official DRILL Remix) - Grenade,ic Beats,164,2025/07/04,title,video,2,0,1
+db-8125261f3d,QV0C3PQSQ84,Bruno Mars - Grenade (OFFICIAL DRILL REMIX) Prodbyrdo,Prodbyrdo,158,2022/08/06,title,video,3,0,1
+db-8125261f3d,_nyts1VEEl8,Bruno Mars - Grenade Drill Remix [Lyrics],Supreme Sounds,193,2022/03/21,title,video,4,0,1
+db-8125261f3d,wkAlGg4MOq4,BRUNO MARS GRENADE (OFFICIAL DRILL TRAP REMIX) - EWAN CARTER,Trap Music Now,158,2022/07/04,title,video,5,0,1
+db-8125261f3d,TEvbw5PUuDg,Bruno Mars - Grenade Drill remix by @ewancarter,Music4Everyone,159,2022/06/09,title,video,7,0,1
+db-8125261f3d,jUzccphlfjE,Bruno Mars - Grenade (sad girls Drill Remix),Trap City,144,2022/02/19,title,video,8,0,0
+db-1fbd46bad3,sqE9WRjkJtk,Bruno Mars - Locked Out Of Heaven (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,183,,catalogue,catalogue,,1,1
+db-1fbd46bad3,hTKOLE9SdVc,BRUNO MARS LOCKED OUT OF HEAVEN (OFFICIAL DRILL TRAP REMIX) - INSTAKILL,Trap Music Now,244,2022/07/02,title,video,1,0,1
+db-494c5318fc,IgR3anSYhKE,Bruno Mars - Talking To The Moon (Official Drill Remix) (prod. Yeahthismoh x Kokoshbeats),Yeahthismoh,250,2021/11/13,title,video,1,1,1
+db-494c5318fc,0THHv0kJxVM,Bruno Mars - Talking To The Moon (OFFICIAL DRILL REMIX) Prodbyrdo,Prodbyrdo,237,2022/08/24,title,video,2,0,1
+db-494c5318fc,d-0dCCBLZZk,JNR CHOI - TO THE MOON (Lyrics) | talking to the moon drill remix tiktok,TikTokTunes,167,2022/02/09,song only,video,5,0,1
+db-494c5318fc,cejNithiqrw,"Talking To The Moon Official Drill Remix - ""Talkin To The Moon"" (Prod by. Jay Cactus x Westy)",Jay Cactus Beats,179,2021/06/23,song only,video,8,0,1
+db-494c5318fc,aRGOE2MIDNw,"Jnr Choi - TO THE MOON (Lyrics) Drill Remix TikTok ""talking to the moon""",extra Music,153,2022/02/14,song only,targeted,5,0,1
+db-494c5318fc,TZFlrbCthA4,Luciano feat. Drake & Kanye West - Talking To The Moon Drill Remix,DILO TV,155,2022/01/03,song only,targeted,9,0,1
+db-494c5318fc,oDvEiB8ry_g,Jnr Choi - TO THE MOON (Lyrics) | Drill Remix Tiktok | Sit by myself talking to the moon,3starz,154,2022/01/30,song only,targeted,15,0,0
+db-0598305836,UpKkWtCj2WA,Call Me Maybe - Carly Rae Jepsen (Official DRILL Remix),ic Beats,156,2025/09/26,title,video,2,1,1
+db-0598305836,ckAXTqotenE,Call Me Maybe - Carly Rae Jepsen (OFFICIAL DRILL REMIX) prodbyJM,prodbyJM,160,2022/04/17,title,video,1,0,1
+db-0598305836,KucY1y-oMIc,Carly Rae Jepsen - Call Me Maybe (Official Drill Remix) Prod. Dexter,DexterOnTheBeat,159,2022/02/07,title,video,3,0,1
+db-0598305836,H5xw9vR_RA0,Carly Rae Jepsen - Call Me Maybe (Drill Remix),BDK Productions,180,2024/03/20,title,video,4,0,1
+db-0598305836,p34oTe2DX5w,Call Me Maybe - Carly Rae Jepsen (OFFICIAL DRILL REMIX) [PRIVATED VIDEO],Sleepy Deeply,160,2023/06/20,title,video,6,0,1
+db-2b9319c27f,5kfXd_i8tr8,Charlie Puth - Attention (OFFICAL DRILL REMIX) Prod. INSTAKILL x Yoshi x Pol,INSTAKILL,199,,catalogue,catalogue,,1,0
+db-d399d76e90,z7DbZS6l6Vk,Ed Sheeran – Bad Habits Feat. Tion Wayne & Central Cee (Fumez The Engineer Remix) [Official Video],Tion Wayne,222,,catalogue,catalogue,,1,1
+db-d399d76e90,ukG74Z35RFA,Ed Sheeran - Bad Habits (Drill remix) | Prodinhos Beats,SkyLab,139,2021/07/26,title,video,1,0,1
+db-db5b70aaac,kPPtdzbyB6I,Ed Sheeran - Shape of You (DRILL REMIX) [prod. by SUMMA],prod. SUMMA,189,,catalogue,catalogue,,1,1
+db-db5b70aaac,v1VNzGkq7so,Ed Sheeran - Shape of you (Drill remix),SkyLab,171,2022/01/31,title,video,1,0,1
+db-db5b70aaac,0HQOm5kPPfs,Ed Sheeran - Shape Of You [DRILL REMIX] [prod by @ymadzz x @salimbeatz],Young Madz,213,2021/11/09,title,video,2,0,1
+db-db5b70aaac,XtZbaKQdNFY,ED SHEERAN SHAPE OF YOU (OFFICIAL DRILL TRAP REMIX) - SUMMA,Trap Music Now,189,2022/07/04,title,video,3,0,1
+db-db5b70aaac,mnZq3UoTKOw,I Put A Drill Beat On “Shape Of You” By Ed Sheeran (Prod. @javveyprod) [DRILL REMIX],javveyprod,162,2021/11/30,title,video,4,0,1
+db-aa2c3ccda0,3DPHXKo8z_0,Ellie Goulding - Burn (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,203,2021/11/21,title,video,1,1,1
+db-aa2c3ccda0,StTFloLtnbM,LET THE WORLD BURN ... but its jalenrekt drill x dnb (prod. jalenrekt),jalenrekt,124,2025/11/19,song only,targeted,2,0,1
+db-aa2c3ccda0,bubLI1IhgN8,Is It Just Me - Emily Burns (Official DRILL Remix),ic Beats,188,2026/02/14,song only,targeted,3,0,1
+db-aa2c3ccda0,Ud0XrHI91Wo,Pinkpantheress X Central Cee - Just For Me (Drill n Burn Remix) I Obsessed With Me I Wipe Your Tears,KATMANDUSOUNDS,158,2021/08/29,song only,targeted,6,0,1
+db-f5fccfcddd,KWRBkqD1ViM,Love Me Like You Do - Ellie Goulding (Official DRILL Remix),ic Beats,149,2025/02/22,title,video,1,1,0
+db-1a68d58286,L7xzD-6q0mI,Gotye - Somebody That I Used To Know (Drill Edition) [Prod. Yoli Beatz],Yoli Beatz,139,2021/03/14,title,video,2,1,1
+db-1a68d58286,K-PxRkmi_SM,Gotye - Somebody That I Used To Know (NY Drill Remix),Wag One Beats,183,2021/11/17,title,video,3,0,1
+db-1a68d58286,KSy64laToT8,GOTYE SOMEBODY THAT I USED TO KNOW (OFFICIAL DRILL TRAP REMIX) - YOLI BEATZ,Trap Music Now,139,2022/06/24,title,video,4,0,1
+db-1a68d58286,WaqSv1PpOD4,SOMEBODY THAT I USED TO KNOW but it's DRILL,producedbylux,125,2021/04/24,snippet or channel,video,6,0,1
+db-1a68d58286,a67zIW4i2rM,Gotye - Somebody That I Used To Know DRILL remix (prod.tristanvh),tristanvh,152,2021/11/19,title,video,10,0,1
+db-1a68d58286,9p8-feOC1gM,Somebody that I used to know but it's drill,Saint Caesar,186,2021/10/12,snippet or channel,video,12,0,1
+db-1a68d58286,GD4OgHC9r6o,Somebody That I Used To Know (Drill Remix) Prod. By Jack-Daniel Beats,jackdvniel,222,2021/01/21,song only,video,5,0,0
+db-3a8af546f2,RbMygGe1n0c,Stereo Hearts - Gym Class Heroes (Official DRILL Remix),ic Beats,190,2023/02/28,title,video,1,1,1
+db-3a8af546f2,5-Am5WjGz28,STEREO HEARTS - DRILL REMIX,Ogoh Precious,152,2026/07/24,snippet or channel,video,2,0,1
+db-3a8af546f2,fSXQO0g7-aA,Stereo Hearts_Drill,Ogoh Precious - Topic,155,2026/04/25,snippet or channel,video,3,0,1
+db-3a8af546f2,VRfoDY6eUVA,Gym Class Heroes - Stereo Hearts ft. Adam Levine [ Drill Remix ],Freeesh Prodz,170,2022/03/26,title,video,4,0,1
+db-854e2b923a,fQXIpSlYk20,Justin Bieber - Baby DRILL REMIX,NB Productions,142,2022/10/24,title,video,1,1,1
+db-854e2b923a,qhbtpdYHPVo,Drop My Heart For The First Time (“BABY” - JUSTIN BIEBER DRILL REMIX),Loy Rory,124,2022/09/15,title,video,2,0,1
+db-854e2b923a,cIE1KHHZxkQ,Baby - JBBE (Official DRILL Remix),ic Beats,166,1か月前,song only,targeted,2,0,1
+db-854e2b923a,tzFVXpO3Wi8,Baby Drill ft Lil Double 0 - BLAM (Remix) (Prod. Caviar Cartel),Caviar Cartel,153,2026/03/29,song only,targeted,3,0,1
+db-854e2b923a,akQ7F_HE8iA,Rockstar Lifestyle Remix (feat. BabyDrill),Hunxho - Topic,152,2023/02/03,song only,targeted,4,0,1
+db-854e2b923a,rHrlJ7I4teI,Player (Official DRILL Remix) - Baby Come Back,ic Beats,137,2026/07/10,song only,targeted,6,0,1
+db-854e2b923a,vIMsnFVoUZA,Drill Baby Drill (feat. Luke Carson) (DOGE MIX),Falk Fusion - Topic,231,2025/03/07,song only,targeted,10,0,0
+db-854e2b923a,ALSY3jrXoUI,FattMack - Icon ft. Baby Drill [Official Visualizer],FattMack,149,2026/08/07,song only,targeted,11,0,0
+db-854e2b923a,40FpWraONCs,Hunxho & BabyDrill - Throw It [Official Visualizer],Hunxho,148,2026/07/31,song only,targeted,12,0,0
+db-854e2b923a,v7oQHFjvNAQ,Baby Drill vs. MadMan (Visualizer),BabyDrill,128,2023/06/14,song only,targeted,16,0,0
+db-854e2b923a,g3Kgjwac7G4,"Lil Nas X, Jack Harlow - Industry Baby (Drill Remix)",Sleepy Deeply,143,2021/08/22,song only,targeted,17,0,0
+db-854e2b923a,WFyLXeKdP2M,BabyDrill - Swing The Sword [Official Music Video],BabyDrill,125,2026/05/22,song only,targeted,18,0,0
+db-854e2b923a,9zgPZJdFeYA,Làm Người Yêu Em Nhé Baby (Jerk Drill) - Prod. Neyun,Vox Drill,180,1週間前,song only,targeted,19,0,0
+db-854e2b923a,m2eolv99wiY,BabyDrill - Get Back Gang (Visualizer),BabyDrill,182,2025/05/21,song only,targeted,20,0,0
+db-4ad24e6ab0,h3IzSxNTOs4,Justin Bieber - Beauty And A Beat (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,153,2021/10/20,title,video,1,1,1
+db-4ad24e6ab0,KTD_waXihpE,Beauty and a Beat - Justin Bieber (Official DRILL Remix),ic Beats,161,2024/05/24,title,video,2,0,1
+db-4ad24e6ab0,Q3xzHbao8C8,"Justin Bieber ""Beauty And A Beat"" Drill Remix Prod.ewancarterr &Club music &Goldstein production",Club music | Prod.Club47,155,2021/11/01,title,video,3,0,1
+db-4ad24e6ab0,vHy19V3S2G0,BEAUTY AND A BEAT DRILL,DRILL GATES - Topic,125,2022/08/26,snippet or channel,video,4,0,1
+db-4ad24e6ab0,ySDAgBpunQA,Beauty and a Beat - Justin Bieber (Official DRILL Remix)  ,ic Beats,161,2024/07/20,title,video,5,0,1
+db-246cdae4e8,oP505OZarkU,Justin Bieber (Official DRILL Remix) - Ghost,ic Beats,146,2023/05/07,title,video,1,1,1
+db-246cdae4e8,I8310ZEvPKc,Ghost - Justin Bieber (Offcial DRILL Remix),ic Beats,158,2026/09/25,title,video,2,0,1
+db-246cdae4e8,V9O_ZIsWKik,Ghost (Official Drill Remix) prod. Kaymadeit,kaymadeit,146,2026/07/19,snippet or channel,video,3,0,1
+db-246cdae4e8,rSAek2x9qI8,"Justin Bieber - ""GHOST"" - (DRILL REMIX) - Prod. 2xZ",Witee,189,2022/03/02,title,video,4,0,1
+db-246cdae4e8,P4ZV30nZ1jY,GHOST (OFFICIAL DRILL REMIX) prod by @KC3LEE AND @Grove_hunco @justinbieber,KC3LEE,154,2024/11/12,title,video,5,0,1
+db-246cdae4e8,JdMlBRXZiD4,Justin Bieber - Ghost (Drill Remix),Ray Walter Music,171,2021/12/15,title,video,6,0,1
+db-246cdae4e8,nJQw0Ii_OPs,Ghost - Drill remix | Emotional drill beat | Prod by odyssybeatz,ODYSSYBEATZ,152,2023/07/08,snippet or channel,video,7,0,0
+db-a4d0cc6046,2D3XCXgDGN8,Justin Bieber - Love Yourself (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,132,2022/02/14,title,video,1,1,1
+db-a4d0cc6046,TTqrinnU8x8,Love Yourself - Justin Bieber (Official DRILL Remix)  ,ic Beats,150,2024/04/05,title,video,2,0,1
+db-a4d0cc6046,GgT3prM9ODw,Justin Bieber - Love Yourself (DRILL Remix) Lyrics Prod. Ewan Carter [TikTok Song],Shrine Club,132,2022/03/12,title,video,3,0,1
+db-a4d0cc6046,FjcGFRjLNmQ,Lil Tjay - Love Yourself (ft. Justin Bieber) prod. mariodrilly,MarioDrilly,126,2023/04/21,title,video,13,0,1
+db-80f87bb428,JIwW3GM0Lno,Katy Perry - E.T (Official Drill Remix) (prod. Yeahthismoh x Justryda),Yeahthismoh,231,,catalogue,catalogue,,1,1
+db-80f87bb428,1MxWdpwX4gU,Ras Nahi - እረፍ ከ እኔ ጋር | New Ethiopian Drill Music,1hood,135,2025/03/01,song only,targeted,8,0,1
+db-80f87bb428,lvu2mzHopu4,Ex's Hate Me DRILL (Part 2) (Detroit) - AMEE x B RAY | Em Đã Nghe Bài Ca Anh Viết Về Em...,Phương Anh Remix,157,1か月前,song only,targeted,20,0,1
+db-575da5dd3d,B_ZnytLoCRA,Katy Perry - The One That Got Away (Official DRILL Remix),ic Beats,189,2023/03/27,title,video,1,1,1
+db-575da5dd3d,lrGk1J8S4x4,The one that got away drill remix (Official Lyric Video),NazV,216,2022/09/26,snippet or channel,video,2,0,1
+db-793ca91603,S_6poYB_h3o,Just Dance (TikTok Drill Remix) Lyrics | lady gaga on a drill beat by Dixon95,TikTokTunes,217,2021/01/03,title,video,1,1,1
+db-793ca91603,GQa0rLZn-0c,Lady Gaga - Just Dance (UK Drill Remix),That Hustle,201,2021/01/02,title,video,2,0,1
+db-793ca91603,DMVQvD30pPE,just dance. (drill remix) prod [@realfazobeats ],Fazobeats,155,2024/06/21,snippet or channel,video,3,0,1
+db-793ca91603,8KaMFFu2kAc,lady gaga - just dance (drill remix) prod. jalenrekt,jalenrekt,119,2022/12/15,title,video,4,0,1
+db-793ca91603,XzZQxjjdzxg,Lady Gaga - Just Dance (feat. Colby O'Donis) (Drill/Jersey Remix) [prod.cslbeats],CSL Beats,187,2024/11/09,title,video,5,0,1
+db-793ca91603,nAXXtZKCTTM,Lady Gaga on a Drill beat (Prod. by Dixon95) | TIKTOK JUST DANCE DRILL REMIX,Dixon95,193,2020/12/29,title,video,9,0,1
+db-8a898b96c9,Vyt445a6kfw,Lady Gaga - Pokerface (Official Drill Remix) ♣️♥️♠️♦️,ic Beats,153,2022/03/01,title,video,1,0,1
+db-8a898b96c9,jvLNvWX_dqQ,Lady Gaga - Poker Face (DRILL REMIX) prod. RaeSam,prodbyraesam,133,2022/07/07,title,video,2,0,1
+db-8a898b96c9,FeMevpl7OwU,Lady Gaga - Poker Face (Official Music Video) [ DRILL REMIX ] (Prod. Krak3n),Krak3n,169,2023/11/24,title,video,3,0,1
+db-fc0c1b56c2,GcAQtFPvNIY,Lana Del Rey - summertime sadness ( DRILL REMIX ) Prod. 3aglebeats,3agle Beats,,,catalogue,catalogue,,1,1
+db-fc0c1b56c2,mLQruQr6E_4,Lana Del Rey - Summertime Sadness (OFFICIAL DRILL REMIX 2021) prod. @PxlishBeatz,Pxlish Beatz,184,2021/11/29,title,video,1,0,1
+db-fc0c1b56c2,UnD8At97r5M,Summer Time Sadness (Official Drill Remix) prod by KC3LEE #drillmusic #drillremix,KC3LEE,167,2025/03/04,snippet or channel,video,2,0,1
+db-33ad6651fe,r3B56ADzgKo,Lewis Capaldi - Someone You Loved (OFFICIAL DRILL REMIX) Prod. NIVDI BEATZ,Nivdi Beatz,155,,catalogue,catalogue,,1,1
+db-33ad6651fe,PwhXuWWdRYE,Get Your Heart Drilled With This Lewis Capaldi Remix Someone You Loved (Drill remix) By Odyssybeatz!,ODYSSYBEATZ,115,2023/06/11,title,video,4,0,1
+db-33ad6651fe,V0awgOuMrAs,Someone You Loved 2 (Official Drill Remix) prod by KC3LEE (ME ) and @beatzbyfrank #drillmusic,KC3LEE,125,2025/07/02,song only,video,5,0,1
+db-33ad6651fe,57q0dw9WnYQ,SOMEONE YOU LOVE - Drill Remix - Prodby Beatzbyfrank | 2024 #latestremix #drill,beatzbyfrank,128,2024/11/05,song only,targeted,2,0,1
+db-33ad6651fe,8_rBWxQnRbc,SOMEONE YOU LOVE - Drill Remix - Prod. by Ogoh Precious | 2026,Ogoh Precious,91,2週間前,song only,targeted,5,0,1
+db-7d61eedcc4,b1MiENvd9vA,"Maroon 5 - ""MAPS"" - (DRILL REMIX) - Prod. 2xZ",Witee,182,,catalogue,catalogue,,1,1
+db-7d61eedcc4,0CT4YrBF3U4,Maroon 5 - Maps [Drill Mix] prod.fazobeats_,Fazobeats,159,2022/07/16,title,video,1,0,1
+db-7d61eedcc4,WkcCzq8rSXo,【Hololive Remix】生き様 x デビルじゃないもん (Maps Drill Remix)【ホロライブ / 星街すいせい / 風真いろは / AZKi】,ぜんゆじえ,148,2023/08/22,song only,targeted,2,0,1
+db-ea97eb571f,Z9juh7og_N0,Memories - Maroon 5 (Official DRILL Remix),ic Beats,127,2024/08/31,title,video,1,1,1
+db-ea97eb571f,y0zvlVWiiEg,Adele - Hello | Drill Remix (Memories),NightFall UK,112,1週間前,song only,targeted,3,0,1
+db-c2c6e1e224,gQK2su_Z4Hk,Maroon 5 - Payphone (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,128,2022/02/05,title,video,1,1,1
+db-c2c6e1e224,7_8pjTep8lY,Payphone - Maroon 5 (Official DRILL Remix)  ,ic Beats,165,2024/02/24,title,video,2,0,1
+db-c2c6e1e224,WjvNl_bs23s,Payphone - Maroon 5 (Official DRILL Remix)  ,ic Beats,181,2026/05/29,title,video,3,0,1
+db-c2c6e1e224,EZ7ZHO_iyoQ,Payphone Drill Remix - Dekingbeatz & Ogoh Precious out on all streaming platforms lets engage ❤️,Dekingbeatz,107,2025/05/14,snippet or channel,video,4,0,1
+db-c2c6e1e224,YayLhHWj1D4,Payphone (Drill Remix) - Odyssybeatz,ODYSSYBEATZ - Topic,134,2023/04/09,snippet or channel,video,5,0,1
+db-c2c6e1e224,A0BpqP638fc,Maroon 5-Payphone ( OFFICIAL DRILL REMIX) Prod. @Little_Tazzzero,Tazzzer,128,3日前,title,video,6,0,1
+db-c2c6e1e224,VDyoFfaw_ao,[Drill Remix] Maroon 5 - Payphone Neymar JR Skills | 2022,NOCHES MÁGICAS 🪄,135,2022/01/12,title,video,7,0,0
+db-c2c6e1e224,RIGolMzsVWg,CentralCee - PAYPHONE - [Drill Remix Music Video],Chizobenzs,152,2025/11/11,snippet or channel,video,9,0,0
+db-c2c6e1e224,UuFNwMTnP8U,Deno - Fairy Tales (Unreleased) ft. Central Cee | Payphone Drill Remix,producedbylux,125,2022/01/30,snippet or channel,video,11,0,0
+db-c2c6e1e224,tyWWgT1upt8,Payphone (Drill),EGNXMUSIC - Topic,186,2026/02/12,song only,video,8,0,0
+db-047be38d76,Cmi0PK3O7X8,Wrecking Ball - Miley Cyrus (Official DRILL Remix),ic Beats,162,2025/05/02,title,video,1,1,1
+db-047be38d76,9unVx3AsgLU,Wrecking Ball (Official Drill Remix) prod by KC3LEE X @beatzbyfrank,KC3LEE,166,2025/07/08,snippet or channel,video,2,0,1
+db-047be38d76,-U4PXZfpiGg,WRECKING BALL - Miley Cyrus | Drill Remix(icbeats) | Dance Video,Prospopdancetv,136,2025/09/02,title,video,3,0,1
+db-d4eceac4b2,1PEzmfmRelA,Nico & Vinz - Am I Wrong (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,120,2021/10/28,title,video,1,1,1
+db-d4eceac4b2,OwLyUq86MGA,Central Cee - AM I WRONG (Official DRILL Remix),ic Beats,162,2025/08/23,snippet or channel,video,7,0,1
+db-d4eceac4b2,Y5LaX0fzPZI,AM I WRONG (DRILL),DRILL 808 CLINTON - Topic,120,2022/12/23,snippet or channel,specific,5,0,1
+db-d4eceac4b2,dfJ3cSuy0TI,Nico ft.Vinz - Am I Wrong (Drill Remix),Ray Walter Music,170,2022/02/06,song only,video,3,0,1
+db-60b88bdb11,UTavRUDovUE,OneRepublic - Apologize (DRILL REMIX) Prod. @youlooktiredx,youlooktired,122,2022/01/03,title,video,1,1,1
+db-60b88bdb11,Ku9SAOuLXAk,Apologize ft. OneRepublic DRILL REMIX - Timbaland,NB Productions,122,2022/09/30,title,video,2,0,1
+db-fd5ed4fc3e,pSI7zjkkde8,OneRepublic - Counting Stars (OFFICIAL DRILL REMIX) Prod. @ewancarterr x @whotfisbaba,Ewan Carter,162,2021/10/28,title,video,1,1,1
+db-fd5ed4fc3e,7v8eOxqPBVA,Counting Stars - One Republic (Official DRILL Remix),ic Beats,184,2025/03/08,title,video,2,0,1
+db-fd5ed4fc3e,Ev1-M3yoD08,Counting Stars Drill Remix,daen official,212,2020/11/22,snippet or channel,video,3,0,1
+db-45f43c7838,akIupljX09I,Owl City - Fireflies DRILL REMIX,NB Productions,114,2021/11/24,title,video,1,1,1
+db-45f43c7838,gXXVqvpn4tI,OWL CITY FIREFLIES (OFFICIAL DRILL TRAP REMIX) - NOA,Trap Music Now,187,2023/11/08,title,video,2,0,1
+db-4a3f970fcc,l4jKJi1aMfs,"Rihanna - ""DIAMONDS"" - (DRILL REMIX) - Prod. 2xZ",Witee,166,2022/08/04,title,video,1,1,1
+db-4a3f970fcc,Gz3cr8r_YrM,Rihanna - Diamonds [DRILL REMIX] Drill Remix 2025 | Prod. T808.wav,Prod. By TiagoBeatss,299,2021/09/20,title,video,2,0,1
+db-4a3f970fcc,4TOnFO2_O7c,"Rihanna - ""DIAMONDS"" - DRILL REMIX",PTCWYS Official Beats,176,2026/09/21,title,video,3,0,1
+db-4a3f970fcc,rzBA2_jCca0,Rihanna - Diamonds | Drill Remix | Super Bowl 2023,Drill Remix Guys,234,2023/03/08,title,video,4,0,1
+db-4a3f970fcc,PV7BujrQL7I,Rihanna - Diamonds (Drill Remix),Sleepy Deeply,203,2022/03/14,title,video,5,0,1
+db-03d20fe583,f-kPSOnXsfk,Umbrella - Rihanna (Official DRILL Remix),ic Beats,129,2022/09/19,title,video,6,1,1
+db-03d20fe583,OOO76OJGeDc,Rihanna - Umbrella (DRILL REMIX) Prod. NB,NB Productions,180,2022/04/02,title,video,1,0,1
+db-03d20fe583,3jPEWXDr8T0,RIHANNA UMBRELLA (OFFICIAL DRILL TRAP REMIX) - NOA,Trap Music Now,177,2023/10/22,title,video,2,0,1
+db-03d20fe583,A1KdMJu0xIo,Rihanna - Umbrella (Drill Remix),Ogoh Precious,139,2026/03/12,title,video,4,0,1
+db-03d20fe583,kpAVCeNEg2k,Umbrëlla - Drill Riri,LRN Slime - Topic,136,2022/06/23,snippet or channel,video,5,0,1
+db-03d20fe583,MSlYbyqiEN8,Rihanna | Umbrella | Prod.archi | Drill Remix,Wolfman Nation,252,2022/06/04,title,video,8,0,1
+db-03d20fe583,-_GCNegoAfQ,Rihanna's Umbrella Just Went Full UK Drill,Ogoh Precious,139,2026/07/24,title,video,11,0,0
+db-03d20fe583,QjWYASP3lgA,Umbrella (Drill Remix),Ogoh Precious - Topic,139,2025/05/30,song only,video,12,0,0
+db-846c90d06d,96GAc2600xg,Sam Smith - Fire On Fire (DRILL REMIX) prod. @joaoncpereira,prodbyjp,157,2021/11/07,title,video,1,1,1
+db-846c90d06d,DUg1zRkf6Fk,Fire On Fire (Official Drill Remix),YELUM,185,2022/05/27,snippet or channel,video,2,0,1
+db-846c90d06d,MBMdsWXSIvw,Sam Smith - Fire On Fire (Drill Remix)(Tiktok Version),DWGMusicRecords,157,2022/06/19,title,video,3,0,1
+db-846c90d06d,SWSXa-Q7Cho,FIRE ON FIRE DRILL,DRILL GATES - Topic,150,2023/08/31,snippet or channel,video,5,0,1
+db-9778cfb23d,YizvLf8IZC0,Shawn Mendes - Stitches (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,186,2022/01/20,title,video,1,1,1
+db-9778cfb23d,sjoBNxMcm18,Stitches - Shawn Mendes (Official DRILL Remix),ic Beats,172,2025/09/12,title,video,2,0,1
+db-9778cfb23d,P_neg6ZYP10,Shawn Mendes - Stitches (OFFICIAL DRILL REMIX) Prod. Kosfinger,Kosfinger Beats,139,2023/02/10,title,video,3,0,1
+db-9778cfb23d,7xkSZpjgFD8,SHAWN MENDES STITCHES (OFFICIAL DRILL TRAP REMIX) - EWAN CARTER,Trap Music Now,186,2022/06/29,title,video,4,0,1
+db-b0505fd97a,rVLYDVdYlLM,"Sia, Sean Paul - Cheap Thrills (OFFICIAL DRILL REMIX) Prod. BeatsByFelix",Restart Music,140,,catalogue,catalogue,,1,0
+db-02b87823b1,J3deoovXddE,Tate McRae - “YOU BROKE ME FIRST” (DRILL REMIX) - Prod. 2xZ,Witee,167,2021/12/18,title,video,1,1,1
+db-02b87823b1,-_oQBCWKm-I,You Broke Me First - Tate McRae (Official DRILL Remix),ic Beats,158,2025/05/23,title,video,2,0,1
+db-02b87823b1,VW1JisU3IlI,You Broke Me First (Drill Remix) - Lyric Video,YELUM,160,2024/09/10,snippet or channel,video,3,0,1
+db-02b87823b1,spLsQR6d5wY,You Broke Me First (Drill Remix) By @dekingbeatz,Dekingbeatz,159,2023/07/12,snippet or channel,video,4,0,1
+db-02b87823b1,SCnPuIRVP9w,Central Cee x JBEE x Tion Wayne - You Broke Me First | Prod. Drillkingz Music,Drillkingz Music,179,2023/09/09,snippet or channel,video,9,0,1
+db-02b87823b1,fBm_xzI1PV8,CentralCee - YOU BROKE ME FIRST - [ Drill Remix By Chizobenzs],Chizobenzs,110,2025/08/07,song only,video,5,0,1
+db-c3eac02720,3np9e9vm6dw,Love Story - Taylor Swift (Official DRILL Remix),ic Beats,190,2025/01/25,title,video,1,1,1
+db-c3eac02720,2LhxiBSX_oI,Love Story ( Drill Remix ) - prod. Cracky !,Cracky !,153,2023/12/10,snippet or channel,video,2,0,1
+db-c3eac02720,QL10Tw9hOBU,Taylor Swift - Love Story (OFFICIAL DRILL REMIX) Prodbyrdo,Prodbyrdo,179,2022/09/09,title,video,3,0,1
+db-c3eac02720,pBNv8GMLdFs,Love Story Drill,beatzbyfrank - Topic,129,2026/07/30,snippet or channel,video,5,0,1
+db-75669eb047,an6xonoXoVI,"The Kid LAROI, Justin Bieber - ""STAY"" - (DRILL REMIX) - Prod. 2xZ",Witee,155,2022/04/09,title,video,1,1,1
+db-75669eb047,9PVcF5KyhSQ,stay with me drill remix (prod. jalenrekt ),jalenrekt,95,2023/01/12,song only,video,20,0,1
+db-75669eb047,mq7lS-3vuZs,Stay - Steph Schlueter (Official DRILL Remix)  ,ic Beats,151,2025/07/18,song only,targeted,2,0,1
+db-75669eb047,G7wgmXlGpUU,Stay by Rihanna but it's drill,Manlikebenj,159,2022/04/29,song only,targeted,3,0,1
+db-75669eb047,EpY0lc2lck8,'Stay' (Stay - Rihanna) OFFICIAL DRILL REMIX [ @prodbyjm206 ],prodbyJM,162,2022/03/02,song only,targeted,4,0,1
+db-75669eb047,PjzDrcRMpek,Stay High - Drill,ODYSSYBEATZ - Topic,177,2025/01/10,song only,targeted,5,0,1
+db-75669eb047,dzlHmfz6IzU,Stay With Me (Drill Remix),Musicality - Topic,158,2023/05/02,song only,targeted,6,0,0
+db-75669eb047,zlyFgPtKPL0,Stay (Melodic Drill),Drill Demon - Topic,170,2026/03/26,song only,targeted,7,0,0
+db-75669eb047,yHz5eNmfgxU,Juice WRLD - Stay High (Drill Remix),Chubb Chop,180,2023/08/31,song only,targeted,8,0,0
+db-75669eb047,pjBRSNbjo1c,Juice WRLD - All Girls Are The Same (Drill Remix) Ft Stay High & Insecure,Ogoh Precious,173,1か月前,song only,targeted,9,0,0
+db-75669eb047,cVaTfJS-Dfs,Miki Matsubara - Stay With Me (Jersey Club / Drill Remix) | (Musicality Remix),Musicality,159,2023/05/02,song only,targeted,16,0,0
+db-75669eb047,XdM6yO0n6wg,Girls Are The Same Drill Remix (Stay High) & (AgrtsInsecure) ft Nicki Minaj 999,Ogoh Precious,182,2024/12/29,song only,targeted,17,0,0
+db-75669eb047,IoOiAVu9Qws,All girls are The same (Drill Remix) Ft stay High,jiep 1m,115,1週間前,song only,targeted,18,0,0
+db-75669eb047,XiN7P5agaek,"Jesus, Stay Close to Me - Drill Remix (Official Song)",music visualizer,200,5日前,song only,targeted,19,0,0
+db-11076e37ce,vyx12eGCHag,Beautiful - Akon (Official DRILL Remix)  ,ic Beats,173,2024/08/24,title,video,1,1,1
+db-11076e37ce,UIMymqFD6VI,Beautiful Girls (OFFICIAL DRILL REMIX) prod : @prodbyjm206,prodbyJM,166,2022/01/09,song only,targeted,4,0,1
+db-11076e37ce,WJFF72trgfw,What a beautiful name by Hillsong (the drill version) prod. by Holydrill,Holy Drill,178,2022/06/10,song only,targeted,14,0,1
+db-37b4328991,NmNU6RrxQZQ,Nobody Wanna See Us Together (Don't Matter - Akon)  Drill Remix.,Ogoh Precious,131,,catalogue,catalogue,,1,1
+db-37b4328991,8X2Fd1mvsGc,Akon - Don't Matter Drill Remix - Nobody wanna see us together,Ogoh Precious,194,2024/12/23,title,video,1,0,1
+db-37b4328991,fmb9EowH3uo,Drill Dont Matter,EGNXMUSIC - Topic,123,2026/03/10,song only,video,9,0,1
+db-7ad0d0b392,jucnu16vvGc,Akon - Right Now (Na Na Na) (Official Drill Remix) (prod. Yeahthismoh x Jamil4x),Yeahthismoh,255,2022/01/04,title,video,4,1,1
+db-7ad0d0b392,8b5DlE-hp3E,Akon - Right Now [ Drill Remix ],Nortroxs,265,2024/01/06,title,video,1,0,1
+db-7ad0d0b392,yOgL8AWN3AM,Akon - Right Now (NA NA NA) (OFFICAL DRILL REMIX) Prod. INSTAKILL,INSTAKILL,144,2022/10/18,title,video,3,0,1
+db-7ad0d0b392,I2w0cDuou7c,RIGHT NOW (Na Na Na) - Akon x Drill Remix (Naihid),Naihid,271,2025/07/23,title,video,5,0,1
+db-7ad0d0b392,sa_OivEOh4k,Right Now (Na Na Na) (Melodic Drill),Drill Demon - Topic,127,2026/08/13,song only,video,7,0,1
+db-7ad0d0b392,T8a4qsTSddw,Right Now (Na Na Na) (Melodic Drill),Drill Demon - Topic,127,2026/06/25,song only,video,10,0,1
+db-72b26b2847,ZSa50d3nyYQ,Akon smack that Drill Remix (Prod. Jack1st),Prod. Jack1st,219,,catalogue,catalogue,,1,1
+db-72b26b2847,SRcoFnh3B6Y,Akon x Eminem - SMACK THAT [Jersey Drill Remix] (2024),Baytee Remix,173,2024/08/29,title,video,1,0,1
+db-5e3a18f68d,0oiBx7heYV0,beyonce - drunk in love [drill remix] (prod. @ru6inn x Rohaan Bleu),ru6inn,222,,catalogue,catalogue,,1,0
+db-0b87023a2c,grRfJpkJ9iY,Jay Sean - Down (OFFICAL DRILL REMIX) Prod. @instakill489,INSTAKILL,189,,catalogue,catalogue,,1,1
+db-0b87023a2c,544dZzstOx0,Drill'em Down x OLHO (Tiktok Version) || [Best Part Looped + Extended],EnderZaia ★,325,2週間前,song only,targeted,1,0,1
+db-0b87023a2c,3zRBJmdkM5Y,"The Chainsmokers - ""DON'T LET ME DOWN"" - (DRILL REMIX) - Prod. 2xZ",Witee,182,2022/01/13,song only,targeted,2,0,1
+db-0b87023a2c,FKKpKValwUM,Men At Work - Down Under (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,151,2021/11/04,song only,targeted,3,0,1
+db-0b87023a2c,UEIDAsMEzks,Let Me Down Slowly - Alec Benjamin (Official DRILL Remix),ic Beats,163,2026/02/21,song only,targeted,4,0,1
+db-0b87023a2c,H3TQhBo5S4A,Don't Let me Down (Official Drill Remix) prod by KC3LEE X @Grove_hunco #drillremix,KC3LEE,176,2025/02/25,song only,targeted,5,0,1
+db-0b87023a2c,OlhXU08W2SQ,Don't Let Me Down - JBEE (Official DRILL Remix),ic Beats,164,2026/10/16,song only,targeted,7,0,0
+db-0b87023a2c,siHMl2D6g_M,Alec Benjamin - Let Me Down Slowly (OFFICIAL DRILL REMIX),Starbxy Music,177,2022/01/15,song only,targeted,8,0,0
+db-0b87023a2c,OKSO5a_XsQ4,Rema - Calm Down (Drill Remix),ProdByWills,161,2023/07/29,song only,targeted,9,0,0
+db-0b87023a2c,9DN0J3prDNc,Down To Earth - Justin Bieber (Official DRILL Remix),ic Beats,146,2025/10/10,song only,targeted,10,0,0
+db-0b87023a2c,mfGaAa50uBI,[Free] Don't Let Me Down - The Chainsmokers ft. Daya (Official DRILL Remix),ic Beats,143,2022/04/10,song only,targeted,12,0,0
+db-0b87023a2c,5AH31XMHfCY,Alec Benjamin - Let Me Down Slowly (OFFICIAL DRILL REMIX),H2H Remix,142,2023/02/13,song only,targeted,14,0,0
+db-0b87023a2c,PhTl18aNs2c,DJARIIUM - GOING DOWN (Trap Drill Mix) TIKTOK HIT / TIKTOK Remix,How We Do,158,2022/03/16,song only,targeted,18,0,0
+db-0b87023a2c,a8mjWMO5RMg,"Ups & Downs (Drill Remix) - Theo Junior, The Ironix",Theo Junior,153,2022/08/26,song only,targeted,20,0,0
+db-4130d0e6d0,AN5q6yXyvrM,"I Put A Drill Beat Over Michael Jackson ""Beat It"" | UK NY Drill Remix (Prod. Top FLR)",Top FLR,206,2020/10/23,title,video,10,1,1
+db-4130d0e6d0,kP7My6PUb_g,Michael Jackson - Beat it (Drill Remix),BDK Productions,180,2022/02/23,title,video,1,0,1
+db-4130d0e6d0,6kHy4ZGcT7M,Michael Jackson - Beat It (OFFICIAL DRILL REMIX) Prod. Soki Beats,Soki Beats,145,2022/01/25,title,video,2,0,1
+db-4130d0e6d0,aoBHmhVYVkE,Michael Jackson - Beat It | DRILL REMIX,Le Miel,147,2026/05/25,title,video,3,0,1
+db-4130d0e6d0,dBzcTvJjx_s,MICHAEL JACKSON BEAT IT [KOSFINGER DRILL REMIX],KRØNØS,187,2024/12/08,title,video,5,0,1
+db-4130d0e6d0,2FoNBf2Qrqo,BEAT IT (MANSUS DRILL REMIX) - MICHAEL JACKSON,Mansus,143,2021/09/02,title,video,6,0,1
+db-4130d0e6d0,3JGlLo1wvnQ,Michael Jackson - Beat It (Mansus Drill Remix) (Music Video),TOWERHEIST ENTERTAINMENT,146,2023/06/30,title,video,7,0,0
+db-4130d0e6d0,UeZ1A4PygcI,"I Put A Drill Beat Over Michael Jackson's ""Beat It"" - UK / NY DRILL REMIX (Prod. By SHYY)",SHYY BEATS,126,2021/01/27,title,video,12,0,0
+db-6fa19eaed8,K504GlyNdsk,Billie Jean (Drill Remix) - Michael Jackson,BDK Productions,154,2022/02/26,title,video,2,1,1
+db-6fa19eaed8,LXwi2RZaPBo,Billie Jean - Michael Jackson (Official DRILL Remix),ic Beats,175,2026/04/24,title,video,1,0,1
+db-6fa19eaed8,3HLLSWAvHZk,Michael Jackson - Billie Jean Drill Remix (Prod by Freaky Joe),Freaky Joe Beats,180,2020/05/27,title,video,5,0,1
+db-6fa19eaed8,w71-EwQeC6s,Michael Jackson - Billie Jean Feat. Tion Wayne & Central Cee (OFFICIAL DRILL REMIX) @prodluann,LUAN,234,2023/06/16,title,video,10,0,1
+db-f58f8e536c,hEIPB2ZDWuc,If Smooth Criminal By Michael Jackson Was A Drill Song,NETHRCLIFT,242,2021/01/18,title,video,4,1,1
+db-f58f8e536c,FdgDw75Y9o4,Smooth Criminal - Michael Jackson (Official DRILL Remix),ic Beats,151,2026/05/15,title,video,1,0,1
+db-f58f8e536c,1ho5qrG9e-I,Michael Jackson - Smooth Criminal [ DRILL REMIX ] ( Prod. Krak3n ),Krak3n,202,2023/03/29,title,video,2,0,1
+db-69c615b479,BpoR03VXrNg,MICHAEL JACKSON - THEY DON'T CARE ABOUT US | DRILL REMIX |PRO. BY @BONEMBEATS,BonemBeats “BonemBeatsProduction”,244,,catalogue,catalogue,,1,0
+db-1a50f776e2,4O0cQirMFoM,CLOSER (Official Drill Remix) @THECHAINSMOKERS @coldplay,KC3LEE,148,2024/10/26,song only,targeted,1,0,0
+db-71a98d569c,wQSRV4nevaY,steve lacy - bad habit (jalenrekt remix),jalenrekt,95,,catalogue,catalogue,,1,1
+db-71a98d569c,tsOf91VcYGc,Steve Lacy - Bad Habit (Drill Remix),Taz Network,95,2022/10/30,title,video,1,0,1
+db-71a98d569c,VYqmCwM_UPw,Bad Habit (Lyrics) Drill Remix - Steve Lacy,leftmelonely,97,2022/11/07,title,video,2,0,1
+db-71a98d569c,oB29MjQmW5o,Steve Lacy - Bad Habit Drill Remix by. JalenRekt (I wish I knew),Slap Huntr,95,2022/12/18,title,video,10,0,1
+db-71a98d569c,_FMyR5ifaSQ,Steve Lacy - Bad Habit [Drill Remix] [prod. Jalenrekt],Goblins From Saturn,91,2022/10/30,title,video,12,0,1
+db-375466b72a,4wErkkb4sZk,The Weeknd - The Hills Drill Remix (Prod. by Nxoah),NXOAH,312,,catalogue,catalogue,,1,1
+db-375466b72a,qwTCrp5BT1U,SHADOWS FAM - The Hills (Official Audio) | UK Drill,MZEEN,304,2026/04/30,song only,targeted,1,0,1
+db-9d13ccd910,HzYHapsLdsA,Coolio - Gangsta's Paradise (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,180,2022/02/28,title,video,1,1,1
+db-9d13ccd910,RMkEz4VPPZo,GANGSTA'S PARADISE DRILL,DRILL GATES - Topic,156,2022/11/10,song only,video,4,0,1
+db-9d13ccd910,F173JNWweLw,Gangsta's Paradise (Drill Mix) | Sidhumoosewala x 2Pac x Nipsey Hussel x Pop Smoke | Ankush Rdb,Ankush Rdb,237,2022/10/29,song only,video,15,0,1
+db-9d13ccd910,XR5Ko9fJvww,GANGSTA'S PARADISE DRILL - DRILL GATES,RouteNote_Global,156,2026/07/21,song only,targeted,8,0,1
+db-00e6141a0a,hb3qOWH5Fro,EMINEM - MOCKINGBIRD DRILL REMIX | prod. nephew,nephew,172,,catalogue,catalogue,,1,1
+db-00e6141a0a,aD7F6Lk_UD4,"""Hush Little Baby"" Mockingbird - Eminem (Official DRILL Remix)",ic Beats,228,2025/12/20,title,video,1,0,1
+db-00e6141a0a,tUmtFGNuaGg,EMINEM - MOCKINGBIRD (DRILL REMIX),Heni Movement,172,2025/06/08,title,video,2,0,1
+db-00e6141a0a,YCBp8K8DZ9Y,Eminem - Mockingbird DRILL REMIX (prod. Double-U Beats),Double-U Beats,163,2024/05/13,title,video,6,0,1
+db-00e6141a0a,22iAx-5HC-8,Mockingbird Drill - Odyssybeatz,ODYSSYBEATZ,134,2023/09/11,snippet or channel,video,7,0,1
+db-00e6141a0a,Eb32ZdURe8c,Eminem - Mockingbird ( Copyright Free Remix ) DRILL REMIX,Copyright Free Tunes,152,2023/04/29,title,video,8,0,1
+db-00e6141a0a,IrwFShxNwhM,Eminem - Mockingbird (remix) UK drill,HEISFAB,188,2023/02/05,title,video,10,0,0
+db-00e6141a0a,1o4lFxm05lc,Mocking Bird (Bass Drill),EGNXMUSIC - Topic,157,2025/09/23,snippet or channel,video,17,0,0
+db-00e6141a0a,gzI3-ie7xlo,Mockingbird Drill,ODYSSYBEATZ - Topic,135,2024/06/05,snippet or channel,video,20,0,0
+db-336b0c255f,tl0n8Tf-yxE,Eminem (Official DRILL Remix) - Stan,ic Beats,165,2025/12/13,title,video,1,1,1
+db-336b0c255f,NmXsRQycHUI,Swae Lee - Stan 'Not So Bad At All' (Drill Remix) Prod By NickNamez x Emage,NickNamez,205,2022/09/03,snippet or channel,video,6,0,1
+db-336b0c255f,iqa3s5m3Z8Y,M pare by Stan Drill version prod. by @kimyondabeat,KIMY,121,2022/08/05,song only,targeted,7,0,1
+db-336b0c255f,xvRnLSOcqS0,MC STAN - AMIN (DRILL REMIX),CJCHIRAG BEATZ,270,2021/04/08,song only,targeted,8,0,1
+db-336b0c255f,j-5Kghnnv0s,MC STAN ALWAYS NO 1 DRILL REMIX ft 2oo6ix @arhmmusicxx,Beatsbyappu,123,2023/11/23,song only,targeted,13,0,1
+db-ca51b0f6c8,7daAJYhX2tY,I Put A Drill Beat Over “All Girls Are The Same” by Juice Wrld,Prod Syn,181,2020/10/01,title,video,5,1,1
+db-ca51b0f6c8,pjBRSNbjo1c,Juice WRLD - All Girls Are The Same (Drill Remix) Ft Stay High & Insecure,Ogoh Precious,173,1か月前,title,video,3,0,1
+db-ca51b0f6c8,pTaCuNOTR0k,Juice WRLD - All Girls Are The Same (Acoustic Drill Remix) [Music Video],Cris Cape,170,2022/12/14,title,video,4,0,1
+db-5f20f94d8b,rU6TLvPrRCM,I Put A Drill Beat Over “Lucid Dreams” by Juice Wrld,Prod Syn,216,,catalogue,catalogue,,1,0
+db-bf153ab7b6,EIJO35XdmNQ,MACKLEMORE & RYAN LEWIS - CAN'T HOLD US (OFFICIAL DRILL REMIX),Qantajo Music Channel,173,2021/12/24,title,video,1,1,0
+db-28a048375e,iux-XMmwUmw,TRAVIS SCOTT - GOOSEBUMPS [DRILL REMIX] [Prod By 808Melo],808 Melo,155,2021/03/12,title,video,1,1,1
+db-28a048375e,snDr_bMmDw0,Goosebumps Drill,Prod Syn,153,2021/03/11,snippet or channel,video,2,0,1
+db-d1eb7ac52d,v8zHovBgIdE,xxxtentacion - Moonlight (Drill Remix),KÂRTTIKEYA KUMARA,125,2021/03/14,title,video,2,1,1
+db-d1eb7ac52d,Rjz4bcNmufk,MOONLIGHT (DRILL REMIX) #XXXTENTACION #moonlight #remix #drill,BZOXX | ቢዞክስ,124,2021/08/09,title,video,1,0,1
+db-d1eb7ac52d,_FDB6LLuz48,XXXTENTACION - MOONLIGHT (Drill Remix) (@ProdSyn),The Unknown Lil,124,2021/09/04,title,video,3,0,1
+db-d1eb7ac52d,btYI_88uX9g,XXXTENTACION MOONLIGHT (OFFICIAL DRILL TRAP REMIX) - NOA,Trap Music Now,154,2024/01/09,title,video,4,0,1
+db-2e4b5310ef,7hBn8ws1ojQ,Cheb Khaled - C'est la vie (Azinu Drill Remix) | TikTok Viral,Osama Aslam Everything,194,2022/10/03,title,video,1,1,1
+db-2e4b5310ef,PAxxabY04JM,Russ Millions X C'est La Vie | DRILL REMIX | (Prod.SXNATH),SXNATH,115,2023/06/29,song only,targeted,1,0,1
+db-6381eae8d6,-QK5yuyOTB0,Replay - Iyaz (Official DRILL Remix),ic Beats,164,2024/11/02,title,video,1,1,1
+db-6381eae8d6,n3hI0xyhmZs,replay - lyaz [Drill Remix By Sixs Beatz ]@Chizobenzs,sixsbeatz,232,2025/07/24,snippet or channel,video,3,0,1
+db-6381eae8d6,gSV2gIKuLos,"[Free] Iyaz-Replay [DRILL REMIX] - ""Replay"" (Prod. CallumDrewBeatsXProdYoshi)",CallumDrew Beats,165,2021/10/06,title,video,4,0,1
+db-6381eae8d6,uUX4Y3J60E0,"[ REMIX ] Iyaz"" Replay"" |_ remix drill 2022 ( Prod by LoTusBeat )",LoTus Beat,203,2022/07/08,title,video,5,0,1
+db-6381eae8d6,PLcYlacB_KY,Lil Tjay - In My Head (Unreleased) | Replay Drill Remix,producedbylux,150,2022/03/15,snippet or channel,video,9,0,1
+db-6381eae8d6,Xy4zaLR8vfQ,Replay (Melodic Drill),Drill Demon - Topic,126,2026/03/24,snippet or channel,video,10,0,1
+db-6381eae8d6,s2Rhd47405A,Lil Tjay - In My Head (Unreleased) ft. Juice WRLD | Replay Drill Remix,producedbylux,149,2022/03/22,snippet or channel,video,11,0,0
+db-962efe2efd,-dPtWOoNakQ,Coldplay - Paradise (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,155,2022/01/08,title,video,1,1,1
+db-962efe2efd,BJxaTN5ad_8,Paradise (Drill Remix),ODYSSYBEATZ - Topic,114,2023/02/09,snippet or channel,video,2,0,1
+db-962efe2efd,HzYHapsLdsA,Coolio - Gangsta's Paradise (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,180,2022/02/28,song only,targeted,3,0,1
+db-962efe2efd,XR5Ko9fJvww,GANGSTA'S PARADISE DRILL - DRILL GATES,RouteNote_Global,156,2026/07/21,song only,targeted,5,0,1
+db-962efe2efd,F173JNWweLw,Gangsta's Paradise (Drill Mix) | Sidhumoosewala x 2Pac x Nipsey Hussel x Pop Smoke | Ankush Rdb,Ankush Rdb,237,2022/10/29,song only,targeted,6,0,1
+db-962efe2efd,V52J5H2_YMM,COOLIO GANGSTERS PARADISE (OFFICIAL DRILL TRAP REMIX) - EWAN CARTER,Trap Music Now,180,2022/07/04,song only,targeted,9,0,1
+db-962efe2efd,RMkEz4VPPZo,GANGSTA'S PARADISE DRILL,DRILL GATES - Topic,156,2022/11/10,song only,targeted,10,0,0
+db-962efe2efd,7oB-i_L5T8g,OH PARADISE DRILL BEAT,Tukie - Topic,140,2022/10/11,song only,targeted,13,0,0
+db-962efe2efd,YbYMmuAGAj8,ATC - Around The World (Drill Remix) (Prod. Paradise Prince),Amir Moniem,186,2022/08/15,song only,targeted,15,0,0
+db-962efe2efd,Jx8IGHcBs6s,Lil Uzi Vert. - Sanguine Paradise (jerk drill remix),ENT CLIPS,202,4日前,song only,targeted,17,0,0
+db-087f81441a,jBDH3p68t7U,Coldplay - Viva La Vida (Drill Remix) | Official Video,Ogoh Precious,155,5日前,title,video,1,0,1
+db-087f81441a,S2SOYlcLXMs,Coldplay - Viva La Vida DRILL REMIX,NB Productions,126,2022/01/22,title,video,2,0,1
+db-087f81441a,e6VJ9T1uucM,Viva la vida by Coldplay but it's drill,Manlikebenj,129,2022/07/08,title,video,3,0,1
+db-087f81441a,I095aG6X7fk,coldplay - viva la vida drill remix (prod. yeahitis),yeahitis,90,2023/01/22,title,video,4,0,1
+db-4ee792d987,RJgWEMVXTTU,Foster The People - Pumped Up Kicks (OFFICIAL DRILL REMIX) Prod. @ewancarterr,Ewan Carter,198,2021/11/26,title,video,1,1,1
+db-4ee792d987,WwRWaZ0USrU,Foster The People - Pumped Up Kicks [Lyrics] (OFFICIAL DRILL REMIX) Prod. @ewancarterr,INFINITY,196,2021/11/27,title,video,2,0,1
+db-cb0967e7f9,Txx5Nke61UA,Demons - Imagine Dragons (Official DRILL Remix),ic Beats,121,2025/03/29,title,video,1,1,1
+db-cb0967e7f9,SgTpoeB_2EI,Demons (Official Drill Remix) prod by KC3LEE X @Hennesymadeit X @Chizobenzs #drillmusic,KC3LEE,139,2025/08/29,snippet or channel,video,2,0,1
+db-cb0967e7f9,fnU7o-TvNu0,LANDRYNHO237 – DEMONS (DRILL MONSTER) [OFFICIAL AUDIO],LANDRYNHO237,194,4日前,song only,targeted,5,0,1
+db-cb0967e7f9,zZxk9EK397o,Wuydei x @beatzbyfrank [Drill Beat] - DEMONS,Wuydei Official,136,2025/07/30,song only,targeted,7,0,1
+db-cb0967e7f9,w6ejG0rT9AA,Demons and Lean - Drill Repeat (Official Audio),PNC Records,168,2024/02/19,song only,targeted,11,0,1
+db-cb0967e7f9,MFOjZKcMWs4,Gurenge (Demon Slayer) [Drill Remix] - LiSA,OSRSBeatz,104,2022/01/18,song only,targeted,14,0,1
+db-cb0967e7f9,f_i9-s91cwU,Drill Remix of Demon Slayer Tengen Uzui Theme,daen official,142,2022/01/30,song only,targeted,15,0,0
+db-cb0967e7f9,5aEoU5GB4qE,Ghosts & Demons (Dark Drill Remix),GhostWrytr - Topic,228,1週間前,song only,targeted,20,0,0
+db-08e5836da3,RVRaRbONYxM,Numb - Linkin Park (Official DRILL Remix),ic Beats,124,2024/03/30,title,video,1,1,1
+db-08e5836da3,xTAMCMh06sQ,LINKIN PARK NUMB (OFFICIAL DRILL TRAP REMIX) - NOA,Trap Music Now,124,2024/01/14,title,video,2,0,1
+db-e171962b47,xdKN6w78maI,Paramore - Still Into You (Drill Remix) Prod. Say Terrelle,CloudKid,206,2021/10/21,title,video,2,1,1
+db-e171962b47,pFluFwxI6bE,Paramore - Still Into You [Drill Remix] (Lyrics) [TikTok Song] Prod. Say Terrelle,Unique Song,206,2021/10/16,title,video,4,0,1
+db-e171962b47,YBLCx4WMHFY,Paramore - Still Into You [Drill Remix] Prod. Say Terrelle(Lyrics),WCY Nation Studio,206,2021/10/21,title,video,5,0,1
+db-e171962b47,TalddvmvA2Q,"Still Into You [Drill Remix] (Lyrics) - ""I should be over all the butterflies""",Notion,209,2021/10/14,snippet or channel,video,7,0,1
+db-e171962b47,p5LcCGTmuM0,Still Into You Drill Remix (TikTok Version) Lyrics | Prod. @Sho_Beatz,Unique Vibes,181,2021/10/19,song only,video,1,0,1
+db-e171962b47,qNBoMqzS1i0,Still Into You Drill Remix (Lyrics) Prod. @Sho_Beatz | cause after all this time i'm still into you,TikTokTunes,183,2021/10/19,song only,video,3,0,1
+db-e171962b47,DlIi8KJkjjw,Still Into You Jersey Club/Drill Remix|Prod.Jaaybandz,prod jaaybandz,160,2021/10/16,song only,video,11,0,0
+db-e171962b47,6NJRyn0YKV8,Still Into You Drill Remix (Full Version) Prod. ShoBeatz,Foreign Legend,183,2022/09/21,song only,video,12,0,0
+db-e171962b47,JamYjwafNQo,Still Into You Drill Remix (TikTok Version),True Remix,181,2023/07/30,song only,video,17,0,0
+db-731eb26433,vHLNMs9G-j8,Thương Nhau Đến Thế (Jerk Drill) - Gia Huy x Prod Young_Tachi | Tương Tư Anh Như Nắm Tro Tàn...,Tiệm Nhạc Drill,202,2026/09/25,title,video,1,0,1
+db-731eb26433,9AF3bT8AaVc,Thuơng Nhau Đến Thế (Detroit Drill) | Gia Huy x Prod Neyun | Tương Tư Anh Như Nắm Tro Tàn Drill,Prod Neyun,183,2026/10/07,title,video,2,0,1
+db-731eb26433,4TxzeEZ3Qqc,Thương Nhau Đến Thế (Jerk Drill Mix) - Gia Huy | Audio Drill Lyrics,Drill My Chill,197,2026/10/02,title,video,3,0,1
+db-731eb26433,j8vA_gAA8B0,Thương Nhau Đến Thế (Drill),Gia Huy - Topic,148,2026/09/30,snippet or channel,video,4,0,1
+db-731eb26433,tBH7qO1Vzag,Thương Nhau Đến Thế (Jerk Drill),Gia Huy - Topic,183,2026/10/03,snippet or channel,video,5,0,1
+db-731eb26433,TDFJ2vC6cdU,Thương Nhau Đến Thế Drill (Bản Peak Tiktok) Gia Huy x Truzg Tương Tư Anh Như Nắm Tro Tàn,1988s ENTERTAINMENT,214,2026/10/05,title,video,6,0,1
+db-731eb26433,6Tc5zSiIC1c,Thương Nhau Đến Thế (Jerk Drill) - Gia Huy x Frexs Remix | Tương Tư Anh Như Nắm Tro Tàn...,Frexs Records,199,2026/10/07,title,video,7,0,1
+db-731eb26433,U0FCANmJRQw,Thương Nhau Đến Thế Drill (Hot Trend) Gia Huy - Tương Tư Anh Như Nắm Cho Tàn...Drill Triệu View,VŨ TRỤ VINAHOUSE,198,2026/09/28,title,video,8,0,1
+db-731eb26433,GlvtethYmlE,Thuơng Nhau Đến Thế (Prod.Neyun Jerk Drill Remix),Gia Huy - Topic,149,2026/10/09,snippet or channel,video,10,0,1
+db-731eb26433,Rf9dPNWT4UU,Thương Nhau Đến Thế Remix (Jerk Drill) - Gia Huy x Frexs Remix | Tương Tư Anh Như Nắm Tro Tàn...,Uyên Music,199,2026/10/07,title,video,12,0,1
+db-731eb26433,VGbw-QsFWH0,Thương Nhau Đến Thế Drill - Gia Huy x Prod. KOSZY Tương Tư Anh Như Nắm Tro Tàn,VUA DRILL,147,2026/10/02,title,video,13,0,1
+db-731eb26433,EVpyQjROgPY,Thương Nhau Đến Thế (Jerk Drill) - Gia Huy x Frexs Remix | Tương Tư Anh Như Nắm Tro Tàn...,Over Sea,199,2026/10/12,title,video,14,0,1
+db-731eb26433,sji49BOnbTM,Thương Nhau Đến Thế Drill (Bản Hot TikTok) - Gia Huy | Tương Tư Anh Như Nắm Tro Tàn Remix Drill,DN VINAHOUSE,300,2026/10/10,title,video,16,0,0
+db-731eb26433,VOUhsPUgrwc,Thương Nhau Đến Thế Drill ( Prod Smoce ) - Tương Tư Anh Như Nắm Tro Tàn Drill,H2O Drill,152,2026/09/30,snippet or channel,video,17,0,0
+db-731eb26433,md3FtfloWv0,Thương Nhau Đến Thế Drill - Gia Huy x Thanh Huyy Prod. Tương Tư Anh Như Nắm Tro Tàn...,Thanh Huyy Music,218,2026/09/13,title,video,18,0,0
+db-731eb26433,FYBbamGWO7s,Thương Nhau Đến Thế Pop Drill ( Prod Huy Suy Tư ) - Tương Tư Anh Như Nắm Tro Tàn Drill,H2O Drill,178,2026/09/29,snippet or channel,specific,20,0,0
+db-731eb26433,IEekLYociaQ,THƯƠNG NHAU ĐẾN THẾ DRILL MIX (BẢN HOT TIKTOK) | Tương Tư Anh Như Nắm Tro Tàn...,Pandora Mix,247,2026/10/06,song only,video,9,0,0
+db-731eb26433,I7bRhILAs2E,THƯƠNG NHAU ĐẾN THẾ DRILL MIX (BẢN HOT TIKTOK) | Tương Tư Anh Như Nắm Tro Tàn...,Pandora Mix,199,1か月前,song only,specific,14,0,0
+db-ef80c14546,DBWkxJt9HSo,Thành Đô (Drill Version) - GUrbane | Ngày Nào Mà Còn Thiếu Vắng Bóng Em Thì Ngày Còn Dài...,ZuongZero Entertainment,131,2026/09/11,title,video,1,0,1
+db-ef80c14546,KjUMmlvDCsI,Thành Đô (Drill Version),GUrbane - Topic,131,2026/09/14,snippet or channel,video,4,0,1
+db-ef80c14546,I3aydB9zV_Y,THÀNH ĐÔ (Jerk Drill Mix) - GURBANE | Ngày Nào Mà Còn Thiếu Vắng Bóng Em...,Hân Hân Remix,157,2026/09/10,title,video,5,0,1
+db-ef80c14546,y0mE33KiiGU,Thành Đô (Drill Open Version),GUrbane - Topic,165,2026/09/14,snippet or channel,video,10,0,1
+db-ef80c14546,9FkFeVDdZBI,Thành Đô Drill ( Young Tachi ) GUrbane - Ngày Nào Mà Còn Thiếu Vắng Bóng Em Thì Ngày Còn Dài Như Đêm,H2O Drill,202,2026/10/17,title,video,12,0,1
+db-ef80c14546,4fpdQ6lH3cc,THÀNH ĐÔ Drill (new version) - GUrbane / Ngày Nào Mà Còn Thiếu Vắng Bóng Em Thì Ngày Còn Dài Như Đêm,ACV Drill House,198,1週間前,title,video,13,0,1
+db-ef80c14546,abT7iExY7v8,Thành Đô Drill - GURBANE x Prod.VUX | Ngày Nào Mà Còn Thiếu Vắng Bóng Em Thì Ngày Còn Dài Như Đêm,VUA DRILL,164,2026/09/17,title,video,15,0,1
+db-ef80c14546,WZAmHg5kX1M,Thành Đô Remix Drill | DJ HYENA - GUrbane | Ngày Nào Mà Còn Thiếu Vắng Bóng Em Hot Tiktok Peak Drill,DJ HYENA,241,1か月前,title,video,17,0,1
+db-ef80c14546,Mq1X6QvMU2g,THÀNH ĐÔ (Drill Ver.) - GUrbane | Ngày Nào Mà Còn Thiếu Vắng Bóng Em Thì Ngày Còn Dài Như Đêm Remix,Phương Anh Remix,165,2026/09/18,title,video,18,0,1
+db-ef80c14546,eVnDXPu40no,Thành Đô (Jerk Drill Remix) - Gurbane x VUX Remix - Ngày Nào Mà Còn Thiếu Vắng Bóng Em Drill,Nhạc như Music,194,2026/09/18,title,specific,20,0,1
+db-ef80c14546,mcMhsGVrjPg,Thành Đô Remix Nhạc Drill 2026,Playlist Chill,241,1日前,song only,video,8,0,1
+db-ef80c14546,4-m52_RvU-0,THÀNH ĐÔ DRILL (REMIX) #openversechallenge #thanhdo #music #drill,WVR.N I K #,164,3日前,song only,video,9,0,1
+db-9d0201ae31,b6kTWO1BVno,Sự Thật Đã Bỏ Quên (Jerk Drill Young Tachi Remix),Kim Phương Anh - Topic,191,2026/09/09,song only,video,2,1,1
+db-9d0201ae31,JwvV5nD9oC4,Sự Thật Đã Bỏ Quên Drill (Prod. Tachi Remix) - Hà Duy Thái (Bản Trend Tiktok),Prod. Tachi,191,2026/09/13,title,video,1,0,1
+db-9d0201ae31,RLg8DnqRTM8,Sự Thật Đã Bỏ Quên Drill (Prod. Lil Bị) - Hà Duy Thái x Xuân Mỹ (Bản Trend Tiktok),Vox Mix,168,1か月前,title,video,3,0,1
+db-9d0201ae31,oFp9szm0I20,SỰ THẬT ĐÃ BỎ QUÊN Drill (Bản Hot TikTok) - Hà Duy Thái,KETAMIN DRILL,227,1週間前,title,video,4,0,1
+db-9d0201ae31,i3-NBctSRxk,SỰ THẬT ĐÃ BỎ QUÊN DRILL Hà Duy Thái | Tình Yêu Anh Trao Em Đã Quá Ngu Ngơ - Nhạc Hot TikTok 2026,DC Tâm,168,1か月前,title,video,12,0,1
+db-9d0201ae31,YCDdRO36CKQ,SỰ THẬT ĐÃ BỎ QUÊN (Bản Drill Hot TikTok) - Giờ Mình Em Nơi Đây Ôm Nỗi Nhớ Anh,ACV Drill House,227,2週間前,song only,specific,5,0,1
+db-24c38e8e70,dEb8o8s6EMA,Vết Thương (Jerk Drill Remix) - Hoàng Khang ft VUX Remix - Nếu Cho Quay Thời Gian Trở Lại Drill 2026,KDuy Remix,184,,catalogue,catalogue,,1,1
+db-24c38e8e70,0kj8pJ8q7dg,Vết Thương (Jerk Drill Mix) - Hoàng Khang x Lil Bị Mix Bầu Trời Kia Có Em Bên Anh Đẹp Tựa Như...,DJ AM OFFICIAL,193,2026/09/17,title,video,1,0,1
+db-24c38e8e70,4waUD8vZTe8,Vết Thương Drill - Hoàng Khang x Prod.VUX | Nếu Cho Quay Thời Gian Trờ Lại Anh Vẫn Sẽ Yêu Em,VUA DRILL,184,2026/09/15,title,video,2,0,1
+db-24c38e8e70,ft4XPmY8Wac,Vết Thương (Lil Bị Drill Mix),Hoàng Khang - Topic,193,2026/09/18,snippet or channel,video,3,0,1
+db-24c38e8e70,Fc7bb7U1uls,Vết Thương Drill Mix - Hoàng Khang x Binie | Bản thân anh đã biết mình sai nhưng chẳng thể ngăn lại,Nooz,238,2026/09/24,title,video,4,0,1
+db-24c38e8e70,ErYlPtTn4XQ,Vết Thương (Ptbis Jerk Drill),Hoàng Khang - Topic,157,2026/09/08,snippet or channel,video,5,0,1
+db-24c38e8e70,sLB4C1XZv6I,VẾT THƯƠNG JERK DRILL - Cold37 (PROD. Baoright),COLD37,159,1か月前,song only,video,6,0,1
+db-24c38e8e70,RcbN3jnGj58,Prod.VUX Cứa Lên Da Vết Thương Không Lành | DRILL TIKTOK HOT TREND,VUA DRILL,189,1か月前,song only,video,17,0,1
+db-24c38e8e70,8LAQgZPml-Y,Vết Thương Trong Lòng Drill ( Prod Kavon ) - Thế Hoàng x H2O Drill - Mưa Đang Rơi Ngoài Hiên,H2O Drill,177,3日前,song only,specific,17,0,1
+db-6bbc63b179,3lIpp-dkUDo,Chúc Phúc Cho Em Drill  ( Prod Young_Tachi ) - Minh Vương M4U - Audio Lyrics,H2O Drill,181,,catalogue,catalogue,,1,1
+db-6bbc63b179,9Eyxcw7Jmq4,Chúc Phúc Cho Em (Jerk Drill x Tachi Mix),Minh Vương M4U - Topic,181,2026/09/28,snippet or channel,video,1,0,1
+db-6bbc63b179,x2GO0Tm_jE4,Chúc Phúc Cho Em Drill ( Prod Soul Phạm ) - Minh Vương M4U - Chạm Vào Ký Ức Đã Xa Vời Drill,H2O Drill,172,1か月前,title,video,2,0,1
+db-6bbc63b179,l1bVw-5QLO4,Chúc Phúc Cho Em (Drill Version),SUNRED - Topic,157,1か月前,snippet or channel,specific,3,0,1
+db-6aee8c1604,ges8HCblsyQ,"Có Công Mài ""Sắc"" (Drill Mix)",Hades - Topic,152,2026/08/13,snippet or channel,video,4,1,1
+db-6aee8c1604,6ooiXnH9MC0,"Có Công Mài Sắc - Ngô Lan Hương | Drill Mix (Prod, By Hades)",Ngô Lan Hương,152,2026/04/01,title,video,1,0,1
+db-2b648888e9,htLQChpMpfw,Lo Người Ướt Áo Drill (Prod Young_Tachi) - Nguyễn Thạc Bảo Ngọc - Sao Thấy Đôi Mi Em Buồn Drill,H2O Drill,169,2026/09/28,title,video,1,1,1
+db-2b648888e9,hiwVqpi408s,Lo Người Ướt Áo (JerkDrill),Nguyễn Thạc Bảo Ngọc - Topic,173,3週間前,snippet or channel,video,2,0,1
+db-d705bd2950,wpFqk03sQnI,Như Một Người Dưng (Jerk Drill x Synth Club),Nguyễn Thạc Bảo Ngọc - Topic,172,2026/08/28,snippet or channel,video,2,1,1
+db-d705bd2950,-fIH2NxmnHQ,Như Một Người Dưng Drill (Bản Peak TikTok) - Nguyễn Thạc Bảo Ngọc x H2O - Từng Ngày Em Vẫn Bên Anh,H2O Remix,161,2026/09/25,title,video,3,0,1
+db-d705bd2950,Vge8JwzIQic,Như Một Người Dưng Drill ( Prod Frontiniz ) - Nguyễn Thạc Bảo Ngọc - Từng Ngày Em Vẫn Bên Anh Drill,H2O Drill,161,2026/09/24,title,video,4,0,1
+db-d705bd2950,s6fsuiB5nqU,Như Một Người Dưng (Jerk Drill),Nguyễn Thạc Bảo Ngọc - Topic,188,2026/09/23,snippet or channel,video,5,0,1
+db-d705bd2950,YuD0CY0P1rg,NHƯ MỘT NGƯỜI DƯNG - Nguyễn Thạc Bảo Ngọc (Drill version) | Glory Drill,Deeple Glory,157,2025/12/12,title,video,17,0,1
+db-d705bd2950,CCWp44gZDC8,Như Một Người Dưng (B Drill),Nguyễn Thạc Bảo Ngọc - Topic,172,2026/08/28,snippet or channel,specific,13,0,1
+db-d705bd2950,LK-u7MQ9YB8,Nhu mot nguoi dung Drill | Prod. Pynkoboiz,PynkoBoiz,155,2026/08/25,snippet or channel,specific,16,0,1
+db-d438c9be79,mN9vgnZmUO0,Trả Cho Anh Drill ( Prod Young_Tachi ) Nguyễn Thạc Bảo Ngọc - Audio Lyrics,H2O Drill,181,2026/09/10,title,video,1,1,1
+db-d438c9be79,q6l-ohRRrSo,Nguyễn Thạc Bảo Ngọc x Prod Neyun | Em Trả Cho Anh Tự Do Drill,Prod Neyun,247,2026/10/02,title,video,4,0,1
+db-d438c9be79,oWpjhRh6QmU,Trả Cho Anh Remix (Bản Drill Intro Cực Cuốn),SS Remix,235,2026/09/23,song only,video,2,0,1
+db-dc1c9ed219,n50_Jz5U470,Thà Quên Đi (Jerk Drill Mix) - Phạm Trưởng | Audio Drill Lyrics,Drill My Chill,187,2026/09/14,title,video,1,1,1
+db-dc1c9ed219,f45aktVag_Q,Thà Quên Đi (Jerk Drill Young Tachi Remix),Phạm Trưởng - Topic,193,2026/09/19,snippet or channel,video,2,0,1
+db-61abc16f7e,TEeoCF_iHk8,LAVIEM - Jerk Drill Remix / ( Prod. by BING ),BING,190,2026/10/09,snippet or channel,video,1,0,1
+db-61abc16f7e,L99r3SD8K0k,LAVIEM | (JERK DRILL REMIX) | Prod. wondrtime,wondrtime,261,2026/09/09,snippet or channel,video,3,0,1
+db-61abc16f7e,pbFJ9tzTd0k,"'LAVIEM' DRILL - Quang Hùng MasterD, Pháp Kiều, CoolKid, CAPTAIN BOY, DANNY CHUNG | Trái tim anh....",Pandora Mix,180,1日前,snippet or channel,video,10,0,1
+db-61abc16f7e,C-eDjGZekG4,Laviem Drill mix by Jaycee,JayCEE,237,2026/09/30,snippet or channel,video,15,0,1
+db-61abc16f7e,Ee3sBk3UNQc,'LAVIEM' DRILL MIX - Tinh Hà Say Hi x Drill Chill Phết | Trái Tim Anh Chẳng Còn Cần Thiết Nữa Drill,Drill Chill Phết,186,2026/10/17,title,video,19,0,1
+db-61abc16f7e,9hcJicP-h40,"'LAVIEM' DRILL MIX- Quang Hùng MasterD, Pháp Kiều, CoolKid, CAPTAIN BOY, DANNY CHUNG x Pandora Mix",Pandora Mix,183,2026/10/16,song only,video,2,0,1
+db-61abc16f7e,zduv7ripewA,LAVIEM - Jerk Drill Remix (Bản Hot TikTok) - Trái Tim Anh Chẳng Còn Cần Thiết Nữa,Dynamic Remix,187,2週間前,song only,video,4,0,1
+db-61abc16f7e,1wLLT5cIDWM,LAVIEM DRILL - JERK DRILL REMIX,VY Music,238,2週間前,song only,video,5,0,1
+db-61abc16f7e,PjtGBd1ntuM,"'LAVIEM' DRILL - Quang Hùng MasterD, Pháp Kiều, CoolKid, CAPTAIN BOY, DANNY CHUNG | Trái tim anh....",Pandora Mix,180,5日前,song only,video,6,0,1
+db-61abc16f7e,QHYhmMjEjX0,LAVIEM - Jerk Drill Remix ( Prod. by Smoce) | Qsuisdabest,Qsuisdabest,236,2026/09/24,song only,video,12,0,1
+db-61abc16f7e,m6YUJ9RnsYQ,"'LAVIEM' DRILL - Quang Hùng MasterD, Pháp Kiều, CoolKid, CAPTAIN BOY, DANNY CHUNG | Trái tim anh....",Pandora Mix,180,3週間前,song only,video,13,0,1
+db-61abc16f7e,YphV1BeMDFg,LAVIEM - Jerk Drill Remix ( Prod. by Smoce ),Smoce,237,2026/09/11,song only,video,16,0,1
+db-61abc16f7e,X_1a8YIYoOE,"LAVIEM DRILL MIX - Quang Hùng MasterD, Pháp Kiều, CoolKid, CAPTAIN BOY, DANNY CHUNG | Nhạc Drill Hot",VuNhann Remix,177,1か月前,song only,video,18,0,0
+db-61abc16f7e,UaNDXJk9Q5A,"'LAVIEM' DRILL - Quang Hùng MasterD, Pháp Kiều, CoolKid, CAPTAIN BOY, DANNY CHUNG | prod. PynkoBoiz",Drill Rap,262,2026/09/28,song only,specific,1,0,0
+db-61abc16f7e,cLrrwIsRyDU,"'LAVIEM' DRILL - Quang Hùng MasterD, Pháp Kiều, CoolKid, CAPTAIN BOY, DANNY CHUNG | Trái tim anh....",Drill Chill Phết,180,1週間前,song only,specific,11,0,0
+db-222559dc43,Sx4J2ilOMAU,Có Một Người Vẫn Đợi Drill ( Prod Soul Pham) Viet Lee - Audio Lyrics,H2O Drill,155,2026/09/12,title,video,2,1,1
+db-222559dc43,_cv_H13OVpM,[DRILL] Có Một Người Vẫn Đợi-Viet Lee x ACV Drill,ACV Drill House,235,2026/09/24,title,video,1,0,1
+db-222559dc43,60rOzU2IFQ4,Có Một Người Vẫn Đợi (Drill Remix) - Viet Lee x Zeko Có Một Người Vẫn Đứng Đó Remix Hot TikTok,Zeko Remix,277,2026/09/25,title,video,3,0,1

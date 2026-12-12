@@ -1,0 +1,46 @@
+{
+  "skip": {
+    "time_aligned_log_mel_mae_db": 5.194,
+    "low_attack_f1_50ms": 0.9269,
+    "low_attack_count": 220,
+    "reference_low_attack_count": 218,
+    "two_second_level_correlation": 0.974,
+    "lufs_i": -13.2,
+    "true_peak_dbtp": -2.2,
+    "lra_lu": 7.3,
+    "sha256": "84068cd03175959dd0f3fa83474255e95362debfd13410596431a64f6d7ebea7"
+  },
+  "reprise": {
+    "time_aligned_log_mel_mae_db": 5.403,
+    "low_attack_f1_50ms": 0.3456,
+    "low_attack_count": 216,
+    "reference_low_attack_count": 218,
+    "two_second_level_correlation": 0.9788,
+    "lufs_i": -13.1,
+    "true_peak_dbtp": -2.8,
+    "lra_lu": 8.5,
+    "sha256": "4081855123c9649cbfecef7be9a76246152f77a37b3c2140030cf53dd71c0be7"
+  },
+  "recall": {
+    "time_aligned_log_mel_mae_db": 5.235,
+    "low_attack_f1_50ms": 0.9361,
+    "low_attack_count": 220,
+    "reference_low_attack_count": 218,
+    "two_second_level_correlation": 0.9751,
+    "lufs_i": -13.3,
+    "true_peak_dbtp": -2.7,
+    "lra_lu": 7.6,
+    "sha256": "fc3ed60e9849a8ac75827452846d996a56d5e9322522e88e3c78cf497e51d8a1"
+  },
+  "balance": {
+    "time_aligned_log_mel_mae_db": 5.128,
+    "low_attack_f1_50ms": 0.9294,
+    "low_attack_count": 221,
+    "reference_low_attack_count": 218,
+    "two_second_level_correlation": 0.9779,
+    "lufs_i": -13.6,
+    "true_peak_dbtp": -2.4,
+    "lra_lu": 7.4,
+    "sha256": "33461dacf818873755cd81d2b7c31c83406f288ebaedb59779c761447c86c921"
+  }
+}

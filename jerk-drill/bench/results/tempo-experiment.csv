@@ -1,0 +1,8 @@
+case_id,song,baseline_bpm,source_guided_bpm,baseline_stretch,source_guided_stretch,reference_phrase_s,baseline_abs_duration_error_s,source_guided_abs_duration_error_s,change_abs_duration_error_s
+db-1890ef317b,The Perfect Pair,148,146.66,1.0092,1.0,12.1099,0.863,0.982,0.119
+db-731eb26433,Thương Nhau Đến Thế,148,156.0,0.9091,0.9583,8.8458,4.127,3.462,-0.665
+db-6bbc63b179,Chúc Phúc Cho Em,148,156.0,0.8926,0.9408,7.5265,5.446,4.781,-0.665
+db-2b648888e9,Lo Người Ướt Áo,148,156.0,0.7842,0.8266,7.376,5.597,4.932,-0.665
+db-61abc16f7e,LAVIEM,148,145.07,1.0202,1.0,13.2354,0.262,0.0,-0.262
+db-1259d668a3,Silsila Ye Chahat Ka,148,140.27,1.0551,1.0,13.3452,0.372,0.343,-0.03
+db-6aee8c1604,"Có Công Mài ""Sắc""",148,134.0,1.4386,1.3025,13.0636,0.091,1.265,1.174

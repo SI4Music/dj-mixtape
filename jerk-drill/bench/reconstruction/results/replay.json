@@ -1,0 +1,11 @@
+{
+  "case_id": "db-6bbc63b179",
+  "rerender_decoded_pcm_identical": true,
+  "reconstruction_pcm_sha256": "ea103ccc68cf28cdc1089bffd82b8a55990fd80942522d9fc8cba1b17d17c7bf",
+  "source_stems": [
+    "vocals.wav",
+    "other.wav"
+  ],
+  "ffmpeg_source_reads": 2,
+  "target_audio_opened_during_rebuild": false
+}

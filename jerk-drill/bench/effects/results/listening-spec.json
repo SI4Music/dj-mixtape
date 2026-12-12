@@ -1,0 +1,229 @@
+{
+  "title": "Jerk drill • Voice and space",
+  "pairs": [
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 193,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "path": "authored/before.flac"
+        },
+        {
+          "label": "Backing revision",
+          "path": "shaped/authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 195,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Written answer",
+          "path": "authored/mix.flac"
+        },
+        {
+          "label": "Backing revision",
+          "path": "shaped/authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 234,
+      "seconds": 14,
+      "sides": [
+        {
+          "label": "Written answer",
+          "path": "authored/mix.flac"
+        },
+        {
+          "label": "Backing revision",
+          "path": "shaped/authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 266,
+      "seconds": 11.4,
+      "sides": [
+        {
+          "label": "Answer muted",
+          "path": "isolated/mix.flac"
+        },
+        {
+          "label": "Written answer",
+          "path": "authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 192.5,
+      "seconds": 17,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "path": "authored/before.flac"
+        },
+        {
+          "label": "Written answer",
+          "path": "authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 203,
+      "seconds": 16,
+      "sides": [
+        {
+          "label": "Answer muted",
+          "path": "isolated/mix.flac"
+        },
+        {
+          "label": "Written answer",
+          "path": "authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 155,
+      "seconds": 10,
+      "sides": [
+        {
+          "label": "First cue score",
+          "path": "first/mix.flac"
+        },
+        {
+          "label": "Revised score",
+          "path": "prints/db-6bbc63b179/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 248,
+      "seconds": 15,
+      "sides": [
+        {
+          "label": "Answer muted",
+          "path": "isolated/mix.flac"
+        },
+        {
+          "label": "Written answer",
+          "path": "authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 50,
+      "seconds": 8,
+      "sides": [
+        {
+          "label": "Synthesized sources",
+          "path": "synthetic/mix.flac"
+        },
+        {
+          "label": "AudioLDM sources",
+          "path": "authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 156,
+      "seconds": 8,
+      "sides": [
+        {
+          "label": "Synthesized sources",
+          "path": "synthetic/mix.flac"
+        },
+        {
+          "label": "AudioLDM sources",
+          "path": "authored/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Thương Nhau Đến Thế",
+      "artist": "Gia Huy",
+      "start": 69,
+      "seconds": 11,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "path": "prints/db-731eb26433/before.flac"
+        },
+        {
+          "label": "Revised score",
+          "path": "prints/db-731eb26433/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Vết Thương",
+      "artist": "Hoàng Khang",
+      "start": 139,
+      "seconds": 12,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "path": "prints/db-24c38e8e70/before.flac"
+        },
+        {
+          "label": "Revised score",
+          "path": "prints/db-24c38e8e70/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Lo Người Ướt Áo",
+      "artist": "Nguyễn Thạc Bảo Ngọc",
+      "start": 209,
+      "seconds": 12,
+      "sides": [
+        {
+          "label": "Earlier mix",
+          "path": "prints/db-2b648888e9/before.flac"
+        },
+        {
+          "label": "Revised score",
+          "path": "prints/db-2b648888e9/mix.flac"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 220,
+      "seconds": 10,
+      "sides": [
+        {
+          "label": "Written answer",
+          "path": "authored/mix.flac"
+        },
+        {
+          "label": "Written answer",
+          "path": "authored/mix.flac"
+        }
+      ]
+    }
+  ]
+}

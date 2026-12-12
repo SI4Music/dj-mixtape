@@ -1,0 +1,158 @@
+{
+  "model": "sixf0ur/D1D-Turbo",
+  "revision": "71192682bafdaaa249c76a622f1729abef2a7eea",
+  "model_sha256": "db325a3715a99185ebd4ad441706668a7b39851f80d45dd38383eab8dac432aa",
+  "checkpoint_url": "https://huggingface.co/sixf0ur/D1D-Turbo/resolve/71192682bafdaaa249c76a622f1729abef2a7eea/model.onnx",
+  "checkpoint_license": "CC BY-NC 4.0",
+  "model_credit": "sixf0ur",
+  "inference_provider": "CPUExecutionProvider",
+  "onnxruntime": "1.23.2",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "steps": 3,
+  "seed_engine": "NumPy PCG64",
+  "raw_rate": 32000,
+  "print_rate": 44100,
+  "print_peak_dbfs": -6,
+  "sample_format": "PCM24 mono WAV",
+  "raw": [
+    {
+      "class": "snare",
+      "seed": 6141,
+      "file": "raw/snare-6141.wav",
+      "energy_span_ms": 84.47,
+      "centroid_hz": 2869.39,
+      "sha256": "138b409a8d93599ccf76bdaa6a0775c1e126651befb12c29fc37140bdeffcb31"
+    },
+    {
+      "class": "snare",
+      "seed": 6142,
+      "file": "raw/snare-6142.wav",
+      "energy_span_ms": 54.69,
+      "centroid_hz": 366.32,
+      "sha256": "1d646a60e270677fd625bed55abe15e502e0eb33efbe9b234597cb1a719c1bcb"
+    },
+    {
+      "class": "snare",
+      "seed": 6143,
+      "file": "raw/snare-6143.wav",
+      "energy_span_ms": 28.0,
+      "centroid_hz": 1936.31,
+      "sha256": "700dd21c75b905e8a9da9a9a0c9b753f6e2d155eaa8bc62484c9e1a5feeb0ca8"
+    },
+    {
+      "class": "snare",
+      "seed": 6144,
+      "file": "raw/snare-6144.wav",
+      "energy_span_ms": 27.72,
+      "centroid_hz": 1534.79,
+      "sha256": "ba8bcd670ee3c3ec19194843cd1ab952f2dcfc17e8bb664b1449a18f16b2bc81"
+    },
+    {
+      "class": "snare",
+      "seed": 6145,
+      "file": "raw/snare-6145.wav",
+      "energy_span_ms": 53.44,
+      "centroid_hz": 1140.27,
+      "sha256": "5aa87e06c04fd55e9ba0b30e72d3c1dd4fede8ad9c9ea4e77f258344ad1cb2c4"
+    },
+    {
+      "class": "snare",
+      "seed": 6146,
+      "file": "raw/snare-6146.wav",
+      "energy_span_ms": 79.97,
+      "centroid_hz": 1223.57,
+      "sha256": "d2dd713d9195541f03febb4e5eb88171926d013065da62b52401a4a47fcda3ef"
+    },
+    {
+      "class": "hat",
+      "seed": 6141,
+      "file": "raw/hat-6141.wav",
+      "energy_span_ms": 16.78,
+      "centroid_hz": 7126.17,
+      "sha256": "f66db3537271c3e08a9de0ae029a47d50462a09c8cdd2ac0b5cb21932aa4b509"
+    },
+    {
+      "class": "hat",
+      "seed": 6142,
+      "file": "raw/hat-6142.wav",
+      "energy_span_ms": 22.25,
+      "centroid_hz": 10843.42,
+      "sha256": "6e6e87c4c8a017664929f60b567c7db11ed9a1c7c1038a29a7e34b21b60c2dee"
+    },
+    {
+      "class": "hat",
+      "seed": 6143,
+      "file": "raw/hat-6143.wav",
+      "energy_span_ms": 12.84,
+      "centroid_hz": 9693.81,
+      "sha256": "b84b7c4077a3104efc87aef5abb6a39b91612326fd02a2888ca3dcabeb2b4594"
+    },
+    {
+      "class": "hat",
+      "seed": 6144,
+      "file": "raw/hat-6144.wav",
+      "energy_span_ms": 17.44,
+      "centroid_hz": 8501.04,
+      "sha256": "5b85ebf62c3833194f978e2809062de241c3c6f37abb8f0860d56683f96e8398"
+    },
+    {
+      "class": "hat",
+      "seed": 6145,
+      "file": "raw/hat-6145.wav",
+      "energy_span_ms": 32.09,
+      "centroid_hz": 9121.54,
+      "sha256": "2f6fdd265f86ce5462a4c5b4e4470cdd76dcfe887179810e4156d207f1118ffe"
+    },
+    {
+      "class": "hat",
+      "seed": 6146,
+      "file": "raw/hat-6146.wav",
+      "energy_span_ms": 214.81,
+      "centroid_hz": 8081.37,
+      "sha256": "8ce088d81327493fcba2927e5fd758f56cd7ffaea815dad1d4119b4f1a2ad9e4"
+    }
+  ],
+  "gestures": [
+    {
+      "name": "rim-answer",
+      "file": "rim-answer.wav",
+      "source_file": "raw/snare-6143.wav",
+      "source_seed": 6143,
+      "source_class": "snare",
+      "operation": "Dry band-limited punctuation",
+      "frames": 6042,
+      "sha256": "e37a838940587a8d2a9c83bfc18819d634aad1d768e5aac455ed50fc997e260a"
+    },
+    {
+      "name": "glass-a4",
+      "file": "glass-a4.wav",
+      "source_file": "raw/snare-6141.wav",
+      "source_seed": 6141,
+      "source_class": "snare",
+      "operation": "Snare-excited A4 glass answer",
+      "frames": 12436,
+      "sha256": "307fbd2a7d1421e65aca20b93ae07eb629c80ae027faa30db107b04c0a947b39"
+    },
+    {
+      "name": "air-pickup",
+      "file": "air-pickup.wav",
+      "source_file": "raw/hat-6146.wav",
+      "source_seed": 6146,
+      "source_class": "hat",
+      "operation": "Reversed and stretched hat intake",
+      "frames": 13054,
+      "sha256": "124bfeeae057a6804fbebe79e39e06badc16a7aa11d364b7fcbc7e588a15d523"
+    },
+    {
+      "name": "shutter",
+      "file": "shutter.wav",
+      "source_file": "raw/hat-6143.wav",
+      "source_seed": 6143,
+      "source_class": "hat",
+      "operation": "Three articulations of a short high hat",
+      "frames": 5072,
+      "sha256": "fd8ad50efc89a1a2b5c5471eb1b2b1f82806c1fee6e6879057b2c848bc2ab7a9"
+    }
+  ]
+}

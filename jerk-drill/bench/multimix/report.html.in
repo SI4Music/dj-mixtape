@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One song, many mixes · Drill Bench</title>
+<style>
+:root{--ink:#17211f;--bg:#f7f6f0;--muted:#57655f;--teal:#076e5a;--signal:#aa3e26;--line:#d4d9ce;--mint:#e0f1e9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.54 system-ui,sans-serif}main,header,footer{width:min(1170px,92%);margin:auto}header,nav,.line,.between{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header,footer{padding:23px 0;border-bottom:1px solid var(--line)}header,.between{justify-content:space-between}.label,.kicker,th{font:600 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}.kicker{color:var(--teal)}.logo{display:inline-flex;align-items:center;gap:9px}.logo i{display:block;width:30px;height:22px;background:repeating-linear-gradient(90deg,var(--teal) 0 4px,transparent 4px 7px);clip-path:polygon(0 31%,20% 31%,20% 3%,43% 3%,43% 44%,69% 44%,69% 17%,100% 17%,100% 82%,69% 82%,69% 56%,43% 56%,43% 98%,20% 98%,20% 69%,0 69%)}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.03em;line-height:1.12}h1{font-size:clamp(37px,5.2vw,72px)}h2{font-size:clamp(28px,3vw,42px)}h3{font-size:19px;line-height:1.35}.hero{padding:38px 0 24px;display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:30px}.hero p,small,.note{color:var(--muted)}.hero p{max-width:640px;margin-top:12px}a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}button,select,input{color:var(--ink);font:inherit;background:white;border:1px solid #b5c3b9;border-radius:7px;padding:10px 12px;max-width:100%}button,select{cursor:pointer}button:hover,select:hover,input:hover{border-color:var(--teal)}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ca8a38;outline-offset:2px}button.active{background:var(--ink);border-color:var(--ink);color:white}nav{padding:4px 0 25px}nav button{border-radius:24px;padding:9px 17px;font-size:15px}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.summary div{border-left:1px solid var(--line);padding-left:14px;line-height:1.35}.summary b{display:block;font:44px/1.2 Georgia,serif;color:var(--teal)}small{font-size:13px;line-height:1.4}.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:20px;min-width:0}.filters{display:grid;grid-template-columns:1fr 1.2fr 1.8fr;gap:14px;margin-bottom:21px}.filters label,.pick label{min-width:0}.filters span,.pick span.label{display:block;margin-bottom:6px}select,input{width:100%;height:47px}.pick{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0 12px}.tag{color:var(--teal);background:var(--mint);padding:4px 8px;font-size:12px;letter-spacing:.015em;font-weight:650;border-radius:4px;white-space:nowrap;display:inline-block}.warn{background:#f8e8e0;color:#94361c}.neutral{background:#eef0ec;color:#42544b}.note{font-size:14px;margin:10px 0}.call{border-left:4px solid var(--teal);padding:15px 17px;background:#f2f7f3;border-radius:0 8px 8px 0;margin:14px 0}.call p{margin-top:5px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.side{border:1px solid var(--line);border-radius:8px;padding:15px;min-width:0}.side h3{overflow-wrap:anywhere;margin-bottom:4px}.numbers{display:flex;gap:15px 26px;flex-wrap:wrap;margin-top:12px}.numbers strong{display:block;font-size:clamp(19px,2vw,26px);font-weight:550;letter-spacing:-.02em}.scroller{width:100%;overflow-x:auto;margin-top:14px}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.4;font-variant-numeric:tabular-nums}th,td{padding:12px 10px;border-bottom:1px solid #e0e5dc;text-align:left;vertical-align:top}th{color:var(--muted);background:#f8f9f6}tbody tr:last-child td{border-bottom:0}td:first-child{min-width:176px}td small{display:block;margin-top:4px}td.num{text-align:right;white-space:nowrap}tr:hover{background:#f6f9f4}tr.highlight{background:#f0f8f5}td button,button.compact{font-size:14px;padding:6px 11px}details{margin:16px 0 0}summary{cursor:pointer;color:var(--teal);font-weight:600}.spaced{margin-top:18px}.bar{background:#e8ece5;width:106px;margin:5px 0 0 auto;border-radius:3px;height:5px}.bar i{display:block;height:100%;background:var(--teal);border-radius:3px}.len i{background:var(--signal)}#paper>article{max-width:885px;margin:0 auto;padding:clamp(17px,4vw,45px)}article p{margin:1em 0}article h1{font-size:40px}article h2{font-size:29px;margin-top:1.2em}article td{min-width:160px}#plot{margin-top:21px}.pairrow{display:grid;grid-template-columns:180px 1fr 66px;align-items:center;gap:15px;margin:11px 0;font-size:14px}.pct{position:relative;height:19px;background:linear-gradient(to right,#f2f4f0 49.7%,#79887c 49.7% 50.3%,#f2f4f0 50.3%)}.pct i{display:block;position:absolute;height:100%;opacity:.8;background:#729881}.pct b{display:block;position:absolute;top:-4px;background:var(--ink);width:3px;height:27px}.pct .agreement{background:#b47150}footer{border-top:1px solid var(--line);margin-top:29px;border-bottom:none;font-size:14px;color:var(--muted)}[hidden]{display:none!important}@media(max-width:810px){.hero{grid-template-columns:1fr;gap:17px;padding:22px 0}.summary b{font-size:33px}.panel{padding:15px}.filters{grid-template-columns:1fr 1fr;gap:10px}.filters label:last-child{grid-column:1/-1}nav{gap:7px}nav button{font-size:14px;padding:8px 12px}.side{padding:12px}.numbers{gap:10px}.pairrow{grid-template-columns:95px 1fr 47px;gap:8px}.summary div{padding-left:9px}}@media(max-width:540px){.duo,.pick{grid-template-columns:1fr;gap:10px}header{padding:15px 0}.pick label{display:flex;align-items:center;gap:12px}.pick span.label{margin:0}.pick select{min-width:0}.numbers{justify-content:space-between}.summary{gap:8px}.note{font-size:13px}.hero p{font-size:15px}select{font-size:15px}article h1{font-size:33px}}@media print{header,nav,.filters,button,select{display:none}.panel{border:none}.scroller{overflow:visible}body{background:white}}
+</style>
+</head>
+<body>
+<header><div class="logo label"><i></i> Drill Bench &nbsp; / &nbsp; Multi-mix study</div><small>Snapshot · 12 December 2026</small></header>
+<main>
+<div class="hero"><div><h1>One song, many mixes</h1><p>Explore what changes across drill versions of the same work. Compare reach and public response, then check what the audio and independent listener data can establish.</p></div><div id="overview" class="summary"></div></div>
+<nav aria-label="Sections"><button class="active" data-go="explore">Compare</button><button data-go="registry">Coverage</button><button data-go="validation">Audio &amp; listeners</button><button data-go="paper">Research notes</button></nav>
+<section id="explore">
+<div class="filters">
+<label><span class="label">Find a song</span><input type="search" id="search" placeholder="Song or artist"></label>
+<label><span class="label">Evidence</span><select id="mode"><option value="all">All 131 works</option><option value="v">V-pop</option><option value="rate">Usable counts</option><option value="match">Matched pairs</option><option value="audio">Multiple audio editions</option><option value="repost">Repost controls</option></select></label>
+<label><span class="label">Work</span><select id="song"></select></label></div>
+<div id="songview"></div></section>
+<section id="registry" hidden><div class="panel"><h2>Which claims survive the filters?</h2><p class="note">The original catalogue favours successful releases. Index ranking, collection depth and missing observations further limit generalization.</p><div id="flow"></div></div><div class="panel"><h3>Work registry</h3><p class="note">Each row represents one source composition. Open any work to inspect the underlying records.</p><div id="allworks"></div></div></section>
+<section id="validation" hidden><div class="panel"><div class="kicker">Independent listener ratings · MED</div><h2>Can meters predict the preferred mix?</h2><p class="note">Each song carries equal weight. The vertical marker is the estimate. The band shows the 95% artist resampling interval on a 0–100% scale with a line at 50%.</p><div id="plot"></div><div class="call">The seven-feature interval crosses 50%. Other listeners' votes provide an agreement reference. Neither result measures jerk drill preference on YouTube.</div><details><summary>Show the 20 songs</summary><div id="humanrows"></div></details></div>
+<div class="panel"><div class="kicker">V-pop recordings · NhacCuaTui</div><h2>Which original does the music match?</h2><div id="retrieval"></div></div></section>
+<section id="paper" hidden><article class="panel">@@RESEARCH@@</article></section>
+</main>
+<footer>Counts from <a href="https://returnyoutubedislike.com/" target="_blank" rel="noreferrer">Return YouTube Dislike</a> · Video metadata from Yahoo! JAPAN video search and the original Drill Bench catalogue. Public links open the source service. The explorer contains no recordings, tracking or live calls.</footer>
+<script id="dataset" type="application/json">@@JSON@@</script>
+<script>
+'use strict'
+const d=JSON.parse(document.getElementById('dataset').textContent),$=id=>document.getElementById(id),S=d.stats
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const int=x=>x!==''&&x!=null?Number(x).toLocaleString('en-US'):'—',fmt=(x,p=2)=>x!==''&&x!=null?Number(x).toFixed(p):'—',pct=x=>fmt(100*x,1)+'%'
+const link=(href,title)=>/^https:\/\//.test(href)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(href)+'">'+esc(title)+' <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11L10 2M2 2h8v8" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a>':esc(title)
+const group=(key,id)=>d[key].filter(x=>x.case_id===id), works=new Map(d.coverage.map(w=>[w.case_id,w]))
+const table=(h,rows)=>'<div class="scroller"><table><thead><tr>'+h.map(t=>'<th scope="col">'+esc(t)+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table></div>'
+const row=(cols,hi=false)=>'<tr'+(hi?' class="highlight"':'')+'>'+cols.map(t=>'<td>'+t+'</td>').join('')+'</tr>'
+const chip=(s,type='')=>'<span class="tag '+type+'">'+esc(s)+'</span>',jump=id=>'<button data-open="'+esc(id)+'">'+esc(works.get(id).song)+'</button>'
+const name=v=>(v.credit||v.channel||v.video)+(v.style?' · '+v.style:'')
+const tag=v=>v.basis==='channel'?'Channel clue':v.basis==='unresolved'?'Unresolved':v.primary==='True'?'Credit or edition':'Possible repeat'
+const localDate=s=>s?esc(s):'Day unknown',duration=s=>s?Math.floor(s/60)+'m '+String(Math.floor(s%60)).padStart(2,'0')+'s':'—'
+const score=(v,m,rate)=>'<div style="text-align:right">'+(rate?fmt(v):int(v))+(v?'<div class="bar '+(rate?'':'len')+'"><i style="width:'+Math.max(1,100*Number(v)/m)+'%"></i></div>':'')+'</div>'
+const summary=(n,l)=>'<div><b>'+esc(n)+'</b><small>'+esc(l)+'</small></div>'
+$('overview').innerHTML=summary(S.works,'source works')+summary(S.coverage.count_ready,'with usable counts')+summary(S.comparisons.matched.works,'with matched pairs')
+const section=id=>{for(const b of document.querySelectorAll('nav button')){const on=id===b.dataset.go;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on);$(b.dataset.go).hidden=!on}}
+function render(id){
+ const w=works.get(id)
+ if(!w){$('songview').innerHTML='<div class="panel">No work meets both filters. Try another search or evidence level.</div>';return}
+ const videos=group('uploads',id),pairs=group('pairs',id),repeats=group('reposts',id),files=group('editions',id)
+ const sort=v=>v.basis==='unresolved'?3:v.basis==='channel'?2:v.primary==='True'?0:1
+ videos.sort((a,b)=>sort(a)-sort(b)||name(a).localeCompare(name(b)))
+ const choices=videos.map(v=>'<option value="'+v.video+'">'+esc(name(v)+' · '+v.channel+' · '+v.video)+'</option>').join('')
+ const primary=pairs.filter(p=>p.matched==='True').sort((a,b)=>(b.same_channel_name==='True')-(a.same_channel_name==='True'))
+ const alts=repeats.filter(p=>p.matched==='True')
+ const start=primary[0]||alts[0]||pairs.find(p=>p.explicit==='True'&&p.ordering)||pairs[0]||repeats[0]
+ const maxView=Math.max(1,...videos.map(v=>+v.views)),maxRate=Math.max(1,...videos.map(v=>+v.per_1k))
+ const rows=videos.map(v=>row([link(v.url,name(v))+'<small>'+esc(v.channel)+'</small>',chip(tag(v),v.primary==='True'&&v.basis!=='channel'?'':'neutral')+'<small>'+esc(v.basis)+'</small>',localDate(v.date)+'<small>'+duration(v.seconds)+'</small>',score(v.views,maxView,false),int(v.likes),score(v.per_1k,maxRate,true)]))
+ $('songview').innerHTML='<div class="panel"><div class="between"><div><div class="kicker">'+esc(w.primary_artist)+' · '+esc(w.source_genre)+'</div><h2>'+esc(w.song)+'</h2></div>'+link(w.original_url,'Original')+'</div>'+
+ '<p class="note">'+videos.length+' posts · '+w.explicit_groups+' credit or edition groups · '+primary.length+' matched pairs · '+alts.length+' matched repost controls</p>'+
+ (videos.length>=2?'<div class="pick">'+['A','B'].map(i=>'<label><span class="label">'+i+'</span><select id="'+i+'">'+choices+'</select></label>').join('')+'</div><div id="ab" aria-live="polite"></div>':'<div class="call">No two retained videos for comparison. '+link(w.drill_url,'Catalogue remix')+'</div>')+
+ '</div>'+(videos.length?'<div class="panel"><div class="between"><h3>All retained posts</h3>'+chip('Public response only','neutral')+'</div><p class="note">Usable counts require positive views and likes. Bars use separate scales within the song. A dash means unavailable. Counts via '+link('https://returnyoutubedislike.com/','Return YouTube Dislike')+'.</p>'+table(['Version · YouTube','Evidence','Indexed day','Views','Likes','Likes / 1k'],rows)+
+ '<details><summary>Inspect titles and credit evidence</summary>'+videos.map(v=>'<p class="note">'+link(v.url,v.title)+' · '+esc(v.artist_evidence)+' · '+esc(v.notes||v.basis)+'</p>').join('')+'</details></div>':'')+
+ (files.length?'<div class="panel"><h3>Other editions measured on audio</h3><p class="note">Full NhacCuaTui recordings. No YouTube identity link was assumed. Beat estimates can switch between half and double time. Relative energy in a band includes all instruments.</p>'+table(['Source recording','Beat estimate','LUFS-I','LRA · LU','30–120 Hz · dB','1.5–4.5 kHz · dB','Source rank'],files.map(v=>row([link(v.page,v.title)+'<small>'+esc(v.artist)+'</small>',fmt(v.beat_bpm,1),fmt(v.lufs_i,1),fmt(v.lra_lu,1),fmt(v.low_db,1),fmt(v.presence_db,1),esc(d.retrieval.find(r=>r.edition===v.edition)?.rank||'—')])) )+'</div>':'')
+ if(videos.length<2)return
+ $('A').value=start?.a||videos[0].video;$('B').value=start?.b||videos[1].video
+ function update(){
+  const a=videos.find(v=>v.video===$('A').value),b=videos.find(v=>v.video===$('B').value)
+  const p=[...pairs,...repeats].find(p=>[p.a,p.b].includes(a.video)&&[p.a,p.b].includes(b.video))
+  const same=a.video===b.video,control=p?.kind==='possible repost'
+  let status=same?'Same post':control?'Possible repost':!p?'Unresolved comparison':p.matched==='True'?'Matched posts':'Exploratory only'
+  const summary=same?'Pick a different video for B.':!p?'Credit or edition still needs verification. Only primary uploads enter comparisons across groups.':(p.matched==='True'?(control?'Similar credit and duration. Audio identity is unconfirmed.':'The pair meets the public-response screen. ')+(p.same_channel_name==='True'?' Same displayed channel.':' Different channels.'):'Excluded by '+esc(p.exclusions)+'.')
+  const direction=!same&&a.per_1k&&b.per_1k?'Upload B has '+fmt(b.views/a.views)+'× the reported views and '+fmt(b.per_1k/a.per_1k)+'× the likes per thousand views of A.':''
+  const side=v=>'<div class="side"><h3>'+link(v.url,name(v))+'</h3><small>'+esc(v.channel)+' · '+localDate(v.date)+' · '+duration(v.seconds)+'</small><div class="numbers">'+[[int(v.views),'views'],[int(v.likes),'likes'],[fmt(v.per_1k),'likes / 1k']].map(([n,s])=>'<div><strong>'+n+'</strong><small>'+s+'</small></div>').join('')+'</div></div>'
+  $('ab').innerHTML='<div class="duo">'+side(a)+side(b)+'</div><div class="call">'+chip(status,status==='Matched posts'?'':'warn')+' '+summary+'<p>'+direction+'</p></div><p class="note">The counts cannot tell us which arrangement listeners would choose blind. Source takes remain unverified. YouTube links open separately without level matching.</p>'
+ }
+ $('A').onchange=update;$('B').onchange=update;update()
+}
+const fold=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d')
+function filter(wanted){
+ const t=fold($('search').value.trim()),mode=$('mode').value
+ const rows=d.coverage.filter(w=>fold(w.song+' '+w.primary_artist).includes(t)&&({all:true,v:w.source_genre==='V-pop',rate:+w.count_ready>1,match:+w.matched_pairs>0,audio:+w.audio_editions>1,repost:group('reposts',w.case_id).some(p=>p.matched==='True')})[mode])
+ const priority=w=>+w.matched_channel_pairs?0:+w.matched_pairs?1:w.source_genre==='V-pop'?2:3
+ rows.sort((a,b)=>priority(a)-priority(b)||a.song.localeCompare(b.song))
+ $('song').innerHTML=rows.map(w=>'<option value="'+w.case_id+'">'+esc(w.song+' · '+w.primary_artist)+'</option>').join('')
+ if(wanted&&rows.some(w=>w.case_id===wanted))$('song').value=wanted
+ render($('song').value)
+}
+$('mode').onchange=()=>filter();$('search').oninput=()=>filter();$('song').onchange=()=>render($('song').value)
+document.addEventListener('click',e=>{let el=e.target.closest('button');if(!el)return;if(el.dataset.go)section(el.dataset.go);if(el.dataset.open){section('explore');$('search').value='';$('mode').value='all';filter(el.dataset.open);window.scrollTo(0,0)}})
+$('flow').innerHTML=table(['Condition','Works','Interpretation'],[[S.works,'Catalogue anchors'],[S.coverage.selected_hits,'Two title candidates before identity review, including title collisions'],[S.coverage.artist_or_review,'Two retained video posts with an artist clue or a metadata review'],[S.coverage.groups,'Two provisional groups including channel clues'],[S.coverage.explicit_groups,'Two credits or release editions beyond channel clues'],[S.coverage.count_ready,'Two such groups with usable views and likes'],[S.comparisons.matched.works,'At least one matched pair'],[S.comparisons.matched_channel.works,'A matched pair with the same displayed channel name']].map(([n,l],i)=>row([String(i+1),n,l])))+
+ '<p class="note">Matching requires explicit credit or edition evidence, consistent style, at least 1,000 views each, known dates, both at least 28 days old, at most 30 days apart, age ratio ≤1.5 and duration ratio ≤1.30. These pilot thresholds do not eliminate differences in exposure.</p>'
+$('allworks').innerHTML=table(['Work','Artist','Video posts','Credits / editions','Usable rates','Matched pairs','Audio files'],d.coverage.map(w=>row([jump(w.case_id),esc(w.primary_artist),w.artist_or_review,w.explicit_groups,w.count_ready,w.matched_pairs,w.audio_editions])))
+const methods={identical:'Equal scores',louder:'Louder',more_mid:'More mid energy',more_dynamics:'More dynamics',linear:'Seven features',other_raters:'Other listeners'}
+$('plot').innerHTML=Object.entries(methods).map(([k,title])=>{const m=d.med.results[k],[lo,hi]=m.artist_resample_95;return '<div class="pairrow"><div>'+title+'</div><div class="pct" title="'+pct(lo)+' to '+pct(hi)+'"><i class="'+(k==='other_raters'?'agreement':'')+'" style="left:'+100*lo+'%;width:'+100*(hi-lo)+'%"></i><b style="left:'+100*m.accuracy+'%"></b></div><div>'+pct(m.accuracy)+'</div></div>'}).join('')
+$('humanrows').innerHTML=table(['Song ID','Derived choices','Seven features','Other raters'],d['med-song'].map(r=>row([esc(r.song_id),int(r.pair_decisions),pct(r.linear),pct(r.other_raters)])))
+$('retrieval').innerHTML='<p class="note">13 of 15 queries retrieved the expected work from eight originals. Scores are similarities. A correct match cannot verify the vocal take. Highlighted rows missed the expected source.</p>'+table(['Query work','Edition','True rank','Top result','True score','Best distractor'],d.retrieval.map(r=>row([jump(r.case_id),esc(r.edition),r.rank,esc(works.get(r.top_work).song),fmt(r.score,3),fmt(r.best_wrong,3)],r.rank!=='1')))
+filter('db-731eb26433')
+</script>
+</body>
+</html>

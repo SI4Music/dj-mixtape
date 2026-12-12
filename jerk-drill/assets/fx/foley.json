@@ -1,0 +1,15 @@
+{
+  "engine": "audioldm",
+  "steps": 24,
+  "duration": 3.0,
+  "guidance": 3.0,
+  "negative": "speech, talking, people, singing, music, melody, harsh distortion, crowd",
+  "sounds": [
+    {"id":"latch","role":"tick","seed":2471,"prompt":"A single crisp close up click of a small mechanical camera shutter in a quiet room. Dry sound effect."},
+    {"id":"coins","role":"tick","seed":2472,"prompt":"A few tiny metal coins drop and rattle briefly on a wooden desk. Close microphone, clear transients."},
+    {"id":"match","role":"air","seed":2473,"prompt":"A matchstick is struck once, making a short bright scratch followed by the soft hiss of a flame. Studio recording."},
+    {"id":"cloth","role":"air","seed":2474,"prompt":"Soft silk fabric swishing rapidly past a microphone in a quiet studio. A single gentle whoosh."},
+    {"id":"porcelain","role":"ring","seed":2475,"prompt":"A thin porcelain cup gently tapped by a small metal spoon. A clear short high ringing sound in a quiet room."},
+    {"id":"chime","role":"ring","seed":2476,"prompt":"A delicate glass wind chime rings softly, one note decaying slowly into silence. Clean close microphone."}
+  ]
+}

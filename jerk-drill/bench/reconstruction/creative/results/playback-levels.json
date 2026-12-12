@@ -1,0 +1,222 @@
+{
+  "return": {
+    "spread_lu": 0.02,
+    "meters": {
+      "release": {
+        "lufs_i": -17.04,
+        "true_peak_dbtp": -5.91,
+        "lra_lu": 6.2
+      },
+      "previous": {
+        "lufs_i": -17.03,
+        "true_peak_dbtp": -1.8,
+        "lra_lu": 6.6
+      },
+      "score": {
+        "lufs_i": -17.03,
+        "true_peak_dbtp": -2.9,
+        "lra_lu": 5.3
+      },
+      "glass": {
+        "lufs_i": -17.04,
+        "true_peak_dbtp": -2.89,
+        "lra_lu": 5.7
+      },
+      "space": {
+        "lufs_i": -17.04,
+        "true_peak_dbtp": -2.9,
+        "lra_lu": 6.3
+      },
+      "straight": {
+        "lufs_i": -17.04,
+        "true_peak_dbtp": -2.98,
+        "lra_lu": 5.8
+      },
+      "reed": {
+        "lufs_i": -17.02,
+        "true_peak_dbtp": -2.9,
+        "lra_lu": 6.0
+      }
+    }
+  },
+  "line": {
+    "spread_lu": 0.01,
+    "meters": {
+      "release": {
+        "lufs_i": -18.84,
+        "true_peak_dbtp": -6.05,
+        "lra_lu": 5.0
+      },
+      "previous": {
+        "lufs_i": -18.84,
+        "true_peak_dbtp": -2.37,
+        "lra_lu": 6.1
+      },
+      "score": {
+        "lufs_i": -18.83,
+        "true_peak_dbtp": -2.54,
+        "lra_lu": 4.7
+      },
+      "glass": {
+        "lufs_i": -18.83,
+        "true_peak_dbtp": -2.79,
+        "lra_lu": 5.2
+      },
+      "space": {
+        "lufs_i": -18.83,
+        "true_peak_dbtp": -2.27,
+        "lra_lu": 5.8
+      },
+      "straight": {
+        "lufs_i": -18.83,
+        "true_peak_dbtp": -2.79,
+        "lra_lu": 5.4
+      },
+      "reed": {
+        "lufs_i": -18.84,
+        "true_peak_dbtp": -2.39,
+        "lra_lu": 5.5
+      }
+    }
+  },
+  "bow": {
+    "spread_lu": 0.03,
+    "meters": {
+      "release": {
+        "lufs_i": -21.44,
+        "true_peak_dbtp": -7.05,
+        "lra_lu": 7.7
+      },
+      "previous": {
+        "lufs_i": -21.42,
+        "true_peak_dbtp": -1.97,
+        "lra_lu": 7.1
+      },
+      "score": {
+        "lufs_i": -21.45,
+        "true_peak_dbtp": -1.92,
+        "lra_lu": 7.7
+      },
+      "glass": {
+        "lufs_i": -21.44,
+        "true_peak_dbtp": -1.92,
+        "lra_lu": 7.7
+      },
+      "space": {
+        "lufs_i": -21.45,
+        "true_peak_dbtp": -1.92,
+        "lra_lu": 7.7
+      },
+      "straight": {
+        "lufs_i": -21.44,
+        "true_peak_dbtp": -1.92,
+        "lra_lu": 7.7
+      }
+    }
+  },
+  "colour": {
+    "spread_lu": 0.01,
+    "meters": {
+      "release": {
+        "lufs_i": -18.18,
+        "true_peak_dbtp": -8.54,
+        "lra_lu": 1.8
+      },
+      "previous": {
+        "lufs_i": -18.18,
+        "true_peak_dbtp": -1.82,
+        "lra_lu": 1.9
+      },
+      "score": {
+        "lufs_i": -18.17,
+        "true_peak_dbtp": -3.56,
+        "lra_lu": 1.7
+      },
+      "glass": {
+        "lufs_i": -18.17,
+        "true_peak_dbtp": -3.55,
+        "lra_lu": 1.6
+      },
+      "space": {
+        "lufs_i": -18.17,
+        "true_peak_dbtp": -3.56,
+        "lra_lu": 1.7
+      },
+      "straight": {
+        "lufs_i": -18.17,
+        "true_peak_dbtp": -3.55,
+        "lra_lu": 1.7
+      }
+    }
+  },
+  "ending": {
+    "spread_lu": 0.0,
+    "meters": {
+      "release": {
+        "lufs_i": -19.27,
+        "true_peak_dbtp": -7.62,
+        "lra_lu": 5.6
+      },
+      "previous": {
+        "lufs_i": -19.27,
+        "true_peak_dbtp": -2.14,
+        "lra_lu": 6.5
+      },
+      "score": {
+        "lufs_i": -19.27,
+        "true_peak_dbtp": -1.88,
+        "lra_lu": 6.1
+      },
+      "glass": {
+        "lufs_i": -19.27,
+        "true_peak_dbtp": -1.87,
+        "lra_lu": 6.2
+      },
+      "space": {
+        "lufs_i": -19.27,
+        "true_peak_dbtp": -1.88,
+        "lra_lu": 6.1
+      },
+      "straight": {
+        "lufs_i": -19.27,
+        "true_peak_dbtp": -1.95,
+        "lra_lu": 6.2
+      }
+    }
+  },
+  "full": {
+    "spread_lu": 0.02,
+    "meters": {
+      "release": {
+        "lufs_i": -20.47,
+        "true_peak_dbtp": -7.57,
+        "lra_lu": 7.4
+      },
+      "previous": {
+        "lufs_i": -20.49,
+        "true_peak_dbtp": -2.0,
+        "lra_lu": 8.4
+      },
+      "score": {
+        "lufs_i": -20.48,
+        "true_peak_dbtp": -2.42,
+        "lra_lu": 8.4
+      },
+      "glass": {
+        "lufs_i": -20.48,
+        "true_peak_dbtp": -2.47,
+        "lra_lu": 8.4
+      },
+      "space": {
+        "lufs_i": -20.47,
+        "true_peak_dbtp": -2.42,
+        "lra_lu": 8.4
+      },
+      "reed": {
+        "lufs_i": -20.47,
+        "true_peak_dbtp": -2.28,
+        "lra_lu": 8.4
+      }
+    }
+  }
+}

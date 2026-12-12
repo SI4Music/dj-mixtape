@@ -1,0 +1,421 @@
+{
+  "title": "Drill Bench · Producer review",
+  "pairs": [
+    {
+      "id": "p0",
+      "artist": "Gia Huy",
+      "song": "Thương Nhau Đến Thế",
+      "start": 17,
+      "seconds": 18,
+      "sides": [
+        {
+          "label": "Balance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -7.43,
+          "lra_lu": 2.1,
+          "sha256": "279c3188688c19b50526932411bdcedf7a40a4cd5049fff4a18ed1717cd2444c"
+        },
+        {
+          "label": "Published drill mix",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.9,
+          "lra_lu": 2.0,
+          "sha256": "9a091d84fcaed92f10613d1d6768724eee3cb1c4adfee5df6c199cb61e3f4382"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p1",
+      "artist": "Gia Huy",
+      "song": "Thương Nhau Đến Thế",
+      "start": 102,
+      "seconds": 18,
+      "sides": [
+        {
+          "label": "Balance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.48,
+          "lra_lu": 6.9,
+          "sha256": "59683e58c3854fcf60f990a2ec3af3e2866aae1b82655d7078fdb07a8ab63f56"
+        },
+        {
+          "label": "Skip · previous version",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.24,
+          "lra_lu": 6.5,
+          "sha256": "7ebf84fd244c0581397e33303c54f8541eff27c16d77115abaaf21fb06a5f3ab"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p2",
+      "artist": "Gia Huy",
+      "song": "Thương Nhau Đến Thế",
+      "start": 169,
+      "seconds": 18,
+      "sides": [
+        {
+          "label": "Balance",
+          "lufs_i": -18.0,
+          "true_peak_dbtp": -6.75,
+          "lra_lu": 3.4,
+          "sha256": "45e0846f916780c9c31c90bb4903df2b4b7134e9948be063cb8054571151f9d9"
+        },
+        {
+          "label": "Published drill mix",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -6.6,
+          "lra_lu": 5.0,
+          "sha256": "847079c8ba74998f5c8d0eadabb8708cc5820dc42cf9d74a3b47eb41c49e88c0"
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p3",
+      "artist": "Gia Huy",
+      "song": "Thương Nhau Đến Thế",
+      "start": 47,
+      "seconds": 18,
+      "sides": [
+        {
+          "label": "Balance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.03,
+          "lra_lu": 1.1,
+          "sha256": "80b354adad95ae165f9a64b9df7f9695b6b947592e02b458683a2d535c6fb479"
+        },
+        {
+          "label": "Balance",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.03,
+          "lra_lu": 1.1,
+          "sha256": "80b354adad95ae165f9a64b9df7f9695b6b947592e02b458683a2d535c6fb479"
+        }
+      ],
+      "identity": true,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p4",
+      "artist": "Minh Vương M4U",
+      "song": "Chúc Phúc Cho Em",
+      "start": 197.32,
+      "seconds": 11.560000000000002,
+      "sides": [
+        {
+          "label": "Phrase edit · swing / punch",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.33,
+          "lra_lu": 1.0,
+          "sha256": "3056e2d2a93a2d16031fac51ff47618a92f1ed0e5a5090d897ff38eb0ee740b3",
+          "stats": {
+            "offbeat": 0.86207,
+            "coverage": 0.50948,
+            "vocal_overlap": 0.90667,
+            "snare_mask": -15.67446,
+            "low_loss": 0.0,
+            "motion": 0.35351,
+            "crest_db": 10.80796,
+            "mono_loss": 0.44897
+          }
+        },
+        {
+          "label": "Fixed priorities · swing / punch",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.1,
+          "lra_lu": 0.9,
+          "sha256": "e9bd17dba8a25ccbc6288003079f00542efb5fb2dcbf9d8fc13608016b16341b",
+          "stats": {
+            "offbeat": 0.77419,
+            "coverage": 0.48599,
+            "vocal_overlap": 0.85927,
+            "snare_mask": -15.30067,
+            "low_loss": 0.0,
+            "motion": 0.43087,
+            "crest_db": 11.08708,
+            "mono_loss": 0.48576
+          }
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p5",
+      "artist": "Nguyễn Thạc Bảo Ngọc",
+      "song": "Lo Người Ướt Áo",
+      "start": 181.92,
+      "seconds": 10.219999999999999,
+      "sides": [
+        {
+          "label": "Phrase edit · swing / punch",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.16,
+          "lra_lu": 0.3,
+          "sha256": "eab9b2a5b78e28c7c8c15dd37794e4b2f77cc31cadb8d06d6b3b0c270a8665ed",
+          "stats": {
+            "offbeat": 0.75,
+            "coverage": 0.52809,
+            "vocal_overlap": 0.82382,
+            "snare_mask": -15.2153,
+            "low_loss": 0.02156,
+            "motion": 0.42235,
+            "crest_db": 10.47552,
+            "mono_loss": 0.67217
+          }
+        },
+        {
+          "label": "Fixed priorities · swing / punch",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.7,
+          "lra_lu": 0.7,
+          "sha256": "de9eb8c024304707a8e65d2cd22ba4aa91c5a30bfb0f5410081a5ddb042444d9",
+          "stats": {
+            "offbeat": 0.76667,
+            "coverage": 0.47118,
+            "vocal_overlap": 0.84994,
+            "snare_mask": -15.03553,
+            "low_loss": 0.0,
+            "motion": 0.45905,
+            "crest_db": 10.84863,
+            "mono_loss": 0.74823
+          }
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p6",
+      "artist": "TINH HÀ",
+      "song": "LAVIEM",
+      "start": 226.76,
+      "seconds": 13.240000000000009,
+      "sides": [
+        {
+          "label": "Phrase edit · cut / punch",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.26,
+          "lra_lu": 0.8,
+          "sha256": "a9e5c3490dd805c598a31f9c401d6203747edc35b64ae03b22775dbe9822d5f9",
+          "stats": {
+            "offbeat": 0.72,
+            "coverage": 0.40633,
+            "vocal_overlap": 0.7072,
+            "snare_mask": -16.35209,
+            "low_loss": 0.0,
+            "motion": 0.3844,
+            "crest_db": 10.61897,
+            "mono_loss": 1.04525
+          }
+        },
+        {
+          "label": "Fixed priorities · cut / late",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -9.15,
+          "lra_lu": 1.1,
+          "sha256": "249cdd78eecac3edfec5fec9ce972ca309913f476e726fb8f28d6172947bc2f1",
+          "stats": {
+            "offbeat": 0.73077,
+            "coverage": 0.43859,
+            "vocal_overlap": 0.66111,
+            "snare_mask": -16.35857,
+            "low_loss": 0.0,
+            "motion": 0.34583,
+            "crest_db": 10.76498,
+            "mono_loss": 1.09128
+          }
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    },
+    {
+      "id": "p7",
+      "artist": "Gia Huy",
+      "song": "Thương Nhau Đến Thế",
+      "start": 274.42,
+      "seconds": 11.699999999999989,
+      "sides": [
+        {
+          "label": "Phrase edit · cut / slide",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.18,
+          "lra_lu": 0.9,
+          "sha256": "076a5f35bc7983b945531d170aaf27f263faca283ec631a3a9325b86b2eef301",
+          "stats": {
+            "offbeat": 0.74074,
+            "coverage": 0.60894,
+            "vocal_overlap": 0.89756,
+            "snare_mask": -16.23304,
+            "low_loss": 0.0,
+            "motion": 0.28253,
+            "crest_db": 10.25659,
+            "mono_loss": 0.53089
+          }
+        },
+        {
+          "label": "Fixed priorities · swing / punch",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.2,
+          "lra_lu": 0.9,
+          "sha256": "ec00b093b703f8a3a14cec5ec680a8faf31e1c6521014949711937ac44e0f8fd",
+          "stats": {
+            "offbeat": 0.76667,
+            "coverage": 0.47881,
+            "vocal_overlap": 0.91561,
+            "snare_mask": -16.06813,
+            "low_loss": 0.0,
+            "motion": 0.43623,
+            "crest_db": 10.6165,
+            "mono_loss": 0.58582
+          }
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p8",
+      "artist": "beabadoobee",
+      "song": "The Perfect Pair",
+      "start": 103.92,
+      "seconds": 13.139591836734693,
+      "sides": [
+        {
+          "label": "Phrase edit · drag / late",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.33,
+          "lra_lu": 1.7,
+          "sha256": "4bf939746c30a4f78be771d352117e2dca48a728c45380690b32ce4e5d8a2ea2",
+          "stats": {
+            "offbeat": 0.75862,
+            "coverage": 0.49901,
+            "vocal_overlap": 0.88301,
+            "snare_mask": -14.89497,
+            "low_loss": 0.00255,
+            "motion": 0.40973,
+            "crest_db": 11.16602,
+            "mono_loss": 0.40909
+          }
+        },
+        {
+          "label": "Fixed priorities · cut / late",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.24,
+          "lra_lu": 1.7,
+          "sha256": "59c03f075e4d680d50049f34d6d2af7687f9f56442e8d3dc540423f9fe0fd90a",
+          "stats": {
+            "offbeat": 0.73077,
+            "coverage": 0.50563,
+            "vocal_overlap": 0.79023,
+            "snare_mask": -14.85112,
+            "low_loss": 0.0106,
+            "motion": 0.35455,
+            "crest_db": 11.54109,
+            "mono_loss": 0.45202
+          }
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p9",
+      "artist": "Lata Mangeshkar",
+      "song": "Zeehale Muskin",
+      "start": 405.6,
+      "seconds": 14.039999999999964,
+      "sides": [
+        {
+          "label": "Phrase edit · swing / tie",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.21,
+          "lra_lu": 0.5,
+          "sha256": "bc76bb2c80dcbd08dc41f9225b551e5105db80b18f0058524711feb51245234d",
+          "stats": {
+            "offbeat": 0.75862,
+            "coverage": 0.73555,
+            "vocal_overlap": 0.92871,
+            "snare_mask": -16.12032,
+            "low_loss": 0.0,
+            "motion": 0.23925,
+            "crest_db": 11.21681,
+            "mono_loss": 0.08687
+          }
+        },
+        {
+          "label": "Fixed priorities · swing / punch",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -8.24,
+          "lra_lu": 0.6,
+          "sha256": "06c5265fc9082093635206a5519cc1b1146b959462a011ab653acdf5ed08ed83",
+          "stats": {
+            "offbeat": 0.76667,
+            "coverage": 0.48877,
+            "vocal_overlap": 0.92092,
+            "snare_mask": -16.15918,
+            "low_loss": 0.0,
+            "motion": 0.43377,
+            "crest_db": 11.72563,
+            "mono_loss": 0.10598
+          }
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.0
+    },
+    {
+      "id": "p10",
+      "artist": "Coldplay",
+      "song": "Viva La Vida",
+      "start": 195.28,
+      "seconds": 13.919999999999987,
+      "sides": [
+        {
+          "label": "Phrase edit · drag / late",
+          "lufs_i": -18.02,
+          "true_peak_dbtp": -9.74,
+          "lra_lu": 0.6,
+          "sha256": "b78efacad73b9a34ff4cbf81be8565bb0dc968bd6135e11f19ee45f0c82609bc",
+          "stats": {
+            "offbeat": 0.76667,
+            "coverage": 0.50903,
+            "vocal_overlap": 0.82652,
+            "snare_mask": -17.22874,
+            "low_loss": 0.0,
+            "motion": 0.39184,
+            "crest_db": 10.08758,
+            "mono_loss": 0.58157
+          }
+        },
+        {
+          "label": "Fixed priorities · skip / punch",
+          "lufs_i": -18.01,
+          "true_peak_dbtp": -9.77,
+          "lra_lu": 0.5,
+          "sha256": "e1bdf2e439d8cf83c9b470ac2ea8a4f1ffdad71a64b8246e7fe091572df195c7",
+          "stats": {
+            "offbeat": 0.77419,
+            "coverage": 0.49009,
+            "vocal_overlap": 0.83035,
+            "snare_mask": -17.0256,
+            "low_loss": 0.01015,
+            "motion": 0.44075,
+            "crest_db": 10.4567,
+            "mono_loss": 0.64683
+          }
+        }
+      ],
+      "identity": false,
+      "spread_lu": 0.01
+    }
+  ],
+  "study": "37604560bbb82638608e3002787c71f20b37bfe01eb8954a34f80fb3a21ccfbf"
+}

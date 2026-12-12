@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When a phrase returns · Drill Bench</title>
+<style>
+:root{color-scheme:dark;--p:#201f20;--white:#fff8ea;--lime:#ddfa9f;--muted:#bfbcb5;--line:#41403e}
+*{box-sizing:border-box}
+body{margin:0;background:#161516;color:var(--white);font:16px/1.45 system-ui,sans-serif}
+main{width:min(1030px,92vw);margin:30px auto}
+header,.row,.end{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding:5px 0 18px;border-bottom:1px solid var(--line)}
+small,header,.stamp{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.08em}
+.glow,#key{color:var(--lime)}
+h1{font:normal clamp(40px,6vw,74px)/1 Georgia,serif;letter-spacing:-.04em;margin:30px 0 18px}
+h2{font-size:19px;font-weight:600;letter-spacing:-.025em;margin:0}
+p{max-width:740px;color:var(--muted);margin:10px 0 22px}
+.columns{display:grid;grid-template-columns:minmax(0,1.56fr) minmax(300px,1fr);gap:22px;margin:24px 0}
+.panel{background:var(--p);border:1px solid #373633;border-radius:18px;padding:23px}
+button{font:inherit;color:inherit;background:#2a2929;border:1px solid #484744;border-radius:9px;cursor:pointer;padding:10px 16px;touch-action:manipulation}
+button:hover{border-color:var(--lime)}button:focus-visible,input:focus-visible{outline:2px solid var(--lime)}
+button[aria-pressed=true],#play{background:var(--lime);color:#12130f;border-color:var(--lime)}
+#play{width:96px;font-weight:650}#takes,.scale{display:flex;gap:7px}#takes{margin:18px 0 22px}
+#takes button,.scale button{flex:1;padding:10px 5px;font-weight:600}
+.wave{position:relative;height:107px;background:#171717;border-radius:10px;overflow:hidden}
+canvas,input{position:absolute;width:100%;height:100%;inset:0;margin:0;cursor:pointer}input{opacity:.01}.wave:focus-within{outline:2px solid var(--lime)}
+#now{font-variant-numeric:tabular-nums;margin-left:auto}#jumps{margin:10px 0 22px;display:flex;gap:4px;flex-wrap:wrap}
+#jumps button{color:var(--muted);font-size:13px;background:none;padding:6px 9px}
+#questions label{display:block;margin:13px 0 6px;font-size:14px;color:#e1ded4}.scale button{padding:6px}
+.note,#message,footer{font-size:13px;color:var(--muted)}#message{color:var(--lime);margin-top:14px}
+.end{border-top:1px solid var(--line);padding-top:16px}
+#solutions{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}td,th{padding:10px 7px;text-align:left;border-bottom:1px solid var(--line)}
+footer{margin:23px 0}#save{text-decoration:underline;background:none;border:0;color:var(--lime);padding:6px}
+@media(max-width:760px){.columns{display:block}.panel{margin:12px 0;padding:15px}main{margin-top:15px}#now{font-size:11px}header{font-size:10px}#takes button{font-size:14px}.row{gap:6px}.stamp{font-size:11px}}
+</style></head>
+<body><main>
+<header><span><span class="glow">●</span> &nbsp; DRILL BENCH &nbsp; / &nbsp; 06</span><span>MEMORY &nbsp; + &nbsp; MUSICAL EXPECTATION</span></header>
+<h1 id="heading"></h1>
+<p>Listen for the short, bright plucked phrase between vocal lines. When it comes back, what do you expect to hear? Give each take one uninterrupted pass before comparing the endings.</p>
+<div class="columns"><section class="panel">
+<div class="row"><h2>When a phrase returns</h2><span class="stamp glow" id="duration"></span></div>
+<div id="takes"></div>
+<div class="wave"><canvas id="wave" width="1300" height="200"></canvas><input id="seek" aria-label="Seek in recording" type="range" min="0" max="1000" value="0"></div>
+<div id="jumps"></div>
+<div class="row"><button id="play">Play</button><button id="restart">Restart</button><small id="now"></small></div>
+<div id="message" role="status"></div>
+<p class="note">Switch takes with 1–4. The playhead stays in place. Use Restart to hear the full lead-in. Playback stops after the return.</p>
+</section>
+<section class="panel"><div class="row"><h2 id="rating"></h2><small id="count"></small></div><div id="questions"></div>
+<div class="note" style="margin-top:14px">1 = not at all &nbsp; · &nbsp; 5 = very much. Tap again to clear.</div></section></div>
+<div class="end"><button id="reveal" aria-expanded="false">Reveal the phrases</button><button id="save">Download my notes</button></div>
+<section id="solutions" hidden><h2 style="margin-top:20px">Two earlier cues × two replies</h2>
+<table><thead><tr><th>Take</th><th>Earlier cue</th><th>Later reply</th><th>History</th></tr></thead><tbody id="key"></tbody></table>
+<p>Compare two rows with the same reply. Their final passage is identical. Does the earlier phrase change what you hear? Then hold the cue fixed and compare the endings. The pitch inventory, timing, singer and accompaniment stay fixed.</p>
+<p id="detail"></p></section>
+<footer>Private study · Four randomized takes · Level matched around −19 LUFS · No network connection or response upload. Notes stay in this tab until you close or refresh it. A downloaded file includes the hidden order. Repeated listening may change your expectations.</footer>
+</main><script>
+const D=@@CONFIG@@;
+const $=id=>document.getElementById(id),letters='ABCD',order=[0,1,2,3],questions=['Did you recognize the idea on its return?','Did the last notes surprise you?','Did you feel a release of tension?','Did you enjoy the ending?'];
+for(let i=3;i>0;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+const state=order.map((k,i)=>({letter:letters[i],cell:D.cells[k].tag,answers:[null,null,null,null],seconds:0,fullPasses:0})),events=[];
+let ctx,source,buffers=[],current=0,position=0,origin=0,busy=false,full=false,exposed=false;
+const clock=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const time=()=>source?Math.min(D.seconds,ctx.currentTime-origin):position;
+function button(parent,txt,fn){let b=document.createElement('button');b.textContent=txt;b.onclick=fn;$(parent).appendChild(b);return b}
+function log(event){events.push({event,take:letters[current],at:+time().toFixed(2),afterReveal:exposed})}
+function drawRating(){
+ $('rating').textContent='Rate take '+letters[current];$('questions').replaceChildren();
+ let answers=state[current].answers;$('count').textContent=answers.filter(Boolean).length+' / 4';
+ questions.forEach((q,i)=>{let l=document.createElement('label');l.textContent=q;let g=document.createElement('div');g.className='scale';g.setAttribute('role','group');g.setAttribute('aria-label',q);$('questions').append(l,g);
+ for(let n=1;n<6;n++){let b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',answers[i]===n);b.onclick=()=>{answers[i]=answers[i]===n?null:n;log('rating '+i+' '+answers[i]);drawRating()};g.append(b)}})}
+async function prepare(){
+ ctx??=new AudioContext({sampleRate:44100});await ctx.resume();if(buffers.length)return;
+ let decoded=await Promise.all(D.sources.map(s=>ctx.decodeAudioData(Uint8Array.from(atob(s),x=>x.charCodeAt(0)).buffer)));
+ let rate=ctx.sampleRate,n=Math.round(rate*D.seconds);
+ if(decoded.some(b=>b.numberOfChannels!==2||b.length<n-2))throw Error('Audio decoding length');
+ buffers=D.cells.map((cell,k)=>{
+   let out=ctx.createBuffer(2,n,rate);
+   for(let c=0;c<2;c++){
+     let dst=out.getChannelData(c);dst.set(decoded[0].getChannelData(c).subarray(0,n));
+     D.cuts.forEach(([a,z],j)=>{
+       let last=j===D.cuts.length-1;
+       if(!(last?k%2:k>=2))return;
+       let src=decoded[last?2:1].getChannelData(c);
+       for(let i=Math.round(a*rate);i<Math.round(z*rate);i++){
+         let u=Math.max(0,Math.min(1,(i/rate-a)/.035,(z-i/rate)/.035));dst[i]+=u*(src[i]-dst[i])
+       }
+     })
+   }return out
+ });
+}
+function halt(){
+ if(!source)return;position=time();state[current].seconds+=position-source.offsetTime;
+ source.onended=null;source.stop();source.disconnect();source=null;$('play').textContent='Play'
+}
+function start(){
+ if(position>=D.seconds-.01)position=0;
+ full=position===0;origin=ctx.currentTime-position;source=ctx.createBufferSource();source.offsetTime=position;
+ source.buffer=buffers[order[current]];source.connect(ctx.destination);
+ source.onended=()=>{if(full)state[current].fullPasses++;log('end');halt();position=0;statusLine()};
+ source.start(0,position);$('play').textContent='Pause';log('play')
+}
+function statusLine(){$('message').textContent=state[current].fullPasses?'Full pass heard · Take '+letters[current]:'Take '+letters[current]+' · Listen from the beginning for context.'}
+function jump(t){let resume=!!source;halt();position=Math.max(0,Math.min(t,D.seconds-.005));log('seek');if(resume)start()}
+function select(i){if(current===i&&$('rating').textContent)return;let resume=!!source;halt();current=i;log('select');
+ [...$('takes').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));drawRating();statusLine();if(resume)start()}
+$('play').onclick=async()=>{if(busy)return;if(source){log('pause');halt();return}busy=true;$('message').textContent='Preparing audio…';
+ try{await prepare();statusLine();start()}catch(e){$('message').textContent='Open this downloaded file in a browser with MP3 and Web Audio support.'}finally{busy=false}};
+$('heading').textContent=D.title;$('duration').textContent=D.seconds+' S / TAKE';
+order.forEach((k,i)=>{button('takes','Take '+letters[i],()=>select(i));let row=$('key').insertRow(),cell=D.cells[k];for(let v of [letters[i],cell.cue_notes,cell.reply_notes,cell.cue_notes===cell.reply_notes?'Returns':'Changes'])row.insertCell().textContent=v});
+[...D.cues,D.answer].forEach((t,i)=>button('jumps',(i===D.cues.length?'Reply':'Cue '+(i+1))+' · '+clock(D.begin+t),()=>jump(t-1.4)));
+$('detail').textContent='The final response starts '+(D.answer-D.cues.at(-1)).toFixed(1)+' seconds after the last cue. Familiarity, surprise, release and enjoyment can move in different directions. No take has been declared the winner.';
+$('seek').oninput=e=>jump(+e.target.value*D.seconds/1000);$('restart').onclick=()=>jump(0);
+$('reveal').onclick=()=>{let show=$('solutions').hidden;$('solutions').hidden=!show;$('reveal').setAttribute('aria-expanded',show);$('reveal').textContent=show?'Hide the phrases':'Reveal the phrases';if(show){log('reveal');exposed=true}};
+$('save').onclick=()=>{let a=document.createElement('a');a.download='my-listening-notes.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({study:D.title,questions,state,events,exposed,sources:D.cells.map(c=>c.audio)},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+document.onkeydown=e=>{if(!e.altKey&&!e.ctrlKey&&!e.metaKey&&/^[1-4]$/.test(e.key)) select(+e.key-1)};
+function frame(){let t=time(),c=$('wave').getContext('2d');c.clearRect(0,0,1300,200);
+ D.wave.forEach((v,i)=>{c.fillStyle=i/D.wave.length<t/D.seconds?'#ddfa9f':'#898585';c.fillRect(i*1300/D.wave.length,100-90*v,4.6,180*v)});
+ for(let m of [...D.cues,D.answer]){c.fillStyle='#e2b889';c.fillRect(1300*m/D.seconds,0,3,200)}
+ c.fillStyle='#fff';c.fillRect(1300*t/D.seconds,0,3,200);$('now').textContent=clock(t+D.begin)+' / '+clock(D.seconds+D.begin);$('seek').value=Math.floor(1000*t/D.seconds);requestAnimationFrame(frame)}
+select(0);frame();
+</script></body></html>

@@ -1,0 +1,16 @@
+{
+  "model": "Beat This! small0",
+  "checkpoint_sha256": "6074be2c4d490c5f6101fcc374a1ec72ae93456e23bb6019783b849f5dc7d47b",
+  "upstream": "https://github.com/CPJKU/beat_this",
+  "runtime": "2.8.0+cpu",
+  "tracks": {
+    "original": {
+      "samples": 14708965,
+      "source_sha256": "2de06c9788f87d16745a3ad262f4ac44cc95cabcdf970252e37a14e42fbbce8e",
+      "beat_count": 442,
+      "downbeat_count": 114,
+      "median_interval_s": 0.74,
+      "median_interval_bpm": 81.08
+    }
+  }
+}

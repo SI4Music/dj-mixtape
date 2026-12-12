@@ -1,0 +1,197 @@
+{
+  "title": "Five notes · matched arrangements",
+  "pairs": [
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 1,
+      "seconds": 13,
+      "sides": [
+        {
+          "path": "return/before.flac",
+          "label": "Earlier mix"
+        },
+        {
+          "path": "return/melody.flac",
+          "label": "Melodic parts"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 66,
+      "seconds": 16,
+      "sides": [
+        {
+          "path": "return/before.flac",
+          "label": "Earlier mix"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 88,
+      "seconds": 14,
+      "sides": [
+        {
+          "path": "return/before.flac",
+          "label": "Earlier mix"
+        },
+        {
+          "path": "return/rhythm.flac",
+          "label": "Rhythm change"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 95,
+      "seconds": 12,
+      "sides": [
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        },
+        {
+          "path": "late/mix.flac",
+          "label": "Late pocket"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 117,
+      "seconds": 12,
+      "sides": [
+        {
+          "path": "return/before.flac",
+          "label": "Earlier mix"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 181,
+      "seconds": 13,
+      "sides": [
+        {
+          "path": "late/mix.flac",
+          "label": "Late pocket"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 206,
+      "seconds": 17,
+      "sides": [
+        {
+          "path": "return/before.flac",
+          "label": "Earlier mix"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 208,
+      "seconds": 13,
+      "sides": [
+        {
+          "path": "return/rhythm.flac",
+          "label": "Rhythm change"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 218,
+      "seconds": 14,
+      "sides": [
+        {
+          "path": "lift/mix.flac",
+          "label": "First draft"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 228,
+      "seconds": 16,
+      "sides": [
+        {
+          "path": "return/before.flac",
+          "label": "Earlier mix"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 248,
+      "seconds": 12,
+      "sides": [
+        {
+          "path": "return/melody.flac",
+          "label": "Melodic parts"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    },
+    {
+      "song": "Chúc Phúc Cho Em",
+      "artist": "Minh Vương M4U",
+      "start": 164,
+      "seconds": 11,
+      "sides": [
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        },
+        {
+          "path": "return/mix.flac",
+          "label": "New arrangement"
+        }
+      ]
+    }
+  ]
+}

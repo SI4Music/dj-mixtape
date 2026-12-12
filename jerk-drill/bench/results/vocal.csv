@@ -1,0 +1,6 @@
+case_id,song,candidate_p10_db,candidate_median_db,candidate_active_frames,reference_p10_db,reference_median_db,reference_active_frames,delta_p10_db,delta_median_db
+db-1890ef317b,The Perfect Pair,-2.725,2.832,102,-9.154,-0.612,128,6.429,3.444
+db-731eb26433,Thương Nhau Đến Thế,5.545,12.605,177,-3.759,6.002,121,9.304,6.603
+db-6bbc63b179,Chúc Phúc Cho Em,10.999,19.996,153,-3.451,9.057,96,14.45,10.939
+db-2b648888e9,Lo Người Ướt Áo,5.316,14.697,153,-3.305,5.71,96,8.621,8.987
+db-61abc16f7e,LAVIEM,13.429,24.725,192,-4.11,3.476,199,17.539,21.249

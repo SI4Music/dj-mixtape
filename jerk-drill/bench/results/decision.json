@@ -1,0 +1,11 @@
+{
+  "development_cases": [
+    "db-1890ef317b",
+    "db-6bbc63b179",
+    "db-2b648888e9",
+    "db-61abc16f7e"
+  ],
+  "development_median_candidate_minus_reference_pp": -19.2265,
+  "bass_gain_change_db": 2.0,
+  "decision_rule": "Move the 808 fader by 2 dB in the direction of the development median deficit. Keep the groove and vocal fixed."
+}

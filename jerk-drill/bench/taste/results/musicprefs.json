@@ -1,0 +1,634 @@
+{
+  "n": 2515,
+  "clips": 5040,
+  "workers": 9,
+  "prompts": 120,
+  "unused": 10,
+  "worker_prompt": {
+    "folds": 45,
+    "min_train": 1618,
+    "max_train": 2065,
+    "music": {
+      "log_loss": 1.006494,
+      "prior_loss": 1.054715,
+      "ties": 466,
+      "predicted_ties": 0.18346,
+      "brier": 0.22157,
+      "choice": {
+        "n": 2049,
+        "mean": 0.645681,
+        "blocks": 120,
+        "interval": [
+          0.622016,
+          0.66864
+        ]
+      }
+    },
+    "fidelity": {
+      "log_loss": 1.065742,
+      "prior_loss": 1.098707,
+      "ties": 626,
+      "predicted_ties": 0.24485,
+      "brier": 0.228893,
+      "choice": {
+        "n": 1889,
+        "mean": 0.613023,
+        "blocks": 120,
+        "interval": [
+          0.59086,
+          0.635157
+        ]
+      }
+    },
+    "tests": {
+      "all": {
+        "music": {
+          "n": 2049,
+          "mean": 0.645681,
+          "blocks": 120,
+          "interval": [
+            0.622016,
+            0.66864
+          ]
+        },
+        "sound": {
+          "n": 2049,
+          "mean": 0.620791,
+          "blocks": 120,
+          "interval": [
+            0.595974,
+            0.643781
+          ]
+        },
+        "rhythm_pitch": {
+          "n": 2049,
+          "mean": 0.629087,
+          "blocks": 120,
+          "interval": [
+            0.60433,
+            0.654394
+          ]
+        },
+        "difference": {
+          "n": 2049,
+          "mean": 0.551489,
+          "blocks": 120,
+          "interval": [
+            0.528158,
+            0.575728
+          ]
+        },
+        "worker_resample": {
+          "n": 2049,
+          "mean": 0.645681,
+          "blocks": 9,
+          "interval": [
+            0.619334,
+            0.667449
+          ]
+        }
+      },
+      "agreed": {
+        "music": {
+          "n": 1271,
+          "mean": 0.6845,
+          "blocks": 120,
+          "interval": [
+            0.656822,
+            0.712264
+          ]
+        },
+        "sound": {
+          "n": 1271,
+          "mean": 0.668765,
+          "blocks": 120,
+          "interval": [
+            0.638694,
+            0.697455
+          ]
+        },
+        "rhythm_pitch": {
+          "n": 1271,
+          "mean": 0.671912,
+          "blocks": 120,
+          "interval": [
+            0.641005,
+            0.703242
+          ]
+        },
+        "difference": {
+          "n": 1271,
+          "mean": 0.546814,
+          "blocks": 120,
+          "interval": [
+            0.517325,
+            0.577659
+          ]
+        },
+        "worker_resample": {
+          "n": 1271,
+          "mean": 0.6845,
+          "blocks": 9,
+          "interval": [
+            0.636714,
+            0.727428
+          ]
+        }
+      },
+      "opposed": {
+        "music": {
+          "n": 424,
+          "mean": 0.566038,
+          "blocks": 117,
+          "interval": [
+            0.520877,
+            0.612051
+          ]
+        },
+        "sound": {
+          "n": 424,
+          "mean": 0.540094,
+          "blocks": 117,
+          "interval": [
+            0.494114,
+            0.586288
+          ]
+        },
+        "rhythm_pitch": {
+          "n": 424,
+          "mean": 0.558962,
+          "blocks": 117,
+          "interval": [
+            0.514474,
+            0.604706
+          ]
+        },
+        "difference": {
+          "n": 424,
+          "mean": 0.544811,
+          "blocks": 117,
+          "interval": [
+            0.497499,
+            0.595134
+          ]
+        },
+        "worker_resample": {
+          "n": 424,
+          "mean": 0.566038,
+          "blocks": 9,
+          "interval": [
+            0.507432,
+            0.611261
+          ]
+        }
+      },
+      "fidelity_tie": {
+        "music": {
+          "n": 354,
+          "mean": 0.601695,
+          "blocks": 114,
+          "interval": [
+            0.551424,
+            0.65205
+          ]
+        },
+        "sound": {
+          "n": 354,
+          "mean": 0.545198,
+          "blocks": 114,
+          "interval": [
+            0.495998,
+            0.594756
+          ]
+        },
+        "rhythm_pitch": {
+          "n": 354,
+          "mean": 0.559322,
+          "blocks": 114,
+          "interval": [
+            0.505523,
+            0.612246
+          ]
+        },
+        "difference": {
+          "n": 354,
+          "mean": 0.576271,
+          "blocks": 114,
+          "interval": [
+            0.529049,
+            0.623596
+          ]
+        },
+        "worker_resample": {
+          "n": 354,
+          "mean": 0.601695,
+          "blocks": 9,
+          "interval": [
+            0.54285,
+            0.636599
+          ]
+        }
+      }
+    },
+    "coverage": [
+      {
+        "cut": 0.0,
+        "called": 2515,
+        "ties": 466,
+        "agreement": {
+          "n": 2049,
+          "mean": 0.645681,
+          "blocks": 120,
+          "interval": [
+            0.622016,
+            0.66864
+          ]
+        }
+      },
+      {
+        "cut": 0.2,
+        "called": 1928,
+        "ties": 358,
+        "agreement": {
+          "n": 1570,
+          "mean": 0.679618,
+          "blocks": 120,
+          "interval": [
+            0.65416,
+            0.705145
+          ]
+        }
+      },
+      {
+        "cut": 0.4,
+        "called": 1373,
+        "ties": 247,
+        "agreement": {
+          "n": 1126,
+          "mean": 0.714032,
+          "blocks": 120,
+          "interval": [
+            0.682425,
+            0.744682
+          ]
+        }
+      },
+      {
+        "cut": 0.6,
+        "called": 896,
+        "ties": 163,
+        "agreement": {
+          "n": 733,
+          "mean": 0.747613,
+          "blocks": 116,
+          "interval": [
+            0.712822,
+            0.782248
+          ]
+        }
+      },
+      {
+        "cut": 0.8,
+        "called": 567,
+        "ties": 108,
+        "agreement": {
+          "n": 459,
+          "mean": 0.764706,
+          "blocks": 101,
+          "interval": [
+            0.721151,
+            0.80591
+          ]
+        }
+      }
+    ]
+  },
+  "unseen_systems": {
+    "folds": 832,
+    "min_train": 752,
+    "max_train": 991,
+    "music": {
+      "log_loss": 1.019886,
+      "prior_loss": 1.057445,
+      "ties": 466,
+      "predicted_ties": 0.1837,
+      "brier": 0.227424,
+      "choice": {
+        "n": 2049,
+        "mean": 0.630551,
+        "blocks": 120,
+        "interval": [
+          0.60615,
+          0.654716
+        ]
+      }
+    },
+    "fidelity": {
+      "log_loss": 1.077508,
+      "prior_loss": 1.109631,
+      "ties": 626,
+      "predicted_ties": 0.24514,
+      "brier": 0.229067,
+      "choice": {
+        "n": 1889,
+        "mean": 0.60667,
+        "blocks": 120,
+        "interval": [
+          0.585713,
+          0.628756
+        ]
+      }
+    },
+    "tests": {
+      "all": {
+        "music": {
+          "n": 2049,
+          "mean": 0.630551,
+          "blocks": 120,
+          "interval": [
+            0.60615,
+            0.654716
+          ]
+        },
+        "sound": {
+          "n": 2049,
+          "mean": 0.609078,
+          "blocks": 120,
+          "interval": [
+            0.58672,
+            0.631263
+          ]
+        },
+        "rhythm_pitch": {
+          "n": 2049,
+          "mean": 0.607613,
+          "blocks": 120,
+          "interval": [
+            0.581898,
+            0.632495
+          ]
+        },
+        "difference": {
+          "n": 2049,
+          "mean": 0.540752,
+          "blocks": 120,
+          "interval": [
+            0.515722,
+            0.567621
+          ]
+        },
+        "worker_resample": {
+          "n": 2049,
+          "mean": 0.630551,
+          "blocks": 9,
+          "interval": [
+            0.603888,
+            0.652243
+          ]
+        }
+      },
+      "agreed": {
+        "music": {
+          "n": 1271,
+          "mean": 0.660897,
+          "blocks": 120,
+          "interval": [
+            0.629486,
+            0.692493
+          ]
+        },
+        "sound": {
+          "n": 1271,
+          "mean": 0.659323,
+          "blocks": 120,
+          "interval": [
+            0.631493,
+            0.687791
+          ]
+        },
+        "rhythm_pitch": {
+          "n": 1271,
+          "mean": 0.643588,
+          "blocks": 120,
+          "interval": [
+            0.610576,
+            0.676146
+          ]
+        },
+        "difference": {
+          "n": 1271,
+          "mean": 0.523997,
+          "blocks": 120,
+          "interval": [
+            0.491576,
+            0.558159
+          ]
+        },
+        "worker_resample": {
+          "n": 1271,
+          "mean": 0.660897,
+          "blocks": 9,
+          "interval": [
+            0.616664,
+            0.700899
+          ]
+        }
+      },
+      "opposed": {
+        "music": {
+          "n": 424,
+          "mean": 0.566038,
+          "blocks": 117,
+          "interval": [
+            0.520579,
+            0.611943
+          ]
+        },
+        "sound": {
+          "n": 424,
+          "mean": 0.525943,
+          "blocks": 117,
+          "interval": [
+            0.483145,
+            0.570094
+          ]
+        },
+        "rhythm_pitch": {
+          "n": 424,
+          "mean": 0.540094,
+          "blocks": 117,
+          "interval": [
+            0.496551,
+            0.584186
+          ]
+        },
+        "difference": {
+          "n": 424,
+          "mean": 0.568396,
+          "blocks": 117,
+          "interval": [
+            0.521626,
+            0.616628
+          ]
+        },
+        "worker_resample": {
+          "n": 424,
+          "mean": 0.566038,
+          "blocks": 9,
+          "interval": [
+            0.546798,
+            0.593284
+          ]
+        }
+      },
+      "fidelity_tie": {
+        "music": {
+          "n": 354,
+          "mean": 0.59887,
+          "blocks": 114,
+          "interval": [
+            0.55,
+            0.64805
+          ]
+        },
+        "sound": {
+          "n": 354,
+          "mean": 0.528249,
+          "blocks": 114,
+          "interval": [
+            0.480111,
+            0.578276
+          ]
+        },
+        "rhythm_pitch": {
+          "n": 354,
+          "mean": 0.559322,
+          "blocks": 114,
+          "interval": [
+            0.508472,
+            0.611131
+          ]
+        },
+        "difference": {
+          "n": 354,
+          "mean": 0.567797,
+          "blocks": 114,
+          "interval": [
+            0.512531,
+            0.620381
+          ]
+        },
+        "worker_resample": {
+          "n": 354,
+          "mean": 0.59887,
+          "blocks": 9,
+          "interval": [
+            0.566264,
+            0.626558
+          ]
+        }
+      }
+    },
+    "coverage": [
+      {
+        "cut": 0.0,
+        "called": 2515,
+        "ties": 466,
+        "agreement": {
+          "n": 2049,
+          "mean": 0.630551,
+          "blocks": 120,
+          "interval": [
+            0.60615,
+            0.654716
+          ]
+        }
+      },
+      {
+        "cut": 0.2,
+        "called": 1939,
+        "ties": 344,
+        "agreement": {
+          "n": 1595,
+          "mean": 0.653918,
+          "blocks": 120,
+          "interval": [
+            0.626489,
+            0.680618
+          ]
+        }
+      },
+      {
+        "cut": 0.4,
+        "called": 1387,
+        "ties": 243,
+        "agreement": {
+          "n": 1144,
+          "mean": 0.690559,
+          "blocks": 120,
+          "interval": [
+            0.659898,
+            0.721805
+          ]
+        }
+      },
+      {
+        "cut": 0.6,
+        "called": 952,
+        "ties": 170,
+        "agreement": {
+          "n": 782,
+          "mean": 0.716113,
+          "blocks": 118,
+          "interval": [
+            0.681333,
+            0.750324
+          ]
+        }
+      },
+      {
+        "cut": 0.8,
+        "called": 602,
+        "ties": 108,
+        "agreement": {
+          "n": 494,
+          "mean": 0.728745,
+          "blocks": 107,
+          "interval": [
+            0.687497,
+            0.770627
+          ]
+        }
+      }
+    ]
+  },
+  "first_shard": {
+    "previous_ce": {
+      "n": 185,
+      "mean": 0.659459,
+      "blocks": 100,
+      "interval": [
+        0.590426,
+        0.725714
+      ]
+    },
+    "our_crossfit": {
+      "n": 185,
+      "mean": 0.594595,
+      "blocks": 100,
+      "interval": [
+        0.529126,
+        0.659221
+      ]
+    },
+    "strict_crossfit": {
+      "n": 185,
+      "mean": 0.583784,
+      "blocks": 100,
+      "interval": [
+        0.512817,
+        0.652701
+      ]
+    }
+  }
+}

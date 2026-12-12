@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "origin": {
+    "model": "cvssp/audioldm-s-full-v2",
+    "revision": "feeb3d14203495a4b6ac0893cbdedb2159b4819c",
+    "license": "cc-by-nc-sa-4.0",
+    "files": {
+      "model_index.json": "66f90a3cc3640a52739671cf91b9b09ba8ac706b0dc0101c015d1ffbe700e0bf",
+      "scheduler/scheduler_config.json": "8a20af1fe8c736b49c9e973e1c97b7d0f77221eadbab60320a623f7d6adac081",
+      "text_encoder/config.json": "dec4be062bf66fc27e63631766df669cc6667f956c54edaa51b4b5463d95f1ea",
+      "text_encoder/model.safetensors": "c92b5a2bee69ff5dd05820d9e0a5cddbc9c9b9dd19a6cb3214f0cf4f29a4d1b0",
+      "tokenizer/merges.txt": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862",
+      "tokenizer/special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+      "tokenizer/tokenizer.json": "77ef92283d67f0d97e1454909a964afcbfa2019f0fb9f18f8e88d5c25c3ba729",
+      "tokenizer/tokenizer_config.json": "09b4ccdfb7bbbd10cbdb995d3f56a8bccc333643d145a9cd5af408c0d33e3631",
+      "tokenizer/vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+      "unet/config.json": "ba61a2d78df750b7f646f38854d253a7d4fb72b0ea04ce177cc6628ee0ac89bc",
+      "unet/diffusion_pytorch_model.safetensors": "fc30d5b5a3bb8d08672736efb1fff10755ba7024dace39b2dcb579a105aa2a5a",
+      "vae/config.json": "8d59926a140f7c5bb7b208c43234887d756e7fcc89bb3c942eb156d887d42417",
+      "vae/diffusion_pytorch_model.safetensors": "42f64f7565b23eabde68c9694e39f18b8bba5f7a14f477e7ed4b51e0ea7de8a5",
+      "vocoder/config.json": "225e7d9c5a6c8900292882766c0cb1431b3d95524a2cd5d578cf3d4b0ad63b9c",
+      "vocoder/model.safetensors": "d9dc6513c30a5b86c2497712690c04fe74b4aa79fdab6d490b34fcb4e24c590c"
+    },
+    "packages": {
+      "torch": "2.8.0+cpu",
+      "transformers": "4.53.3",
+      "diffusers": "0.34.0",
+      "safetensors": "0.6.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    }
+  },
+  "spec": {
+    "engine": "audioldm",
+    "steps": 24,
+    "duration": 3.0,
+    "guidance": 3.0,
+    "negative": "speech, talking, people, singing, music, melody, harsh distortion, crowd",
+    "sounds": [
+      {
+        "id": "latch",
+        "role": "tick",
+        "seed": 2471,
+        "prompt": "A single crisp close up click of a small mechanical camera shutter in a quiet room. Dry sound effect."
+      },
+      {
+        "id": "coins",
+        "role": "tick",
+        "seed": 2472,
+        "prompt": "A few tiny metal coins drop and rattle briefly on a wooden desk. Close microphone, clear transients."
+      },
+      {
+        "id": "match",
+        "role": "air",
+        "seed": 2473,
+        "prompt": "A matchstick is struck once, making a short bright scratch followed by the soft hiss of a flame. Studio recording."
+      },
+      {
+        "id": "cloth",
+        "role": "air",
+        "seed": 2474,
+        "prompt": "Soft silk fabric swishing rapidly past a microphone in a quiet studio. A single gentle whoosh."
+      },
+      {
+        "id": "porcelain",
+        "role": "ring",
+        "seed": 2475,
+        "prompt": "A thin porcelain cup gently tapped by a small metal spoon. A clear short high ringing sound in a quiet room."
+      },
+      {
+        "id": "chime",
+        "role": "ring",
+        "seed": 2476,
+        "prompt": "A delicate glass wind chime rings softly, one note decaying slowly into silence. Clean close microphone."
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "latch",
+      "role": "tick",
+      "seed": 2471,
+      "prompt": "A single crisp close up click of a small mechanical camera shutter in a quiet room. Dry sound effect.",
+      "analysis": {
+        "cut_s": [
+          2.635,
+          2.895
+        ],
+        "peak_at_s": 0.02002267573696145,
+        "centroid_hz": 5546.92,
+        "crest_db": 16.381
+      },
+      "file_name": "latch.wav",
+      "sha256": "830fbfb4ba96eab7670dd939f5288c22ab85e8a692facc96b2bd3251d1759271",
+      "raw_hash": "38970518b08066c9593bb493b0bcaad3a41a50f0b8f4920cb1e9183415d95a4e",
+      "raw_sr": 16000
+    },
+    {
+      "id": "coins",
+      "role": "tick",
+      "seed": 2472,
+      "prompt": "A few tiny metal coins drop and rattle briefly on a wooden desk. Close microphone, clear transients.",
+      "analysis": {
+        "cut_s": [
+          1.08,
+          1.34
+        ],
+        "peak_at_s": 0.0172562358276644,
+        "centroid_hz": 6377.32,
+        "crest_db": 13.67
+      },
+      "file_name": "coins.wav",
+      "sha256": "526bb6298eafeea734f75ee2d31d0c4f3a3657ae0ab206f2c6bda991508b36ed",
+      "raw_hash": "4feb619c8697fd721475eb5c389c652d0a4729aaef233ea49cd5d30373b5d725",
+      "raw_sr": 16000
+    },
+    {
+      "id": "match",
+      "role": "air",
+      "seed": 2473,
+      "prompt": "A matchstick is struck once, making a short bright scratch followed by the soft hiss of a flame. Studio recording.",
+      "analysis": {
+        "cut_s": [
+          1.405,
+          2.125
+        ],
+        "peak_at_s": 0.09419501133786848,
+        "centroid_hz": 5919.02,
+        "crest_db": 12.087
+      },
+      "file_name": "match.wav",
+      "sha256": "a2e673aacc4b4a2ea82a8666d718a2a224663a1f3ea7220972e5e31a73b92391",
+      "raw_hash": "dee59513e74674990989d88b1fdd9565a81b825b4798fab9242f3aa3f6290394",
+      "raw_sr": 16000
+    },
+    {
+      "id": "cloth",
+      "role": "air",
+      "seed": 2474,
+      "prompt": "Soft silk fabric swishing rapidly past a microphone in a quiet studio. A single gentle whoosh.",
+      "analysis": {
+        "cut_s": [
+          0.0,
+          0.72
+        ],
+        "peak_at_s": 0.05208616780045351,
+        "centroid_hz": 3997.55,
+        "crest_db": 14.659
+      },
+      "file_name": "cloth.wav",
+      "sha256": "68fbde0cfa9683d62806a2d4e53cee31c8b8c0a9093e3626a5d6ee4a2f2d0fb3",
+      "raw_hash": "a0cb7811087e0f8057588427fa7fe57008731a23b14a90bfe304097365f47c83",
+      "raw_sr": 16000
+    },
+    {
+      "id": "porcelain",
+      "role": "ring",
+      "seed": 2475,
+      "prompt": "A thin porcelain cup gently tapped by a small metal spoon. A clear short high ringing sound in a quiet room.",
+      "analysis": {
+        "cut_s": [
+          0.01,
+          0.85
+        ],
+        "peak_at_s": 0.01979591836734694,
+        "centroid_hz": 5409.17,
+        "crest_db": 26.087
+      },
+      "file_name": "porcelain.wav",
+      "sha256": "2dd9d82da214db9c384a22a9a7e0b0e4a90ece455d1a71d974bee5f0507941c5",
+      "raw_hash": "8bc452c0639f6d904a6daf136186c42210d68ade4057325410683d5cdd37c98e",
+      "raw_sr": 16000
+    },
+    {
+      "id": "chime",
+      "role": "ring",
+      "seed": 2476,
+      "prompt": "A delicate glass wind chime rings softly, one note decaying slowly into silence. Clean close microphone.",
+      "analysis": {
+        "cut_s": [
+          0.03,
+          0.87
+        ],
+        "peak_at_s": 0.020068027210884354,
+        "centroid_hz": 880.62,
+        "crest_db": 24.305
+      },
+      "file_name": "chime.wav",
+      "sha256": "eafd3587661906a312867ba1b0a0d67eee3ac8c576e44a2cc1cb68de5c7c3d0b",
+      "raw_hash": "ce4f4d0dd593bc5ab585ef8e331c65abe77ea319564197b28213bd2319f711a2",
+      "raw_sr": 16000
+    }
+  ]
+}

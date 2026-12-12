@@ -1,0 +1,69 @@
+{
+  "model": "sol_ordinario_fast",
+  "checkpoint_url": "https://play.forum.ircam.fr/rave-vst-api/get_model/sol_ordinario_fast",
+  "checkpoint_sha256": "9a8d32002efd6f385b521d64691e0d2d90d691ca4c50e85149ea88c6be399793",
+  "author": "Axel Chemla\u2013Romeu-Santos, IRCAM",
+  "input": "Locally synthesized oscillator, shaped noise, A4 destination",
+  "operating_mode": "encode/decode via forward",
+  "sampling_rate_hz": 44100,
+  "latent_channels": 8,
+  "samples_per_latent_frame": 512,
+  "model_seed": 2150,
+  "control_seed": 238,
+  "torch": "2.5.1+cpu",
+  "provider": "CPU",
+  "prints": [
+    {
+      "source": "bow",
+      "role": "oscillator",
+      "file": "controls/oscillator-bow-a4.wav",
+      "crop_start": 27176,
+      "crop_end": 59482,
+      "frames": 32306,
+      "peak_band_hz": 440.08,
+      "energy_centroid_hz": 684.5,
+      "upper_to_body_db": -7.373,
+      "peak_ms": 371.59,
+      "sha256": "09c5a60f3529d3e7a63ac37049acd15a6398bf29b2a860ef3c7dcd57564d2b3c"
+    },
+    {
+      "source": "bow",
+      "role": "rave",
+      "file": "rave-bow-a4.wav",
+      "crop_start": 40984,
+      "crop_end": 63823,
+      "frames": 22839,
+      "peak_band_hz": 440.08,
+      "energy_centroid_hz": 638.97,
+      "upper_to_body_db": -7.356,
+      "peak_ms": 93.36,
+      "sha256": "a8a7d51d1773cb66d63761fe69dbd046d2e909bb826c9689efcb625b74275750"
+    },
+    {
+      "source": "reed",
+      "role": "oscillator",
+      "file": "controls/oscillator-reed-a4.wav",
+      "crop_start": 27033,
+      "crop_end": 48674,
+      "frames": 21641,
+      "peak_band_hz": 440.08,
+      "energy_centroid_hz": 787.63,
+      "upper_to_body_db": -3.1,
+      "peak_ms": 32.49,
+      "sha256": "5575073e64e20d91a94a668d76fd1eb9707f355dce73084a62578af1b2bc9fe5"
+    },
+    {
+      "source": "reed",
+      "role": "rave",
+      "file": "rave-reed-a4.wav",
+      "crop_start": 34321,
+      "crop_end": 56671,
+      "frames": 22350,
+      "peak_band_hz": 440.08,
+      "energy_centroid_hz": 711.4,
+      "upper_to_body_db": -4.879,
+      "peak_ms": 38.96,
+      "sha256": "084ea0e73fd8bed589453d02881fbcdb3adae29faa6650b3666716ca2eff42c7"
+    }
+  ]
+}

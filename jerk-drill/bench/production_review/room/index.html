@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thương Nhau Đến Thế · Rhythm study · Drill Bench</title><link rel="stylesheet" href="../listen.css"><link rel="stylesheet" href="production.css"></head>
+<body><main><header><a href="../research/">Drill Bench</a> <span>/ Production review</span></header>
+<h1>Thương Nhau Đến Thế</h1>
+<p>Gia Huy · Jerk Drill x Synth Club · 110 BPM</p>
+<p>Hear two new bass lines against the same vocal. <strong>Skip</strong> puts three kicks close together and leaves a space. <strong>Turn</strong> lets the bass slide into the next phrase. Switch to the published mix or the earlier Glass arrangement without losing your place.</p>
+<div class="shortcuts"><a href="#hook/skip">First hook</a><a href="#break/skip">Vowel solo</a><a href="#last/skip">Last drop</a><a href="#full/skip">Full song ↗</a></div>
+<label for="cut">Listen to</label><select id="cut"></select>
+<div class="mode"><button id="compare" type="button">Compare versions</button><button id="blind" type="button">Blind comparison</button></div>
+<section class="deck" aria-label="Comparison player"><p id="edition"></p><div id="sides" class="row"></div>
+<div id="transport"><div class="row line"><button id="play" type="button">Play</button><label class="toggle"><input type="checkbox" id="loop" checked> Loop passage</label><output id="clock"></output></div>
+<input id="seek" type="range" step=".01" value="0" aria-label="Position in recording"></div>
+<audio id="native" controls preload="none" hidden></audio><p id="status" class="small" role="status"></p></section>
+<section id="listen-notes"><p class="small">Even uses a regular kick on every beat. The three new versions share the edited lead, accompaniment and master processing. Glass is the previous production.</p><h2>Listen for</h2><p id="cue-note"></p>
+<p class="links"><a href="study.html">Read the production review</a> · <a href="score.json">Arrangement score</a> · <a href="https://www.nhaccuatui.com/song/KUUziOWCX5m8">Published drill edition</a> · <a href="https://www.nhaccuatui.com/song/ig9XfYA8riLc">Original release</a></p></section>
+<form id="ballot" hidden><h2 id="trial"></h2><p>Listen to R, A and B for at least two seconds each. R is the published drill mix. Choose Unsure when a passage has too little singing to judge. Responses stay in this browser.</p>
+<label for="idea">Which rhythm moves better with the song?</label><select id="idea" required></select>
+<label for="match">Which arrangement sounds closer to the release?</label><select id="match" required></select>
+<label for="words">In which version are the sung words easier to follow?</label><select id="words" required></select>
+<button id="vote" type="submit" disabled>Save and continue</button></form>
+<p id="result" role="status"></p><button id="export" type="button" hidden>Download my responses</button>
+<details id="sounds"><summary>Hear the vocal, motif, drums and bass separately</summary><div class="sources" id="stems"></div><p class="small">These are pre-master stems at their session levels. The mixes above are loudness matched separately for each passage.</p></details>
+<footer><a href="study.html">Research and measurements</a> · <a href="results.zip">Scores and measurements</a> · <a href="../jerk-drill.zip">English skill</a></footer>
+<script src="../recordings.js"></script><script src="manifest.js"></script><script src="production.js"></script></main></body></html>

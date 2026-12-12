@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "origin": {
+    "model": "none",
+    "license": "procedural synthesis"
+  },
+  "spec": {
+    "engine": "synth",
+    "sounds": [
+      {
+        "id": "birch",
+        "role": "tick",
+        "seed": 151
+      },
+      {
+        "id": "shale",
+        "role": "tick",
+        "seed": 497
+      },
+      {
+        "id": "fabric",
+        "role": "air",
+        "seed": 503
+      },
+      {
+        "id": "steam",
+        "role": "air",
+        "seed": 390
+      },
+      {
+        "id": "bell",
+        "role": "ring",
+        "seed": 607
+      },
+      {
+        "id": "rim",
+        "role": "ring",
+        "seed": 806
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "birch",
+      "role": "tick",
+      "seed": 151,
+      "analysis": {
+        "cut_s": [
+          0.0,
+          0.26
+        ],
+        "peak_at_s": 0.0016553287981859411,
+        "centroid_hz": 925.81,
+        "crest_db": 19.074
+      },
+      "file_name": "birch.wav",
+      "sha256": "ea9d29bd2b67f4139b88ddbcd0d99d523cdd3f972465fc2b309667de781b1388",
+      "raw_hash": "2b2b84aa1c4199d8514ce03e8c72bf0cadadc7269fc6400105dffd2a29e79218",
+      "raw_sr": 44100
+    },
+    {
+      "id": "shale",
+      "role": "tick",
+      "seed": 497,
+      "analysis": {
+        "cut_s": [
+          0.0,
+          0.26
+        ],
+        "peak_at_s": 0.0028117913832199546,
+        "centroid_hz": 972.67,
+        "crest_db": 19.648
+      },
+      "file_name": "shale.wav",
+      "sha256": "7b78456c8395b17609fed0c41252805d4b0d7e319cb2228ce500b5f55d91af80",
+      "raw_hash": "aa7449cca80c9738a9466831a4b2af8c4e8671ab3185370ef4e58c3207ab38a9",
+      "raw_sr": 44100
+    },
+    {
+      "id": "fabric",
+      "role": "air",
+      "seed": 503,
+      "analysis": {
+        "cut_s": [
+          0.14965986394557823,
+          0.8696598639455783
+        ],
+        "peak_at_s": 0.3819274376417234,
+        "centroid_hz": 3760.85,
+        "crest_db": 14.255
+      },
+      "file_name": "fabric.wav",
+      "sha256": "d8d0706e12da6fde65844a4cc27dd8d25abcf68b7844611ee300b8d6f72b4901",
+      "raw_hash": "fb18c0c28b241ed356606d0f6833fb594cbf63cf0fff53908872c4d739899f3a",
+      "raw_sr": 44100
+    },
+    {
+      "id": "steam",
+      "role": "air",
+      "seed": 390,
+      "analysis": {
+        "cut_s": [
+          0.14467120181405896,
+          0.864671201814059
+        ],
+        "peak_at_s": 0.39068027210884354,
+        "centroid_hz": 3729.82,
+        "crest_db": 14.715
+      },
+      "file_name": "steam.wav",
+      "sha256": "71700bd7778fca9c0f9a5c00dbe224f846b207c837ab53ca2c90dbf237fe3b7f",
+      "raw_hash": "31596edfd05f27e8ccfbc38ce2549039995e00761aa6544b36e8878475f107e0",
+      "raw_sr": 44100
+    },
+    {
+      "id": "bell",
+      "role": "ring",
+      "seed": 607,
+      "analysis": {
+        "cut_s": [
+          0.0,
+          0.84
+        ],
+        "peak_at_s": 0.008253968253968255,
+        "centroid_hz": 886.72,
+        "crest_db": 16.019
+      },
+      "file_name": "bell.wav",
+      "sha256": "61a6eb8efe72edd90e67c91232a6a080b6699c4e6a47d89834e359b8ac5e2694",
+      "raw_hash": "5a770202556cbbaa3e15aed6f4219592ea8ec4b6ac877f8bc806bfd3be38af7d",
+      "raw_sr": 44100
+    },
+    {
+      "id": "rim",
+      "role": "ring",
+      "seed": 806,
+      "analysis": {
+        "cut_s": [
+          0.0,
+          0.84
+        ],
+        "peak_at_s": 0.0017006802721088435,
+        "centroid_hz": 761.74,
+        "crest_db": 16.031
+      },
+      "file_name": "rim.wav",
+      "sha256": "4e670c875f17983537eb8731a7658b475118fe55509c3af9e05db2757e03a53f",
+      "raw_hash": "4cb699438958c8c9c6c8f9b15ce9f98b847626dd80d3b385c83a9db6342a84ac",
+      "raw_sr": 44100
+    }
+  ]
+}

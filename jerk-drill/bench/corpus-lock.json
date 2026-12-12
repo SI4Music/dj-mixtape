@@ -1,0 +1,45 @@
+{
+  "edition": "1",
+  "frozen_on": "2026-12-01",
+  "sha256": "0eceed9a4178aac3883a90c37150c212bb18ca458fa8958a46acb5f1f265b5d2",
+  "songs": 131,
+  "source_genres": {
+    "Afro-pop": 1,
+    "Afrobeats": 1,
+    "Alternative / indie": 1,
+    "Dance / electronic": 14,
+    "Dancehall": 1,
+    "Electronic": 1,
+    "Folk / singer-songwriter": 1,
+    "French pop": 2,
+    "Gospel / worship": 8,
+    "Indian film": 10,
+    "K-pop": 3,
+    "Latin": 1,
+    "Pop": 45,
+    "R&B / soul / funk": 13,
+    "Rap / hip-hop": 8,
+    "Raï / pop": 1,
+    "Reggae fusion": 1,
+    "Rock / alternative": 6,
+    "V-pop": 13
+  },
+  "splits": {
+    "development": 91,
+    "holdout": 40
+  },
+  "audience": {
+    "YouTube views": 123,
+    "SoundCloud plays": 5,
+    "chart position": 3
+  },
+  "target_styles": {
+    "drill": 116,
+    "drill hybrid": 5,
+    "UK drill": 1,
+    "jerk drill hybrid": 2,
+    "jerk drill": 7
+  },
+  "initial_intake_sha256": "f35633c8c2fee281b915c489edb61e910e1aec451407a5af8c83dd15f66a3c53",
+  "source_link_repairs": 13
+}

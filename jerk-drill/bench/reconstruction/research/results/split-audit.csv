@@ -1,0 +1,150 @@
+scope,case_id,song,split,primary_artist,uploader,source_genre,full_audio,artist_in_both_splits,uploader_in_both_splits,original_sha256,target_sha256
+all 131,db-8a49ac7af6,Waka Waka,development,Shakira,Qantajo Music Channel,Afro-pop,False,False,False,,
+all 131,db-41f73c781a,Love Nwantiti,holdout,CKay,Prod. By TiagoBeatss,Afrobeats,False,False,False,,
+all 131,db-1890ef317b,The Perfect Pair,development,beabadoobee,jalenrekt,Alternative / indie,True,False,False,fcefd39ac49dbf3092225a82f74e02e102ddbf55b5ff21e60b57cc921222ee53,b80a270e7d314b6920493919415907e8e705469d2e3949e54690f55cc40c95e9
+all 131,db-c44e204b5b,Alone,development,Alan Walker,ic Beats,Dance / electronic,False,False,True,,
+all 131,db-01d66c13cf,Faded,development,Alan Walker,ic Beats,Dance / electronic,False,False,True,,
+all 131,db-453c4a5c03,Mr. Saxobeat,development,Alexandra Stan,KaiOhhKen,Dance / electronic,True,False,False,63d633e509c82ee5c5a9fe7e585798bf4f691ef53710082f74eb51f4239985f0,43f4f7f23e1b64366c25bc92ca053bc3cdd799606900c2b8e0a4e874cb2e7eb1
+all 131,db-0fafed3b4f,The Nights,holdout,Avicii,Prod.ChantzRm,Dance / electronic,False,False,False,,
+all 131,db-4be6f17daf,Wake Me Up,holdout,Avicii,prod. A Sirius,Dance / electronic,False,False,False,,
+all 131,db-dbed65ad69,Outside,development,Calvin Harris,Ewan Carter,Dance / electronic,False,False,True,,
+all 131,db-c4d5f8988e,Rather Be,development,Clean Bandit,Ewan Carter,Dance / electronic,False,False,True,,
+all 131,db-6d8b6549f4,Rockabye,development,Clean Bandit,Restart Music,Dance / electronic,False,False,True,,
+all 131,db-65303357a1,Symphony,development,Clean Bandit,Lidrima,Dance / electronic,False,False,False,,
+all 131,db-7b92b9a2c6,Let Me Love You,development,DJ Snake,Witee,Dance / electronic,False,False,True,,
+all 131,db-a866d6b373,Stereo Love,development,Edward Maya,ic Beats,Dance / electronic,False,False,True,,
+all 131,db-bf07a95347,La La La,development,Naughty Boy,prodbyJM,Dance / electronic,False,False,True,,
+all 131,db-19ef300542,We Found Love,holdout,Rihanna,Ewan Carter,Dance / electronic,False,False,True,,
+all 131,db-7b22613915,Don't Let Me Down,holdout,The Chainsmokers,Witee,Dance / electronic,False,False,True,,
+all 131,db-60e9fd92b4,She Doesn't Mind,holdout,Sean Paul,ic Beats,Dancehall,False,False,True,,
+all 131,db-ae5db34e4d,Can We Kiss Forever,development,Kina,ic Beats,Electronic,False,False,True,,
+all 131,db-f8332ddc73,Let Her Go,development,Passenger,ic Beats,Folk / singer-songwriter,False,False,True,,
+all 131,db-ef098e5b5b,Dernière danse,development,Indila,Young Madz,French pop,False,False,False,,
+all 131,db-0316a23df2,Tourner dans le vide,development,Indila,Kosfinger Beats,French pop,False,False,False,,
+all 131,db-7750f2c5bd,Oceans,holdout,Hillsong UNITED,ESA,Gospel / worship,False,False,False,,
+all 131,db-71c57cca04,Mighty to Save,development,Hillsong Worship,Holy Drill ,Gospel / worship,False,False,True,,
+all 131,db-f2e7c1d7b4,What a Beautiful Name,development,Hillsong Worship,Holy Drill ,Gospel / worship,False,False,True,,
+all 131,db-a503a6010e,"10,000 Reasons",development,Matt Redman,Holy Drill ,Gospel / worship,False,False,True,,
+all 131,db-a5624fcaf3,Excess Love,development,Mercy Chinwo,Holy Drill ,Gospel / worship,False,False,True,,
+all 131,db-7d0a98a32b,Awesome God,holdout,Rich Mullins,Holy Drill ,Gospel / worship,False,False,True,,
+all 131,db-c4bd14ee1a,Way Maker,development,Sinach,Holy Drill ,Gospel / worship,False,False,True,,
+all 131,db-cd8315a1cf,Here I Am to Worship,development,Tim Hughes,Holy Drill ,Gospel / worship,False,False,True,,
+all 131,db-ff1ed1730e,Dhak Dhak Karne Laga,development,Anuradha Paudwal,Farooq,Indian film,False,False,True,,
+all 131,db-96b1440049,Koi Sehri Babu,development,Asha Bhosle,Saregama Mix Station,Indian film,False,False,False,,
+all 131,db-cd4d80f8ac,Paani Paani,development,Badshah,Badshah - Topic,Indian film,False,False,False,,
+all 131,db-6210a49e70,Aaja Sanam Madhur Chandni Men,development,Lata Mangeshkar,Knockwell - Topic,Indian film,False,False,False,,
+all 131,db-f6e00ff6f5,Zeehale Muskin,development,Lata Mangeshkar,Farooq Got Audio - Topic,Indian film,True,False,False,89a1aab1137f63d754cb7f01dabae5666b6232d038da013a85be2877335a5ef8,c7a0555a816a7e7e75c8bf3580203c3761e4b204633a9ed9d2055e37673c58f2
+all 131,db-a4d0beb9ad,Kya Khoob Lagti Ho,development,Mukesh,Knockwell - Topic,Indian film,True,False,False,963c72760b2b97878a013be5b1bdb996dd24fe564b2b94cd36f781116bc2f216,aaed318accec2f9ca0bef510e708e39c2a7e0cc0f733d1e36b1e7386d2c2711b
+all 131,db-840a4619ee,Pakaliravukal,holdout,Neha Nair,Neha Nair - Topic,Indian film,False,False,False,,
+all 131,db-2bb9751c56,Patakha Guddi,development,Nooran Sisters,Midé Naike,Indian film,False,False,False,,
+all 131,db-1259d668a3,Silsila Ye Chahat Ka,development,Shreya Ghoshal,Farooq,Indian film,True,False,True,149b04f6a380ad6d8bb54d4fa9cb5495d5f59c2624eae30b1f6f0c61461bf44b,33e6f0470dcd7b525bcde36ddb07f4e48c7add1ca502ebce73e405df72648984
+all 131,db-e64906bd47,Ramta Jogi,holdout,Sukhwinder Singh,Farooq,Indian film,False,False,True,,
+all 131,db-66d51033bd,Cookie,development,NewJeans,LCH,K-pop,True,False,False,112620ad9e58f83ecb2f6e08c6c2cb02a235afcb53167c0b2a2abcfa97cfe07a,910763d884a5b4e0f5ad71dbcbd05661133fbae013c6e12c4fa1c940e9ccb36a
+all 131,db-ffa1258ccd,Ditto,development,NewJeans,ryyanp,K-pop,True,False,False,8a13cf36c4a541c13f14ad5e7a1acf756ebfaab8f5c1abda26c7003d87200d72,d68e6331ecdafc2eb9e48900effdccd0c6397cd19c4797bc02f6e64ed57c7bb4
+all 131,db-106a45c2ca,OMG,development,NewJeans,Felixx,K-pop,False,False,False,,
+all 131,db-f007e90f90,Me Gustas Tu,development,Manu Chao,nephew,Latin,False,False,False,,
+all 131,db-9630099a15,Hello,holdout,Adele,ic Beats,Pop,False,False,True,,
+all 131,db-e4880dd537,Rolling in the Deep,holdout,Adele,sanebeatz,Pop,False,False,False,,
+all 131,db-a26054d28e,Set Fire to the Rain,holdout,Adele,prodbyJM,Pop,False,False,True,,
+all 131,db-722b2570ca,Skyfall,holdout,Adele,F:8,Pop,False,False,False,,
+all 131,db-2bc99f4b09,Let Me Down Slowly,development,Alec Benjamin,prodthatkidfrosty,Pop,False,False,False,,
+all 131,db-aacd18297e,One Last Time,development,Ariana Grande,Witee,Pop,False,False,True,,
+all 131,db-fe695bfce2,Lovely,development,Billie Eilish,ic Beats,Pop,False,False,True,,
+all 131,db-b52457ab5c,Ocean Eyes,development,Billie Eilish,ETHURIAL,Pop,False,False,False,,
+all 131,db-8125261f3d,Grenade,development,Bruno Mars,Ewan Carter,Pop,False,False,True,,
+all 131,db-1fbd46bad3,Locked Out of Heaven,development,Bruno Mars,Ewan Carter,Pop,False,False,True,,
+all 131,db-494c5318fc,Talking to the Moon,development,Bruno Mars,Yeahthismoh,Pop,False,False,True,,
+all 131,db-0598305836,Call Me Maybe,holdout,Carly Rae Jepsen,ic Beats,Pop,False,False,True,,
+all 131,db-2b9319c27f,Attention,development,Charlie Puth,INSTAKILL,Pop,False,False,False,,
+all 131,db-d399d76e90,Bad Habits,holdout,Ed Sheeran,Tion Wayne,Pop,False,False,False,,
+all 131,db-db5b70aaac,Shape of You,holdout,Ed Sheeran,prod. SUMMA,Pop,True,False,False,80f6974bd26ce54eea9c7a5b73e2d1aa3c9049579e29d9051f48340ff00b01b3,ad3e6de285a27a356576cbb5f404cbf90c3b76f1561e834ab08e424d80b061b2
+all 131,db-aa2c3ccda0,Burn,development,Ellie Goulding,Ewan Carter,Pop,False,False,True,,
+all 131,db-f5fccfcddd,Love Me Like You Do,development,Ellie Goulding,ic Beats,Pop,False,False,True,,
+all 131,db-1a68d58286,Somebody That I Used to Know,development,Gotye,Yoli Beatz,Pop,False,False,False,,
+all 131,db-3a8af546f2,Stereo Hearts,holdout,Gym Class Heroes,ic Beats,Pop,False,False,True,,
+all 131,db-854e2b923a,Baby,development,Justin Bieber,NB Productions,Pop,False,False,True,,
+all 131,db-4ad24e6ab0,Beauty and a Beat,development,Justin Bieber,Ewan Carter,Pop,False,False,True,,
+all 131,db-246cdae4e8,Ghost,development,Justin Bieber,ic Beats,Pop,False,False,True,,
+all 131,db-a4d0cc6046,Love Yourself,development,Justin Bieber,Ewan Carter,Pop,False,False,True,,
+all 131,db-80f87bb428,E.T.,holdout,Katy Perry,Yeahthismoh,Pop,False,False,True,,
+all 131,db-575da5dd3d,The One That Got Away,holdout,Katy Perry,ic Beats,Pop,False,False,True,,
+all 131,db-793ca91603,Just Dance,development,Lady Gaga,TikTokTunes,Pop,False,False,False,,
+all 131,db-8a898b96c9,Poker Face,development,Lady Gaga,Beat Taylor,Pop,True,False,False,cab21d5d62ddc3692d27c1cc4149e0e8e73df1dd1ecca8947ffb6386182384cd,fd311153755fc41411a0a7b90e6e38a6977a35a6c304d73625c67a74ed88c640
+all 131,db-fc0c1b56c2,Summertime Sadness,development,Lana Del Rey,3agle Beats,Pop,False,False,False,,
+all 131,db-33ad6651fe,Someone You Loved,development,Lewis Capaldi,Nivdi Beatz,Pop,False,False,False,,
+all 131,db-7d61eedcc4,Maps,development,Maroon 5,Witee,Pop,False,False,True,,
+all 131,db-ea97eb571f,Memories,development,Maroon 5,ic Beats,Pop,False,False,True,,
+all 131,db-c2c6e1e224,Payphone,development,Maroon 5,Ewan Carter,Pop,False,False,True,,
+all 131,db-047be38d76,Wrecking Ball,development,Miley Cyrus,ic Beats,Pop,False,False,True,,
+all 131,db-d4eceac4b2,Am I Wrong,holdout,Nico & Vinz,Ewan Carter,Pop,False,False,True,,
+all 131,db-60b88bdb11,Apologize,development,OneRepublic,youlooktired,Pop,False,False,False,,
+all 131,db-fd5ed4fc3e,Counting Stars,development,OneRepublic,Ewan Carter,Pop,False,False,True,,
+all 131,db-45f43c7838,Fireflies,holdout,Owl City,NB Productions,Pop,False,False,True,,
+all 131,db-4a3f970fcc,Diamonds,holdout,Rihanna,Witee,Pop,False,False,True,,
+all 131,db-03d20fe583,Umbrella,holdout,Rihanna,ic Beats,Pop,False,False,True,,
+all 131,db-846c90d06d,Fire on Fire,development,Sam Smith,prodbyjp,Pop,False,False,False,,
+all 131,db-9778cfb23d,Stitches,development,Shawn Mendes,Ewan Carter,Pop,False,False,True,,
+all 131,db-b0505fd97a,Cheap Thrills,holdout,Sia,Restart Music,Pop,False,False,True,,
+all 131,db-02b87823b1,You Broke Me First,development,Tate McRae,Witee,Pop,False,False,True,,
+all 131,db-c3eac02720,Love Story,holdout,Taylor Swift,ic Beats,Pop,False,False,True,,
+all 131,db-75669eb047,Stay,development,The Kid LAROI,Witee,Pop,False,False,True,,
+all 131,db-11076e37ce,Beautiful,holdout,Akon,ic Beats,R&B / soul / funk,False,False,True,,
+all 131,db-37b4328991,Don't Matter,holdout,Akon,Ogoh Precious,R&B / soul / funk,False,False,False,,
+all 131,db-7ad0d0b392,Right Now,holdout,Akon,Yeahthismoh,R&B / soul / funk,False,False,True,,
+all 131,db-72b26b2847,Smack That,holdout,Akon,Prod. Jack1st,R&B / soul / funk,False,False,False,,
+all 131,db-5e3a18f68d,Drunk in Love,development,Beyoncé,ru6inn,R&B / soul / funk,False,False,False,,
+all 131,db-0b87023a2c,Down,development,Jay Sean,INSTAKILL,R&B / soul / funk,False,False,False,,
+all 131,db-4130d0e6d0,Beat It,development,Michael Jackson,Top FLR,R&B / soul / funk,False,False,False,,
+all 131,db-6fa19eaed8,Billie Jean,development,Michael Jackson,BDK Productions,R&B / soul / funk,False,False,False,,
+all 131,db-f58f8e536c,Smooth Criminal,development,Michael Jackson,NETHRCLIFT,R&B / soul / funk,False,False,False,,
+all 131,db-69c615b479,They Don't Care About Us,development,Michael Jackson,BonemBeats “BonemBeatsProduction”,R&B / soul / funk,False,False,False,,
+all 131,db-1a50f776e2,Closer,development,Ne-Yo,EL Productions,R&B / soul / funk,True,False,False,d1b31ac57e1544826929c55c23089eae421dc6427fe5b4914e8150539594d2a9,f50241966da8983e9f69d5433db4dd07da7c34b67363c870d257e76b508f67aa
+all 131,db-71a98d569c,Bad Habit,development,Steve Lacy,jalenrekt,R&B / soul / funk,True,False,False,a731419f51334842905317fb96ca3252b0cfcc9b881d6bc8c3814846be112ba9,eeeed7af28ccb22105cc5345e6c47ade3520f8e09da3b9888688fb320cd55b3c
+all 131,db-375466b72a,The Hills,holdout,The Weeknd,NXOAH,R&B / soul / funk,False,False,False,,
+all 131,db-9d13ccd910,Gangsta's Paradise,holdout,Coolio,Ewan Carter,Rap / hip-hop,False,False,True,,
+all 131,db-00e6141a0a,Mockingbird,development,Eminem,nephew,Rap / hip-hop,False,False,False,,
+all 131,db-336b0c255f,Stan,development,Eminem,ic Beats,Rap / hip-hop,False,False,True,,
+all 131,db-ca51b0f6c8,All Girls Are the Same,holdout,Juice WRLD,Prod Syn,Rap / hip-hop,False,False,False,,
+all 131,db-5f20f94d8b,Lucid Dreams,holdout,Juice WRLD,Prod Syn,Rap / hip-hop,False,False,False,,
+all 131,db-bf153ab7b6,Can't Hold Us,development,Macklemore,Qantajo Music Channel,Rap / hip-hop,False,False,False,,
+all 131,db-28a048375e,Goosebumps,holdout,Travis Scott,808 Melo,Rap / hip-hop,False,False,False,,
+all 131,db-d1eb7ac52d,Moonlight,development,XXXTENTACION,KÂRTTIKEYA KUMARA,Rap / hip-hop,False,False,False,,
+all 131,db-2e4b5310ef,C'est la vie,development,Cheb Khaled,Osama Aslam Everything,Raï / pop,False,False,False,,
+all 131,db-6381eae8d6,Replay,development,Iyaz,ic Beats,Reggae fusion,False,False,True,,
+all 131,db-962efe2efd,Paradise,holdout,Coldplay,Ewan Carter,Rock / alternative,False,False,True,,
+all 131,db-087f81441a,Viva La Vida,holdout,Coldplay,NOA,Rock / alternative,True,False,False,db5c0b746de83dfd79e7ab530aacf1ae0df841b221ffe66c364c0c2c0f767229,1ed04fcbbf2bda83d473e91c010f3e58e0ec4cb22f8a18217a5ac20e7a0ea248
+all 131,db-4ee792d987,Pumped Up Kicks,development,Foster the People,Ewan Carter,Rock / alternative,False,False,True,,
+all 131,db-cb0967e7f9,Demons,development,Imagine Dragons,ic Beats,Rock / alternative,False,False,True,,
+all 131,db-08e5836da3,Numb,development,Linkin Park,ic Beats,Rock / alternative,False,False,True,,
+all 131,db-e171962b47,Still Into You,development,Paramore,CloudKid,Rock / alternative,False,False,False,,
+all 131,db-731eb26433,Thương Nhau Đến Thế,holdout,Gia Huy,Gia Huy,V-pop,True,False,False,2de06c9788f87d16745a3ad262f4ac44cc95cabcdf970252e37a14e42fbbce8e,1cb576d0ad2e499ad1c3aa4ba789176d8dcec33c7eecb9f6ad332bf3311dc3b7
+all 131,db-ef80c14546,Thành Đô,holdout,GUrbane,GUrbane,V-pop,True,False,False,fdd413db9356db7956a0cafe7ef5d0bc5590047c6b7a8146297dbbc36241ac7b,0469bab6d53edbcec5043e386f82848fca0a5538c25ca795ff03424f54929b14
+all 131,db-9d0201ae31,Sự Thật Đã Bỏ Quên,development,Hà Duy Thái,Kim Phương Anh - Topic,V-pop,False,False,False,,
+all 131,db-24c38e8e70,Vết Thương,development,Hoàng Khang,KDuy Remix,V-pop,False,False,False,,
+all 131,db-24ed877a73,Lỗi Lầm Em Mang Đi,holdout,Khánh Phương,Tiệm Nhạc Drill,V-pop,False,False,False,,
+all 131,db-6bbc63b179,Chúc Phúc Cho Em,development,Minh Vương M4U,H2O Drill,V-pop,True,False,False,f39b71e9ed7026e8f219d966d642042fad8e3efa7d1f27541976a0b755e142a7,e75bfddef8711d1db7a1d02b3dc843b44c9d8e8550641e4ebf3312d0d272f800
+all 131,db-6aee8c1604,"Có Công Mài ""Sắc""",development,Ngô Lan Hương,Hades - Topic,V-pop,True,False,False,69d7f499f03913d15df44cc078613abe517166eccd98595d71bde190b39b3b83,6306f794cbc52c153eb86114c6442b29a375bb5ae202c669363ab278f1dcbe33
+all 131,db-2b648888e9,Lo Người Ướt Áo,development,Nguyễn Thạc Bảo Ngọc,H2O Drill,V-pop,True,False,False,85ec34e28ab2ce5bbffcf5a879c680afc0758b4d04667d55b7650499a7195dfa,7e026c4afd108c2f1117f0a460a5ff082f2341fabfea62ffb62dbef73c8a0520
+all 131,db-d705bd2950,Như Một Người Dưng,development,Nguyễn Thạc Bảo Ngọc,Nguyễn Thạc Bảo Ngọc - Topic,V-pop,False,False,False,,
+all 131,db-d438c9be79,Trả Cho Anh,development,Nguyễn Thạc Bảo Ngọc,H2O Drill,V-pop,False,False,False,,
+all 131,db-dc1c9ed219,Thà Quên Đi,development,Phạm Trưởng,Drill My Chill,V-pop,False,False,False,,
+all 131,db-61abc16f7e,LAVIEM,development,TINH HÀ,"TINH HÀ ""SAY HI"", Béo",V-pop,True,False,False,5cb7fb1bf11c953c4f396f1c2bec412e9ee57f500f48bc51a0a957b04757720a,99668618a3abc7e758bdd8b9332a324554528e2c009ff2e5cd8d06ee30d85429
+all 131,db-222559dc43,Có Một Người Vẫn Đợi,development,Việt Lee,H2O Drill,V-pop,False,False,False,,
+verified full pairs,db-1890ef317b,The Perfect Pair,development,beabadoobee,jalenrekt,Alternative / indie,True,False,False,fcefd39ac49dbf3092225a82f74e02e102ddbf55b5ff21e60b57cc921222ee53,b80a270e7d314b6920493919415907e8e705469d2e3949e54690f55cc40c95e9
+verified full pairs,db-453c4a5c03,Mr. Saxobeat,development,Alexandra Stan,KaiOhhKen,Dance / electronic,True,False,False,63d633e509c82ee5c5a9fe7e585798bf4f691ef53710082f74eb51f4239985f0,43f4f7f23e1b64366c25bc92ca053bc3cdd799606900c2b8e0a4e874cb2e7eb1
+verified full pairs,db-f6e00ff6f5,Zeehale Muskin,development,Lata Mangeshkar,Farooq Got Audio - Topic,Indian film,True,False,False,89a1aab1137f63d754cb7f01dabae5666b6232d038da013a85be2877335a5ef8,c7a0555a816a7e7e75c8bf3580203c3761e4b204633a9ed9d2055e37673c58f2
+verified full pairs,db-a4d0beb9ad,Kya Khoob Lagti Ho,development,Mukesh,Knockwell - Topic,Indian film,True,False,False,963c72760b2b97878a013be5b1bdb996dd24fe564b2b94cd36f781116bc2f216,aaed318accec2f9ca0bef510e708e39c2a7e0cc0f733d1e36b1e7386d2c2711b
+verified full pairs,db-1259d668a3,Silsila Ye Chahat Ka,development,Shreya Ghoshal,Farooq,Indian film,True,False,False,149b04f6a380ad6d8bb54d4fa9cb5495d5f59c2624eae30b1f6f0c61461bf44b,33e6f0470dcd7b525bcde36ddb07f4e48c7add1ca502ebce73e405df72648984
+verified full pairs,db-66d51033bd,Cookie,development,NewJeans,LCH,K-pop,True,False,False,112620ad9e58f83ecb2f6e08c6c2cb02a235afcb53167c0b2a2abcfa97cfe07a,910763d884a5b4e0f5ad71dbcbd05661133fbae013c6e12c4fa1c940e9ccb36a
+verified full pairs,db-ffa1258ccd,Ditto,development,NewJeans,ryyanp,K-pop,True,False,False,8a13cf36c4a541c13f14ad5e7a1acf756ebfaab8f5c1abda26c7003d87200d72,d68e6331ecdafc2eb9e48900effdccd0c6397cd19c4797bc02f6e64ed57c7bb4
+verified full pairs,db-db5b70aaac,Shape of You,holdout,Ed Sheeran,prod. SUMMA,Pop,True,False,False,80f6974bd26ce54eea9c7a5b73e2d1aa3c9049579e29d9051f48340ff00b01b3,ad3e6de285a27a356576cbb5f404cbf90c3b76f1561e834ab08e424d80b061b2
+verified full pairs,db-8a898b96c9,Poker Face,development,Lady Gaga,Beat Taylor,Pop,True,False,False,cab21d5d62ddc3692d27c1cc4149e0e8e73df1dd1ecca8947ffb6386182384cd,fd311153755fc41411a0a7b90e6e38a6977a35a6c304d73625c67a74ed88c640
+verified full pairs,db-1a50f776e2,Closer,development,Ne-Yo,EL Productions,R&B / soul / funk,True,False,False,d1b31ac57e1544826929c55c23089eae421dc6427fe5b4914e8150539594d2a9,f50241966da8983e9f69d5433db4dd07da7c34b67363c870d257e76b508f67aa
+verified full pairs,db-71a98d569c,Bad Habit,development,Steve Lacy,jalenrekt,R&B / soul / funk,True,False,False,a731419f51334842905317fb96ca3252b0cfcc9b881d6bc8c3814846be112ba9,eeeed7af28ccb22105cc5345e6c47ade3520f8e09da3b9888688fb320cd55b3c
+verified full pairs,db-087f81441a,Viva La Vida,holdout,Coldplay,NOA,Rock / alternative,True,False,False,db5c0b746de83dfd79e7ab530aacf1ae0df841b221ffe66c364c0c2c0f767229,1ed04fcbbf2bda83d473e91c010f3e58e0ec4cb22f8a18217a5ac20e7a0ea248
+verified full pairs,db-731eb26433,Thương Nhau Đến Thế,holdout,Gia Huy,Gia Huy,V-pop,True,False,False,2de06c9788f87d16745a3ad262f4ac44cc95cabcdf970252e37a14e42fbbce8e,1cb576d0ad2e499ad1c3aa4ba789176d8dcec33c7eecb9f6ad332bf3311dc3b7
+verified full pairs,db-ef80c14546,Thành Đô,holdout,GUrbane,GUrbane,V-pop,True,False,False,fdd413db9356db7956a0cafe7ef5d0bc5590047c6b7a8146297dbbc36241ac7b,0469bab6d53edbcec5043e386f82848fca0a5538c25ca795ff03424f54929b14
+verified full pairs,db-6bbc63b179,Chúc Phúc Cho Em,development,Minh Vương M4U,H2O Drill,V-pop,True,False,False,f39b71e9ed7026e8f219d966d642042fad8e3efa7d1f27541976a0b755e142a7,e75bfddef8711d1db7a1d02b3dc843b44c9d8e8550641e4ebf3312d0d272f800
+verified full pairs,db-6aee8c1604,"Có Công Mài ""Sắc""",development,Ngô Lan Hương,Hades - Topic,V-pop,True,False,False,69d7f499f03913d15df44cc078613abe517166eccd98595d71bde190b39b3b83,6306f794cbc52c153eb86114c6442b29a375bb5ae202c669363ab278f1dcbe33
+verified full pairs,db-2b648888e9,Lo Người Ướt Áo,development,Nguyễn Thạc Bảo Ngọc,H2O Drill,V-pop,True,False,False,85ec34e28ab2ce5bbffcf5a879c680afc0758b4d04667d55b7650499a7195dfa,7e026c4afd108c2f1117f0a460a5ff082f2341fabfea62ffb62dbef73c8a0520
+verified full pairs,db-61abc16f7e,LAVIEM,development,TINH HÀ,"TINH HÀ ""SAY HI"", Béo",V-pop,True,False,False,5cb7fb1bf11c953c4f396f1c2bec412e9ee57f500f48bc51a0a957b04757720a,99668618a3abc7e758bdd8b9332a324554528e2c009ff2e5cd8d06ee30d85429

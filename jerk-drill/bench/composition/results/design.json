@@ -1,0 +1,830 @@
+{
+  "brief": "b386cb338cc2989d19291effc12e2757a450df02292869930ecf6609489f913f",
+  "title": "Five notes, three registers",
+  "sections": [
+    [
+      0,
+      "rest"
+    ],
+    [
+      9,
+      "space"
+    ],
+    [
+      15,
+      "rise"
+    ],
+    [
+      17,
+      "verse"
+    ],
+    [
+      25,
+      "drive"
+    ],
+    [
+      31,
+      "space"
+    ],
+    [
+      33,
+      "drive"
+    ],
+    [
+      41,
+      "verse"
+    ],
+    [
+      45,
+      "drive"
+    ],
+    [
+      48,
+      "rest"
+    ],
+    [
+      49,
+      "call"
+    ],
+    [
+      57,
+      "answer"
+    ],
+    [
+      64,
+      "space"
+    ],
+    [
+      65,
+      "crest"
+    ],
+    [
+      73,
+      "drive"
+    ],
+    [
+      80,
+      "rest"
+    ],
+    [
+      81,
+      "drive"
+    ],
+    [
+      89,
+      "verse"
+    ],
+    [
+      95,
+      "space"
+    ],
+    [
+      97,
+      "verse"
+    ],
+    [
+      105,
+      "drive"
+    ],
+    [
+      110,
+      "rise"
+    ],
+    [
+      112,
+      "rest"
+    ],
+    [
+      113,
+      "answer"
+    ],
+    [
+      121,
+      "call"
+    ],
+    [
+      128,
+      "rest"
+    ],
+    [
+      129,
+      "crest"
+    ],
+    [
+      137,
+      "answer"
+    ],
+    [
+      143,
+      "space"
+    ],
+    [
+      145,
+      "rest"
+    ],
+    [
+      153,
+      "space"
+    ],
+    [
+      155,
+      "rise"
+    ],
+    [
+      157,
+      "drive"
+    ],
+    [
+      160,
+      "rest"
+    ],
+    [
+      161,
+      "crest"
+    ],
+    [
+      169,
+      "answer"
+    ],
+    [
+      177,
+      "rest"
+    ],
+    [
+      183,
+      "coda"
+    ],
+    [
+      186,
+      "rest"
+    ]
+  ],
+  "cuts": [
+    [
+      24,
+      12
+    ],
+    [
+      40,
+      9
+    ],
+    [
+      56,
+      12
+    ],
+    [
+      72,
+      11.5
+    ],
+    [
+      79,
+      10
+    ],
+    [
+      88,
+      12
+    ],
+    [
+      96,
+      8
+    ],
+    [
+      104,
+      11
+    ],
+    [
+      120,
+      11.5
+    ],
+    [
+      136,
+      12
+    ],
+    [
+      142,
+      10
+    ],
+    [
+      168,
+      12
+    ],
+    [
+      176,
+      8
+    ]
+  ],
+  "chords": [
+    [
+      1,
+      4,
+      3
+    ],
+    [
+      2,
+      4,
+      3
+    ],
+    [
+      17,
+      4,
+      3
+    ],
+    [
+      18,
+      4,
+      3
+    ],
+    [
+      15,
+      2,
+      4
+    ],
+    [
+      47,
+      4,
+      3
+    ],
+    [
+      64,
+      4,
+      3
+    ],
+    [
+      106,
+      4,
+      3
+    ],
+    [
+      114,
+      4,
+      3
+    ],
+    [
+      130,
+      4,
+      3
+    ],
+    [
+      138,
+      4,
+      3
+    ],
+    [
+      144,
+      4,
+      3
+    ]
+  ],
+  "strings": [
+    [
+      1,
+      9,
+      0.63
+    ],
+    [
+      29,
+      32,
+      0.48
+    ],
+    [
+      49,
+      57,
+      0.49
+    ],
+    [
+      65,
+      73,
+      0.65
+    ],
+    [
+      107,
+      112,
+      0.51
+    ],
+    [
+      125,
+      129,
+      0.56
+    ],
+    [
+      137,
+      144,
+      0.61
+    ],
+    [
+      145,
+      152,
+      0.76
+    ],
+    [
+      153,
+      161,
+      0.66
+    ],
+    [
+      161,
+      169,
+      0.79
+    ],
+    [
+      173,
+      177,
+      0.64
+    ],
+    [
+      183,
+      187,
+      0.36
+    ]
+  ],
+  "statements": [
+    {
+      "bar": 1,
+      "slots": [
+        2,
+        7.5,
+        10,
+        13,
+        17
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 5.5,
+      "gain": 1.09,
+      "reason": "State the singer’s pickup on a plucked string"
+    },
+    {
+      "bar": 3,
+      "slots": [
+        3,
+        6,
+        8.5,
+        13
+      ],
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "end": 3.5,
+      "gain": 0.86,
+      "reason": "Fold down to B while the bass is absent"
+    },
+    {
+      "bar": 7,
+      "slots": [
+        1,
+        4,
+        6,
+        10
+      ],
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "end": 5,
+      "gain": 0.8,
+      "reason": "Omit E and hold the third of G"
+    },
+    {
+      "bar": 10,
+      "slots": [
+        7,
+        10.5,
+        13
+      ],
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "end": 2.4,
+      "gain": 0.71,
+      "reason": "Shorten to three attacks"
+    },
+    {
+      "bar": 20,
+      "slots": [
+        1.5,
+        4,
+        6
+      ],
+      "order": [
+        3,
+        2,
+        1
+      ],
+      "end": 3.25,
+      "gain": 0.79,
+      "reason": "Answer the line before the old vocal chop enters"
+    },
+    {
+      "bar": 32,
+      "slots": [
+        0.5,
+        3,
+        4.5,
+        7
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "end": 2.6,
+      "gain": 0.89,
+      "reason": "Turn back to D before the second verse"
+    },
+    {
+      "bar": 40,
+      "slots": [
+        4,
+        6.5,
+        8,
+        11
+      ],
+      "order": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "end": 3,
+      "gain": 0.81,
+      "reason": "End on the fifth of G"
+    },
+    {
+      "bar": 47,
+      "slots": [
+        1,
+        5,
+        7,
+        9.5,
+        12
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 3.5,
+      "gain": 0.92,
+      "reason": "Give the pickup to the 808 before the first unaccompanied call",
+      "lane": "sub",
+      "octave": -2,
+      "land": 2
+    },
+    {
+      "bar": 54,
+      "slots": [
+        7.5,
+        9,
+        10.75
+      ],
+      "order": [
+        3,
+        2,
+        1
+      ],
+      "end": 1.65,
+      "gain": 0.56,
+      "reason": "Two quick passing tones into D"
+    },
+    {
+      "bar": 63,
+      "slots": [
+        1.5,
+        7,
+        9.5,
+        12
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "end": 3.45,
+      "gain": 0.92,
+      "reason": "Compress the call into the long held E",
+      "lane": "sub",
+      "octave": -2,
+      "land": 2
+    },
+    {
+      "bar": 77,
+      "slots": [
+        5,
+        6.5,
+        8
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "end": 2.5,
+      "gain": 0.65,
+      "reason": "Play the high descent in the breath"
+    },
+    {
+      "bar": 88,
+      "slots": [
+        4,
+        8.5,
+        10,
+        12
+      ],
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "end": 3,
+      "gain": 0.61,
+      "reason": "A short refrain between denser lines"
+    },
+    {
+      "bar": 95,
+      "slots": [
+        10,
+        12.5,
+        14,
+        17,
+        20
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 4.5,
+      "gain": 0.9,
+      "reason": "Let the notes cross a bar line into the return"
+    },
+    {
+      "bar": 109,
+      "slots": [
+        5.5,
+        7,
+        9
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "end": 2.2,
+      "gain": 0.78,
+      "reason": "A descending response on A minor"
+    },
+    {
+      "bar": 119,
+      "slots": [
+        0,
+        6,
+        8,
+        11
+      ],
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "end": 4.5,
+      "gain": 0.93,
+      "reason": "Invert the register of the answer on G",
+      "lane": "sub",
+      "octave": -2,
+      "land": 4
+    },
+    {
+      "bar": 125,
+      "slots": [
+        5,
+        7,
+        8.5
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "end": 2.7,
+      "gain": 0.7,
+      "reason": "Recall the first chorus"
+    },
+    {
+      "bar": 127,
+      "slots": [
+        1.5,
+        7,
+        9,
+        11.5,
+        13.5
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 2.2,
+      "gain": 0.95,
+      "reason": "Restore the five-note ascent before silence",
+      "lane": "sub",
+      "octave": -2,
+      "land": 2
+    },
+    {
+      "bar": 143,
+      "slots": [
+        2,
+        5.5,
+        8,
+        12
+      ],
+      "order": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "end": 5,
+      "gain": 0.79,
+      "reason": "Open the bridge with a wider fall"
+    },
+    {
+      "bar": 146,
+      "slots": [
+        2.5,
+        5,
+        8,
+        10.5
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "end": 4.5,
+      "gain": 0.73,
+      "reason": "Light ascending answer over the exposed singer",
+      "octave": 0
+    },
+    {
+      "bar": 151,
+      "slots": [
+        1,
+        3.5,
+        6.5,
+        10.5
+      ],
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "end": 3.5,
+      "gain": 0.74,
+      "reason": "Echo the opening in the softer register",
+      "octave": 0
+    },
+    {
+      "bar": 154,
+      "slots": [
+        3,
+        6.5,
+        8,
+        10
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "end": 2.6,
+      "gain": 0.78,
+      "reason": "Stop short of G so the vocal can finish it"
+    },
+    {
+      "bar": 159,
+      "slots": [
+        1,
+        5.5,
+        8,
+        11,
+        13
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 2.65,
+      "gain": 0.92,
+      "reason": "Last low statement in E minor",
+      "lane": "sub",
+      "octave": -2,
+      "land": 2
+    },
+    {
+      "bar": 162,
+      "slots": [
+        2,
+        4.5,
+        6,
+        10
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "end": 3,
+      "gain": 0.6,
+      "reason": "Answer in the new key, omitting the passing tone",
+      "shift": 2
+    },
+    {
+      "bar": 166,
+      "slots": [
+        6.5,
+        8,
+        9.75
+      ],
+      "order": [
+        3,
+        2,
+        1
+      ],
+      "end": 2,
+      "gain": 0.65,
+      "reason": "Resolve to E on the major chord",
+      "shift": 2
+    },
+    {
+      "bar": 175,
+      "slots": [
+        0,
+        5.5,
+        8,
+        10.5,
+        13
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 2.65,
+      "gain": 1.0,
+      "reason": "End the bass phrase one whole tone higher",
+      "lane": "sub",
+      "octave": -2,
+      "land": 2,
+      "shift": 2
+    },
+    {
+      "bar": 182,
+      "slots": [
+        0,
+        2,
+        4
+      ],
+      "order": [
+        3,
+        2,
+        1
+      ],
+      "end": 2.5,
+      "gain": 0.49,
+      "reason": "Last pickup before the singer holds F sharp",
+      "shift": 2
+    }
+  ]
+}

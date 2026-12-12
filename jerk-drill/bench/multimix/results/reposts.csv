@@ -1,0 +1,47 @@
+case_id,a,b,credit_a,credit_b,kind,explicit,same_channel_name,gap_days,duration_ratio,anchor_used,views_a,views_b,per_1k_a,per_1k_b,rate_delta_b_minus_a,reach_fold,rate_fold,ordering,at_least_20_likes,matched,exclusions
+db-0fafed3b4f,1yK34Yig79U,T682TJVWJfs,ChantzRm,ChantzRm,possible repost,True,False,,1.0,True,17508,175440,29.929175,15.412677,-14.5165,10.02056,1.94185,reversal,True,False,unknown day
+db-a866d6b373,VJlqQ58j0VM,vunv9BIOi0o,Lidrima,Lidrima,possible repost,True,False,,1.0,False,206207,,,,,,,,False,False,counts / unknown day
+db-f8332ddc73,NuWRUDKhzVY,MzKXIurONVc,NOA,NOA,possible repost,True,False,277,1.00719,False,6372,1783,24.795982,11.21705,-13.57893,3.57375,2.21056,same direction,True,False,timing
+db-ef098e5b5b,Umu9yAPPZ30,DPVJ8FhCLFI,Young Madz,Young Madz,possible repost,True,False,172,1.0,True,701737,1143,21.080547,19.247594,-1.83295,613.94313,1.09523,same direction,True,False,timing
+db-a5624fcaf3,uNUtSa-njyQ,Rm29AMfXaxw,Holy Drill,Holy Drill,possible repost,True,False,14,1.01064,True,1777940,296378,14.841333,14.586103,-0.25523,5.99889,1.0175,same direction,True,True,
+db-a5624fcaf3,uNUtSa-njyQ,bf-X3qTEfwM,Holy Drill,Holy Drill,possible repost,True,False,233,1.01064,True,1777940,,14.841333,,,,,,False,False,counts / timing
+db-a5624fcaf3,Rm29AMfXaxw,bf-X3qTEfwM,Holy Drill,Holy Drill,possible repost,True,False,219,1.0,False,296378,,14.586103,,,,,,False,False,counts / timing
+db-c4bd14ee1a,7fcDO-bRpEk,VQu2Gsp8VRw,Holy Drill,Holy Drill,possible repost,True,False,23,1.00833,True,2907171,41890,12.790441,15.994271,3.20383,69.40012,1.25049,reversal,True,True,
+db-cd8315a1cf,KCgTygntm_I,4-7dxVI_X-0,Holy Drill,Holy Drill,possible repost,True,False,10,1.0,True,5411690,21294,13.763168,24.420024,10.65686,254.14154,1.7743,reversal,True,True,
+db-96b1440049,pe_gs6aUbck,95ZM-N5ZHaQ,Knockwell,Knockwell,possible repost,True,False,322,1.0,False,682239,58542,6.617915,17.935841,11.31793,11.65384,2.7102,reversal,True,False,timing
+db-a4d0beb9ad,ofkpquc8jBk,fHdR80HPWc4,Knockwell,Knockwell,possible repost,True,False,11,1.08589,True,424762,5618,7.371187,12.993948,5.62276,75.60733,1.7628,reversal,True,False,edit length
+db-2bb9751c56,EEJ4J5rCnD8,iFsYtpwlGv0,Mide Naike,Mide Naike,possible repost,True,False,972,1.22764,False,9583329,170,18.429713,35.294118,16.8644,56372.52353,1.91507,reversal,False,False,low views / timing / edit length
+db-2bb9751c56,i7XXxhSITIc,jgTzPLBVfMo,TRINIX,TRINIX,possible repost,True,False,176,1.44531,False,1741,323421,16.657094,18.656797,1.9997,185.76738,1.12005,same direction,True,False,timing / duration / edit length
+db-1259d668a3,Wa7q_x3lZiE,HWPE3TTdDtY,FarooqGotAudio,FarooqGotAudio,possible repost,True,False,266,1.0,True,2784650,117,16.1198,51.282051,35.16225,23800.42735,3.18131,reversal,False,False,low views / timing
+db-e64906bd47,fuTPxl-h_FQ,uXXA-AWAAzg,FarooqGotAudio,FarooqGotAudio,possible repost,True,False,602,1.0,True,11423528,2338,9.70427,7.698888,-2.00538,4886.02566,1.26048,same direction,False,False,timing
+db-8125261f3d,TYJ4M0NOZoo,TEvbw5PUuDg,Ewan Carter,Ewan Carter,possible repost,True,False,229,1.00633,True,9020841,389,19.50439,17.994859,-1.50953,23189.82262,1.08389,same direction,False,False,low views / timing
+db-8125261f3d,TYJ4M0NOZoo,wkAlGg4MOq4,Ewan Carter,Ewan Carter,possible repost,True,False,254,1.0,True,9020841,24671,19.50439,26.873657,7.36927,365.64554,1.37783,reversal,True,False,timing
+db-8125261f3d,TEvbw5PUuDg,wkAlGg4MOq4,Ewan Carter,Ewan Carter,possible repost,True,False,25,1.00633,False,389,24671,17.994859,26.873657,8.8788,63.42159,1.49341,same direction,False,False,low views
+db-db5b70aaac,XtZbaKQdNFY,kPPtdzbyB6I,SUMMA,SUMMA,possible repost,True,False,,1.0,True,10101,203382,29.205029,14.627646,-14.57738,20.13484,1.99656,reversal,True,False,unknown day
+db-1a68d58286,KSy64laToT8,L7xzD-6q0mI,Yoli Beatz,Yoli Beatz,possible repost,False,False,467,1.0,True,23290,2884838,30.356376,16.964904,-13.39147,123.86595,1.78936,reversal,True,False,channel only / timing
+db-3a8af546f2,fSXQO0g7-aA,5-Am5WjGz28,Ogoh Precious,Ogoh Precious,possible repost,False,False,90,1.01974,False,38513,23495,13.891413,8.214514,-5.6769,1.6392,1.69108,same direction,True,False,channel only / timing / edit length
+db-4ad24e6ab0,h3IzSxNTOs4,Q3xzHbao8C8,Ewan Carter,Ewan Carter,possible repost,True,False,12,1.01307,True,5388058,8562,17.229399,12.73067,-4.49873,629.299,1.35338,same direction,True,True,
+db-4ad24e6ab0,KTD_waXihpE,ySDAgBpunQA,ic Beats,ic Beats,possible repost,False,True,57,1.0,False,578088,186456,,,,3.1004,,,False,False,channel only / counts / timing / channel
+db-a4d0cc6046,2D3XCXgDGN8,GgT3prM9ODw,Ewan Carter,Ewan Carter,possible repost,True,False,26,1.0,True,4070358,257490,16.471033,13.060701,-3.41033,15.80783,1.26111,same direction,True,True,
+db-9778cfb23d,YizvLf8IZC0,7xkSZpjgFD8,Ewan Carter,Ewan Carter,possible repost,True,False,160,1.0,True,2440460,16579,15.505274,31.847518,16.34224,147.20188,2.05398,reversal,True,False,timing
+db-37b4328991,8X2Fd1mvsGc,NmNU6RrxQZQ,Ogoh Precious,Ogoh Precious,possible repost,False,True,,1.48092,True,2842,104120,10.555947,14.973108,4.41716,36.63617,1.41845,same direction,True,False,channel only / unknown day / duration / edit length / channel
+db-71a98d569c,_FMyR5ifaSQ,tsOf91VcYGc,Jalenrekt,Jalenrekt,possible repost,True,False,0,1.04396,False,535758,9349952,16.009094,11.802414,-4.20668,17.45182,1.35643,reversal,True,False,edit length
+db-71a98d569c,_FMyR5ifaSQ,oB29MjQmW5o,Jalenrekt,Jalenrekt,possible repost,True,False,49,1.04396,False,535758,484,16.009094,18.595041,2.58595,1106.93802,1.16153,reversal,False,False,low views / timing / edit length
+db-71a98d569c,_FMyR5ifaSQ,wQSRV4nevaY,Jalenrekt,Jalenrekt,possible repost,True,False,,1.04396,True,535758,17815398,16.009094,17.122099,1.113,33.2527,1.06952,same direction,True,False,unknown day / edit length
+db-71a98d569c,tsOf91VcYGc,oB29MjQmW5o,Jalenrekt,Jalenrekt,possible repost,True,False,49,1.0,False,9349952,484,11.802414,18.595041,6.79263,19318.08264,1.57553,reversal,False,False,low views / timing
+db-71a98d569c,tsOf91VcYGc,wQSRV4nevaY,Jalenrekt,Jalenrekt,possible repost,True,False,,1.0,True,9349952,17815398,11.802414,17.122099,5.31968,1.9054,1.45073,same direction,True,False,unknown day
+db-71a98d569c,oB29MjQmW5o,wQSRV4nevaY,Jalenrekt,Jalenrekt,possible repost,True,False,,1.0,True,484,17815398,18.595041,17.122099,-1.47294,36808.67355,1.08603,reversal,False,False,low views / unknown day
+db-9d13ccd910,RMkEz4VPPZo,XR5Ko9fJvww,Drill Gates,Drill Gates,possible repost,False,False,1349,1.0,False,2808157,1068,8.930768,17.790262,8.85949,2629.36049,1.99202,reversal,False,False,channel only / timing
+db-4ee792d987,RJgWEMVXTTU,WwRWaZ0USrU,Ewan Carter,Ewan Carter,possible repost,True,False,1,1.0102,True,1160025,665,17.431521,16.541353,-0.89017,1744.3985,1.05381,same direction,False,False,low views
+db-e171962b47,pFluFwxI6bE,YBLCx4WMHFY,Say Terrelle,Say Terrelle,possible repost,True,False,5,1.0,False,3051,484,19.665683,18.595041,-1.07064,6.30372,1.05758,same direction,False,False,low views
+db-e171962b47,pFluFwxI6bE,xdKN6w78maI,Say Terrelle,Say Terrelle,possible repost,True,False,5,1.0,True,3051,142516,19.665683,20.067922,0.40224,46.71124,1.02045,same direction,True,True,
+db-e171962b47,YBLCx4WMHFY,xdKN6w78maI,Say Terrelle,Say Terrelle,possible repost,True,False,0,1.0,True,484,142516,18.595041,20.067922,1.47288,294.45455,1.07921,same direction,False,False,low views
+db-731eb26433,6Tc5zSiIC1c,Rf9dPNWT4UU,Frexs,Frexs,possible repost,True,False,0,1.0,False,312,2434,6.410256,0.821693,-5.58856,7.80128,7.80128,reversal,False,False,low views
+db-731eb26433,6Tc5zSiIC1c,EVpyQjROgPY,Frexs,Frexs,possible repost,True,False,5,1.0,False,312,193,6.410256,5.181347,-1.22891,1.61658,1.23718,same direction,False,False,low views
+db-731eb26433,Rf9dPNWT4UU,EVpyQjROgPY,Frexs,Frexs,possible repost,True,False,5,1.0,False,2434,193,0.821693,5.181347,4.35965,12.6114,6.3057,reversal,False,False,low views
+db-ef80c14546,KjUMmlvDCsI,DBWkxJt9HSo,GUrbane standard,GUrbane standard,possible repost,True,False,3,1.0,False,224989,1294811,2.862362,2.270602,-0.59176,5.755,1.26062,reversal,True,True,
+db-24c38e8e70,ft4XPmY8Wac,0kj8pJ8q7dg,Lil Bi,Lil Bi,possible repost,True,False,1,1.0,False,6115,39284,1.798855,6.97485,5.176,6.4242,3.87738,same direction,False,True,
+db-24c38e8e70,4waUD8vZTe8,dEb8o8s6EMA,Vux,Vux,possible repost,True,False,,1.0,True,101858,211698,2.424945,4.591446,2.1665,2.07836,1.89342,same direction,True,False,unknown day
+db-6bbc63b179,9Eyxcw7Jmq4,3lIpp-dkUDo,Young Tachi,Young Tachi,possible repost,True,False,,1.0,True,18190,197321,2.473887,1.723081,-0.75081,10.84777,1.43573,reversal,True,False,unknown day
+db-6aee8c1604,ges8HCblsyQ,6ooiXnH9MC0,Hades,Hades,possible repost,True,False,134,1.0,True,143805,2552390,2.760683,4.799815,2.03913,17.74897,1.73863,same direction,True,False,timing
+db-dc1c9ed219,f45aktVag_Q,n50_Jz5U470,Young Tachi,Young Tachi,possible repost,True,False,5,1.03209,True,82900,266933,2.822678,,,3.21994,,,False,False,counts / edit length

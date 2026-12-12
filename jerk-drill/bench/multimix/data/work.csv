@@ -1,0 +1,132 @@
+case_id,song,primary_artist,source_genre,split,original_url,drill_url
+db-8a49ac7af6,Waka Waka,Shakira,Afro-pop,development,https://www.nhaccuatui.com/song/XDA8sUYxLd,https://www.youtube.com/watch?v=htyO0z2Ss1M
+db-41f73c781a,Love Nwantiti,CKay,Afrobeats,holdout,https://www.nhaccuatui.com/song/aSyTGXNy66wa,https://www.youtube.com/watch?v=SbMmBfFs9MY
+db-1890ef317b,The Perfect Pair,beabadoobee,Alternative / indie,development,https://www.nhaccuatui.com/song/deQXHKFka59l,https://www.youtube.com/watch?v=Ir2nPCk4qDc
+db-c44e204b5b,Alone,Alan Walker,Dance / electronic,development,https://www.nhaccuatui.com/song/dPAWTe6nAnZ8,https://www.youtube.com/watch?v=ILnWMbCqXHc
+db-01d66c13cf,Faded,Alan Walker,Dance / electronic,development,https://www.nhaccuatui.com/song/ep1L5xbe9lLG,https://www.youtube.com/watch?v=itHhhJRIVDQ
+db-453c4a5c03,Mr. Saxobeat,Alexandra Stan,Dance / electronic,development,https://www.nhaccuatui.com/song/0GtD8zrcasfT,https://soundcloud.com/kaiohhmadeit/alexandra-stan-mr-saxobeat
+db-0fafed3b4f,The Nights,Avicii,Dance / electronic,holdout,https://www.nhaccuatui.com/song/j4ifssbV5NGn,https://www.youtube.com/watch?v=T682TJVWJfs
+db-4be6f17daf,Wake Me Up,Avicii,Dance / electronic,holdout,https://www.nhaccuatui.com/song/nMbDZ7N1sbOQ,https://www.youtube.com/watch?v=p6x6uVO7U2E
+db-dbed65ad69,Outside,Calvin Harris,Dance / electronic,development,https://www.nhaccuatui.com/song/OcuK1HbCLJ4y,https://www.youtube.com/watch?v=xS39F7CEaaQ
+db-c4d5f8988e,Rather Be,Clean Bandit,Dance / electronic,development,https://www.nhaccuatui.com/song/yoZpFadaSQDO,https://www.youtube.com/watch?v=4Hdo4OsODgk
+db-6d8b6549f4,Rockabye,Clean Bandit,Dance / electronic,development,https://www.nhaccuatui.com/song/Zs7dgTSwSglU,https://www.youtube.com/watch?v=yE8yuAyXGAw
+db-65303357a1,Symphony,Clean Bandit,Dance / electronic,development,https://www.nhaccuatui.com/song/Mt6WnUQIgB9n,https://www.youtube.com/watch?v=oiysHsiR4tU
+db-7b92b9a2c6,Let Me Love You,DJ Snake,Dance / electronic,development,https://www.nhaccuatui.com/song/kp7nOSXQKNfM,https://www.youtube.com/watch?v=ma0cbfb6Iaw
+db-a866d6b373,Stereo Love,Edward Maya,Dance / electronic,development,https://www.nhaccuatui.com/song/AZ8TvMhpkNO1,https://www.youtube.com/watch?v=GQaB8a8hYcQ
+db-bf07a95347,La La La,Naughty Boy,Dance / electronic,development,https://www.nhaccuatui.com/song/KuvJi8bYttdt,https://www.youtube.com/watch?v=zOJWTaT-AIM
+db-19ef300542,We Found Love,Rihanna,Dance / electronic,holdout,https://www.nhaccuatui.com/song/p3gzLPRQQOeR,https://www.youtube.com/watch?v=iQPg4QY169Y
+db-7b22613915,Don't Let Me Down,The Chainsmokers,Dance / electronic,holdout,https://www.nhaccuatui.com/song/Lm14zUyECKpU,https://www.youtube.com/watch?v=3zRBJmdkM5Y
+db-60e9fd92b4,She Doesn't Mind,Sean Paul,Dancehall,holdout,https://www.nhaccuatui.com/song/v0EukmBnXdGc,https://www.youtube.com/watch?v=QDmlHmopAqE
+db-ae5db34e4d,Can We Kiss Forever,Kina,Electronic,development,https://www.nhaccuatui.com/song/AHmSNplOnGNZ,https://www.youtube.com/watch?v=Y74VGuX2PYM
+db-f8332ddc73,Let Her Go,Passenger,Folk / singer-songwriter,development,https://www.nhaccuatui.com/song/CwiWgwShwY9B,https://www.youtube.com/watch?v=OggNAfHiUSQ
+db-ef098e5b5b,Dernière danse,Indila,French pop,development,https://www.nhaccuatui.com/song/VsQ3ylBENSYO,https://www.youtube.com/watch?v=Umu9yAPPZ30
+db-0316a23df2,Tourner dans le vide,Indila,French pop,development,https://www.nhaccuatui.com/song/YIfDHajQ3XbO,https://www.youtube.com/watch?v=ljACLap6L-w
+db-7750f2c5bd,Oceans,Hillsong UNITED,Gospel / worship,holdout,https://www.nhaccuatui.com/song/obr5ro9GUwTS,https://www.youtube.com/watch?v=f9PDGXW2QxA
+db-71c57cca04,Mighty to Save,Hillsong Worship,Gospel / worship,development,https://www.youtube.com/watch?v=GEAcs2B-kNc,https://www.youtube.com/watch?v=3hWAFEbNMz8
+db-f2e7c1d7b4,What a Beautiful Name,Hillsong Worship,Gospel / worship,development,https://www.youtube.com/watch?v=nQWFzMvCfLE,https://www.youtube.com/watch?v=WJFF72trgfw
+db-a503a6010e,"10,000 Reasons",Matt Redman,Gospel / worship,development,https://www.youtube.com/watch?v=XtwIT8JjddM,https://www.youtube.com/watch?v=LXdu8IdGVFk
+db-a5624fcaf3,Excess Love,Mercy Chinwo,Gospel / worship,development,https://www.nhaccuatui.com/song/XgShMb6pzSGf,https://www.youtube.com/watch?v=uNUtSa-njyQ
+db-7d0a98a32b,Awesome God,Rich Mullins,Gospel / worship,holdout,https://www.nhaccuatui.com/song/HzUe0zvjvK,https://www.youtube.com/watch?v=B-9oKhc4cRg
+db-c4bd14ee1a,Way Maker,Sinach,Gospel / worship,development,https://www.nhaccuatui.com/song/JwrNtMp2iQKL,https://www.youtube.com/watch?v=7fcDO-bRpEk
+db-cd8315a1cf,Here I Am to Worship,Tim Hughes,Gospel / worship,development,https://www.nhaccuatui.com/song/5FxiG5GKXzmY,https://www.youtube.com/watch?v=KCgTygntm_I
+db-ff1ed1730e,Dhak Dhak Karne Laga,Anuradha Paudwal,Indian film,development,https://www.youtube.com/watch?v=P7i0Z4yDKNM,https://www.youtube.com/watch?v=-N3KXbKtj4M
+db-96b1440049,Koi Sehri Babu,Asha Bhosle,Indian film,development,https://music.apple.com/in/album/koi-shahri-babu-pt-1/1368273736?i=1368273755&uo=4,https://www.youtube.com/watch?v=pRW5uaWp5ao
+db-cd4d80f8ac,Paani Paani,Badshah,Indian film,development,https://music.apple.com/in/album/paani-paani/1570504154?i=1570504157&uo=4,https://www.youtube.com/watch?v=uVBhqsYbaoQ
+db-6210a49e70,Aaja Sanam Madhur Chandni Men,Lata Mangeshkar,Indian film,development,https://www.nhaccuatui.com/song/SOJXSJHgsHt0,https://www.youtube.com/watch?v=sHMUfcG-8cA
+db-f6e00ff6f5,Zeehale Muskin,Lata Mangeshkar,Indian film,development,https://www.nhaccuatui.com/song/xTYaxdOgU3yO,https://www.youtube.com/watch?v=5zbX7yD4_VQ
+db-a4d0beb9ad,Kya Khoob Lagti Ho,Mukesh,Indian film,development,https://www.nhaccuatui.com/song/bM21XPA7mYPZ,https://www.youtube.com/watch?v=ofkpquc8jBk
+db-840a4619ee,Pakaliravukal,Neha Nair,Indian film,holdout,https://www.nhaccuatui.com/song/57uVldYY0fzl,https://www.youtube.com/watch?v=E-grht_VfCk
+db-2bb9751c56,Patakha Guddi,Nooran Sisters,Indian film,development,https://www.youtube.com/watch?v=LnYhERhArus,https://soundcloud.com/midenaike/patakha-guddi-drill
+db-1259d668a3,Silsila Ye Chahat Ka,Shreya Ghoshal,Indian film,development,https://www.nhaccuatui.com/song/dTAIx0bsi0fe,https://www.youtube.com/watch?v=Wa7q_x3lZiE
+db-e64906bd47,Ramta Jogi,Sukhwinder Singh,Indian film,holdout,https://music.apple.com/in/album/ramta-jogi/1536519242?i=1536519896&uo=4,https://www.youtube.com/watch?v=fuTPxl-h_FQ
+db-66d51033bd,Cookie,NewJeans,K-pop,development,https://www.nhaccuatui.com/song/w7toOnbGv9bU,https://www.youtube.com/watch?v=SVAKZVqH7D8
+db-ffa1258ccd,Ditto,NewJeans,K-pop,development,https://www.nhaccuatui.com/song/Oa24EJh4Jzc0,https://www.youtube.com/watch?v=RUqX27Adv-E
+db-106a45c2ca,OMG,NewJeans,K-pop,development,https://www.nhaccuatui.com/song/6ANyp9TcRplm,https://www.youtube.com/watch?v=7tTK92CpXwE
+db-f007e90f90,Me Gustas Tu,Manu Chao,Latin,development,https://music.apple.com/us/album/me-gustas-t%C3%BA/1699430973?i=1699431226,https://www.youtube.com/watch?v=QFdljpljzSA
+db-9630099a15,Hello,Adele,Pop,holdout,https://www.nhaccuatui.com/song/EVx2IlMWOHQz,https://www.youtube.com/watch?v=vjTLG1a3HVI
+db-e4880dd537,Rolling in the Deep,Adele,Pop,holdout,https://www.nhaccuatui.com/song/SRVHbmluHf,https://www.youtube.com/watch?v=xrbqhCtL2h0
+db-a26054d28e,Set Fire to the Rain,Adele,Pop,holdout,https://www.nhaccuatui.com/song/ij7nptqGiSaA,https://www.youtube.com/watch?v=Lit3NbmPtDs
+db-722b2570ca,Skyfall,Adele,Pop,holdout,https://www.nhaccuatui.com/song/malEDMdZLCJ7,https://www.youtube.com/watch?v=KJ4uuiKbAO4
+db-2bc99f4b09,Let Me Down Slowly,Alec Benjamin,Pop,development,https://www.nhaccuatui.com/song/mrGZxpoJgFGZ,https://www.youtube.com/watch?v=OEKsQHV5Bxc
+db-aacd18297e,One Last Time,Ariana Grande,Pop,development,https://www.nhaccuatui.com/song/ZqSUuAx7uSD6,https://www.youtube.com/watch?v=yAnoKF3sQ8Q
+db-fe695bfce2,Lovely,Billie Eilish,Pop,development,https://www.nhaccuatui.com/song/3UvRL7nGAbUg,https://www.youtube.com/watch?v=tYyo3eX4PE8
+db-b52457ab5c,Ocean Eyes,Billie Eilish,Pop,development,https://www.nhaccuatui.com/song/NQGUoafiDIra,https://www.youtube.com/watch?v=2p-Uw8dnHqc
+db-8125261f3d,Grenade,Bruno Mars,Pop,development,https://www.nhaccuatui.com/song/2UePVSCb5Q,https://www.youtube.com/watch?v=TYJ4M0NOZoo
+db-1fbd46bad3,Locked Out of Heaven,Bruno Mars,Pop,development,https://www.nhaccuatui.com/song/mrhZxsQBimot,https://www.youtube.com/watch?v=sqE9WRjkJtk
+db-494c5318fc,Talking to the Moon,Bruno Mars,Pop,development,https://www.nhaccuatui.com/song/VHb3WNnM02fQ,https://www.youtube.com/watch?v=IgR3anSYhKE
+db-0598305836,Call Me Maybe,Carly Rae Jepsen,Pop,holdout,https://www.nhaccuatui.com/song/iMV0Kjdm9oXx,https://www.youtube.com/watch?v=UpKkWtCj2WA
+db-2b9319c27f,Attention,Charlie Puth,Pop,development,https://www.nhaccuatui.com/song/UUGyfRO4e4Ns,https://www.youtube.com/watch?v=5kfXd_i8tr8
+db-d399d76e90,Bad Habits,Ed Sheeran,Pop,holdout,https://www.nhaccuatui.com/song/2MrhWJTHt086,https://www.youtube.com/watch?v=z7DbZS6l6Vk
+db-db5b70aaac,Shape of You,Ed Sheeran,Pop,holdout,https://www.nhaccuatui.com/song/syMtBZwXwA76,https://www.youtube.com/watch?v=kPPtdzbyB6I
+db-aa2c3ccda0,Burn,Ellie Goulding,Pop,development,https://www.nhaccuatui.com/song/14vohssMnM82,https://www.youtube.com/watch?v=3DPHXKo8z_0
+db-f5fccfcddd,Love Me Like You Do,Ellie Goulding,Pop,development,https://www.nhaccuatui.com/song/M1DVLlecibs8,https://www.youtube.com/watch?v=KWRBkqD1ViM
+db-1a68d58286,Somebody That I Used to Know,Gotye,Pop,development,https://www.nhaccuatui.com/song/w2qy7jR9By72,https://www.youtube.com/watch?v=L7xzD-6q0mI
+db-3a8af546f2,Stereo Hearts,Gym Class Heroes,Pop,holdout,https://www.nhaccuatui.com/song/5RhdjkR59HrZ,https://www.youtube.com/watch?v=RbMygGe1n0c
+db-854e2b923a,Baby,Justin Bieber,Pop,development,https://www.nhaccuatui.com/song/ADJzqIgYAM,https://www.youtube.com/watch?v=fQXIpSlYk20
+db-4ad24e6ab0,Beauty and a Beat,Justin Bieber,Pop,development,https://www.nhaccuatui.com/song/uw5lCMpKuKFL,https://www.youtube.com/watch?v=h3IzSxNTOs4
+db-246cdae4e8,Ghost,Justin Bieber,Pop,development,https://www.nhaccuatui.com/song/qDPOfxTt4fAE,https://www.youtube.com/watch?v=oP505OZarkU
+db-a4d0cc6046,Love Yourself,Justin Bieber,Pop,development,https://www.nhaccuatui.com/song/dmVUSllaDsGf,https://www.youtube.com/watch?v=2D3XCXgDGN8
+db-80f87bb428,E.T.,Katy Perry,Pop,holdout,https://www.nhaccuatui.com/song/TcKf0Fjojg,https://www.youtube.com/watch?v=JIwW3GM0Lno
+db-575da5dd3d,The One That Got Away,Katy Perry,Pop,holdout,https://www.nhaccuatui.com/song/LaLU2KXJHz,https://www.youtube.com/watch?v=B_ZnytLoCRA
+db-793ca91603,Just Dance,Lady Gaga,Pop,development,https://www.nhaccuatui.com/song/HgS0fzn6pp,https://www.youtube.com/watch?v=S_6poYB_h3o
+db-8a898b96c9,Poker Face,Lady Gaga,Pop,development,https://www.nhaccuatui.com/song/iHrhTBBBAi8h,https://soundcloud.com/beat_taylor/lady-gaga-poker-face-drill-remix-prod-by-beat-taylor
+db-fc0c1b56c2,Summertime Sadness,Lana Del Rey,Pop,development,https://www.nhaccuatui.com/song/ulppNKb1u0iz,https://www.youtube.com/watch?v=GcAQtFPvNIY
+db-33ad6651fe,Someone You Loved,Lewis Capaldi,Pop,development,https://www.nhaccuatui.com/song/DyjqNjV1QyPO,https://www.youtube.com/watch?v=r3B56ADzgKo
+db-7d61eedcc4,Maps,Maroon 5,Pop,development,https://www.nhaccuatui.com/song/Ds29LKVXxjzT,https://www.youtube.com/watch?v=b1MiENvd9vA
+db-ea97eb571f,Memories,Maroon 5,Pop,development,https://www.nhaccuatui.com/song/Zi9d5npkYt7F,https://www.youtube.com/watch?v=Z9juh7og_N0
+db-c2c6e1e224,Payphone,Maroon 5,Pop,development,https://www.nhaccuatui.com/song/lEpNbA8Jj14y,https://www.youtube.com/watch?v=gQK2su_Z4Hk
+db-047be38d76,Wrecking Ball,Miley Cyrus,Pop,development,https://www.nhaccuatui.com/song/BGRdJfAQsxZb,https://www.youtube.com/watch?v=Cmi0PK3O7X8
+db-d4eceac4b2,Am I Wrong,Nico & Vinz,Pop,holdout,https://www.nhaccuatui.com/song/jsiU8oXQFeUQ,https://www.youtube.com/watch?v=1PEzmfmRelA
+db-60b88bdb11,Apologize,OneRepublic,Pop,development,https://www.nhaccuatui.com/song/qG9ENsXeMK2y,https://www.youtube.com/watch?v=UTavRUDovUE
+db-fd5ed4fc3e,Counting Stars,OneRepublic,Pop,development,https://www.nhaccuatui.com/song/gvrhJxH2P6Hx,https://www.youtube.com/watch?v=pSI7zjkkde8
+db-45f43c7838,Fireflies,Owl City,Pop,holdout,https://www.nhaccuatui.com/song/M37Rx9FjRtQV,https://www.youtube.com/watch?v=akIupljX09I
+db-4a3f970fcc,Diamonds,Rihanna,Pop,holdout,https://www.nhaccuatui.com/song/bPTsGsgSiVnH,https://www.youtube.com/watch?v=l4jKJi1aMfs
+db-03d20fe583,Umbrella,Rihanna,Pop,holdout,https://www.nhaccuatui.com/song/m8jxYwxrpD92,https://www.youtube.com/watch?v=f-kPSOnXsfk
+db-846c90d06d,Fire on Fire,Sam Smith,Pop,development,https://www.nhaccuatui.com/song/SLgsBFFfNZJh,https://www.youtube.com/watch?v=96GAc2600xg
+db-9778cfb23d,Stitches,Shawn Mendes,Pop,development,https://www.nhaccuatui.com/song/JIb2VmsN5RmZ,https://www.youtube.com/watch?v=YizvLf8IZC0
+db-b0505fd97a,Cheap Thrills,Sia,Pop,holdout,https://www.nhaccuatui.com/song/YTXh9468wbNX,https://www.youtube.com/watch?v=rVLYDVdYlLM
+db-02b87823b1,You Broke Me First,Tate McRae,Pop,development,https://www.nhaccuatui.com/song/Eoi1g9GugZeD,https://www.youtube.com/watch?v=J3deoovXddE
+db-c3eac02720,Love Story,Taylor Swift,Pop,holdout,https://www.nhaccuatui.com/song/KuF7N7tuSp,https://www.youtube.com/watch?v=3np9e9vm6dw
+db-75669eb047,Stay,The Kid LAROI,Pop,development,https://www.nhaccuatui.com/song/IUgrg7ZVEeuk,https://www.youtube.com/watch?v=an6xonoXoVI
+db-11076e37ce,Beautiful,Akon,R&B / soul / funk,holdout,https://www.nhaccuatui.com/song/Co31rqzhNgd5,https://www.youtube.com/watch?v=vyx12eGCHag
+db-37b4328991,Don't Matter,Akon,R&B / soul / funk,holdout,https://www.nhaccuatui.com/song/5z0OFAQRjWSB,https://www.youtube.com/watch?v=NmNU6RrxQZQ
+db-7ad0d0b392,Right Now,Akon,R&B / soul / funk,holdout,https://www.nhaccuatui.com/song/uKEn5jb3Ihqh,https://www.youtube.com/watch?v=jucnu16vvGc
+db-72b26b2847,Smack That,Akon,R&B / soul / funk,holdout,https://www.nhaccuatui.com/song/D3B5QEILBibc,https://www.youtube.com/watch?v=ZSa50d3nyYQ
+db-5e3a18f68d,Drunk in Love,Beyoncé,R&B / soul / funk,development,https://www.nhaccuatui.com/song/PdOUr0qjWsNc,https://www.youtube.com/watch?v=0oiBx7heYV0
+db-0b87023a2c,Down,Jay Sean,R&B / soul / funk,development,https://www.nhaccuatui.com/song/R2yAVPHa58Vw,https://www.youtube.com/watch?v=grRfJpkJ9iY
+db-4130d0e6d0,Beat It,Michael Jackson,R&B / soul / funk,development,https://www.nhaccuatui.com/song/QL2sZShtG-,https://www.youtube.com/watch?v=AN5q6yXyvrM
+db-6fa19eaed8,Billie Jean,Michael Jackson,R&B / soul / funk,development,https://www.nhaccuatui.com/song/32VPNhQ09dgy,https://www.youtube.com/watch?v=K504GlyNdsk
+db-f58f8e536c,Smooth Criminal,Michael Jackson,R&B / soul / funk,development,https://www.nhaccuatui.com/song/MSSn8P6ivR,https://www.youtube.com/watch?v=hEIPB2ZDWuc
+db-69c615b479,They Don't Care About Us,Michael Jackson,R&B / soul / funk,development,https://www.nhaccuatui.com/song/s60oKZLzq6fa,https://www.youtube.com/watch?v=BpoR03VXrNg
+db-1a50f776e2,Closer,Ne-Yo,R&B / soul / funk,development,https://www.nhaccuatui.com/song/uplG2ljMkvmh,https://soundcloud.com/el_productions/ne-yo-closer-official-drill-remix
+db-71a98d569c,Bad Habit,Steve Lacy,R&B / soul / funk,development,https://www.nhaccuatui.com/song/swDcK5Nx0onc,https://www.youtube.com/watch?v=wQSRV4nevaY
+db-375466b72a,The Hills,The Weeknd,R&B / soul / funk,holdout,https://www.nhaccuatui.com/song/3C7wK3ILehXd,https://www.youtube.com/watch?v=4wErkkb4sZk
+db-9d13ccd910,Gangsta's Paradise,Coolio,Rap / hip-hop,holdout,https://www.nhaccuatui.com/song/9Bu0VJ7KBZnU,https://www.youtube.com/watch?v=HzYHapsLdsA
+db-00e6141a0a,Mockingbird,Eminem,Rap / hip-hop,development,https://www.nhaccuatui.com/song/vVRcrZhTYZ,https://www.youtube.com/watch?v=hb3qOWH5Fro
+db-336b0c255f,Stan,Eminem,Rap / hip-hop,development,https://www.nhaccuatui.com/song/XPo5eMg8AUeR,https://www.youtube.com/watch?v=tl0n8Tf-yxE
+db-ca51b0f6c8,All Girls Are the Same,Juice WRLD,Rap / hip-hop,holdout,https://www.nhaccuatui.com/song/4Wsu8ZY2h3oE,https://www.youtube.com/watch?v=7daAJYhX2tY
+db-5f20f94d8b,Lucid Dreams,Juice WRLD,Rap / hip-hop,holdout,https://www.nhaccuatui.com/song/SBSEuWxmoZrb,https://www.youtube.com/watch?v=rU6TLvPrRCM
+db-bf153ab7b6,Can't Hold Us,Macklemore,Rap / hip-hop,development,https://www.youtube.com/watch?v=2zNSgSzhBfM,https://www.youtube.com/watch?v=EIJO35XdmNQ
+db-28a048375e,Goosebumps,Travis Scott,Rap / hip-hop,holdout,https://www.nhaccuatui.com/song/SAwltCAeCIub,https://www.youtube.com/watch?v=iux-XMmwUmw
+db-d1eb7ac52d,Moonlight,XXXTENTACION,Rap / hip-hop,development,https://www.nhaccuatui.com/song/AnqwQrqOm1Hy,https://www.youtube.com/watch?v=v8zHovBgIdE
+db-2e4b5310ef,C'est la vie,Cheb Khaled,Raï / pop,development,https://www.nhaccuatui.com/song/HIoypQ2mQC0c,https://www.youtube.com/watch?v=7hBn8ws1ojQ
+db-6381eae8d6,Replay,Iyaz,Reggae fusion,development,https://www.nhaccuatui.com/song/FoZQHoDkBNsq,https://www.youtube.com/watch?v=-QK5yuyOTB0
+db-962efe2efd,Paradise,Coldplay,Rock / alternative,holdout,https://www.nhaccuatui.com/song/laFufwx5MtC5,https://www.youtube.com/watch?v=-dPtWOoNakQ
+db-087f81441a,Viva La Vida,Coldplay,Rock / alternative,holdout,https://www.nhaccuatui.com/song/bjKD1IKjWv,https://soundcloud.com/noaofficialll/coldplay-viva-la-vida-drill-remix
+db-4ee792d987,Pumped Up Kicks,Foster the People,Rock / alternative,development,https://www.nhaccuatui.com/song/sp4R4eYw7lV2,https://www.youtube.com/watch?v=RJgWEMVXTTU
+db-cb0967e7f9,Demons,Imagine Dragons,Rock / alternative,development,https://www.nhaccuatui.com/song/uj3FchGd2qXx,https://www.youtube.com/watch?v=Txx5Nke61UA
+db-08e5836da3,Numb,Linkin Park,Rock / alternative,development,https://www.nhaccuatui.com/song/y72yYNyFL3,https://www.youtube.com/watch?v=RVRaRbONYxM
+db-e171962b47,Still Into You,Paramore,Rock / alternative,development,https://www.nhaccuatui.com/song/hG0EHhK3zs2y,https://www.youtube.com/watch?v=xdKN6w78maI
+db-731eb26433,Thương Nhau Đến Thế,Gia Huy,V-pop,holdout,https://www.nhaccuatui.com/song/ig9XfYA8riLc,https://www.nhaccuatui.com/song/KUUziOWCX5m8
+db-ef80c14546,Thành Đô,GUrbane,V-pop,holdout,https://www.nhaccuatui.com/song/R4aMY7nO4Hb5,https://www.nhaccuatui.com/song/5ktqK6lp3AUY
+db-9d0201ae31,Sự Thật Đã Bỏ Quên,Hà Duy Thái,V-pop,development,https://www.nhaccuatui.com/song/OHskMxDivLuc,https://www.youtube.com/watch?v=b6kTWO1BVno
+db-24c38e8e70,Vết Thương,Hoàng Khang,V-pop,development,https://www.nhaccuatui.com/song/Eq9EStiNmRjP,https://www.youtube.com/watch?v=dEb8o8s6EMA
+db-24ed877a73,Lỗi Lầm Em Mang Đi,Khánh Phương,V-pop,holdout,https://www.youtube.com/watch?v=wpKFE8JTd90,https://www.youtube.com/watch?v=U-qU6FFgjpM
+db-6bbc63b179,Chúc Phúc Cho Em,Minh Vương M4U,V-pop,development,https://www.nhaccuatui.com/song/JZsz0Q3XRCjh,https://www.youtube.com/watch?v=3lIpp-dkUDo
+db-6aee8c1604,"Có Công Mài ""Sắc""",Ngô Lan Hương,V-pop,development,https://www.nhaccuatui.com/song/HmJRhXaCnUaS,https://www.youtube.com/watch?v=ges8HCblsyQ
+db-2b648888e9,Lo Người Ướt Áo,Nguyễn Thạc Bảo Ngọc,V-pop,development,https://www.nhaccuatui.com/song/Ex6LS7Txxwsq,https://www.youtube.com/watch?v=htLQChpMpfw
+db-d705bd2950,Như Một Người Dưng,Nguyễn Thạc Bảo Ngọc,V-pop,development,https://www.youtube.com/watch?v=GygAdmSWSwU,https://www.youtube.com/watch?v=wpFqk03sQnI
+db-d438c9be79,Trả Cho Anh,Nguyễn Thạc Bảo Ngọc,V-pop,development,https://www.nhaccuatui.com/song/YNu9XOvf8o96,https://www.youtube.com/watch?v=mN9vgnZmUO0
+db-dc1c9ed219,Thà Quên Đi,Phạm Trưởng,V-pop,development,https://www.nhaccuatui.com/song/ZLSJIBVIiOhj,https://www.youtube.com/watch?v=n50_Jz5U470
+db-61abc16f7e,LAVIEM,TINH HÀ,V-pop,development,https://www.nhaccuatui.com/song/cdDJjfkc8OFC,https://www.nhaccuatui.com/song/j4xJMwrTEiKd
+db-222559dc43,Có Một Người Vẫn Đợi,Việt Lee,V-pop,development,https://www.youtube.com/watch?v=uxMcs_uRNWY,https://www.youtube.com/watch?v=Sx4J2ilOMAU

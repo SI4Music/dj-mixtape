@@ -1,0 +1,90 @@
+{
+  "source": "2026-10-05T11:19:48",
+  "songs": 20,
+  "mixes": 205,
+  "artist_groups": 16,
+  "participant_ids": 212,
+  "base_codes": 180,
+  "fold_checks": 48,
+  "evaluations": 5473,
+  "eligible_ratings": 5354,
+  "possible_self": 78,
+  "repeated_rows": 27,
+  "tied_pairs": 4,
+  "missing": 41,
+  "non_tied_decisions": 20221,
+  "unique_pairs": 830,
+  "model_features": [
+    "mid_pct",
+    "dyn_db",
+    "crest_db",
+    "low_db",
+    "mud_db",
+    "presence_db",
+    "high_db"
+  ],
+  "seed": 1249,
+  "results": {
+    "identical": {
+      "accuracy": 0.5,
+      "artist_resample_95": [
+        0.5,
+        0.5
+      ],
+      "n": 20221,
+      "songs_above_half": 0
+    },
+    "louder": {
+      "accuracy": 0.47246,
+      "artist_resample_95": [
+        0.43635,
+        0.50637
+      ],
+      "n": 20221,
+      "songs_above_half": 8
+    },
+    "more_mid": {
+      "accuracy": 0.53116,
+      "artist_resample_95": [
+        0.46718,
+        0.58288
+      ],
+      "n": 20221,
+      "songs_above_half": 13
+    },
+    "more_dynamics": {
+      "accuracy": 0.47645,
+      "artist_resample_95": [
+        0.41723,
+        0.53042
+      ],
+      "n": 20221,
+      "songs_above_half": 7
+    },
+    "linear": {
+      "accuracy": 0.55681,
+      "artist_resample_95": [
+        0.49448,
+        0.61532
+      ],
+      "n": 20221,
+      "songs_above_half": 15
+    },
+    "other_raters": {
+      "accuracy": 0.69799,
+      "artist_resample_95": [
+        0.6495,
+        0.74089
+      ],
+      "n": 20221,
+      "songs_above_half": 19
+    },
+    "linear_minus_louder": {
+      "difference": 0.08435,
+      "artist_resample_95": [
+        0.00046,
+        0.16948
+      ]
+    }
+  }
+}

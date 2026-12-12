@@ -4,6 +4,8 @@ A Codex skill for building continuous hiphop, trap, drill and other DJ sets from
 
 The set can be defined by a **track count** or an explicit duration. For a count-defined set, choose the musical entries and exits first and calculate duration afterward. The skill does not divide a time budget equally among songs or make a long closer absorb a remainder.
 
+For a single-song remix, see the separate [Jerk Drill skill](jerk-drill/README.md) and its [Drill Bench experiments](jerk-drill/bench/README.md). Each skill has its own installation instructions.
+
 ## Install
 
 Clone into the Codex skills directory on a machine where `dj-mixtape` is not already installed:

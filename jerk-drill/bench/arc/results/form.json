@@ -1,0 +1,75 @@
+{
+  "harmonix": {
+    "all": {
+      "songs": 912,
+      "with_entries": 890,
+      "multiple": 874,
+      "entries": 2608,
+      "previous": {
+        "verse": 1164,
+        "prechorus": 648,
+        "bridge": 375,
+        "intro": 161,
+        "solo": 41,
+        "postchorus": 40,
+        "inst": 37,
+        "transition": 30,
+        "break": 28,
+        "instrumental": 15
+      },
+      "downbeat_100ms": 1798,
+      "prechorus_lengths": {
+        "8": 276,
+        "4": 180,
+        "7": 70,
+        "9": 23,
+        "6": 20,
+        "5": 15,
+        "3": 12,
+        "10": 11,
+        "12": 8,
+        "16": 8
+      },
+      "prechoruses": 648
+    },
+    "hiphop": {
+      "songs": 140,
+      "with_entries": 137,
+      "multiple": 137,
+      "entries": 430,
+      "previous": {
+        "verse": 250,
+        "prechorus": 67,
+        "intro": 52,
+        "bridge": 46,
+        "silence": 4,
+        "postchorus": 3,
+        "transition": 3,
+        "inst": 2,
+        "break": 1,
+        "instchorus": 1
+      },
+      "downbeat_100ms": 309,
+      "prechorus_lengths": {
+        "8": 30,
+        "4": 30,
+        "9": 4,
+        "7": 2,
+        "15": 1
+      },
+      "prechoruses": 67
+    },
+    "archive_sha256": "80125bc3d747d2bf594c137c3c4cf084ec4be8093f765c44a5e8b73de4a3af71"
+  },
+  "groove": {
+    "archive_sha256": "651cbc524ffb891be1a3e46d89dc82a1cecb09a57c748c7b45b844c4841dcc1e",
+    "takes": 364,
+    "bars": 17033,
+    "players": 10,
+    "human_bits": 0.469124,
+    "rotated_bits": 1.165417,
+    "repeat_bits": 0.375229,
+    "context_entropy": 0.513558,
+    "human_below_rotation": 0.937927
+  }
+}

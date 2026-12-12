@@ -1,0 +1,64 @@
+{
+  "return_sum_db": -160.0,
+  "performance_residual_db": -132.222,
+  "authored_residual_db": -131.7397,
+  "isolated_pre_difference_db": -160.0,
+  "isolated_residual_db": -131.7375,
+  "changed_sounds": 7,
+  "contrasts": [
+    {
+      "alternative": "isolated",
+      "start": 205.18,
+      "duration": 0.42,
+      "relative_change_db": -16.2945
+    },
+    {
+      "alternative": "isolated",
+      "start": 216.57,
+      "duration": 0.68,
+      "relative_change_db": -15.1825
+    },
+    {
+      "alternative": "isolated",
+      "start": 251.47,
+      "duration": 0.42,
+      "relative_change_db": -14.9583
+    },
+    {
+      "alternative": "isolated",
+      "start": 260.88,
+      "duration": 0.45,
+      "relative_change_db": -17.0572
+    },
+    {
+      "alternative": "isolated",
+      "start": 271.24,
+      "duration": 2.67,
+      "relative_change_db": -10.3131
+    },
+    {
+      "alternative": "isolated",
+      "start": 274.12,
+      "duration": 2.39,
+      "relative_change_db": -1.3142
+    },
+    {
+      "alternative": "synthetic",
+      "start": 53.97,
+      "duration": 0.4,
+      "relative_change_db": -16.2662
+    },
+    {
+      "alternative": "synthetic",
+      "start": 158.78,
+      "duration": 0.55,
+      "relative_change_db": -9.5411
+    },
+    {
+      "alternative": "first",
+      "start": 158.7,
+      "duration": 1.2,
+      "relative_change_db": -21.6329
+    }
+  ]
+}

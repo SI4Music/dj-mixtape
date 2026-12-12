@@ -1,0 +1,51 @@
+{
+  "technical_issues": [],
+  "clock_and_arrangement_flags": [
+    "check missing beats or meter changes"
+  ],
+  "hook_residual": 0.7466,
+  "vocal_weighted_upper_drums_delta_db": 0.0065,
+  "unresolved_roots": 13,
+  "returns": [
+    {
+      "second": 23.6,
+      "two_bar_rms_change_db": 3.047
+    },
+    {
+      "second": 89.38,
+      "two_bar_rms_change_db": 4.101
+    },
+    {
+      "second": 167.18,
+      "two_bar_rms_change_db": 4.571
+    },
+    {
+      "second": 226.76,
+      "two_bar_rms_change_db": 3.788
+    }
+  ],
+  "listen": [
+    {
+      "second": 177.12,
+      "section": "hook",
+      "review": "No reliable chord root. Verify the bass rest or supply the note"
+    },
+    {
+      "second": 231.72,
+      "section": "hook",
+      "review": "No reliable chord root. Verify the bass rest or supply the note"
+    },
+    {
+      "second": 266.5,
+      "section": "tail",
+      "review": "Check side cancellation on a mono speaker"
+    },
+    {
+      "second": 268.16,
+      "section": "tail",
+      "review": "Check side cancellation on a mono speaker"
+    }
+  ],
+  "status": "review cues",
+  "listener_preference": "unmeasured"
+}

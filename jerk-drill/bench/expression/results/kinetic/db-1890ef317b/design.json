@@ -1,0 +1,258 @@
+{
+  "sections": [
+    [
+      0,
+      "rest"
+    ],
+    [
+      4,
+      "space"
+    ],
+    [
+      8,
+      "verse"
+    ],
+    [
+      20,
+      "rise"
+    ],
+    [
+      22,
+      "call"
+    ],
+    [
+      26,
+      "drive"
+    ],
+    [
+      30,
+      "crest"
+    ],
+    [
+      34,
+      "answer"
+    ],
+    [
+      38,
+      "space"
+    ],
+    [
+      42,
+      "verse"
+    ],
+    [
+      46,
+      "space"
+    ],
+    [
+      50,
+      "verse"
+    ],
+    [
+      56,
+      "rise"
+    ],
+    [
+      58,
+      "crest"
+    ],
+    [
+      62,
+      "drive"
+    ],
+    [
+      66,
+      "crest"
+    ],
+    [
+      73,
+      "rest"
+    ],
+    [
+      75,
+      "space"
+    ],
+    [
+      79,
+      "verse"
+    ],
+    [
+      103,
+      "space"
+    ],
+    [
+      105,
+      "rest"
+    ]
+  ],
+  "cuts": [
+    [
+      21,
+      11.75
+    ],
+    [
+      29,
+      12
+    ],
+    [
+      57,
+      11.75
+    ],
+    [
+      65,
+      12
+    ]
+  ],
+  "statements": [
+    {
+      "lane": "pluck",
+      "bar": 12,
+      "slots": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Turn the final intervals of the sung cell backwards"
+    },
+    {
+      "lane": "pluck",
+      "bar": 36,
+      "slots": [
+        0.0,
+        1.75,
+        3.5
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Turn the final intervals of the sung cell backwards"
+    },
+    {
+      "lane": "pluck",
+      "bar": 45,
+      "slots": [
+        1.5,
+        3.0,
+        7.5,
+        9.0,
+        10.5
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Bring the full cell back at a broader pace"
+    },
+    {
+      "lane": "pluck",
+      "bar": 72,
+      "slots": [
+        11.0,
+        12.75,
+        14.5
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 1.45,
+      "reason": "Turn the final intervals of the sung cell backwards"
+    },
+    {
+      "lane": "pluck",
+      "bar": 82,
+      "slots": [
+        0.0,
+        1.75,
+        3.5
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Turn the final intervals of the sung cell backwards"
+    },
+    {
+      "lane": "pluck",
+      "bar": 90,
+      "slots": [
+        1.5,
+        3.25,
+        8.5
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "pluck",
+      "bar": 98,
+      "slots": [
+        3.0,
+        4.75,
+        6.5
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Turn the final intervals of the sung cell backwards"
+    }
+  ],
+  "strings": [
+    [
+      22,
+      26,
+      0.53
+    ],
+    [
+      66,
+      70,
+      0.72
+    ]
+  ],
+  "brief": "2f46ebc522da7d178fc7e129c7d6247587edf0f7b91666cea0ddf09fa2ebc5ad"
+}

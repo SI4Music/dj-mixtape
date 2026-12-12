@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After the lead-in · Drill Bench</title>
+<style>
+:root{color-scheme:dark;--paper:#f7f1df;--line:#403f3e;--light:#c8c2bc;--green:#daf898}
+*{box-sizing:border-box}body{margin:0;color:var(--paper);background:#161616;font:16px/1.48 system-ui,sans-serif}
+main{max-width:900px;width:92%;margin:30px auto}header,.row,.buttons{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:15px 0}header{border-bottom:1px solid var(--line)}small,header,.label{font:600 12px/1.55 ui-monospace,monospace;letter-spacing:.075em}
+h1{font:normal clamp(48px,7vw,78px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:30px 0 12px}
+h2{font-weight:600;font-size:19px;margin:2px 0 12px;letter-spacing:-.02em}
+p{max-width:690px;color:var(--light);margin:5px 0 19px}.accent,#status{color:var(--green)}
+.panel{background:#212021;border:1px solid #383738;padding:24px;border-radius:16px;margin:18px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid .panel{display:flex;flex-direction:column;margin:8px 0}
+button{cursor:pointer;appearance:none;background:#29292a;font:inherit;border-radius:9px;color:inherit;padding:11px 16px;border:1px solid #525153;touch-action:manipulation}
+button.strong,button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#14200e;font-weight:600}
+button:hover{border-color:var(--green)}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.grid button{margin-top:auto}.buttons{justify-content:flex-start;gap:7px}.buttons button{flex:1}
+#stage{position:relative;height:100px;background:#171717;border-radius:10px;overflow:hidden;margin:22px 0 14px}
+canvas,#seek{position:absolute;inset:0;width:100%;height:100%;margin:0}#seek{cursor:pointer;opacity:.01}#stage:focus-within{outline:2px solid var(--green)}
+#play{min-width:98px}#time{font-variant-numeric:tabular-nums}#markers button{padding:6px 11px;font-size:13px;color:var(--light)}
+#status,.fine,footer{font-size:13px}footer,.fine{color:#bdb6af}footer{border-top:1px solid var(--line)}
+#choices{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:25px}
+#choices[hidden],[hidden]{display:none!important}#choices .buttons{margin-top:9px;flex-wrap:nowrap}
+#choices button{padding:10px 6px;font-size:14px}
+#markers{margin-top:17px}#choices #cues{flex-wrap:wrap}#choices #cues button{padding:10px 5px;min-width:38px}
+.field{margin:20px 0}.field span{display:block;margin:6px 0;font-weight:500}.field button{min-width:30px;padding:8px}
+#insight{padding:16px 0 0;border-top:1px solid var(--line);margin-top:22px}
+#notice{margin-top:15px}#notice span{color:var(--green)}
+@media(max-width:650px){.grid,#choices{display:block}.grid .panel{margin:13px 0}#choices>div{margin-top:15px}.panel{padding:16px}header{font-size:10px}main{margin-top:8px}#markers{gap:4px}.field .buttons{gap:4px}.field button{min-width:26px;padding:7px 0}#stage{height:76px}}
+</style></head>
+<body><main>
+<header><span><span class="accent">●</span> &nbsp; DRILL BENCH &nbsp; / &nbsp; 07</span><span>AFTER THE LEAD-IN</span></header>
+<h1 id="title"></h1>
+<div id="entry">
+<p>How much does the music leading up to a phrase change the way it feels? Listen at a comfortable level. Choose one mode for this visit.</p>
+<div class="grid">
+<section class="panel"><small class="accent">01 &nbsp; / &nbsp; FIRST LISTEN</small><h2>One blind passage</h2>
+<p>For a first encounter with this arrangement. Hear one randomly assigned passage, up to <span id="limit"></span>, without seeking. Give five reactions before seeing what changed.</p>
+<button id="start" class="strong">Start blind listen</button></section>
+<section class="panel"><small class="accent">02 &nbsp; / &nbsp; STUDIO</small><h2>Compare the writing</h2>
+<p>Play from the opening or jump to a cue. Hold the ending fixed and change its history. Keep the history and change the ending. Studio mode records no ratings.</p>
+<button id="studio">Open studio</button></section></div>
+<p class="fine" id="notice">Already heard the earlier experiment or read the answer? Choose <span>Studio</span>. Use a fresh first listen for research.</p></div>
+<section class="panel" id="player" hidden>
+<div class="row"><small class="accent" id="mode"></small><small id="time"></small></div>
+<div id="stage"><canvas id="wave" width="1450" height="164"></canvas><input aria-label="Seek in studio" id="seek" type="range" min="0" max="10000" value="0"></div>
+<div class="row"><button id="play" class="strong">Play</button><span class="fine" id="plan"></span><button id="restart">Restart</button></div>
+<div class="buttons" id="markers"></div>
+<div id="choices" hidden><div><small>EARLIER CUES</small><div class="buttons" id="cues"></div><div class="fine" id="legend" style="margin-top:8px"></div></div>
+<div><small>LATE ANSWER</small><div class="buttons" id="replies"></div></div></div>
+<div id="insight" hidden><p id="tip"></p><p class="fine">The shared backing stays fixed. The highlighted marks indicate earlier cues and the reply. Switch before a cue to hear it in context. After a change, restart for a fresh pass.</p></div>
+</section>
+<p id="status" role="status"></p>
+<section class="panel" id="survey" hidden>
+<small class="accent">YOUR FIRST IMPRESSION</small><h2>Think back to the final few seconds</h2>
+<p>1 = not at all &nbsp; · &nbsp; 7 = very much</p>
+<div id="questions"></div>
+<p><label>Was this your first encounter with this arrangement and test, with no prior knowledge of the alternatives?
+<select style="font:inherit;padding:6px;margin:6px 0" id="encounter"><option value="">Select</option><option value="yes">Yes</option><option value="no">No or unsure</option></select></label></p>
+<button id="seal" class="strong" disabled>Save this impression</button>
+</section>
+<section id="finished" class="panel" hidden><h2>Notes sealed for this listen</h2><p id="summary"></p>
+<div class="row"><button id="save">Download my notes</button><button id="open" class="strong">Explore the versions</button></div></section>
+<footer>Private listening study · All audio runs locally. No uploads, account, microphone or personal identifiers. A downloaded response contains the study code, a random session ID, playback checks, assignment and ratings. You decide whether to share it. Only one first listen per person counts.</footer>
+</main><script>
+const D=@@CONFIG@@;
+const el=id=>document.getElementById(id);
+const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const types=['How well did this passage fit what came before it?',
+'How strongly did you recognize an earlier musical idea here?',
+'How surprising was this passage?',
+'How much did the tension ease here?',
+'How much did you enjoy this passage?'];
+const histories=D.histories.map(v=>v.length?v.map(n=>n?'B':'A').join(''):'Short');
+const assignment=()=>{
+ const total=3*histories.length;
+ let n;
+ do { n=crypto.getRandomValues(new Uint8Array(1))[0]; } while(n>=Math.floor(256/total)*total);
+ return n%total;
+};
+const code=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');
+let ctx,buf,patches,original,rate,src,from,pos,when,cue=0,reply=0,blind=false,loading=false;
+let peaks=[],started=null,trial=null,record=null;
+const answers={};
+const pointer=()=>src?Math.min(D.seconds,pos+ctx.currentTime-when):pos;
+el('title').textContent=D.title;
+el('limit').textContent=fmt(D.seconds);
+function stop(){
+ if(!src)return;
+ pos=pointer();
+ src.onended=null;
+ src.stop();
+ src.disconnect();src=null;
+ el('play').textContent='Play';
+}
+async function decode(x){
+ const bytes=Uint8Array.from(atob(x.data),c=>c.charCodeAt(0));
+ return ctx.decodeAudioData(bytes.buffer);
+}
+async function prepare(){
+ ctx=new (window.AudioContext||window.webkitAudioContext)({sampleRate:44100});
+ await ctx.resume();
+ rate=ctx.sampleRate;
+ buf=await decode(D.base);
+ patches=await Promise.all(D.patches.map(v=>Promise.all(v.map(decode))));
+ if(buf.numberOfChannels!==2||Math.abs(buf.duration-D.seconds)>.01)throw Error('Audio duration mismatch');
+ original=D.clips.map(([a,z])=>[0,1].map(c=>buf.getChannelData(c).slice(Math.round(a*rate),Math.round(z*rate))));
+ const x=buf.getChannelData(0);
+ for(let i=0;i<700;i++){
+  let p=0;
+  for(let j=Math.floor(i*x.length/700);j<(i+1)*x.length/700;j+=21)p=Math.max(p,Math.abs(x[j]));
+  peaks.push(p);
+ }
+}
+function mix(){
+ D.clips.forEach(([a,z],j)=>{
+  const variant=(j===D.clips.length-1)?reply:(D.histories[cue][j]||0);
+  const l=Math.round(a*rate);
+  for(let c=0;c<2;c++){
+   const dst=buf.getChannelData(c),dry=original[j][c];
+   dst.set(dry,l);
+   if(!variant)continue;
+   const data=patches[j][variant-1].getChannelData(c);
+   const start=Math.round(D.patches[j][variant-1].at*rate);
+   if(l<start||l+dry.length>start+data.length)throw Error('Missing audio window');
+   for(let k=0;k<dry.length;k++){
+    const t=(l+k)/rate;
+    const u=Math.max(0,Math.min(1,(t-a)/D.fade,(z-t)/D.fade));
+    dst[l+k]=dry[k]+u*(data[l+k-start]-dry[k]);
+   }
+  }
+ });
+ from=cue===2?D.short_start:0;
+}
+function paint(){
+ const t=pointer(),fraction=(t-from)/(D.seconds-from),w=el('wave'),g=w.getContext('2d');
+ el('seek').value=10000*fraction;
+ el('time').textContent=fmt(t-from)+' / '+fmt(D.seconds-from);
+ g.clearRect(0,0,w.width,w.height);
+ if(blind){
+  g.fillStyle='#393939';g.fillRect(34,79,1382,6);
+  g.fillStyle='#daf898';g.fillRect(34,79,1382*fraction,6);
+ }else{
+  for(let i=0;i<350;i++){
+   const index=Math.min(699,Math.floor((from+(D.seconds-from)*i/350)*700/D.seconds));
+   const h=Math.min(78,3+peaks[index]*230);
+   g.fillStyle=i/350<fraction?'#daf898':'#71736a';
+   g.fillRect(i*w.width/350,82-h,2.9,2*h);
+  }
+  g.fillStyle='#ffba85';
+  for(let v of [...D.cues,D.target])if(v>=from)g.fillRect(w.width*(v-from)/(D.seconds-from),0,4,164);
+  g.fillStyle='#fff';g.fillRect(w.width*fraction,0,2,164);
+ }
+}
+function play(){
+ if(src||!buf||(blind&&trial.complete))return;
+ if(pos>=D.seconds)pos=from;
+ ctx.resume();
+ src=ctx.createBufferSource();
+ src.buffer=buf;
+ when=ctx.currentTime;
+ const gain=ctx.createGain();
+ if(from>0&&pos===from){
+  gain.gain.setValueAtTime(0,when);
+  gain.gain.linearRampToValueAtTime(1,when+.04-1/rate);
+ }
+ src.connect(gain).connect(ctx.destination);
+ if(blind&&started===null)started=performance.now();
+ src.onended=()=>{
+  src=null;pos=D.seconds;paint();
+  el('play').textContent='Play';
+  if(blind){
+   trial.elapsed=+( (performance.now()-started)/1000 ).toFixed(3);
+   trial.complete=true;
+   el('player').hidden=true;
+   el('survey').hidden=false;
+   el('status').textContent='Respond before comparing any versions.';
+  }
+ };
+ src.start(when,pos,D.seconds-pos);
+ el('play').textContent='Pause';
+}
+el('play').onclick=()=>{
+ if(src){
+  if(blind)trial.interruptions++;
+  stop();
+ }else play();
+};
+document.addEventListener('visibilitychange',()=>{
+ if(blind&&src&&document.hidden)trial.interruptions++;
+});
+setInterval(()=>{if(src)paint()},120);
+function jump(t,run){
+ if(blind)return;
+ stop();pos=Math.max(from,Math.min(D.seconds,t));paint();
+ if(run)play();
+}
+el('seek').onchange=e=>jump(from+(D.seconds-from)*Number(e.target.value)/10000,!!src);
+el('restart').onclick=()=>jump(from,true);
+function button(id,label,fn){
+ const b=document.createElement('button');b.textContent=label;b.onclick=fn;el(id).appendChild(b);return b;
+}
+function studio(){
+ for(const id of ['choices','insight','markers','restart','seek','player'])el(id).hidden=false;
+ el('mode').textContent='STUDIO  /  FREE PLAY';
+ el('plan').textContent=from?'Last '+(D.seconds-from)+' seconds':'From the opening';
+ for(const id of ['cues','replies','markers'])el(id).replaceChildren();
+ function select(n,history){
+  const running=!!src;
+  stop();
+  const change=history&&(cue===2)!==(n===2);
+  if(history)cue=n;else reply=n;
+  mix();
+  if(change||pos>=D.seconds)pos=from;
+  studio();if(running)play();
+ }
+ el('legend').textContent='A = '+D.cue_labels[0]+'     ·     B = '+D.cue_labels[1];
+ histories.forEach((name,k)=>button('cues',name,()=>select(k,true)).setAttribute('aria-pressed',cue===k));
+ for(let k=0;k<3;k++){
+  button('replies',D.end_labels[k],()=>select(k,false)).setAttribute('aria-pressed',reply===k);
+ }
+ if(!from)D.cues.forEach((v,k)=>button('markers','Cue '+(k+1)+' · '+fmt(v),()=>jump(v-1.5,true)));
+ button('markers','Answer · '+fmt(D.target-from),()=>jump(D.target-2,true));
+ el('tip').textContent=from?'Use this short passage to hear the color of the final note without the earlier cues. Space leaves the call in place.':
+ reply===2?'The call is still here. Does the singer benefit from the gap, or is a reply missing?':
+ histories.length===5?'Compare AA with BA. Only the first cue changes. Then compare AB with BA. Both phrases occur once, in reverse order. Does the same late answer still fit?':
+ 'Try the same answer after both sets of cues. Then leave the answer empty. Which version best serves the next vocal line?';
+ paint();
+}
+async function enter(isBlind){
+ if(loading||buf)return;
+ loading=true;
+ el('start').disabled=el('studio').disabled=true;
+ el('status').textContent='Preparing local audio…';
+ try{
+  await prepare();
+  blind=isBlind;
+  const arm=blind?assignment():0;
+  cue=Math.floor(arm/3);reply=arm%3;
+  mix();pos=from;
+  el('entry').hidden=true;el('player').hidden=false;
+  el('status').textContent='';
+  if(blind){
+   trial={schema:'context-response-1',study:D.study,session:code(),history:cue,ending:reply,
+    start:from,seconds:D.seconds-from,blind:true,complete:false,interruptions:Number(document.hidden)};
+   el('mode').textContent='FIRST LISTEN';
+   el('plan').textContent='Keep this window open until the end.';
+   for(const id of ['seek','restart','markers'])el(id).hidden=true;
+   paint();play();
+  }else studio();
+ }catch(e){
+  el('status').textContent='Audio could not start. Open the downloaded HTML in a recent browser and reload. '+e.message;
+ }
+}
+el('start').onclick=()=>enter(true);
+el('studio').onclick=()=>enter(false);
+function check(){el('seal').disabled=!trial?.complete||Object.keys(answers).length!==5||!el('encounter').value}
+D.dimensions.forEach((name,i)=>{
+ const f=document.createElement('div'),row=document.createElement('div'),label=document.createElement('span');
+ f.className='field';row.className='buttons';row.id='rate'+i;
+ label.textContent=types[i];row.setAttribute('role','group');row.setAttribute('aria-label',types[i]);
+ f.append(label,row);el('questions').appendChild(f);
+ for(let k=1;k<=7;k++){
+  button(row.id,k,()=>{
+   if(!trial?.complete||record)return;
+   answers[name]=k;
+   Array.from(row.children).forEach((b,j)=>b.setAttribute('aria-pressed',j===k-1));check();
+  });
+ }
+});
+el('encounter').onchange=check;
+el('seal').onclick=()=>{
+ if(record||!blind||!trial.complete||el('seal').disabled)return;
+ record=Object.freeze({...trial,answers:{...answers},first:el('encounter').value==='yes'});
+ el('survey').hidden=true;el('finished').hidden=false;
+ el('status').textContent='';
+ const qualify=record.first&&!record.interruptions&&Math.abs(record.elapsed-record.seconds)<=2;
+ el('summary').textContent='You heard '+(cue===2?'the short passage':'the full passage with '+histories[cue])+' and the answer “'+D.end_labels[reply]+'”. '+(qualify?'Keep this file for the first-listen analysis.':'This visit is for exploration only due to prior exposure or an interruption.');
+};
+el('save').onclick=()=>{
+ if(!record)return;
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));
+ link.download='context-'+record.session+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+};
+el('open').onclick=()=>{
+ if(!record||!blind)return;
+ blind=false;el('open').hidden=true;pos=from;studio();
+ el('player').scrollIntoView({block:'start'});
+};
+</script></body></html>

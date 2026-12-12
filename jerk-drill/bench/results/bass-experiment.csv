@@ -1,0 +1,6 @@
+case_id,song,split,gain_change_db,baseline_error_pp,revision_error_pp,change_in_absolute_error_pp
+db-1890ef317b,The Perfect Pair,development,2.0,-16.863,-7.955,-8.908
+db-6bbc63b179,Chúc Phúc Cho Em,development,2.0,-6.776,1.955,-4.821
+db-2b648888e9,Lo Người Ướt Áo,development,2.0,-21.59,-13.457,-8.133
+db-61abc16f7e,LAVIEM,development,2.0,-37.084,-28.326,-8.758
+db-731eb26433,Thương Nhau Đến Thế,holdout,2.0,3.094,12.758,9.664

@@ -1,0 +1,90 @@
+{
+  "discovery": {
+    "half": {
+      "n": 27,
+      "higher_music": 0,
+      "higher_sound": 0,
+      "held": 27,
+      "survives": 0
+    },
+    "reverse": {
+      "n": 27,
+      "higher_music": 1,
+      "higher_sound": 1,
+      "held": 0,
+      "survives": 1
+    },
+    "loop_1": {
+      "n": 27,
+      "higher_music": 27,
+      "higher_sound": 27,
+      "held": 27,
+      "survives": 0
+    },
+    "lowpass_1400": {
+      "n": 27,
+      "higher_music": 27,
+      "higher_sound": 27,
+      "held": 27,
+      "survives": 0
+    }
+  },
+  "stress": {
+    "half": {
+      "n": 30,
+      "higher_music": 0,
+      "higher_sound": 0,
+      "held": 30,
+      "survives": 0
+    },
+    "reverse": {
+      "n": 30,
+      "higher_music": 0,
+      "higher_sound": 0,
+      "held": 0,
+      "survives": 0
+    },
+    "loop_0.5": {
+      "n": 30,
+      "higher_music": 30,
+      "higher_sound": 30,
+      "held": 30,
+      "survives": 0
+    },
+    "loop_1.25": {
+      "n": 30,
+      "higher_music": 30,
+      "higher_sound": 30,
+      "held": 30,
+      "survives": 0
+    },
+    "loop_2": {
+      "n": 30,
+      "higher_music": 30,
+      "higher_sound": 30,
+      "held": 30,
+      "survives": 0
+    },
+    "lowpass_1000": {
+      "n": 30,
+      "higher_music": 30,
+      "higher_sound": 30,
+      "held": 30,
+      "survives": 0
+    },
+    "lowpass_2400": {
+      "n": 30,
+      "higher_music": 30,
+      "higher_sound": 30,
+      "held": 30,
+      "survives": 0
+    },
+    "lowpass_3600": {
+      "n": 30,
+      "higher_music": 30,
+      "higher_sound": 30,
+      "held": 30,
+      "survives": 0
+    }
+  }
+}

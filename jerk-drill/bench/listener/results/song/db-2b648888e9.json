@@ -1,0 +1,2873 @@
+{
+  "evidence": {
+    "G": {
+      "sha256": "45c40183e080b90d936226b507cfb5c26d9c72347a736a4d4ee89e40e8b4af06",
+      "lead_gain": 0.92623,
+      "vocal_db": 9.11,
+      "voice_floor_db": 2.392,
+      "mono_loss_db": 0.632,
+      "bass_gap_bars": 8,
+      "repeat_risks": [
+        {
+          "bar": 102,
+          "second": 130.86,
+          "similarity": 0.9543
+        },
+        {
+          "bar": 98,
+          "second": 125.74,
+          "similarity": 0.953
+        },
+        {
+          "bar": 100,
+          "second": 128.32,
+          "similarity": 0.953
+        },
+        {
+          "bar": 104,
+          "second": 133.4,
+          "similarity": 0.953
+        },
+        {
+          "bar": 96,
+          "second": 123.2,
+          "similarity": 0.944
+        }
+      ],
+      "windows": [
+        {
+          "centre": 51.10850317460318,
+          "voice_db": 6.601,
+          "pulse": 0.282,
+          "repeat": 0.867,
+          "low_db": -6.71,
+          "CE": 7.91098,
+          "CU": 7.799989,
+          "PC": 6.806929,
+          "PQ": 8.388549,
+          "Coherence": 4.075327,
+          "Musicality": 4.01838,
+          "Memorability": 4.160204,
+          "Clarity": 3.823411,
+          "Naturalness": 3.797447
+        },
+        {
+          "centre": 186.39571746031748,
+          "voice_db": 9.786,
+          "pulse": 0.5193,
+          "repeat": 0.6705,
+          "low_db": -2.828,
+          "CE": 7.592275,
+          "CU": 7.501271,
+          "PC": 7.192833,
+          "PQ": 8.23021,
+          "Coherence": 4.261314,
+          "Musicality": 4.293739,
+          "Memorability": 4.34974,
+          "Clarity": 4.004132,
+          "Naturalness": 4.010014
+        },
+        {
+          "centre": 240.5106031746032,
+          "voice_db": 12.147,
+          "pulse": 0.3124,
+          "repeat": 0.7132,
+          "low_db": -6.769,
+          "CE": 7.719426,
+          "CU": 7.860757,
+          "PC": 6.874252,
+          "PQ": 8.444881,
+          "Coherence": 3.73436,
+          "Musicality": 3.541817,
+          "Memorability": 3.685928,
+          "Clarity": 3.47035,
+          "Naturalness": 3.444156
+        }
+      ],
+      "regions": [
+        {
+          "bar": 0,
+          "stop": 4,
+          "time": 0.64,
+          "voice_db": null,
+          "pulse": 0.0139,
+          "repeat": 0.3955,
+          "low_db": -33.98
+        },
+        {
+          "bar": 4,
+          "stop": 8,
+          "time": 5.76,
+          "voice_db": null,
+          "pulse": 0.0339,
+          "repeat": 0.2971,
+          "low_db": -30.44
+        },
+        {
+          "bar": 8,
+          "stop": 12,
+          "time": 10.86,
+          "voice_db": null,
+          "pulse": 0.2489,
+          "repeat": 0.4169,
+          "low_db": -7.45
+        },
+        {
+          "bar": 12,
+          "stop": 16,
+          "time": 15.96,
+          "voice_db": null,
+          "pulse": 0.2803,
+          "repeat": 0.9734,
+          "low_db": -6.23
+        },
+        {
+          "bar": 16,
+          "stop": 20,
+          "time": 21.06,
+          "voice_db": 3.617,
+          "pulse": 0.495,
+          "repeat": 0.559,
+          "low_db": -6.43
+        },
+        {
+          "bar": 20,
+          "stop": 24,
+          "time": 26.18,
+          "voice_db": 2.587,
+          "pulse": 0.4987,
+          "repeat": 0.4858,
+          "low_db": -5.36
+        },
+        {
+          "bar": 24,
+          "stop": 28,
+          "time": 31.28,
+          "voice_db": 3.985,
+          "pulse": 0.6331,
+          "repeat": 0.6548,
+          "low_db": -5.99
+        },
+        {
+          "bar": 28,
+          "stop": 32,
+          "time": 36.38,
+          "voice_db": 1.986,
+          "pulse": 0.5563,
+          "repeat": 0.5791,
+          "low_db": -5.07
+        },
+        {
+          "bar": 32,
+          "stop": 36,
+          "time": 41.5,
+          "voice_db": null,
+          "pulse": 0.2601,
+          "repeat": 0.7372,
+          "low_db": -6.93
+        },
+        {
+          "bar": 36,
+          "stop": 40,
+          "time": 46.64,
+          "voice_db": null,
+          "pulse": 0.2649,
+          "repeat": 0.906,
+          "low_db": -6.7
+        },
+        {
+          "bar": 40,
+          "stop": 44,
+          "time": 51.72,
+          "voice_db": null,
+          "pulse": 0.2295,
+          "repeat": 0.9043,
+          "low_db": -6.72
+        },
+        {
+          "bar": 44,
+          "stop": 48,
+          "time": 56.8,
+          "voice_db": 19.385,
+          "pulse": 0.275,
+          "repeat": 0.9196,
+          "low_db": -5.85
+        },
+        {
+          "bar": 48,
+          "stop": 52,
+          "time": 61.94,
+          "voice_db": 11.982,
+          "pulse": 0.2841,
+          "repeat": 0.8801,
+          "low_db": -6.85
+        },
+        {
+          "bar": 52,
+          "stop": 56,
+          "time": 67.04,
+          "voice_db": 10.192,
+          "pulse": 0.2876,
+          "repeat": 0.3229,
+          "low_db": -6.0
+        },
+        {
+          "bar": 56,
+          "stop": 60,
+          "time": 72.14,
+          "voice_db": 12.202,
+          "pulse": 0.2437,
+          "repeat": 0.9115,
+          "low_db": -6.97
+        },
+        {
+          "bar": 60,
+          "stop": 64,
+          "time": 77.26,
+          "voice_db": 10.538,
+          "pulse": 0.3155,
+          "repeat": 0.8603,
+          "low_db": -7.45
+        },
+        {
+          "bar": 64,
+          "stop": 68,
+          "time": 82.36,
+          "voice_db": 9.166,
+          "pulse": 0.5001,
+          "repeat": 0.5925,
+          "low_db": -2.91
+        },
+        {
+          "bar": 68,
+          "stop": 72,
+          "time": 87.46,
+          "voice_db": 8.55,
+          "pulse": 0.5215,
+          "repeat": 0.6966,
+          "low_db": -3.18
+        },
+        {
+          "bar": 72,
+          "stop": 76,
+          "time": 92.56,
+          "voice_db": 9.056,
+          "pulse": 0.5604,
+          "repeat": 0.7115,
+          "low_db": -2.15
+        },
+        {
+          "bar": 76,
+          "stop": 80,
+          "time": 97.66,
+          "voice_db": 9.328,
+          "pulse": 0.6562,
+          "repeat": 0.6145,
+          "low_db": -2.31
+        },
+        {
+          "bar": 80,
+          "stop": 84,
+          "time": 102.78,
+          "voice_db": 8.365,
+          "pulse": 0.6086,
+          "repeat": 0.6962,
+          "low_db": -1.68
+        },
+        {
+          "bar": 84,
+          "stop": 88,
+          "time": 107.88,
+          "voice_db": 7.172,
+          "pulse": 0.5474,
+          "repeat": 0.7157,
+          "low_db": -3.29
+        },
+        {
+          "bar": 88,
+          "stop": 92,
+          "time": 112.98,
+          "voice_db": 9.738,
+          "pulse": 0.6007,
+          "repeat": 0.6886,
+          "low_db": -1.39
+        },
+        {
+          "bar": 92,
+          "stop": 96,
+          "time": 118.08,
+          "voice_db": 5.872,
+          "pulse": 0.4728,
+          "repeat": 0.5,
+          "low_db": -3.02
+        },
+        {
+          "bar": 96,
+          "stop": 100,
+          "time": 123.2,
+          "voice_db": 9.609,
+          "pulse": 0.3512,
+          "repeat": 0.6215,
+          "low_db": -6.95
+        },
+        {
+          "bar": 100,
+          "stop": 104,
+          "time": 128.32,
+          "voice_db": 14.045,
+          "pulse": 0.2911,
+          "repeat": 0.9433,
+          "low_db": -5.82
+        },
+        {
+          "bar": 104,
+          "stop": 108,
+          "time": 133.4,
+          "voice_db": 14.941,
+          "pulse": 0.2768,
+          "repeat": 0.9539,
+          "low_db": -6.3
+        },
+        {
+          "bar": 108,
+          "stop": 112,
+          "time": 138.52,
+          "voice_db": null,
+          "pulse": 0.2651,
+          "repeat": 0.8256,
+          "low_db": -6.93
+        },
+        {
+          "bar": 112,
+          "stop": 116,
+          "time": 143.62,
+          "voice_db": 1.9,
+          "pulse": 0.3508,
+          "repeat": 0.8206,
+          "low_db": -7.32
+        },
+        {
+          "bar": 116,
+          "stop": 120,
+          "time": 148.72,
+          "voice_db": -0.012,
+          "pulse": 0.5475,
+          "repeat": 0.4905,
+          "low_db": -5.74
+        },
+        {
+          "bar": 120,
+          "stop": 124,
+          "time": 153.84,
+          "voice_db": 1.64,
+          "pulse": 0.615,
+          "repeat": 0.6428,
+          "low_db": -6.2
+        },
+        {
+          "bar": 124,
+          "stop": 128,
+          "time": 158.94,
+          "voice_db": null,
+          "pulse": 0.606,
+          "repeat": 0.6515,
+          "low_db": -4.89
+        },
+        {
+          "bar": 128,
+          "stop": 132,
+          "time": 164.06,
+          "voice_db": 7.153,
+          "pulse": 0.5163,
+          "repeat": 0.5943,
+          "low_db": -6.5
+        },
+        {
+          "bar": 132,
+          "stop": 136,
+          "time": 169.16,
+          "voice_db": 10.448,
+          "pulse": 0.5403,
+          "repeat": 0.5666,
+          "low_db": -5.4
+        },
+        {
+          "bar": 136,
+          "stop": 140,
+          "time": 174.26,
+          "voice_db": 7.495,
+          "pulse": 0.5503,
+          "repeat": 0.6634,
+          "low_db": -7.55
+        },
+        {
+          "bar": 140,
+          "stop": 144,
+          "time": 179.36,
+          "voice_db": 9.891,
+          "pulse": 0.5483,
+          "repeat": 0.7271,
+          "low_db": -3.93
+        },
+        {
+          "bar": 144,
+          "stop": 148,
+          "time": 184.48,
+          "voice_db": 8.509,
+          "pulse": 0.5001,
+          "repeat": 0.6669,
+          "low_db": -1.93
+        },
+        {
+          "bar": 148,
+          "stop": 152,
+          "time": 189.6,
+          "voice_db": 8.49,
+          "pulse": 0.6286,
+          "repeat": 0.6742,
+          "low_db": -2.75
+        },
+        {
+          "bar": 152,
+          "stop": 156,
+          "time": 194.7,
+          "voice_db": 11.213,
+          "pulse": 0.5382,
+          "repeat": 0.5556,
+          "low_db": -2.55
+        },
+        {
+          "bar": 156,
+          "stop": 160,
+          "time": 199.8,
+          "voice_db": 8.542,
+          "pulse": 0.5856,
+          "repeat": 0.7419,
+          "low_db": -1.82
+        },
+        {
+          "bar": 160,
+          "stop": 164,
+          "time": 204.92,
+          "voice_db": 10.611,
+          "pulse": 0.598,
+          "repeat": 0.7117,
+          "low_db": -2.5
+        },
+        {
+          "bar": 164,
+          "stop": 168,
+          "time": 210.0,
+          "voice_db": 11.604,
+          "pulse": 0.5376,
+          "repeat": 0.7587,
+          "low_db": -3.15
+        },
+        {
+          "bar": 168,
+          "stop": 172,
+          "time": 215.12,
+          "voice_db": 8.854,
+          "pulse": 0.5896,
+          "repeat": 0.7027,
+          "low_db": -1.52
+        },
+        {
+          "bar": 172,
+          "stop": 176,
+          "time": 220.22,
+          "voice_db": 6.137,
+          "pulse": 0.5376,
+          "repeat": 0.6663,
+          "low_db": -2.8
+        },
+        {
+          "bar": 176,
+          "stop": 180,
+          "time": 225.32,
+          "voice_db": 15.598,
+          "pulse": 0.3846,
+          "repeat": 0.6263,
+          "low_db": -6.56
+        },
+        {
+          "bar": 180,
+          "stop": 184,
+          "time": 230.46,
+          "voice_db": 14.686,
+          "pulse": 0.2937,
+          "repeat": 0.6872,
+          "low_db": -6.85
+        },
+        {
+          "bar": 184,
+          "stop": 188,
+          "time": 235.54,
+          "voice_db": 18.507,
+          "pulse": 0.2864,
+          "repeat": 0.8686,
+          "low_db": -7.59
+        },
+        {
+          "bar": 188,
+          "stop": 192,
+          "time": 240.66,
+          "voice_db": 17.134,
+          "pulse": 0.2768,
+          "repeat": 0.7646,
+          "low_db": -6.99
+        },
+        {
+          "bar": 192,
+          "stop": 196,
+          "time": 245.76,
+          "voice_db": 8.004,
+          "pulse": 0.4823,
+          "repeat": 0.5895,
+          "low_db": -6.03
+        },
+        {
+          "bar": 196,
+          "stop": 200,
+          "time": 250.88,
+          "voice_db": 7.333,
+          "pulse": 0.486,
+          "repeat": 0.7478,
+          "low_db": -1.63
+        },
+        {
+          "bar": 200,
+          "stop": 204,
+          "time": 255.96,
+          "voice_db": 7.232,
+          "pulse": 0.5441,
+          "repeat": 0.6679,
+          "low_db": -1.48
+        },
+        {
+          "bar": 204,
+          "stop": 208,
+          "time": 261.08,
+          "voice_db": 7.237,
+          "pulse": 0.5105,
+          "repeat": 0.5685,
+          "low_db": -2.36
+        },
+        {
+          "bar": 208,
+          "stop": 212,
+          "time": 266.2,
+          "voice_db": 6.95,
+          "pulse": 0.4952,
+          "repeat": 0.595,
+          "low_db": -3.22
+        },
+        {
+          "bar": 212,
+          "stop": 216,
+          "time": 271.26,
+          "voice_db": 16.22,
+          "pulse": 0.2926,
+          "repeat": 0.8039,
+          "low_db": -7.78
+        },
+        {
+          "bar": 216,
+          "stop": 220,
+          "time": 276.78,
+          "voice_db": 11.536,
+          "pulse": 0.2786,
+          "repeat": 0.7997,
+          "low_db": -7.29
+        },
+        {
+          "bar": 220,
+          "stop": 224,
+          "time": 281.86,
+          "voice_db": 12.506,
+          "pulse": 0.254,
+          "repeat": 0.9429,
+          "low_db": -6.92
+        },
+        {
+          "bar": 224,
+          "stop": 228,
+          "time": 287.46,
+          "voice_db": null,
+          "pulse": 0.1551,
+          "repeat": 0.6842,
+          "low_db": -15.9
+        },
+        {
+          "bar": 228,
+          "stop": 232,
+          "time": 293.36,
+          "voice_db": null,
+          "pulse": 0.0041,
+          "repeat": 0.0089,
+          "low_db": -54.1
+        },
+        {
+          "bar": 232,
+          "stop": 233,
+          "time": 298.48,
+          "voice_db": null,
+          "pulse": 0.0001,
+          "repeat": 0.8124,
+          "low_db": -68.56
+        }
+      ],
+      "lufs": -15.0,
+      "peak": -4.2
+    },
+    "A": {
+      "sha256": "c5c376ec274d1c77aaf1ba01afcb4eac3bd36e4e8bfd95094e8feca9fa0ae130",
+      "lead_gain": 0.95339,
+      "vocal_db": 8.609,
+      "voice_floor_db": 1.939,
+      "mono_loss_db": 0.752,
+      "bass_gap_bars": 4,
+      "repeat_risks": [
+        {
+          "bar": 4,
+          "second": 5.76,
+          "similarity": 0.9712
+        },
+        {
+          "bar": 6,
+          "second": 8.32,
+          "similarity": 0.9595
+        },
+        {
+          "bar": 8,
+          "second": 10.86,
+          "similarity": 0.9595
+        },
+        {
+          "bar": 10,
+          "second": 13.4,
+          "similarity": 0.8703
+        },
+        {
+          "bar": 60,
+          "second": 77.26,
+          "similarity": 0.7042
+        }
+      ],
+      "windows": [
+        {
+          "centre": 51.10850317460318,
+          "voice_db": 5.928,
+          "pulse": 0.4777,
+          "repeat": 0.5173,
+          "low_db": -7.437,
+          "CE": 7.749761,
+          "CU": 7.768335,
+          "PC": 7.03656,
+          "PQ": 8.287183,
+          "Coherence": 3.678329,
+          "Musicality": 3.449724,
+          "Memorability": 3.702716,
+          "Clarity": 3.451709,
+          "Naturalness": 3.372243
+        },
+        {
+          "centre": 186.39571746031748,
+          "voice_db": 10.126,
+          "pulse": 0.4908,
+          "repeat": 0.5331,
+          "low_db": -3.726,
+          "CE": 7.644108,
+          "CU": 7.554591,
+          "PC": 7.180339,
+          "PQ": 8.242434,
+          "Coherence": 4.182253,
+          "Musicality": 4.198434,
+          "Memorability": 4.251121,
+          "Clarity": 3.932242,
+          "Naturalness": 3.936483
+        },
+        {
+          "centre": 240.5106031746032,
+          "voice_db": 10.561,
+          "pulse": 0.5331,
+          "repeat": 0.6061,
+          "low_db": -3.071,
+          "CE": 7.789781,
+          "CU": 7.667084,
+          "PC": 7.136757,
+          "PQ": 8.279363,
+          "Coherence": 3.958314,
+          "Musicality": 3.845298,
+          "Memorability": 4.047112,
+          "Clarity": 3.724745,
+          "Naturalness": 3.677803
+        }
+      ],
+      "regions": [
+        {
+          "bar": 0,
+          "stop": 4,
+          "time": 0.64,
+          "voice_db": null,
+          "pulse": 0.0159,
+          "repeat": 0.3982,
+          "low_db": -32.43
+        },
+        {
+          "bar": 4,
+          "stop": 8,
+          "time": 5.76,
+          "voice_db": null,
+          "pulse": 0.2433,
+          "repeat": 0.6252,
+          "low_db": -11.81
+        },
+        {
+          "bar": 8,
+          "stop": 12,
+          "time": 10.86,
+          "voice_db": null,
+          "pulse": 0.2274,
+          "repeat": 0.568,
+          "low_db": -11.57
+        },
+        {
+          "bar": 12,
+          "stop": 16,
+          "time": 15.96,
+          "voice_db": null,
+          "pulse": 0.2571,
+          "repeat": 0.9902,
+          "low_db": -10.57
+        },
+        {
+          "bar": 16,
+          "stop": 20,
+          "time": 21.06,
+          "voice_db": 3.573,
+          "pulse": 0.435,
+          "repeat": 0.6705,
+          "low_db": -7.96
+        },
+        {
+          "bar": 20,
+          "stop": 24,
+          "time": 26.18,
+          "voice_db": 2.431,
+          "pulse": 0.5438,
+          "repeat": 0.4766,
+          "low_db": -6.88
+        },
+        {
+          "bar": 24,
+          "stop": 28,
+          "time": 31.28,
+          "voice_db": 3.773,
+          "pulse": 0.5458,
+          "repeat": 0.6498,
+          "low_db": -8.09
+        },
+        {
+          "bar": 28,
+          "stop": 32,
+          "time": 36.38,
+          "voice_db": 2.4,
+          "pulse": 0.5649,
+          "repeat": 0.5655,
+          "low_db": -6.06
+        },
+        {
+          "bar": 32,
+          "stop": 36,
+          "time": 41.5,
+          "voice_db": null,
+          "pulse": 0.5197,
+          "repeat": 0.5049,
+          "low_db": -7.65
+        },
+        {
+          "bar": 36,
+          "stop": 40,
+          "time": 46.64,
+          "voice_db": null,
+          "pulse": 0.57,
+          "repeat": 0.4694,
+          "low_db": -8.69
+        },
+        {
+          "bar": 40,
+          "stop": 44,
+          "time": 51.72,
+          "voice_db": null,
+          "pulse": 0.5603,
+          "repeat": 0.5266,
+          "low_db": -7.96
+        },
+        {
+          "bar": 44,
+          "stop": 48,
+          "time": 56.8,
+          "voice_db": 16.099,
+          "pulse": 0.4374,
+          "repeat": 0.6246,
+          "low_db": -6.37
+        },
+        {
+          "bar": 48,
+          "stop": 52,
+          "time": 61.94,
+          "voice_db": 10.204,
+          "pulse": 0.4991,
+          "repeat": 0.5026,
+          "low_db": -7.54
+        },
+        {
+          "bar": 52,
+          "stop": 56,
+          "time": 67.04,
+          "voice_db": 7.332,
+          "pulse": 0.5279,
+          "repeat": 0.4831,
+          "low_db": -5.91
+        },
+        {
+          "bar": 56,
+          "stop": 60,
+          "time": 72.14,
+          "voice_db": 11.018,
+          "pulse": 0.4995,
+          "repeat": 0.5721,
+          "low_db": -8.19
+        },
+        {
+          "bar": 60,
+          "stop": 64,
+          "time": 77.26,
+          "voice_db": 10.177,
+          "pulse": 0.5023,
+          "repeat": 0.5737,
+          "low_db": -6.3
+        },
+        {
+          "bar": 64,
+          "stop": 68,
+          "time": 82.36,
+          "voice_db": 9.253,
+          "pulse": 0.4678,
+          "repeat": 0.7042,
+          "low_db": -3.15
+        },
+        {
+          "bar": 68,
+          "stop": 72,
+          "time": 87.46,
+          "voice_db": 9.112,
+          "pulse": 0.5331,
+          "repeat": 0.6271,
+          "low_db": -2.59
+        },
+        {
+          "bar": 72,
+          "stop": 76,
+          "time": 92.56,
+          "voice_db": 9.263,
+          "pulse": 0.4997,
+          "repeat": 0.6123,
+          "low_db": -2.74
+        },
+        {
+          "bar": 76,
+          "stop": 80,
+          "time": 97.66,
+          "voice_db": 9.308,
+          "pulse": 0.5543,
+          "repeat": 0.4144,
+          "low_db": -2.8
+        },
+        {
+          "bar": 80,
+          "stop": 84,
+          "time": 102.78,
+          "voice_db": 8.293,
+          "pulse": 0.5632,
+          "repeat": 0.7528,
+          "low_db": -2.57
+        },
+        {
+          "bar": 84,
+          "stop": 88,
+          "time": 107.88,
+          "voice_db": 6.895,
+          "pulse": 0.4653,
+          "repeat": 0.6405,
+          "low_db": -3.17
+        },
+        {
+          "bar": 88,
+          "stop": 92,
+          "time": 112.98,
+          "voice_db": 9.284,
+          "pulse": 0.6228,
+          "repeat": 0.5788,
+          "low_db": -1.95
+        },
+        {
+          "bar": 92,
+          "stop": 96,
+          "time": 118.08,
+          "voice_db": 5.69,
+          "pulse": 0.4882,
+          "repeat": 0.5061,
+          "low_db": -2.72
+        },
+        {
+          "bar": 96,
+          "stop": 100,
+          "time": 123.2,
+          "voice_db": 9.702,
+          "pulse": 0.4498,
+          "repeat": 0.4229,
+          "low_db": -9.6
+        },
+        {
+          "bar": 100,
+          "stop": 104,
+          "time": 128.32,
+          "voice_db": 11.745,
+          "pulse": 0.4611,
+          "repeat": 0.6899,
+          "low_db": -6.85
+        },
+        {
+          "bar": 104,
+          "stop": 108,
+          "time": 133.4,
+          "voice_db": 12.735,
+          "pulse": 0.4695,
+          "repeat": 0.5414,
+          "low_db": -8.35
+        },
+        {
+          "bar": 108,
+          "stop": 112,
+          "time": 138.52,
+          "voice_db": null,
+          "pulse": 0.3727,
+          "repeat": 0.518,
+          "low_db": -9.2
+        },
+        {
+          "bar": 112,
+          "stop": 116,
+          "time": 143.62,
+          "voice_db": 2.027,
+          "pulse": 0.4233,
+          "repeat": 0.5872,
+          "low_db": -8.41
+        },
+        {
+          "bar": 116,
+          "stop": 120,
+          "time": 148.72,
+          "voice_db": -0.773,
+          "pulse": 0.4406,
+          "repeat": 0.5452,
+          "low_db": -6.86
+        },
+        {
+          "bar": 120,
+          "stop": 124,
+          "time": 153.84,
+          "voice_db": 1.569,
+          "pulse": 0.5272,
+          "repeat": 0.469,
+          "low_db": -6.93
+        },
+        {
+          "bar": 124,
+          "stop": 128,
+          "time": 158.94,
+          "voice_db": null,
+          "pulse": 0.4485,
+          "repeat": 0.5441,
+          "low_db": -8.4
+        },
+        {
+          "bar": 128,
+          "stop": 132,
+          "time": 164.06,
+          "voice_db": 7.788,
+          "pulse": 0.4676,
+          "repeat": 0.5671,
+          "low_db": -7.39
+        },
+        {
+          "bar": 132,
+          "stop": 136,
+          "time": 169.16,
+          "voice_db": 10.62,
+          "pulse": 0.5247,
+          "repeat": 0.5298,
+          "low_db": -6.55
+        },
+        {
+          "bar": 136,
+          "stop": 140,
+          "time": 174.26,
+          "voice_db": 8.647,
+          "pulse": 0.4916,
+          "repeat": 0.506,
+          "low_db": -7.26
+        },
+        {
+          "bar": 140,
+          "stop": 144,
+          "time": 179.36,
+          "voice_db": 11.326,
+          "pulse": 0.2644,
+          "repeat": 0.6571,
+          "low_db": -9.16
+        },
+        {
+          "bar": 144,
+          "stop": 148,
+          "time": 184.48,
+          "voice_db": 8.637,
+          "pulse": 0.5104,
+          "repeat": 0.5554,
+          "low_db": -2.58
+        },
+        {
+          "bar": 148,
+          "stop": 152,
+          "time": 189.6,
+          "voice_db": 8.672,
+          "pulse": 0.5541,
+          "repeat": 0.5831,
+          "low_db": -3.01
+        },
+        {
+          "bar": 152,
+          "stop": 156,
+          "time": 194.7,
+          "voice_db": 11.188,
+          "pulse": 0.4804,
+          "repeat": 0.6193,
+          "low_db": -2.75
+        },
+        {
+          "bar": 156,
+          "stop": 160,
+          "time": 199.8,
+          "voice_db": 8.333,
+          "pulse": 0.5514,
+          "repeat": 0.3873,
+          "low_db": -2.82
+        },
+        {
+          "bar": 160,
+          "stop": 164,
+          "time": 204.92,
+          "voice_db": 10.509,
+          "pulse": 0.5751,
+          "repeat": 0.764,
+          "low_db": -2.64
+        },
+        {
+          "bar": 164,
+          "stop": 168,
+          "time": 210.0,
+          "voice_db": 11.191,
+          "pulse": 0.4578,
+          "repeat": 0.6365,
+          "low_db": -3.13
+        },
+        {
+          "bar": 168,
+          "stop": 172,
+          "time": 215.12,
+          "voice_db": 8.807,
+          "pulse": 0.5833,
+          "repeat": 0.5977,
+          "low_db": -1.94
+        },
+        {
+          "bar": 172,
+          "stop": 176,
+          "time": 220.22,
+          "voice_db": 6.156,
+          "pulse": 0.4708,
+          "repeat": 0.5117,
+          "low_db": -2.98
+        },
+        {
+          "bar": 176,
+          "stop": 180,
+          "time": 225.32,
+          "voice_db": 11.928,
+          "pulse": 0.4834,
+          "repeat": 0.5673,
+          "low_db": -4.65
+        },
+        {
+          "bar": 180,
+          "stop": 184,
+          "time": 230.46,
+          "voice_db": 11.207,
+          "pulse": 0.5867,
+          "repeat": 0.5785,
+          "low_db": -1.75
+        },
+        {
+          "bar": 184,
+          "stop": 188,
+          "time": 235.54,
+          "voice_db": 15.728,
+          "pulse": 0.5301,
+          "repeat": 0.5645,
+          "low_db": -3.08
+        },
+        {
+          "bar": 188,
+          "stop": 192,
+          "time": 240.66,
+          "voice_db": 14.109,
+          "pulse": 0.475,
+          "repeat": 0.537,
+          "low_db": -2.32
+        },
+        {
+          "bar": 192,
+          "stop": 196,
+          "time": 245.76,
+          "voice_db": 8.087,
+          "pulse": 0.5131,
+          "repeat": 0.5267,
+          "low_db": -5.34
+        },
+        {
+          "bar": 196,
+          "stop": 200,
+          "time": 250.88,
+          "voice_db": 7.067,
+          "pulse": 0.5971,
+          "repeat": 0.6936,
+          "low_db": -2.64
+        },
+        {
+          "bar": 200,
+          "stop": 204,
+          "time": 255.96,
+          "voice_db": 7.421,
+          "pulse": 0.4744,
+          "repeat": 0.5546,
+          "low_db": -2.14
+        },
+        {
+          "bar": 204,
+          "stop": 208,
+          "time": 261.08,
+          "voice_db": 7.523,
+          "pulse": 0.4296,
+          "repeat": 0.6519,
+          "low_db": -1.2
+        },
+        {
+          "bar": 208,
+          "stop": 212,
+          "time": 266.2,
+          "voice_db": 6.592,
+          "pulse": 0.567,
+          "repeat": 0.5871,
+          "low_db": -5.04
+        },
+        {
+          "bar": 212,
+          "stop": 216,
+          "time": 271.26,
+          "voice_db": 13.112,
+          "pulse": 0.4347,
+          "repeat": 0.591,
+          "low_db": -8.76
+        },
+        {
+          "bar": 216,
+          "stop": 220,
+          "time": 276.78,
+          "voice_db": 11.228,
+          "pulse": 0.4499,
+          "repeat": 0.4658,
+          "low_db": -8.77
+        },
+        {
+          "bar": 220,
+          "stop": 224,
+          "time": 281.86,
+          "voice_db": 8.129,
+          "pulse": 0.5645,
+          "repeat": 0.4168,
+          "low_db": -6.44
+        },
+        {
+          "bar": 224,
+          "stop": 228,
+          "time": 287.46,
+          "voice_db": null,
+          "pulse": 0.3752,
+          "repeat": 0.5872,
+          "low_db": -9.79
+        },
+        {
+          "bar": 228,
+          "stop": 232,
+          "time": 293.36,
+          "voice_db": null,
+          "pulse": 0.0516,
+          "repeat": 0.3352,
+          "low_db": -52.55
+        },
+        {
+          "bar": 232,
+          "stop": 233,
+          "time": 298.48,
+          "voice_db": null,
+          "pulse": 0.0002,
+          "repeat": 0.8239,
+          "low_db": -67.0
+        }
+      ],
+      "lufs": -15.0,
+      "peak": -4.0
+    },
+    "D": {
+      "sha256": "00d8068d382e82127c517c829182eeda41aec539da3c031ad6415adeba625506",
+      "lead_gain": 0.99009,
+      "vocal_db": 9.37,
+      "voice_floor_db": 2.573,
+      "mono_loss_db": 0.888,
+      "bass_gap_bars": 22,
+      "repeat_risks": [
+        {
+          "bar": 146,
+          "second": 187.04,
+          "similarity": 0.7315
+        },
+        {
+          "bar": 192,
+          "second": 245.76,
+          "similarity": 0.7308
+        },
+        {
+          "bar": 148,
+          "second": 189.6,
+          "similarity": 0.7282
+        },
+        {
+          "bar": 142,
+          "second": 181.92,
+          "similarity": 0.7208
+        },
+        {
+          "bar": 194,
+          "second": 248.3,
+          "similarity": 0.7189
+        }
+      ],
+      "windows": [
+        {
+          "centre": 51.10850317460318,
+          "voice_db": 6.807,
+          "pulse": 0.0947,
+          "repeat": 0.3238,
+          "low_db": -23.462,
+          "CE": 7.653433,
+          "CU": 7.885907,
+          "PC": 6.219286,
+          "PQ": 8.423816,
+          "Coherence": 4.163854,
+          "Musicality": 4.176816,
+          "Memorability": 4.22475,
+          "Clarity": 3.941785,
+          "Naturalness": 3.929614
+        },
+        {
+          "centre": 186.39571746031748,
+          "voice_db": 10.032,
+          "pulse": 0.6084,
+          "repeat": 0.6228,
+          "low_db": -3.115,
+          "CE": 7.545265,
+          "CU": 7.477238,
+          "PC": 7.161959,
+          "PQ": 8.237563,
+          "Coherence": 4.208489,
+          "Musicality": 4.228093,
+          "Memorability": 4.286475,
+          "Clarity": 3.941251,
+          "Naturalness": 3.943354
+        },
+        {
+          "centre": 240.5106031746032,
+          "voice_db": 12.827,
+          "pulse": 0.1998,
+          "repeat": 0.4534,
+          "low_db": -27.241,
+          "CE": 7.59616,
+          "CU": 7.89096,
+          "PC": 6.680954,
+          "PQ": 8.424796,
+          "Coherence": 3.857074,
+          "Musicality": 3.712729,
+          "Memorability": 3.860554,
+          "Clarity": 3.611979,
+          "Naturalness": 3.578009
+        }
+      ],
+      "regions": [
+        {
+          "bar": 0,
+          "stop": 4,
+          "time": 0.64,
+          "voice_db": null,
+          "pulse": 0.0169,
+          "repeat": 0.3976,
+          "low_db": -31.92
+        },
+        {
+          "bar": 4,
+          "stop": 8,
+          "time": 5.76,
+          "voice_db": null,
+          "pulse": 0.0415,
+          "repeat": 0.3787,
+          "low_db": -28.38
+        },
+        {
+          "bar": 8,
+          "stop": 12,
+          "time": 10.86,
+          "voice_db": null,
+          "pulse": 0.0366,
+          "repeat": 0.3996,
+          "low_db": -25.39
+        },
+        {
+          "bar": 12,
+          "stop": 16,
+          "time": 15.96,
+          "voice_db": null,
+          "pulse": 0.0412,
+          "repeat": 0.9234,
+          "low_db": -24.88
+        },
+        {
+          "bar": 16,
+          "stop": 20,
+          "time": 21.06,
+          "voice_db": 3.695,
+          "pulse": 0.534,
+          "repeat": 0.4294,
+          "low_db": -7.62
+        },
+        {
+          "bar": 20,
+          "stop": 24,
+          "time": 26.18,
+          "voice_db": 2.655,
+          "pulse": 0.5253,
+          "repeat": 0.4807,
+          "low_db": -6.73
+        },
+        {
+          "bar": 24,
+          "stop": 28,
+          "time": 31.28,
+          "voice_db": 3.9,
+          "pulse": 0.6466,
+          "repeat": 0.6264,
+          "low_db": -6.9
+        },
+        {
+          "bar": 28,
+          "stop": 32,
+          "time": 36.38,
+          "voice_db": 2.012,
+          "pulse": 0.5884,
+          "repeat": 0.4532,
+          "low_db": -6.27
+        },
+        {
+          "bar": 32,
+          "stop": 36,
+          "time": 41.5,
+          "voice_db": null,
+          "pulse": 0.137,
+          "repeat": 0.4779,
+          "low_db": -23.03
+        },
+        {
+          "bar": 36,
+          "stop": 40,
+          "time": 46.64,
+          "voice_db": null,
+          "pulse": 0.094,
+          "repeat": -0.115,
+          "low_db": -26.24
+        },
+        {
+          "bar": 40,
+          "stop": 44,
+          "time": 51.72,
+          "voice_db": null,
+          "pulse": 0.0778,
+          "repeat": 0.2777,
+          "low_db": -22.31
+        },
+        {
+          "bar": 44,
+          "stop": 48,
+          "time": 56.8,
+          "voice_db": 20.828,
+          "pulse": 0.1,
+          "repeat": 0.4163,
+          "low_db": -24.03
+        },
+        {
+          "bar": 48,
+          "stop": 52,
+          "time": 61.94,
+          "voice_db": 12.092,
+          "pulse": 0.0989,
+          "repeat": 0.3677,
+          "low_db": -21.11
+        },
+        {
+          "bar": 52,
+          "stop": 56,
+          "time": 67.04,
+          "voice_db": 10.277,
+          "pulse": 0.126,
+          "repeat": 0.0654,
+          "low_db": -23.41
+        },
+        {
+          "bar": 56,
+          "stop": 60,
+          "time": 72.14,
+          "voice_db": 12.468,
+          "pulse": 0.1034,
+          "repeat": -0.0181,
+          "low_db": -20.12
+        },
+        {
+          "bar": 60,
+          "stop": 64,
+          "time": 77.26,
+          "voice_db": 11.071,
+          "pulse": 0.2291,
+          "repeat": 0.3506,
+          "low_db": -23.6
+        },
+        {
+          "bar": 64,
+          "stop": 68,
+          "time": 82.36,
+          "voice_db": 9.251,
+          "pulse": 0.5544,
+          "repeat": 0.4871,
+          "low_db": -2.75
+        },
+        {
+          "bar": 68,
+          "stop": 72,
+          "time": 87.46,
+          "voice_db": 8.308,
+          "pulse": 0.4101,
+          "repeat": 0.5543,
+          "low_db": -5.54
+        },
+        {
+          "bar": 72,
+          "stop": 76,
+          "time": 92.56,
+          "voice_db": 9.137,
+          "pulse": 0.5862,
+          "repeat": 0.5175,
+          "low_db": -2.21
+        },
+        {
+          "bar": 76,
+          "stop": 80,
+          "time": 97.66,
+          "voice_db": 9.936,
+          "pulse": 0.6135,
+          "repeat": 0.4723,
+          "low_db": -2.8
+        },
+        {
+          "bar": 80,
+          "stop": 84,
+          "time": 102.78,
+          "voice_db": 8.499,
+          "pulse": 0.6419,
+          "repeat": 0.6998,
+          "low_db": -2.32
+        },
+        {
+          "bar": 84,
+          "stop": 88,
+          "time": 107.88,
+          "voice_db": 7.65,
+          "pulse": 0.4249,
+          "repeat": 0.5491,
+          "low_db": -5.74
+        },
+        {
+          "bar": 88,
+          "stop": 92,
+          "time": 112.98,
+          "voice_db": 9.729,
+          "pulse": 0.7031,
+          "repeat": 0.5976,
+          "low_db": -1.8
+        },
+        {
+          "bar": 92,
+          "stop": 96,
+          "time": 118.08,
+          "voice_db": 5.981,
+          "pulse": 0.5338,
+          "repeat": 0.5628,
+          "low_db": -3.02
+        },
+        {
+          "bar": 96,
+          "stop": 100,
+          "time": 123.2,
+          "voice_db": 10.78,
+          "pulse": 0.1945,
+          "repeat": 0.1023,
+          "low_db": -28.24
+        },
+        {
+          "bar": 100,
+          "stop": 104,
+          "time": 128.32,
+          "voice_db": 14.453,
+          "pulse": 0.0311,
+          "repeat": 0.0358,
+          "low_db": -28.56
+        },
+        {
+          "bar": 104,
+          "stop": 108,
+          "time": 133.4,
+          "voice_db": 14.978,
+          "pulse": 0.0225,
+          "repeat": 0.0556,
+          "low_db": -29.27
+        },
+        {
+          "bar": 108,
+          "stop": 112,
+          "time": 138.52,
+          "voice_db": null,
+          "pulse": 0.3634,
+          "repeat": 0.0455,
+          "low_db": -16.0
+        },
+        {
+          "bar": 112,
+          "stop": 116,
+          "time": 143.62,
+          "voice_db": 1.297,
+          "pulse": 0.5082,
+          "repeat": 0.451,
+          "low_db": -7.25
+        },
+        {
+          "bar": 116,
+          "stop": 120,
+          "time": 148.72,
+          "voice_db": -0.028,
+          "pulse": 0.5876,
+          "repeat": 0.5792,
+          "low_db": -7.86
+        },
+        {
+          "bar": 120,
+          "stop": 124,
+          "time": 153.84,
+          "voice_db": 1.644,
+          "pulse": 0.5222,
+          "repeat": 0.5842,
+          "low_db": -6.09
+        },
+        {
+          "bar": 124,
+          "stop": 128,
+          "time": 158.94,
+          "voice_db": null,
+          "pulse": 0.5494,
+          "repeat": 0.5468,
+          "low_db": -7.05
+        },
+        {
+          "bar": 128,
+          "stop": 132,
+          "time": 164.06,
+          "voice_db": 7.255,
+          "pulse": 0.5155,
+          "repeat": 0.4418,
+          "low_db": -6.07
+        },
+        {
+          "bar": 132,
+          "stop": 136,
+          "time": 169.16,
+          "voice_db": 10.196,
+          "pulse": 0.5627,
+          "repeat": 0.5873,
+          "low_db": -7.86
+        },
+        {
+          "bar": 136,
+          "stop": 140,
+          "time": 174.26,
+          "voice_db": 8.004,
+          "pulse": 0.5605,
+          "repeat": 0.6073,
+          "low_db": -6.38
+        },
+        {
+          "bar": 140,
+          "stop": 144,
+          "time": 179.36,
+          "voice_db": 10.326,
+          "pulse": 0.525,
+          "repeat": 0.4919,
+          "low_db": -3.99
+        },
+        {
+          "bar": 144,
+          "stop": 148,
+          "time": 184.48,
+          "voice_db": 8.608,
+          "pulse": 0.5528,
+          "repeat": 0.7435,
+          "low_db": -2.4
+        },
+        {
+          "bar": 148,
+          "stop": 152,
+          "time": 189.6,
+          "voice_db": 9.084,
+          "pulse": 0.6357,
+          "repeat": 0.5933,
+          "low_db": -2.73
+        },
+        {
+          "bar": 152,
+          "stop": 156,
+          "time": 194.7,
+          "voice_db": 11.32,
+          "pulse": 0.5748,
+          "repeat": 0.6151,
+          "low_db": -2.55
+        },
+        {
+          "bar": 156,
+          "stop": 160,
+          "time": 199.8,
+          "voice_db": 8.579,
+          "pulse": 0.6502,
+          "repeat": 0.7501,
+          "low_db": -2.17
+        },
+        {
+          "bar": 160,
+          "stop": 164,
+          "time": 204.92,
+          "voice_db": 10.829,
+          "pulse": 0.6297,
+          "repeat": 0.54,
+          "low_db": -2.3
+        },
+        {
+          "bar": 164,
+          "stop": 168,
+          "time": 210.0,
+          "voice_db": 12.398,
+          "pulse": 0.3845,
+          "repeat": 0.5719,
+          "low_db": -5.66
+        },
+        {
+          "bar": 168,
+          "stop": 172,
+          "time": 215.12,
+          "voice_db": 9.048,
+          "pulse": 0.653,
+          "repeat": 0.5784,
+          "low_db": -1.81
+        },
+        {
+          "bar": 172,
+          "stop": 176,
+          "time": 220.22,
+          "voice_db": 6.379,
+          "pulse": 0.4892,
+          "repeat": 0.5818,
+          "low_db": -3.21
+        },
+        {
+          "bar": 176,
+          "stop": 180,
+          "time": 225.32,
+          "voice_db": 15.897,
+          "pulse": 0.2665,
+          "repeat": -0.046,
+          "low_db": -29.7
+        },
+        {
+          "bar": 180,
+          "stop": 184,
+          "time": 230.46,
+          "voice_db": 15.31,
+          "pulse": 0.1617,
+          "repeat": 0.0577,
+          "low_db": -30.99
+        },
+        {
+          "bar": 184,
+          "stop": 188,
+          "time": 235.54,
+          "voice_db": 19.857,
+          "pulse": 0.1472,
+          "repeat": 0.5035,
+          "low_db": -28.85
+        },
+        {
+          "bar": 188,
+          "stop": 192,
+          "time": 240.66,
+          "voice_db": 18.792,
+          "pulse": 0.1703,
+          "repeat": 0.469,
+          "low_db": -29.56
+        },
+        {
+          "bar": 192,
+          "stop": 196,
+          "time": 245.76,
+          "voice_db": 7.873,
+          "pulse": 0.454,
+          "repeat": 0.3579,
+          "low_db": -4.26
+        },
+        {
+          "bar": 196,
+          "stop": 200,
+          "time": 250.88,
+          "voice_db": 8.239,
+          "pulse": 0.637,
+          "repeat": 0.8116,
+          "low_db": -2.09
+        },
+        {
+          "bar": 200,
+          "stop": 204,
+          "time": 255.96,
+          "voice_db": 7.292,
+          "pulse": 0.6107,
+          "repeat": 0.7189,
+          "low_db": -1.14
+        },
+        {
+          "bar": 204,
+          "stop": 208,
+          "time": 261.08,
+          "voice_db": 7.316,
+          "pulse": 0.5171,
+          "repeat": 0.5959,
+          "low_db": -1.59
+        },
+        {
+          "bar": 208,
+          "stop": 212,
+          "time": 266.2,
+          "voice_db": 7.075,
+          "pulse": 0.4812,
+          "repeat": 0.4444,
+          "low_db": -4.39
+        },
+        {
+          "bar": 212,
+          "stop": 216,
+          "time": 271.26,
+          "voice_db": 16.529,
+          "pulse": 0.0601,
+          "repeat": 0.0279,
+          "low_db": -33.19
+        },
+        {
+          "bar": 216,
+          "stop": 220,
+          "time": 276.78,
+          "voice_db": 17.443,
+          "pulse": 0.1059,
+          "repeat": 0.0419,
+          "low_db": -33.21
+        },
+        {
+          "bar": 220,
+          "stop": 224,
+          "time": 281.86,
+          "voice_db": 12.651,
+          "pulse": 0.0379,
+          "repeat": 0.3852,
+          "low_db": -31.91
+        },
+        {
+          "bar": 224,
+          "stop": 228,
+          "time": 287.46,
+          "voice_db": null,
+          "pulse": 0.0348,
+          "repeat": 0.1501,
+          "low_db": -35.24
+        },
+        {
+          "bar": 228,
+          "stop": 232,
+          "time": 293.36,
+          "voice_db": null,
+          "pulse": 0.0043,
+          "repeat": 0.0346,
+          "low_db": -52.04
+        },
+        {
+          "bar": 232,
+          "stop": 233,
+          "time": 298.48,
+          "voice_db": null,
+          "pulse": 0.0002,
+          "repeat": 0.8227,
+          "low_db": -66.5
+        }
+      ],
+      "lufs": -15.0,
+      "peak": -3.7
+    }
+  },
+  "reviews": {
+    "balanced": {
+      "reasons": [
+        "No take clearly beats every eligible rival"
+      ],
+      "status": "hold",
+      "selection": "G",
+      "front_runner": "G",
+      "order": [
+        "G",
+        "A",
+        "D"
+      ],
+      "vetoes": {
+        "G": [],
+        "A": [],
+        "D": []
+      },
+      "comparisons": [
+        {
+          "left": "A",
+          "right": "D",
+          "reservations": [
+            "Removing one excerpt can erase the lead",
+            "A model family argues against this ordering"
+          ],
+          "margin": 0.125302,
+          "stable": false,
+          "support": 2,
+          "opposing_model": true,
+          "leave_one_out": false,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": 0.20723,
+              "song": -1.0,
+              "voice": -0.48833,
+              "movement": 1.0,
+              "net": -0.188646
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": 0.33354,
+              "song": -0.12066,
+              "voice": 0.05222,
+              "movement": 0.496,
+              "net": 0.161282
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": 0.52421,
+              "song": 0.63104,
+              "voice": -1.0,
+              "movement": 1.0,
+              "net": 0.403269
+            }
+          ]
+        },
+        {
+          "left": "A",
+          "right": "G",
+          "reservations": [
+            "Small average difference",
+            "Removing one excerpt can erase the lead"
+          ],
+          "margin": -0.052596,
+          "stable": false,
+          "support": 2,
+          "opposing_model": false,
+          "leave_one_out": false,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": -0.62187,
+              "song": -1.0,
+              "voice": -0.37389,
+              "movement": 1.0,
+              "net": -0.469956
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": 0.18296,
+              "song": -0.43555,
+              "voice": 0.18889,
+              "movement": 0.0505,
+              "net": -0.046312
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": 0.09658,
+              "song": 1.0,
+              "voice": -0.88111,
+              "movement": 0.7725,
+              "net": 0.358479
+            }
+          ]
+        },
+        {
+          "left": "D",
+          "right": "G",
+          "reservations": [
+            "A model family argues against this ordering"
+          ],
+          "margin": -0.09985,
+          "stable": false,
+          "support": 2,
+          "opposing_model": true,
+          "leave_one_out": true,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": -0.8291,
+              "song": 0.61902,
+              "voice": 0.11444,
+              "movement": -0.6583,
+              "net": -0.169589
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": -0.15057,
+              "song": -0.31489,
+              "voice": 0.13667,
+              "movement": -0.4455,
+              "net": -0.207594
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": -0.42762,
+              "song": 0.76282,
+              "voice": 0.37778,
+              "movement": -0.563,
+              "net": 0.077632
+            }
+          ]
+        }
+      ],
+      "aim": "balanced",
+      "scope": "three song passages",
+      "listener_votes": 0,
+      "observations": {
+        "G": [
+          {
+            "second": 130.86,
+            "evidence": 0.9543,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 225.51,
+            "evidence": 3.541817,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ],
+        "A": [
+          {
+            "second": 5.76,
+            "evidence": 0.9712,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 281.86,
+            "evidence": -4.38,
+            "reason": "Estimated voice contrast fell in dB. Check syllables against backing attacks."
+          },
+          {
+            "second": 36.11,
+            "evidence": 3.449724,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ],
+        "D": [
+          {
+            "second": 187.04,
+            "evidence": 0.7315,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 225.51,
+            "evidence": 3.712729,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ]
+      },
+      "anchor": "G",
+      "sensitivity": {
+        "balanced": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "G"
+        },
+        "vocal": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "G"
+        },
+        "movement": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "A"
+        }
+      },
+      "challenges": [
+        {
+          "alternative": "A",
+          "margin": -0.052596,
+          "best": {
+            "centre": 240.511,
+            "start": 225.511,
+            "margin": 0.358479,
+            "change": {
+              "CE": 0.0704,
+              "PQ": -0.1655,
+              "Musicality": 0.3035,
+              "Naturalness": 0.2336,
+              "Coherence": 0.224,
+              "Memorability": 0.3612,
+              "voice_db": -1.586,
+              "repeat": -0.1071,
+              "pulse": 0.2207
+            }
+          },
+          "weakest": {
+            "centre": 51.109,
+            "start": 36.109,
+            "margin": -0.469956,
+            "change": {
+              "CE": -0.1612,
+              "PQ": -0.1014,
+              "Musicality": -0.5687,
+              "Naturalness": -0.4252,
+              "Coherence": -0.397,
+              "Memorability": -0.4575,
+              "voice_db": -0.673,
+              "repeat": -0.3497,
+              "pulse": 0.1957
+            }
+          },
+          "watch": [
+            {
+              "start": 225.511,
+              "metric": "voice_db",
+              "change": -1.586,
+              "check": "Listen for words obscured by a new hit"
+            },
+            {
+              "start": 36.109,
+              "metric": "CE",
+              "change": -0.1612,
+              "check": "Check whether the phrase invites another listen"
+            },
+            {
+              "start": 36.109,
+              "metric": "Naturalness",
+              "change": -0.4252,
+              "check": "Check the vocal pickup and the timing of the backing"
+            },
+            {
+              "start": 36.109,
+              "metric": "Coherence",
+              "change": -0.397,
+              "check": "Check whether the transition sounds connected"
+            },
+            {
+              "start": 36.109,
+              "metric": "Memorability",
+              "change": -0.4575,
+              "check": "Check whether the hook remains recognizable"
+            },
+            {
+              "start": 36.109,
+              "metric": "Musicality",
+              "change": -0.5687,
+              "check": "Check the cadence and rhythmic answer"
+            },
+            {
+              "start": 225.511,
+              "metric": "PQ",
+              "change": -0.1655,
+              "check": "Inspect the sound for roughness and artifacts"
+            }
+          ],
+          "reservations": [
+            "Small average difference",
+            "Removing one excerpt can erase the lead"
+          ]
+        },
+        {
+          "alternative": "D",
+          "margin": -0.09985,
+          "best": {
+            "centre": 240.511,
+            "start": 225.511,
+            "margin": 0.077632,
+            "change": {
+              "CE": -0.1233,
+              "PQ": -0.0201,
+              "Musicality": 0.1709,
+              "Naturalness": 0.1339,
+              "Coherence": 0.1227,
+              "Memorability": 0.1746,
+              "voice_db": 0.68,
+              "repeat": -0.2598,
+              "pulse": -0.1126
+            }
+          },
+          "weakest": {
+            "centre": 186.396,
+            "start": 171.396,
+            "margin": -0.207594,
+            "change": {
+              "CE": -0.047,
+              "PQ": 0.0074,
+              "Musicality": -0.0656,
+              "Naturalness": -0.0667,
+              "Coherence": -0.0528,
+              "Memorability": -0.0633,
+              "voice_db": 0.246,
+              "repeat": -0.0477,
+              "pulse": 0.0891
+            }
+          },
+          "watch": [
+            {
+              "start": 36.109,
+              "metric": "CE",
+              "change": -0.2575,
+              "check": "Check whether the phrase invites another listen"
+            }
+          ],
+          "reservations": [
+            "A model family argues against this ordering"
+          ]
+        }
+      ]
+    },
+    "vocal": {
+      "reasons": [
+        "No take clearly beats every eligible rival"
+      ],
+      "status": "hold",
+      "selection": "G",
+      "front_runner": "G",
+      "order": [
+        "G",
+        "D",
+        "A"
+      ],
+      "vetoes": {
+        "G": [],
+        "A": [],
+        "D": []
+      },
+      "comparisons": [
+        {
+          "left": "A",
+          "right": "D",
+          "reservations": [
+            "Small average difference",
+            "Fewer than two supporting excerpts",
+            "Removing one excerpt can erase the lead",
+            "A model family argues against this ordering"
+          ],
+          "margin": -0.034196,
+          "stable": false,
+          "support": 1,
+          "opposing_model": true,
+          "leave_one_out": false,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": 0.20723,
+              "song": -1.0,
+              "voice": -0.48833,
+              "movement": 1.0,
+              "net": -0.294964
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": 0.33354,
+              "song": -0.12066,
+              "voice": 0.05222,
+              "movement": 0.496,
+              "net": 0.124148
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": 0.52421,
+              "song": 0.63104,
+              "voice": -1.0,
+              "movement": 1.0,
+              "net": 0.068227
+            }
+          ]
+        },
+        {
+          "left": "A",
+          "right": "G",
+          "reservations": [
+            "Fewer than two supporting excerpts",
+            "Removing one excerpt can erase the lead"
+          ],
+          "margin": -0.135073,
+          "stable": false,
+          "support": 1,
+          "opposing_model": false,
+          "leave_one_out": false,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": -0.62187,
+              "song": -1.0,
+              "voice": -0.37389,
+              "movement": 1.0,
+              "net": -0.478766
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": 0.18296,
+              "song": -0.43555,
+              "voice": 0.18889,
+              "movement": 0.0505,
+              "net": -0.001393
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": 0.09658,
+              "song": 1.0,
+              "voice": -0.88111,
+              "movement": 0.7725,
+              "net": 0.074939
+            }
+          ]
+        },
+        {
+          "left": "D",
+          "right": "G",
+          "reservations": [
+            "Small average difference",
+            "Removing one excerpt can erase the lead",
+            "A model family argues against this ordering"
+          ],
+          "margin": -0.009265,
+          "stable": false,
+          "support": 2,
+          "opposing_model": true,
+          "leave_one_out": false,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": -0.8291,
+              "song": 0.61902,
+              "voice": 0.11444,
+              "movement": -0.6583,
+              "net": -0.076307
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": -0.15057,
+              "song": -0.31489,
+              "voice": 0.13667,
+              "movement": -0.4455,
+              "net": -0.125541
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": -0.42762,
+              "song": 0.76282,
+              "voice": 0.37778,
+              "movement": -0.563,
+              "net": 0.174054
+            }
+          ]
+        }
+      ],
+      "aim": "vocal",
+      "scope": "three song passages",
+      "listener_votes": 0,
+      "observations": {
+        "G": [
+          {
+            "second": 130.86,
+            "evidence": 0.9543,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 225.51,
+            "evidence": 3.541817,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ],
+        "A": [
+          {
+            "second": 5.76,
+            "evidence": 0.9712,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 281.86,
+            "evidence": -4.38,
+            "reason": "Estimated voice contrast fell in dB. Check syllables against backing attacks."
+          },
+          {
+            "second": 36.11,
+            "evidence": 3.449724,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ],
+        "D": [
+          {
+            "second": 187.04,
+            "evidence": 0.7315,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 225.51,
+            "evidence": 3.712729,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ]
+      },
+      "anchor": "G",
+      "sensitivity": {
+        "balanced": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "G"
+        },
+        "vocal": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "G"
+        },
+        "movement": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "A"
+        }
+      },
+      "challenges": [
+        {
+          "alternative": "A",
+          "margin": -0.135073,
+          "best": {
+            "centre": 240.511,
+            "start": 225.511,
+            "margin": 0.074939,
+            "change": {
+              "CE": 0.0704,
+              "PQ": -0.1655,
+              "Musicality": 0.3035,
+              "Naturalness": 0.2336,
+              "Coherence": 0.224,
+              "Memorability": 0.3612,
+              "voice_db": -1.586,
+              "repeat": -0.1071,
+              "pulse": 0.2207
+            }
+          },
+          "weakest": {
+            "centre": 51.109,
+            "start": 36.109,
+            "margin": -0.478766,
+            "change": {
+              "CE": -0.1612,
+              "PQ": -0.1014,
+              "Musicality": -0.5687,
+              "Naturalness": -0.4252,
+              "Coherence": -0.397,
+              "Memorability": -0.4575,
+              "voice_db": -0.673,
+              "repeat": -0.3497,
+              "pulse": 0.1957
+            }
+          },
+          "watch": [
+            {
+              "start": 225.511,
+              "metric": "voice_db",
+              "change": -1.586,
+              "check": "Listen for words obscured by a new hit"
+            },
+            {
+              "start": 36.109,
+              "metric": "CE",
+              "change": -0.1612,
+              "check": "Check whether the phrase invites another listen"
+            },
+            {
+              "start": 36.109,
+              "metric": "Naturalness",
+              "change": -0.4252,
+              "check": "Check the vocal pickup and the timing of the backing"
+            },
+            {
+              "start": 36.109,
+              "metric": "Coherence",
+              "change": -0.397,
+              "check": "Check whether the transition sounds connected"
+            },
+            {
+              "start": 36.109,
+              "metric": "Memorability",
+              "change": -0.4575,
+              "check": "Check whether the hook remains recognizable"
+            },
+            {
+              "start": 36.109,
+              "metric": "Musicality",
+              "change": -0.5687,
+              "check": "Check the cadence and rhythmic answer"
+            },
+            {
+              "start": 225.511,
+              "metric": "PQ",
+              "change": -0.1655,
+              "check": "Inspect the sound for roughness and artifacts"
+            }
+          ],
+          "reservations": [
+            "Fewer than two supporting excerpts",
+            "Removing one excerpt can erase the lead"
+          ]
+        },
+        {
+          "alternative": "D",
+          "margin": -0.009265,
+          "best": {
+            "centre": 240.511,
+            "start": 225.511,
+            "margin": 0.174054,
+            "change": {
+              "CE": -0.1233,
+              "PQ": -0.0201,
+              "Musicality": 0.1709,
+              "Naturalness": 0.1339,
+              "Coherence": 0.1227,
+              "Memorability": 0.1746,
+              "voice_db": 0.68,
+              "repeat": -0.2598,
+              "pulse": -0.1126
+            }
+          },
+          "weakest": {
+            "centre": 186.396,
+            "start": 171.396,
+            "margin": -0.125541,
+            "change": {
+              "CE": -0.047,
+              "PQ": 0.0074,
+              "Musicality": -0.0656,
+              "Naturalness": -0.0667,
+              "Coherence": -0.0528,
+              "Memorability": -0.0633,
+              "voice_db": 0.246,
+              "repeat": -0.0477,
+              "pulse": 0.0891
+            }
+          },
+          "watch": [
+            {
+              "start": 36.109,
+              "metric": "CE",
+              "change": -0.2575,
+              "check": "Check whether the phrase invites another listen"
+            }
+          ],
+          "reservations": [
+            "Small average difference",
+            "Removing one excerpt can erase the lead",
+            "A model family argues against this ordering"
+          ]
+        }
+      ]
+    },
+    "movement": {
+      "reasons": [
+        "No take clearly beats every eligible rival"
+      ],
+      "status": "hold",
+      "selection": "G",
+      "front_runner": "A",
+      "order": [
+        "A",
+        "G",
+        "D"
+      ],
+      "vetoes": {
+        "G": [],
+        "A": [],
+        "D": []
+      },
+      "comparisons": [
+        {
+          "left": "A",
+          "right": "D",
+          "reservations": [
+            "A model family argues against this ordering"
+          ],
+          "margin": 0.29348,
+          "stable": false,
+          "support": 3,
+          "opposing_model": true,
+          "leave_one_out": true,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": 0.20723,
+              "song": -1.0,
+              "voice": -0.48833,
+              "movement": 1.0,
+              "net": 0.077119
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": 0.33354,
+              "song": -0.12066,
+              "voice": 0.05222,
+              "movement": 0.496,
+              "net": 0.235093
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": 0.52421,
+              "song": 0.63104,
+              "voice": -1.0,
+              "movement": 1.0,
+              "net": 0.568227
+            }
+          ]
+        },
+        {
+          "left": "A",
+          "right": "G",
+          "reservations": [
+            "Fewer than two supporting excerpts",
+            "Removing one excerpt can erase the lead",
+            "A model family argues against this ordering"
+          ],
+          "margin": 0.105686,
+          "stable": false,
+          "support": 1,
+          "opposing_model": true,
+          "leave_one_out": false,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": -0.62187,
+              "song": -1.0,
+              "voice": -0.37389,
+              "movement": 1.0,
+              "net": -0.135293
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": 0.18296,
+              "song": -0.43555,
+              "voice": 0.18889,
+              "movement": 0.0505,
+              "net": -0.03599
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": 0.09658,
+              "song": 1.0,
+              "voice": -0.88111,
+              "movement": 0.7725,
+              "net": 0.488342
+            }
+          ]
+        },
+        {
+          "left": "D",
+          "right": "G",
+          "reservations": [
+            "A model family argues against this ordering"
+          ],
+          "margin": -0.200572,
+          "stable": false,
+          "support": 3,
+          "opposing_model": true,
+          "leave_one_out": true,
+          "passages": [
+            {
+              "time": 51.10850317460318,
+              "enjoyment": -0.8291,
+              "song": 0.61902,
+              "voice": 0.11444,
+              "movement": -0.6583,
+              "net": -0.269493
+            },
+            {
+              "time": 186.39571746031748,
+              "enjoyment": -0.15057,
+              "song": -0.31489,
+              "voice": 0.13667,
+              "movement": -0.4455,
+              "net": -0.271082
+            },
+            {
+              "time": 240.5106031746032,
+              "enjoyment": -0.42762,
+              "song": 0.76282,
+              "voice": 0.37778,
+              "movement": -0.563,
+              "net": -0.06114
+            }
+          ]
+        }
+      ],
+      "aim": "movement",
+      "scope": "three song passages",
+      "listener_votes": 0,
+      "observations": {
+        "G": [
+          {
+            "second": 130.86,
+            "evidence": 0.9543,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 225.51,
+            "evidence": 3.541817,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ],
+        "A": [
+          {
+            "second": 5.76,
+            "evidence": 0.9712,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 281.86,
+            "evidence": -4.38,
+            "reason": "Estimated voice contrast fell in dB. Check syllables against backing attacks."
+          },
+          {
+            "second": 36.11,
+            "evidence": 3.449724,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ],
+        "D": [
+          {
+            "second": 187.04,
+            "evidence": 0.7315,
+            "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+          },
+          {
+            "second": 225.51,
+            "evidence": 3.712729,
+            "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+          }
+        ]
+      },
+      "anchor": "G",
+      "sensitivity": {
+        "balanced": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "G"
+        },
+        "vocal": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "G"
+        },
+        "movement": {
+          "status": "hold",
+          "selection": "G",
+          "front_runner": "A"
+        }
+      },
+      "challenges": [
+        {
+          "alternative": "A",
+          "margin": 0.105686,
+          "best": {
+            "centre": 240.511,
+            "start": 225.511,
+            "margin": 0.488342,
+            "change": {
+              "CE": 0.0704,
+              "PQ": -0.1655,
+              "Musicality": 0.3035,
+              "Naturalness": 0.2336,
+              "Coherence": 0.224,
+              "Memorability": 0.3612,
+              "voice_db": -1.586,
+              "repeat": -0.1071,
+              "pulse": 0.2207
+            }
+          },
+          "weakest": {
+            "centre": 51.109,
+            "start": 36.109,
+            "margin": -0.135293,
+            "change": {
+              "CE": -0.1612,
+              "PQ": -0.1014,
+              "Musicality": -0.5687,
+              "Naturalness": -0.4252,
+              "Coherence": -0.397,
+              "Memorability": -0.4575,
+              "voice_db": -0.673,
+              "repeat": -0.3497,
+              "pulse": 0.1957
+            }
+          },
+          "watch": [
+            {
+              "start": 225.511,
+              "metric": "voice_db",
+              "change": -1.586,
+              "check": "Listen for words obscured by a new hit"
+            },
+            {
+              "start": 36.109,
+              "metric": "CE",
+              "change": -0.1612,
+              "check": "Check whether the phrase invites another listen"
+            },
+            {
+              "start": 36.109,
+              "metric": "Naturalness",
+              "change": -0.4252,
+              "check": "Check the vocal pickup and the timing of the backing"
+            },
+            {
+              "start": 36.109,
+              "metric": "Coherence",
+              "change": -0.397,
+              "check": "Check whether the transition sounds connected"
+            },
+            {
+              "start": 36.109,
+              "metric": "Memorability",
+              "change": -0.4575,
+              "check": "Check whether the hook remains recognizable"
+            },
+            {
+              "start": 36.109,
+              "metric": "Musicality",
+              "change": -0.5687,
+              "check": "Check the cadence and rhythmic answer"
+            },
+            {
+              "start": 225.511,
+              "metric": "PQ",
+              "change": -0.1655,
+              "check": "Inspect the sound for roughness and artifacts"
+            }
+          ],
+          "reservations": [
+            "Fewer than two supporting excerpts",
+            "Removing one excerpt can erase the lead",
+            "A model family argues against this ordering"
+          ]
+        },
+        {
+          "alternative": "D",
+          "margin": -0.200572,
+          "best": {
+            "centre": 240.511,
+            "start": 225.511,
+            "margin": -0.06114,
+            "change": {
+              "CE": -0.1233,
+              "PQ": -0.0201,
+              "Musicality": 0.1709,
+              "Naturalness": 0.1339,
+              "Coherence": 0.1227,
+              "Memorability": 0.1746,
+              "voice_db": 0.68,
+              "repeat": -0.2598,
+              "pulse": -0.1126
+            }
+          },
+          "weakest": {
+            "centre": 186.396,
+            "start": 171.396,
+            "margin": -0.271082,
+            "change": {
+              "CE": -0.047,
+              "PQ": 0.0074,
+              "Musicality": -0.0656,
+              "Naturalness": -0.0667,
+              "Coherence": -0.0528,
+              "Memorability": -0.0633,
+              "voice_db": 0.246,
+              "repeat": -0.0477,
+              "pulse": 0.0891
+            }
+          },
+          "watch": [
+            {
+              "start": 36.109,
+              "metric": "CE",
+              "change": -0.2575,
+              "check": "Check whether the phrase invites another listen"
+            }
+          ],
+          "reservations": [
+            "A model family argues against this ordering"
+          ]
+        }
+      ]
+    }
+  },
+  "site": null
+}

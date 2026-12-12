@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drill Bench · Listening room</title>
+<style>
+:root{color-scheme:dark;--paper:#151a1c;--panel:#1e2527;--ink:#f0f3ec;--quiet:#b3c0ba;--border:#384442;--green:#bceab4;--accent:#f4ba82}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1160px;margin:auto;padding:32px clamp(16px,4vw,54px) 48px}h1{font-size:clamp(36px,6vw,62px);letter-spacing:-.055em;margin:0}h2{font-size:25px;letter-spacing:-.035em;margin:0 0 10px}p{margin:5px 0 15px;color:var(--quiet)}header{padding:16px 0 26px;border-bottom:1px solid var(--border)}nav,.bar,.switch{display:flex;flex-wrap:wrap;gap:9px;align-items:end}nav{margin:18px 0 25px}button,input,select,textarea{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--border);border-radius:6px;padding:9px 12px}button{cursor:pointer}button[aria-pressed=true],.strong{background:var(--green);color:#172318;border-color:var(--green)}button:disabled{opacity:.52;cursor:default}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}a{color:var(--green);text-underline-offset:3px}label{display:grid;gap:5px;color:var(--quiet);font-size:14px}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;margin-top:14px}th,td{text-align:left;padding:12px 11px;border-bottom:1px solid var(--border);font-size:14px}th{color:var(--quiet)}th:first-child,td:first-child{padding-left:0}td small{display:block;color:var(--quiet)}.panel{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:20px;margin:15px 0}.switch{margin:15px 0}.switch button{min-width:80px}audio{width:100%;margin:6px 0 12px}.scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.wide{width:100%}textarea{min-height:82px;resize:vertical}.small{font-size:14px}#key{color:var(--accent);font-weight:650}#restore{margin-top:12px}footer{margin-top:26px;color:var(--quiet);font-size:14px}.rowTitle{font-weight:650}section[hidden]{display:none}@media(max-width:650px){main{padding-top:12px}.panel{padding:14px}.bar>*{flex:1;min-width:130px}select{max-width:100%}.switch button{flex:1}}
+label{min-width:0}input,select,textarea{width:100%;min-width:0;max-width:100%}
+</style><main><header><h1>Drill Bench</h1><p id="summary"></p></header>
+<nav aria-label="View"><button id="catalogNav" aria-pressed="true">Catalogue</button><button id="listenNav" aria-pressed="false">Listening room</button></nav>
+<section id="catalog"><div class="bar"><label>Song or artist<input id="search" type="search" placeholder="Search the catalogue"></label><label>Source genre<select id="genre"></select></label><label>Drill style<select id="style"></select></label><label>Coverage<select id="coverage"><option>All cases</option><option>Rendered</option><option>Listening trial available</option><option>Holdout</option></select></label></div><p id="count" class="small"></p><div class="scroll"><table><thead><tr><th>Song and artist</th><th>Source genre</th><th>Drill target</th><th>Reach</th><th>Recordings</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section id="listening" hidden><label>Listening trial<select id="trial"></select></label><div class="panel"><h2 id="trialTitle"></h2><p id="cue"></p><div class="switch" aria-label="Recording"><button data-track="source">Original</button><button data-track="A">A</button><button data-track="B">B</button></div><audio id="player" controls preload="metadata"></audio><div class="bar"><button id="stamp">Mark this moment</button><span id="key"></span></div></div>
+<h2>Listening notes</h2><p class="small">Follow the same words in all three recordings. Tap the pulse through the bass release. Switch at the word ending or drum hit that changed your preference.</p>
+<div class="scores"><label>Listener<input id="listener" placeholder="Name or initials"></label><label>Playback device<input id="device" placeholder="Headphones, monitors or phone"></label><label>Phrase correspondence<select id="identity"><option value="">Choose</option><option>Same phrase</option><option>Different phrase</option><option>Uncertain</option></select></label></div><div class="scores" id="ratings" style="margin:14px 0"></div><label>Moment and reason<textarea id="notes" placeholder="Describe the syllable, bass release or transition. Include a timestamp and any version you recognized."></textarea></label>
+<div class="bar" style="margin-top:15px"><button id="reveal">Reveal this pair</button><button id="export" class="strong">Export session JSON</button></div><p id="restore" class="small" aria-live="polite"></p></section>
+<footer>Local listening session. Export your notes to keep a copy.</footer></main>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("dataset").textContent);
+const by=id=>document.getElementById(id);
+const el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n};
+const dims=["Song identity","Drill pocket","Vocal integration","Low end","Arrangement and transitions","Overall preference"];
+const storeKey="drill-bench-session:"+data.edition;
+let state={listener:"",device:"",trials:{}};
+try{const old=JSON.parse(localStorage.getItem(storeKey));if(old&&old.trials)state=old}catch{}
+if(!state.sessionId){const bytes=new Uint32Array(4);crypto.getRandomValues(bytes);state.sessionId=Array.from(bytes,n=>n.toString(16).padStart(8,"0")).join("")}
+const audio=by("player");let trial=null,active="source",serial=0,pendingSwitch=null;
+function store(){try{localStorage.setItem(storeKey,JSON.stringify(state));by("restore").textContent="Saved in this browser."}catch{by("restore").textContent="Use Export session JSON to keep your notes."}}
+function option(select,value,label=value){let n=el("option",label);n.value=value;select.append(n)}
+function norm(s){return s.normalize("NFD").replace(/\p{Diacritic}/gu,"").replaceAll("đ","d").replaceAll("Đ","D").toLowerCase()}
+const byTrial=new Map(data.trials.map(t=>[t.id,t]));
+const byCase=new Map();for(const t of data.trials){const key=t.case_id||t.id;if(!byCase.has(key)||["Published drill vs harness","Agent vs published drill"].includes(t.kind))byCase.set(key,t)}
+const fmt=new Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1});
+by("summary").textContent=data.corpus.length+" original songs · "+new Set(data.corpus.map(c=>c.primary_artist)).size+" source artists · "+data.corpus.filter(c=>c.split==="holdout").length+" held out by source artist";
+for(const [id,key] of [["genre","source_genre"],["style","drill_style"]]){option(by(id),"","All");for(const v of [...new Set(data.corpus.map(c=>c[key]))].sort())option(by(id),v)}
+function link(url,label){const node=el("a",label);node.href=url;node.target="_blank";node.rel="noopener";return node}
+function refresh(){
+ const query=norm(by("search").value),g=by("genre").value,s=by("style").value,cov=by("coverage").value;
+ const filtered=data.corpus.filter(c=>(!g||c.source_genre===g)&&(!s||c.drill_style===s)&&norm(c.song+" "+c.primary_artist+" "+c.drill_uploader).includes(query)&&(cov!=="Rendered"||c.rendered)&&(cov!=="Holdout"||c.split==="holdout")&&(cov!=="Listening trial available"||byCase.has(c.case_id)));
+ by("count").textContent=filtered.length+" of "+data.corpus.length+" cases";
+ const body=by("rows");body.replaceChildren();
+ for(const c of filtered){const tr=el("tr",""),name=el("td","");name.append(el("strong",c.song),el("small",c.primary_artist));tr.append(name,el("td",c.source_genre),el("td",c.drill_style));
+ const reach=el("td","");reach.append(link(c.reach_source,c.reach_metric==="chart position"?"No. "+c.reach_value:fmt.format(c.reach_value)),el("small",c.reach_metric==="chart position"?"NCT remix chart":c.reach_metric));tr.append(reach);
+ const links=el("td","");links.append(link(c.original_url,"Original")," / ",link(c.drill_url,"Drill"));if(byCase.has(c.case_id)){const b=el("button","Listen blind");b.style.marginLeft="9px";b.onclick=()=>{by("trial").value=byCase.get(c.case_id).id;chooseTrial();view(true)};links.append(b)}tr.append(links);body.append(tr)}
+}
+function view(listen){by("catalog").hidden=listen;by("listening").hidden=!listen;by("listenNav").setAttribute("aria-pressed",String(listen));by("catalogNav").setAttribute("aria-pressed",String(!listen));if(!listen){audio.pause();pendingSwitch=null}}
+by("catalogNav").onclick=()=>view(false);by("listenNav").onclick=()=>view(true);
+for(const id of ["search","genre","style","coverage"])by(id).addEventListener("input",refresh);
+for(const t of data.trials)option(by("trial"),t.id,t.song+" · "+(t.label||t.kind));
+for(const dim of dims){const lab=el("label",dim),sel=el("select","");sel.dataset.dimension=dim;
+ for(const v of ["","A","B","Tie","Cannot judge"])option(sel,v,v||"Choose");sel.onchange=()=>{const e=state.trials[trial.id];e.scores[dim]=sel.value;e.device=state.device;store();revealState()};lab.append(sel);by("ratings").append(lab)}
+function entry(){return state.trials[trial.id]}
+function trackPath(which){if(which==="source")return trial.source;return (which==="A")===entry().swap?trial.right:trial.left}
+function switchTrack(which,reset=false){
+ const wasPlaying=pendingSwitch?pendingSwitch.run:!audio.paused;
+ const fraction=pendingSwitch?pendingSwitch.position:(Number.isFinite(audio.duration)&&audio.duration>0?audio.currentTime/audio.duration:0);
+ const position=reset?0:fraction,run=!reset&&wasPlaying,my=++serial;
+ pendingSwitch={position,run};audio.pause();active=which;
+ document.querySelectorAll("[data-track]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.track===which)));
+ audio.onloadedmetadata=()=>{if(my!==serial)return;audio.currentTime=Math.max(0,Math.min(Math.max(0,audio.duration-.02),audio.duration*position));pendingSwitch=null;if(run)audio.play().catch(()=>{})};
+ audio.onerror=()=>{if(my===serial){pendingSwitch=null;by("restore").textContent="Audio unavailable. Open the listening pack with its audio folder."}};
+ audio.src=trackPath(which);audio.load()
+}
+function revealState(){const e=entry();document.querySelectorAll("#identity,#notes,#stamp").forEach(n=>n.disabled=!!e.revealed);document.querySelectorAll("[data-dimension]").forEach(n=>{const valid=!trial.dimensions||trial.dimensions.includes(n.dataset.dimension);n.parentElement.hidden=!valid;n.parentElement.style.display=valid?"":"none";n.disabled=!!e.revealed||!valid});by("reveal").disabled=e.revealed||e.identity!=="Same phrase"||!e.scores["Overall preference"];
+ by("key").textContent=e.revealed?"A = "+(e.swap?trial.rightName:trial.leftName)+" · B = "+(e.swap?trial.leftName:trial.rightName):""}
+function chooseTrial(){trial=byTrial.get(by("trial").value);if(!trial)return;
+ if(!state.trials[trial.id]){const dice=new Uint32Array(1);crypto.getRandomValues(dice);state.trials[trial.id]={swap:!!(dice[0]%2),identity:"",scores:{},notes:"",revealed:false};store()}
+ const e=entry();by("trialTitle").textContent=trial.song+" · "+trial.artist;by("cue").textContent=trial.kind+". "+trial.cue;
+ by("identity").value=e.identity;by("notes").value=e.notes;document.querySelectorAll("[data-dimension]").forEach(n=>n.value=e.scores[n.dataset.dimension]||"");revealState();switchTrack("source",true)}
+by("trial").onchange=chooseTrial;
+document.querySelectorAll("[data-track]").forEach(b=>b.onclick=()=>switchTrack(b.dataset.track));
+by("listener").value=state.listener;by("device").value=state.device;
+for(const id of ["listener","device"])by(id).oninput=()=>{state[id]=by(id).value;store()};
+for(const id of ["identity","notes"])by(id).oninput=()=>{entry()[id]=by(id).value;entry().device=state.device;store();revealState()};
+by("stamp").onclick=()=>{by("notes").value+=(by("notes").value?"\n":"")+active+" "+audio.currentTime.toFixed(1)+" s — ";entry().notes=by("notes").value;store();by("notes").focus()};
+by("reveal").onclick=()=>{entry().revealed=true;entry().device=state.device;store();revealState()};
+by("export").onclick=()=>{const observations=[];for(const [id,e] of Object.entries(state.trials)){const t=byTrial.get(id);if(!t)continue;const labels=e.revealed?{A:e.swap?t.rightName:t.leftName,B:e.swap?t.leftName:t.rightName}:null;const dimensions=t.dimensions||dims;const scores=Object.fromEntries(Object.entries(e.scores).filter(([k])=>dimensions.includes(k)));observations.push({id,case_id:t.case_id||id,kind:t.kind,device:e.device||state.device,alignment:e.identity,scores,dimensions,notes:e.notes,revealed:e.revealed,labels})}
+ const blob=new Blob([JSON.stringify({edition:data.edition,session_id:state.sessionId,exported_at:new Date().toISOString(),listener:state.listener,device:state.device,observations},null,2)],{type:"application/json"});const url=URL.createObjectURL(blob),a=el("a","");a.href=url;a.download="drill-bench-session.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)};
+function openLinkedTrial(){const id=location.hash.slice(1);if(!byTrial.has(id))return false;by("trial").value=id;chooseTrial();view(true);return true}
+window.addEventListener("hashchange",openLinkedTrial);
+refresh();if(data.trials.length){if(!openLinkedTrial())chooseTrial()}else by("listenNav").disabled=true;
+</script></html>

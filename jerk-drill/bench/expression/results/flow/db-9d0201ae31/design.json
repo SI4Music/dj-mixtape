@@ -1,0 +1,406 @@
+{
+  "sections": [
+    [
+      0,
+      "rest"
+    ],
+    [
+      8,
+      "sustain"
+    ],
+    [
+      9,
+      "verse"
+    ],
+    [
+      12,
+      "sustain"
+    ],
+    [
+      33,
+      "verse"
+    ],
+    [
+      36,
+      "sustain"
+    ],
+    [
+      49,
+      "rise"
+    ],
+    [
+      51,
+      "call"
+    ],
+    [
+      55,
+      "drive"
+    ],
+    [
+      59,
+      "crest"
+    ],
+    [
+      63,
+      "drive"
+    ],
+    [
+      67,
+      "crest"
+    ],
+    [
+      71,
+      "call"
+    ],
+    [
+      75,
+      "verse"
+    ],
+    [
+      86,
+      "sustain"
+    ],
+    [
+      90,
+      "rest"
+    ],
+    [
+      91,
+      "space"
+    ],
+    [
+      95,
+      "verse"
+    ],
+    [
+      101,
+      "sustain"
+    ],
+    [
+      115,
+      "rise"
+    ],
+    [
+      117,
+      "answer"
+    ],
+    [
+      121,
+      "drive"
+    ],
+    [
+      125,
+      "crest"
+    ],
+    [
+      129,
+      "drive"
+    ],
+    [
+      133,
+      "crest"
+    ],
+    [
+      137,
+      "answer"
+    ],
+    [
+      141,
+      "verse"
+    ],
+    [
+      147,
+      "rise"
+    ],
+    [
+      149,
+      "call"
+    ],
+    [
+      152,
+      "sustain"
+    ],
+    [
+      163,
+      "drive"
+    ],
+    [
+      165,
+      "crest"
+    ],
+    [
+      173,
+      "verse"
+    ],
+    [
+      184,
+      "sustain"
+    ],
+    [
+      196,
+      "space"
+    ],
+    [
+      198,
+      "rest"
+    ]
+  ],
+  "cuts": [
+    [
+      8,
+      13.75
+    ],
+    [
+      32,
+      13.75
+    ],
+    [
+      48,
+      12
+    ],
+    [
+      50,
+      11.75
+    ],
+    [
+      58,
+      12
+    ],
+    [
+      66,
+      12
+    ],
+    [
+      114,
+      12
+    ],
+    [
+      116,
+      11.75
+    ],
+    [
+      124,
+      12
+    ],
+    [
+      132,
+      12
+    ],
+    [
+      148,
+      11.75
+    ],
+    [
+      156,
+      12
+    ],
+    [
+      162,
+      12
+    ],
+    [
+      164,
+      12
+    ],
+    [
+      195,
+      13.75
+    ]
+  ],
+  "statements": [
+    {
+      "lane": "pluck",
+      "bar": 13,
+      "slots": [
+        7.0,
+        8.75,
+        14.25
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 1.7,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "pluck",
+      "bar": 24,
+      "slots": [
+        7.0,
+        8.75,
+        14.25
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 1.7,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "pluck",
+      "bar": 38,
+      "slots": [
+        7.0,
+        8.75,
+        14.25
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 1.7,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "sub",
+      "bar": 71,
+      "slots": [
+        5.0,
+        6.5,
+        12.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": -2,
+      "gain": 0.86,
+      "end": 3.25,
+      "reason": "Let the 808 carry the cell in place of its stock notes"
+    },
+    {
+      "lane": "pluck",
+      "bar": 89,
+      "slots": [
+        7.0,
+        8.75,
+        14.25
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 1.7,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "pluck",
+      "bar": 98,
+      "slots": [
+        0.0,
+        1.75,
+        7.25
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "sub",
+      "bar": 137,
+      "slots": [
+        5.0,
+        6.5,
+        12.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": -2,
+      "gain": 0.86,
+      "end": 3.25,
+      "reason": "Let the 808 carry the cell in place of its stock notes"
+    },
+    {
+      "lane": "pluck",
+      "bar": 177,
+      "slots": [
+        0.0,
+        2.0,
+        4.0
+      ],
+      "order": [
+        4,
+        3,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Turn the final intervals of the sung cell backwards"
+    },
+    {
+      "lane": "pluck",
+      "bar": 192,
+      "slots": [
+        7.0,
+        8.75,
+        14.25
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 1.7,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    }
+  ],
+  "strings": [
+    [
+      51,
+      55,
+      0.53
+    ],
+    [
+      117,
+      121,
+      0.53
+    ],
+    [
+      149,
+      152,
+      0.53
+    ],
+    [
+      165,
+      169,
+      0.72
+    ]
+  ],
+  "brief": "31c4f03fe70c2733cf032351ce215ccc0a9083a2eadb1724776f7890c08fe46a"
+}

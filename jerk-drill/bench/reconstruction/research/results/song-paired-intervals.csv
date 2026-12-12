@@ -1,0 +1,49 @@
+policy,cohort,split,metric,n,earlier,revised,paired_median_improvement,ci_low,ci_high,improved,worsened
+strength selector,release-reconstruction,all,contrast_db,18,3.57814,1.83682,1.9612,1.09579,2.60889,17,1
+strength selector,release-reconstruction,all,low_spectrum_db,18,5.83334,5.02635,0.69476,0.44555,1.15333,18,0
+strength selector,release-reconstruction,all,old_f1_50,18,0.63925,0.69734,0.07345,-0.00196,0.15706,13,5
+strength selector,release-reconstruction,all,kick_f1_20,18,0.24195,0.2549,0.02925,0.00323,0.05348,13,5
+strength selector,release-reconstruction,all,kick_f1_50,18,0.3447,0.38227,0.04308,0.01126,0.07369,16,2
+strength selector,release-reconstruction,all,upper_db,18,3.43142,3.43112,2e-05,-1e-05,4e-05,11,6
+strength selector,release-reconstruction,holdout,contrast_db,4,4.07942,1.86601,2.48485,1.70862,3.7815,4,0
+strength selector,release-reconstruction,holdout,low_spectrum_db,4,5.39722,4.98171,0.53128,0.38545,1.37733,4,0
+strength selector,release-reconstruction,holdout,old_f1_50,4,0.59462,0.78021,0.09957,-0.03227,0.24546,3,1
+strength selector,release-reconstruction,holdout,kick_f1_20,4,0.45125,0.45671,0.01987,-0.0256,0.05299,3,1
+strength selector,release-reconstruction,holdout,kick_f1_50,4,0.46712,0.5065,0.03939,0.00323,0.07404,4,0
+strength selector,release-reconstruction,holdout,upper_db,4,3.10823,3.10823,1e-05,-0.00015,4e-05,2,2
+strength selector,current-vpop,all,contrast_db,6,3.05966,0.84169,2.45008,0.62731,3.05103,6,0
+strength selector,current-vpop,all,low_spectrum_db,6,5.3256,4.93675,0.58372,0.38885,1.15873,6,0
+strength selector,current-vpop,all,old_f1_50,6,0.60989,0.71567,0.22729,0.07699,0.26098,6,0
+strength selector,current-vpop,all,kick_f1_20,6,0.31875,0.36022,0.05151,0.01461,0.10399,5,1
+strength selector,current-vpop,all,kick_f1_50,6,0.41875,0.50167,0.10626,0.03251,0.15224,6,0
+strength selector,current-vpop,all,upper_db,6,2.675,2.67493,0.0,-4e-05,9e-05,3,3
+strength selector,current-vpop,holdout,contrast_db,2,3.72107,1.23152,2.48955,2.40245,2.57665,2,0
+strength selector,current-vpop,holdout,low_spectrum_db,2,5.29431,4.79755,0.49676,0.38186,0.61166,2,0
+strength selector,current-vpop,holdout,old_f1_50,2,0.60989,0.76832,0.15843,0.08049,0.23636,2,0
+strength selector,current-vpop,holdout,kick_f1_20,2,0.46875,0.48336,0.01461,-0.01815,0.04737,1,1
+strength selector,current-vpop,holdout,kick_f1_50,2,0.46875,0.51001,0.04127,0.01411,0.06842,2,0
+strength selector,current-vpop,holdout,upper_db,2,3.08586,3.08586,-1e-05,-4e-05,3e-05,1,1
+component choice,V-pop design,all,contrast_db,6,3.05966,0.80317,2.45395,0.67486,3.06081,6,0
+component choice,V-pop design,all,low_spectrum_db,6,5.3256,4.94709,0.57427,0.37851,1.08519,6,0
+component choice,V-pop design,all,old_f1_50,6,0.60989,0.71567,0.22974,0.07699,0.27102,6,0
+component choice,V-pop design,all,kick_f1_20,6,0.31875,0.37462,0.04974,0.01021,0.13995,5,1
+component choice,V-pop design,all,kick_f1_50,6,0.41875,0.47581,0.08421,0.02634,0.16195,6,0
+component choice,V-pop design,all,upper_db,6,2.675,2.67498,-1e-05,-5e-05,4e-05,3,3
+component choice,V-pop design,holdout,contrast_db,2,3.72107,1.22775,2.49332,2.40999,2.57665,2,0
+component choice,V-pop design,holdout,low_spectrum_db,2,5.29431,4.79841,0.4959,0.38054,0.61126,2,0
+component choice,V-pop design,holdout,old_f1_50,2,0.60989,0.77287,0.16298,0.08049,0.24546,2,0
+component choice,V-pop design,holdout,kick_f1_20,2,0.46875,0.48336,0.01461,-0.01815,0.04737,1,1
+component choice,V-pop design,holdout,kick_f1_50,2,0.46875,0.51001,0.04127,0.01411,0.06842,2,0
+component choice,V-pop design,holdout,upper_db,2,3.08586,3.08586,-1e-05,-4e-05,3e-05,1,1
+component choice,other-genre transfer,all,contrast_db,12,3.72105,2.16611,1.63436,0.94454,2.85997,11,1
+component choice,other-genre transfer,all,low_spectrum_db,12,7.33208,5.94681,0.82552,0.43861,1.43435,12,0
+component choice,other-genre transfer,all,old_f1_50,12,0.69154,0.6952,0.02714,-0.03106,0.09011,7,5
+component choice,other-genre transfer,all,kick_f1_20,12,0.22869,0.20275,0.01126,-0.00402,0.03769,8,4
+component choice,other-genre transfer,all,kick_f1_50,12,0.29678,0.28619,0.02687,0.00679,0.05933,10,2
+component choice,other-genre transfer,all,upper_db,12,3.72373,3.72381,2e-05,-3e-05,5e-05,8,3
+component choice,other-genre transfer,holdout,contrast_db,2,4.79439,2.04933,2.74506,1.70862,3.7815,2,0
+component choice,other-genre transfer,holdout,low_spectrum_db,2,7.07571,6.16427,0.91144,0.44555,1.37733,2,0
+component choice,other-genre transfer,holdout,old_f1_50,2,0.64616,0.66674,0.02057,-0.03227,0.07342,1,1
+component choice,other-genre transfer,holdout,kick_f1_20,2,0.28427,0.30414,0.01987,0.00323,0.03652,2,0
+component choice,other-genre transfer,holdout,kick_f1_50,2,0.28427,0.32168,0.03741,0.00323,0.0716,2,0
+component choice,other-genre transfer,holdout,upper_db,2,3.1926,3.19266,-6e-05,-0.00015,4e-05,1,1

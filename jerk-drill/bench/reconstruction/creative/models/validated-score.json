@@ -1,0 +1,86 @@
+{
+  "scope": "native-dialect structural check; not native serializer reconstruction or audio verification",
+  "sha256": "ac87178ba53eb409c875952cb2ffbc878bc7e83837d4d579d51803e762c0ff11",
+  "bpm": 110,
+  "unit_length": "1/32",
+  "duration_quarters": "8",
+  "nominal_duration_seconds": 4.363636363636363,
+  "voices": {
+    "Vocal": {
+      "sounding_notes": 0,
+      "measures": 2,
+      "notes": [],
+      "chords": [],
+      "keys": [
+        [
+          "0",
+          "Cm"
+        ]
+      ],
+      "bars": [
+        [
+          "0",
+          "4",
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          "4",
+          "4",
+          [
+            4,
+            4
+          ]
+        ]
+      ]
+    },
+    "Ins": {
+      "sounding_notes": 3,
+      "measures": 2,
+      "notes": [
+        {
+          "onset_quarters": "5",
+          "midi_pitch": 75,
+          "duration_quarters": "1/4"
+        },
+        {
+          "onset_quarters": "57/8",
+          "midi_pitch": 67,
+          "duration_quarters": "1/4"
+        },
+        {
+          "onset_quarters": "59/8",
+          "midi_pitch": 72,
+          "duration_quarters": "1/4"
+        }
+      ],
+      "chords": [],
+      "keys": [
+        [
+          "0",
+          "Cm"
+        ]
+      ],
+      "bars": [
+        [
+          "0",
+          "4",
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          "4",
+          "4",
+          [
+            4,
+            4
+          ]
+        ]
+      ]
+    }
+  }
+}

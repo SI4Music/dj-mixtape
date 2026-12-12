@@ -1,0 +1,145 @@
+{
+  "reasons": [
+    "No take clearly beats every eligible rival"
+  ],
+  "status": "hold",
+  "selection": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+  "front_runner": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+  "order": [
+    "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+    "6212d16dbfbcdc9cb8dc812fc9ff84c1f4568de99da24b1cafc3dcd15a62b779"
+  ],
+  "vetoes": {
+    "6212d16dbfbcdc9cb8dc812fc9ff84c1f4568de99da24b1cafc3dcd15a62b779": [],
+    "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8": []
+  },
+  "comparisons": [
+    {
+      "left": "6212d16dbfbcdc9cb8dc812fc9ff84c1f4568de99da24b1cafc3dcd15a62b779",
+      "right": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+      "reservations": [
+        "Small average difference"
+      ],
+      "margin": -0.052471,
+      "stable": false,
+      "support": 2,
+      "opposing_model": false,
+      "leave_one_out": true,
+      "passages": [
+        {
+          "time": 243.6,
+          "enjoyment": -0.04391,
+          "song": -0.07852,
+          "voice": 0.0,
+          "movement": -0.00575,
+          "net": -0.043366
+        },
+        {
+          "time": 242.1,
+          "enjoyment": -0.04055,
+          "song": 0.0163,
+          "voice": 0.0,
+          "movement": -0.00575,
+          "net": -0.00992
+        },
+        {
+          "time": 245.1,
+          "enjoyment": -0.13169,
+          "song": -0.16428,
+          "voice": 0.0,
+          "movement": -0.00575,
+          "net": -0.104128
+        }
+      ]
+    }
+  ],
+  "aim": "balanced",
+  "scope": "one passage with shifted boundaries",
+  "listener_votes": 0,
+  "observations": {
+    "6212d16dbfbcdc9cb8dc812fc9ff84c1f4568de99da24b1cafc3dcd15a62b779": [
+      {
+        "second": 9.42,
+        "evidence": 0.9588,
+        "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+      },
+      {
+        "second": 228.6,
+        "evidence": 2.951229,
+        "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+      }
+    ],
+    "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8": [
+      {
+        "second": 9.42,
+        "evidence": 0.9588,
+        "reason": "Recurring low and upper contour across twelve bars. Test a rhythmic change without doubling the melody."
+      },
+      {
+        "second": 228.6,
+        "evidence": 2.968215,
+        "reason": "Lowest sampled musicality estimate. Compare the continuation and cadence over the full 30 seconds."
+      }
+    ]
+  },
+  "anchor": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+  "sensitivity": {
+    "balanced": {
+      "status": "hold",
+      "selection": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+      "front_runner": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8"
+    },
+    "vocal": {
+      "status": "hold",
+      "selection": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+      "front_runner": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8"
+    },
+    "movement": {
+      "status": "hold",
+      "selection": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8",
+      "front_runner": "6bb9f7fbbc57e3b010a3983786199b718b7fe1e7c272be9e593e9a984fbce7c8"
+    }
+  },
+  "challenges": [
+    {
+      "alternative": "6212d16dbfbcdc9cb8dc812fc9ff84c1f4568de99da24b1cafc3dcd15a62b779",
+      "margin": -0.052471,
+      "best": {
+        "centre": 242.1,
+        "start": 227.1,
+        "margin": -0.00992,
+        "change": {
+          "CE": -0.0194,
+          "PQ": 0.0288,
+          "Musicality": 0.003,
+          "Naturalness": 0.0028,
+          "Coherence": 0.0037,
+          "Memorability": 0.0041,
+          "voice_db": 0.0,
+          "repeat": 0.0503,
+          "pulse": 0.0011
+        }
+      },
+      "weakest": {
+        "centre": 245.1,
+        "start": 230.1,
+        "margin": -0.104128,
+        "change": {
+          "CE": -0.041,
+          "PQ": 0.0058,
+          "Musicality": -0.0335,
+          "Naturalness": -0.0299,
+          "Coherence": -0.0305,
+          "Memorability": -0.0391,
+          "voice_db": 0.0,
+          "repeat": 0.0503,
+          "pulse": 0.0011
+        }
+      },
+      "watch": [],
+      "reservations": [
+        "Small average difference"
+      ]
+    }
+  ]
+}

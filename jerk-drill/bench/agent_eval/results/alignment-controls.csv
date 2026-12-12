@@ -1,0 +1,49 @@
+case_id,split,wrong_artist_case,control,occurrences,known_starts_s,known_pitch_st,nominal_duration_ratio,reference_start_s,reference_duration_s,pitch_offset_semitones,reference_to_source_duration_ratio,chroma_correlation,margin_over_shuffled_query,cue_status,nearest_time_error_s,localized_within_400_ms,false_positive
+db-cb0967e7f9,development,db-087f81441a,inserted phrase,2,2.250 | 19.812,-2,1.1765,2.2291,5.875,-2,1.175,0.8927,0.5334,proposed,0.021,1,
+db-cb0967e7f9,development,db-087f81441a,unrelated recording,0,,,,7.1982,3.25,-3,0.65,0.3296,-0.0508,needs manual cue,,,0
+db-6bbc63b179,development,db-61abc16f7e,inserted phrase,1,2.720,0,1.0,2.74,5.0,0,1.0,0.9045,0.6272,proposed,0.02,1,
+db-6bbc63b179,development,db-61abc16f7e,unrelated recording,0,,,,10.449,5.5,1,1.1,0.3517,0.1015,needs manual cue,,,0
+db-dbed65ad69,development,db-c44e204b5b,inserted phrase,1,3.190,2,0.8333,3.2044,4.125,2,0.825,0.8949,0.4938,proposed,0.014,1,
+db-dbed65ad69,development,db-c44e204b5b,unrelated recording,0,,,,7.0124,3.5,0,0.7,0.2987,-0.0927,needs manual cue,,,0
+db-d1eb7ac52d,development,db-28a048375e,inserted phrase,1,3.660,1,1.1765,3.6688,5.875,1,1.175,0.8062,0.4748,proposed,0.009,1,
+db-d1eb7ac52d,development,db-28a048375e,unrelated recording,0,,,,6.5016,4.75,-2,0.95,0.3008,-0.1026,needs manual cue,,,0
+db-c44e204b5b,development,db-65303357a1,inserted phrase,2,4.130 | 20.616,-2,1.0,20.6193,5.0,-2,1.0,0.8667,0.5473,proposed,0.004,1,
+db-c44e204b5b,development,db-65303357a1,unrelated recording,0,,,,22.4769,3.5,0,0.7,0.3829,0.0821,needs manual cue,,,0
+db-65303357a1,development,db-c44e204b5b,inserted phrase,1,2.250,0,0.8333,2.2756,4.125,0,0.825,0.9299,0.5442,proposed,0.026,1,
+db-65303357a1,development,db-c44e204b5b,unrelated recording,0,,,,9.1487,4.875,-2,0.975,0.364,0.1153,needs manual cue,,,0
+db-0b87023a2c,development,db-7ad0d0b392,inserted phrase,1,2.720,2,1.1765,2.74,5.875,2,1.175,0.8758,0.5108,proposed,0.02,1,
+db-0b87023a2c,development,db-7ad0d0b392,unrelated recording,0,,,,10.4954,4.75,2,0.95,0.3371,0.0348,needs manual cue,,,0
+db-08e5836da3,development,db-087f81441a,inserted phrase,1,3.190,1,1.0,3.2508,4.875,1,0.975,0.8383,0.5234,proposed,0.061,1,
+db-08e5836da3,development,db-087f81441a,unrelated recording,0,,,,3.8545,3.25,-1,0.65,0.3537,0.075,needs manual cue,,,0
+db-047be38d76,development,db-d399d76e90,inserted phrase,2,3.660 | 19.408,-2,0.8333,19.4119,4.125,-2,0.825,0.9082,0.6496,proposed,0.004,1,
+db-047be38d76,development,db-d399d76e90,unrelated recording,0,,,,15.0465,3.5,2,0.7,0.3613,0.0886,needs manual cue,,,0
+db-02b87823b1,development,db-a26054d28e,inserted phrase,1,4.130,0,1.1765,4.1332,5.875,0,1.175,0.8991,0.4868,proposed,0.003,1,
+db-02b87823b1,development,db-a26054d28e,unrelated recording,0,,,,10.2168,5.625,1,1.125,0.4304,0.0189,needs manual cue,,,0
+db-aa2c3ccda0,development,db-a26054d28e,inserted phrase,1,2.250,2,1.0,2.2291,5.0,2,1.0,0.8834,0.5429,proposed,0.021,1,
+db-aa2c3ccda0,development,db-a26054d28e,unrelated recording,0,,,,5.4335,3.875,4,0.775,0.2963,-0.0083,needs manual cue,,,0
+db-61abc16f7e,development,db-731eb26433,inserted phrase,1,2.720,1,0.8333,2.74,4.125,1,0.825,0.8393,0.5665,proposed,0.02,1,
+db-61abc16f7e,development,db-731eb26433,unrelated recording,0,,,,7.4304,5.625,2,1.125,0.2918,-0.0398,needs manual cue,,,0
+db-375466b72a,holdout,db-7ad0d0b392,inserted phrase,2,3.190 | 19.790,-2,1.1765,3.2044,5.875,-2,1.175,0.7883,0.4282,proposed,0.014,1,
+db-375466b72a,holdout,db-7ad0d0b392,unrelated recording,0,,,,6.3158,4.125,-4,0.825,0.3637,0.0601,needs manual cue,,,0
+db-60e9fd92b4,holdout,db-08e5836da3,inserted phrase,1,3.660,0,1.0,3.6688,5.0,0,1.0,0.9017,0.5876,proposed,0.009,1,
+db-60e9fd92b4,holdout,db-08e5836da3,unrelated recording,0,,,,7.8483,3.25,-4,0.65,0.3472,0.0514,needs manual cue,,,0
+db-b0505fd97a,holdout,db-a26054d28e,inserted phrase,1,4.130,2,0.8333,4.1332,4.125,2,0.825,0.8346,0.5769,proposed,0.003,1,
+db-b0505fd97a,holdout,db-a26054d28e,unrelated recording,0,,,,11.0063,5.125,-4,1.025,0.502,0.2737,proposed,,,1
+db-575da5dd3d,holdout,db-a26054d28e,inserted phrase,1,2.250,1,1.1765,2.2291,5.875,1,1.175,0.895,0.5427,proposed,0.021,1,
+db-575da5dd3d,holdout,db-a26054d28e,unrelated recording,0,,,,1.8112,4.375,-1,0.875,0.3599,0.1253,needs manual cue,,,0
+db-d399d76e90,holdout,db-047be38d76,inserted phrase,2,2.720 | 20.984,-2,1.0,2.74,5.0,-2,1.0,0.7002,0.408,proposed,0.02,1,
+db-d399d76e90,holdout,db-047be38d76,unrelated recording,0,,,,3.9474,3.25,3,0.65,0.3609,0.0889,needs manual cue,,,0
+db-28a048375e,holdout,db-9d13ccd910,inserted phrase,1,3.190,0,0.8333,3.2044,4.125,0,0.825,0.8478,0.57,proposed,0.014,1,
+db-28a048375e,holdout,db-9d13ccd910,unrelated recording,0,,,,1.0217,4.25,-1,0.85,0.2671,0.0643,needs manual cue,,,0
+db-087f81441a,holdout,db-4ee792d987,inserted phrase,1,3.660,2,1.1765,3.6688,5.875,2,1.175,0.828,0.5738,proposed,0.009,1,
+db-087f81441a,holdout,db-4ee792d987,unrelated recording,0,,,,3.2044,3.625,0,0.725,0.2746,0.035,needs manual cue,,,0
+db-41f73c781a,holdout,db-02b87823b1,inserted phrase,1,4.130,1,1.0,4.1332,5.0,1,1.0,0.9048,0.5838,proposed,0.003,1,
+db-41f73c781a,holdout,db-02b87823b1,unrelated recording,0,,,,14.1177,6.0,-1,1.2,0.411,0.1253,needs manual cue,,,0
+db-a26054d28e,holdout,db-d4eceac4b2,inserted phrase,2,2.250 | 20.226,-2,0.8333,2.2756,4.125,-2,0.825,0.8006,0.448,proposed,0.026,1,
+db-a26054d28e,holdout,db-d4eceac4b2,unrelated recording,0,,,,10.5883,3.375,1,0.675,0.3674,0.0534,needs manual cue,,,0
+db-7d0a98a32b,holdout,db-a5624fcaf3,inserted phrase,1,2.720,0,1.1765,2.6935,5.875,0,1.175,0.8904,0.4828,proposed,0.027,1,
+db-7d0a98a32b,holdout,db-a5624fcaf3,unrelated recording,0,,,,10.4025,3.5,0,0.7,0.3408,0.0494,needs manual cue,,,0
+db-7ad0d0b392,holdout,db-6fa19eaed8,inserted phrase,1,3.190,2,1.0,3.2044,5.0,2,1.0,0.7246,0.3934,proposed,0.014,1,
+db-7ad0d0b392,holdout,db-6fa19eaed8,unrelated recording,0,,,,8.7307,4.0,-2,0.8,0.3274,0.0391,needs manual cue,,,0
+db-962efe2efd,holdout,db-4ee792d987,inserted phrase,1,3.660,1,0.8333,3.6688,4.125,1,0.825,0.6966,0.3944,proposed,0.009,1,
+db-962efe2efd,holdout,db-4ee792d987,unrelated recording,0,,,,14.0713,4.0,3,0.8,0.3223,0.0574,needs manual cue,,,0

@@ -1,0 +1,272 @@
+{
+  "inputs": {
+    "previous": "8fcf29110ca96cca1284521fe7072f356c99b359a1f58030f394770cbf93cd18",
+    "estimated_previous_vocal": "4946942fa442a7ed00709f06dac21ba234dcd2b1065edaa88fe350a568b37fde",
+    "instruments": {
+      "air-pickup": "124bfeeae057a6804fbebe79e39e06badc16a7aa11d364b7fcbc7e588a15d523",
+      "glass-a4": "307fbd2a7d1421e65aca20b93ae07eb629c80ae027faa30db107b04c0a947b39",
+      "rave-bow-a4": "a8a7d51d1773cb66d63761fe69dbd046d2e909bb826c9689efcb625b74275750",
+      "rave-reed-a4": "084ea0e73fd8bed589453d02881fbcdb3adae29faa6650b3666716ca2eff42c7",
+      "rim-answer": "e37a838940587a8d2a9c83bfc18819d634aad1d768e5aac455ed50fc997e260a",
+      "shutter": "fd8ad50efc89a1a2b5c5471eb1b2b1f82806c1fee6e6879057b2c848bc2ab7a9",
+      "yue/latent-085": "b63fbe22591b699beccac40cf955a0f86bd34b909bcef7fa1dc4506cd95b639a"
+    }
+  },
+  "sr": 44100,
+  "frames": 8888405,
+  "placements": [
+    {
+      "scene": "First entrance",
+      "sound": "glass-a4",
+      "midi": 68,
+      "at": 21.555,
+      "straight_at": 19.63,
+      "duration": 0.7112
+    },
+    {
+      "scene": "First reply",
+      "sound": "glass-a4",
+      "midi": 79,
+      "at": 38.725,
+      "straight_at": 37.09,
+      "duration": 0.1583
+    },
+    {
+      "scene": "First reply",
+      "sound": "glass-a4",
+      "midi": 75,
+      "at": 39.1338,
+      "straight_at": 37.3625,
+      "duration": 0.6081
+    },
+    {
+      "scene": "Before the break",
+      "sound": "rim-answer",
+      "midi": null,
+      "at": 52.2345,
+      "straight_at": 52.36,
+      "duration": 0.137
+    },
+    {
+      "scene": "Before the break",
+      "sound": "rim-answer",
+      "midi": null,
+      "at": 53.201,
+      "straight_at": 52.635,
+      "duration": 0.137
+    },
+    {
+      "scene": "Before the break",
+      "sound": "shutter",
+      "midi": null,
+      "at": 54.285,
+      "straight_at": 52.91,
+      "duration": 0.115
+    },
+    {
+      "scene": "Vocal break",
+      "sound": "rave-bow-a4",
+      "midi": 60,
+      "at": 74.75,
+      "straight_at": 72.0,
+      "duration": 1.2834
+    },
+    {
+      "scene": "Middle turnaround",
+      "sound": "air-pickup",
+      "midi": null,
+      "at": 91.334,
+      "straight_at": 91.63,
+      "duration": 0.296
+    },
+    {
+      "scene": "Middle turnaround",
+      "sound": "glass-a4",
+      "midi": 72,
+      "at": 93.005,
+      "straight_at": 91.905,
+      "duration": 0.2371
+    },
+    {
+      "scene": "Middle turnaround",
+      "sound": "glass-a4",
+      "midi": 75,
+      "at": 93.6925,
+      "straight_at": 92.18,
+      "duration": 0.6119
+    },
+    {
+      "scene": "Glass answer",
+      "sound": "glass-a4",
+      "midi": 72,
+      "at": 107.7275,
+      "straight_at": 109.09,
+      "duration": 0.2371
+    },
+    {
+      "scene": "Glass answer",
+      "sound": "glass-a4",
+      "midi": 70,
+      "at": 108.1907,
+      "straight_at": 109.3625,
+      "duration": 0.2662
+    },
+    {
+      "scene": "Glass answer",
+      "sound": "glass-a4",
+      "midi": 67,
+      "at": 108.654,
+      "straight_at": 109.635,
+      "duration": 0.3165
+    },
+    {
+      "scene": "Glass answer",
+      "sound": "air-pickup",
+      "midi": null,
+      "at": 108.794,
+      "straight_at": 109.9075,
+      "duration": 0.251
+    },
+    {
+      "scene": "Second ending",
+      "sound": "glass-a4",
+      "midi": 70,
+      "at": 116.193,
+      "straight_at": 117.81,
+      "duration": 0.234
+    },
+    {
+      "scene": "Second ending",
+      "sound": "glass-a4",
+      "midi": 67,
+      "at": 117.517,
+      "straight_at": 118.0825,
+      "duration": 0.209
+    },
+    {
+      "scene": "Offbeat reprise",
+      "sound": "yue/latent-085",
+      "midi": 74,
+      "at": 146.719,
+      "straight_at": 144.0,
+      "duration": 0.193
+    },
+    {
+      "scene": "Bridge",
+      "sound": "glass-a4",
+      "midi": 62,
+      "at": 164.175,
+      "straight_at": 161.45,
+      "duration": 0.8312
+    },
+    {
+      "scene": "Last return",
+      "sound": "air-pickup",
+      "midi": null,
+      "at": 176.424,
+      "straight_at": 176.72,
+      "duration": 0.296
+    },
+    {
+      "scene": "Last return",
+      "sound": "glass-a4",
+      "midi": 79,
+      "at": 177.265,
+      "straight_at": 176.9925,
+      "duration": 0.1583
+    },
+    {
+      "scene": "Last return",
+      "sound": "yue/latent-085",
+      "midi": 75,
+      "at": 177.6738,
+      "straight_at": 177.265,
+      "duration": 0.3854
+    },
+    {
+      "scene": "Last return",
+      "sound": "yue/latent-085",
+      "midi": 72,
+      "at": 178.0825,
+      "straight_at": 177.5375,
+      "duration": 0.8671
+    },
+    {
+      "scene": "Last return",
+      "sound": "shutter",
+      "midi": null,
+      "at": 178.6275,
+      "straight_at": 177.81,
+      "duration": 0.115
+    },
+    {
+      "scene": "Final tag",
+      "sound": "rim-answer",
+      "midi": null,
+      "at": 187.5058,
+      "straight_at": 187.63,
+      "duration": 0.137
+    },
+    {
+      "scene": "Final tag",
+      "sound": "rave-bow-a4",
+      "midi": 72,
+      "at": 188.175,
+      "straight_at": 187.9025,
+      "duration": 0.4355
+    },
+    {
+      "scene": "Final tag",
+      "sound": "rim-answer",
+      "midi": null,
+      "at": 188.4635,
+      "straight_at": 188.175,
+      "duration": 0.137
+    },
+    {
+      "scene": "Final tag",
+      "sound": "rave-bow-a4",
+      "midi": 56,
+      "at": 188.9925,
+      "straight_at": 188.4475,
+      "duration": 1.5061
+    }
+  ],
+  "renders": {
+    "space": {
+      "pcm_sha256": "b95920dbadbbf4735561d1842154dfc6183c13dbf4d65b7e90170d997e93d23c",
+      "peak": 0.7620818018913269,
+      "file_sha256": "03c2091c393e460491da7d86ee4a3f0ca7420c4a9d58ffb7d1cc37d23d747c36"
+    },
+    "score": {
+      "pcm_sha256": "0d4e6f8974d3691cc69c6a96fe68a7eb10c3b08551d446dd4c23a5755e3e1d84",
+      "peak": 0.7620818018913269,
+      "file_sha256": "cfaecd5496ff33c01d3986ce5e0dd2c312aa96add6910def3ae5a862225d99d1"
+    },
+    "glass": {
+      "pcm_sha256": "333ac448e8642502a90e4b0e01b37d5f057d4b314729a585df5e114dccffb521",
+      "peak": 0.7620818018913269,
+      "file_sha256": "3a3f7e18d0363e0115a2e40d17b020d902950aded3f42f169264cb636bbff794"
+    },
+    "straight": {
+      "pcm_sha256": "5faf9c9a79908494d226e19dcb4c81d9045b38bf5a0efbfb009d8881698e203c",
+      "peak": 0.7947801947593689,
+      "file_sha256": "a100e48bb3761c9e43c72386da05e39242bdf06f98989a025ed70af3a1c3d027"
+    },
+    "effects": {
+      "pcm_sha256": "938e5964be6e228d2a910d8c76345b4ec4843bf2141fc64cf4b16da5d6acee30",
+      "peak": 0.17678184807300568,
+      "file_sha256": "1d75260e53fefc57c38a91f2d865191a037417144b64691b7ef0a9dc96373d53"
+    },
+    "line": {
+      "pcm_sha256": "744d531b46028411b2da2bd10d2b3943ec25bd3fe6bffb73c30b217f49fb793f",
+      "peak": 0.1385514885187149,
+      "file_sha256": "dbc119b3963c072f33199c6a8381c0e8b67cd8b931239b5f9c7ee99d64b064f3"
+    },
+    "straight-effects": {
+      "pcm_sha256": "9bc9cd74cc94c6b52504dfbec5ec6119eaccdb805ca8cdd0eca246850b43bc6b",
+      "peak": 0.23137670755386353,
+      "file_sha256": "967f0ee8ad67b89eec7878147099977706b2730d2305599ef95da0bcfc0d018e"
+    }
+  }
+}

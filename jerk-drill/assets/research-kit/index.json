@@ -1,0 +1,722 @@
+[
+  {
+    "name": "kick-00.flac",
+    "role": "kick",
+    "sha256": "7b2fbcdee38ea1aad2dee2a0aaa0ec65c35a6473c882b3c726c14064a8ad604b",
+    "centroid": 81,
+    "body_hz": 67,
+    "tail_ms": 139,
+    "crest": 6.829999923706055,
+    "attack_ms": 2.31
+  },
+  {
+    "name": "kick-01.flac",
+    "role": "kick",
+    "sha256": "6080dab575e9332d6b6db40cd6c6d84f92814185fc92d850d531de6ba392bda2",
+    "centroid": 76,
+    "body_hz": 39,
+    "tail_ms": 128,
+    "crest": 6.800000190734863,
+    "attack_ms": 27.89
+  },
+  {
+    "name": "kick-02.flac",
+    "role": "kick",
+    "sha256": "604b1875d92bfacaa826820247bf9b41e019a72013a15f296fc07be022a7b9eb",
+    "centroid": 85,
+    "body_hz": 63,
+    "tail_ms": 100,
+    "crest": 7.449999809265137,
+    "attack_ms": 17.6
+  },
+  {
+    "name": "kick-03.flac",
+    "role": "kick",
+    "sha256": "7fe7f11170fb72cff69e5fedb38d255253c2b9507709d08e1ce085600628b183",
+    "centroid": 101,
+    "body_hz": 69,
+    "tail_ms": 207,
+    "crest": 11.5600004196167,
+    "attack_ms": 0.7
+  },
+  {
+    "name": "kick-04.flac",
+    "role": "kick",
+    "sha256": "61470ef593fb5a5944cb9cab4810f128a9452d8bf459f5a5006ea57bdd30804e",
+    "centroid": 71,
+    "body_hz": 34,
+    "tail_ms": 80,
+    "crest": 5.21999979019165,
+    "attack_ms": 13.42
+  },
+  {
+    "name": "kick-05.flac",
+    "role": "kick",
+    "sha256": "82054462af2c3470d8baabba3398437aed0562f4cb3ccc42b1d867057a263829",
+    "centroid": 82,
+    "body_hz": 64,
+    "tail_ms": 223,
+    "crest": 5.320000171661377,
+    "attack_ms": 3.63
+  },
+  {
+    "name": "kick-06.flac",
+    "role": "kick",
+    "sha256": "ae2f16e7c5fac2f7953b8663a4d073ab11012d638fe645003329e2fb48b6d81d",
+    "centroid": 80,
+    "body_hz": 40,
+    "tail_ms": 86,
+    "crest": 6.630000114440918,
+    "attack_ms": 19.3
+  },
+  {
+    "name": "kick-07.flac",
+    "role": "kick",
+    "sha256": "f2c53424c01febdf0f8dba62253091cd45f1ad51c48e572b0908d9aded541330",
+    "centroid": 81,
+    "body_hz": 74,
+    "tail_ms": 250,
+    "crest": 7.380000114440918,
+    "attack_ms": 28.25
+  },
+  {
+    "name": "kick-08.flac",
+    "role": "kick",
+    "sha256": "43f6607254eba3c36855e489508e2dd28ed69defc22427f994323cfab3cd9e6b",
+    "centroid": 96,
+    "body_hz": 69,
+    "tail_ms": 269,
+    "crest": 7.760000228881836,
+    "attack_ms": 108.12
+  },
+  {
+    "name": "kick-09.flac",
+    "role": "kick",
+    "sha256": "3a7584cbe7df7a3a760c5d5bf5dea30e00fce007e26794991d153cbc9cf5be76",
+    "centroid": 109,
+    "body_hz": 77,
+    "tail_ms": 229,
+    "crest": 10.140000343322754,
+    "attack_ms": 13.06
+  },
+  {
+    "name": "kick-10.flac",
+    "role": "kick",
+    "sha256": "b1180d6197de345803d85eb6ce2d11f578984815b326e5ed6e7fd179db800d9d",
+    "centroid": 84,
+    "body_hz": 68,
+    "tail_ms": 157,
+    "crest": 8.100000381469727,
+    "attack_ms": 3.22
+  },
+  {
+    "name": "kick-11.flac",
+    "role": "kick",
+    "sha256": "c52528a926f948e046d8265e7b1abb58699749972db1063b34682bbce2f0afaa",
+    "centroid": 87,
+    "body_hz": 34,
+    "tail_ms": 91,
+    "crest": 8.720000267028809,
+    "attack_ms": 9.93
+  },
+  {
+    "name": "kick-12.flac",
+    "role": "kick",
+    "sha256": "ad3e23b8e7760248e54e512e2d097ea76323feee53bf316c9df59d123b71e93a",
+    "centroid": 67,
+    "body_hz": 50,
+    "tail_ms": 252,
+    "crest": 9.329999923706055,
+    "attack_ms": 9.68
+  },
+  {
+    "name": "kick-13.flac",
+    "role": "kick",
+    "sha256": "4dbff51b99b345ca7eceec1699197ed19892869a429bd5e45bd34c9517eda1b4",
+    "centroid": 105,
+    "body_hz": 59,
+    "tail_ms": 107,
+    "crest": 8.729999542236328,
+    "attack_ms": 15.22
+  },
+  {
+    "name": "kick-14.flac",
+    "role": "kick",
+    "sha256": "872ae0eee270aa9eb1a1baa2f1781f261c0dc6dc838ae0a959f21d6ab0ec4245",
+    "centroid": 85,
+    "body_hz": 46,
+    "tail_ms": 114,
+    "crest": 5.599999904632568,
+    "attack_ms": 9.18
+  },
+  {
+    "name": "kick-15.flac",
+    "role": "kick",
+    "sha256": "1eb1769f4de6138c53a70beb9a03c4fcfb2ad78dd7c1cc9f7c0605d3b9c5cf2c",
+    "centroid": 66,
+    "body_hz": 49,
+    "tail_ms": 165,
+    "crest": 6.119999885559082,
+    "attack_ms": 12.43
+  },
+  {
+    "name": "kick-16.flac",
+    "role": "kick",
+    "sha256": "d255da1e68b205c008c9dbe50bda6ef8ad21d3632606495878ca05c67d88d172",
+    "centroid": 70,
+    "body_hz": 69,
+    "tail_ms": 245,
+    "crest": 6.579999923706055,
+    "attack_ms": 70.43
+  },
+  {
+    "name": "kick-17.flac",
+    "role": "kick",
+    "sha256": "85743d0aa5122ad92ffa2e967eecb680e1771fd0042906d6aeaba9cb5c7efbc0",
+    "centroid": 143,
+    "body_hz": 86,
+    "tail_ms": 64,
+    "crest": 6.25,
+    "attack_ms": 7.94
+  },
+  {
+    "name": "kick-18.flac",
+    "role": "kick",
+    "sha256": "a8148559e65b0ad9aa6879e4293d6fbd459e2a1c551447397c92fbc482e934ce",
+    "centroid": 85,
+    "body_hz": 51,
+    "tail_ms": 87,
+    "crest": 5.070000171661377,
+    "attack_ms": 6.19
+  },
+  {
+    "name": "kick-19.flac",
+    "role": "kick",
+    "sha256": "1af83263491701842699e1bf3604087e20c65f7369e111f3b763ec410de75bd5",
+    "centroid": 77,
+    "body_hz": 54,
+    "tail_ms": 151,
+    "crest": 5.710000038146973,
+    "attack_ms": 25.15
+  },
+  {
+    "name": "kick-20.flac",
+    "role": "kick",
+    "sha256": "d92735071f5d64a7a9440565b7cfdb26b94481803afd7214130def2eae4357f5",
+    "centroid": 76,
+    "body_hz": 61,
+    "tail_ms": 91,
+    "crest": 7.539999961853027,
+    "attack_ms": 11.66
+  },
+  {
+    "name": "kick-21.flac",
+    "role": "kick",
+    "sha256": "e5ac4eff209f4054a675fc9af5cc536b5183f9a9a1e59ab8c6ad1096e3021ffc",
+    "centroid": 67,
+    "body_hz": 62,
+    "tail_ms": 170,
+    "crest": 6.090000152587891,
+    "attack_ms": 26.62
+  },
+  {
+    "name": "kick-22.flac",
+    "role": "kick",
+    "sha256": "87075143a710284fc99da378fa2a72fd63457193f53d7be41e90ad27f3d6ca8a",
+    "centroid": 94,
+    "body_hz": 75,
+    "tail_ms": 111,
+    "crest": 6.340000152587891,
+    "attack_ms": 17.82
+  },
+  {
+    "name": "kick-23.flac",
+    "role": "kick",
+    "sha256": "ede961a2c4a79040fe0765dba5ade86c7aee3456f9b706d71df2ca62fd2a83ac",
+    "centroid": 120,
+    "body_hz": 67,
+    "tail_ms": 70,
+    "crest": 8.359999656677246,
+    "attack_ms": 6.69
+  },
+  {
+    "name": "snare-00.flac",
+    "role": "snare",
+    "sha256": "c054df6270cc54c98ac3b9d0d33f4e27eb9de5d3894f7ffed904aaf9991be01d",
+    "centroid": 2667,
+    "body_hz": 2168,
+    "tail_ms": 80,
+    "crest": 11.75,
+    "attack_ms": 1.41
+  },
+  {
+    "name": "snare-01.flac",
+    "role": "snare",
+    "sha256": "7ff1997a1bd44ef80467eea5cfe7e00624114799c38feebabf1b71f4ad987aee",
+    "centroid": 1895,
+    "body_hz": 161,
+    "tail_ms": 80,
+    "crest": 9.3100004196167,
+    "attack_ms": 2.0
+  },
+  {
+    "name": "snare-02.flac",
+    "role": "snare",
+    "sha256": "7125d1e27c644fc9f265dd2d45e3add1e312c231d033ffcf745a761536b8b519",
+    "centroid": 2499,
+    "body_hz": 1693,
+    "tail_ms": 61,
+    "crest": 9.890000343322754,
+    "attack_ms": 1.04
+  },
+  {
+    "name": "snare-03.flac",
+    "role": "snare",
+    "sha256": "4887f81eb244da8b0b39f3ca7b5aefacaa2e7109366220a6ddb9dfeacb3c483e",
+    "centroid": 1646,
+    "body_hz": 329,
+    "tail_ms": 49,
+    "crest": 9.220000267028809,
+    "attack_ms": 2.88
+  },
+  {
+    "name": "snare-04.flac",
+    "role": "snare",
+    "sha256": "7ff91ee3b5c0287bdc8839dd405c3189f670cedfc7ab018e2fdfa59fc3bd3419",
+    "centroid": 2375,
+    "body_hz": 381,
+    "tail_ms": 55,
+    "crest": 9.75,
+    "attack_ms": 3.04
+  },
+  {
+    "name": "snare-05.flac",
+    "role": "snare",
+    "sha256": "7f1196fae6a2cc4b80a4a9a6f3b1091faea772d532cfb755f7e3620912284460",
+    "centroid": 1411,
+    "body_hz": 835,
+    "tail_ms": 29,
+    "crest": 11.890000343322754,
+    "attack_ms": 7.55
+  },
+  {
+    "name": "snare-06.flac",
+    "role": "snare",
+    "sha256": "52da390f0af76a03cb4006def546e761078bbbf4598c30db34c89ec1db61861e",
+    "centroid": 807,
+    "body_hz": 224,
+    "tail_ms": 36,
+    "crest": 8.5600004196167,
+    "attack_ms": 20.93
+  },
+  {
+    "name": "snare-07.flac",
+    "role": "snare",
+    "sha256": "7d7d71bb743e44fc0678ee9ba08881a84392c7b3fc60b61d729694a1bd4545ad",
+    "centroid": 2981,
+    "body_hz": 1803,
+    "tail_ms": 29,
+    "crest": 10.529999732971191,
+    "attack_ms": 12.79
+  },
+  {
+    "name": "snare-08.flac",
+    "role": "snare",
+    "sha256": "e500ba3e85fd7e77f1977be72f434351299acb9be3e86eb6fd1407989faff94b",
+    "centroid": 1947,
+    "body_hz": 172,
+    "tail_ms": 83,
+    "crest": 11.449999809265137,
+    "attack_ms": 1.45
+  },
+  {
+    "name": "snare-09.flac",
+    "role": "snare",
+    "sha256": "fcc118ba3aeaeed216a2160675bc329dc0d730d862a2ffd01ec2f5c589bdfb7e",
+    "centroid": 2266,
+    "body_hz": 1150,
+    "tail_ms": 62,
+    "crest": 11.119999885559082,
+    "attack_ms": 0.5
+  },
+  {
+    "name": "snare-10.flac",
+    "role": "snare",
+    "sha256": "2c2e46188b30e2e2ada5c563e0f9808edfb0b480c9641ce2630e407a0ab93e52",
+    "centroid": 1561,
+    "body_hz": 177,
+    "tail_ms": 42,
+    "crest": 10.630000114440918,
+    "attack_ms": 19.52
+  },
+  {
+    "name": "snare-11.flac",
+    "role": "snare",
+    "sha256": "d9d2021e9ad18902d5d8293a9a30c2679f48f04fe8b8933aef496fb93fe52d60",
+    "centroid": 1298,
+    "body_hz": 417,
+    "tail_ms": 22,
+    "crest": 9.720000267028809,
+    "attack_ms": 11.07
+  },
+  {
+    "name": "snare-12.flac",
+    "role": "snare",
+    "sha256": "11471a18e2cd43350345ad4d60d6d6143d349eac6a7b6408dc7cb83c5b701665",
+    "centroid": 1082,
+    "body_hz": 176,
+    "tail_ms": 31,
+    "crest": 10.289999961853027,
+    "attack_ms": 16.12
+  },
+  {
+    "name": "snare-13.flac",
+    "role": "snare",
+    "sha256": "e4cd2d16e9a94f475e0714773dc639ed2678a56edefd4288ea6518bf1160d3e7",
+    "centroid": 3262,
+    "body_hz": 2592,
+    "tail_ms": 29,
+    "crest": 10.470000267028809,
+    "attack_ms": 0.27
+  },
+  {
+    "name": "snare-14.flac",
+    "role": "snare",
+    "sha256": "b0fb264ffa0bc2fb28fed3112623812e5080dde1780135c840e6033977b461ec",
+    "centroid": 412,
+    "body_hz": 215,
+    "tail_ms": 31,
+    "crest": 5.079999923706055,
+    "attack_ms": 0.91
+  },
+  {
+    "name": "snare-15.flac",
+    "role": "snare",
+    "sha256": "8435ab7064d1cf4a30bbdad4924d4b8ae4da52bcc48d299e741077b6d8dfe08f",
+    "centroid": 598,
+    "body_hz": 286,
+    "tail_ms": 36,
+    "crest": 6.510000228881836,
+    "attack_ms": 3.76
+  },
+  {
+    "name": "snare-16.flac",
+    "role": "snare",
+    "sha256": "73f55663fa1071bf2dcf8f27f2ad20dd57373b335257a485b69acb9641e0d70b",
+    "centroid": 1884,
+    "body_hz": 1264,
+    "tail_ms": 47,
+    "crest": 12.800000190734863,
+    "attack_ms": 5.22
+  },
+  {
+    "name": "snare-17.flac",
+    "role": "snare",
+    "sha256": "c8bb20315dd18e3490cb0657e03ec7337de33dbb55c894ed521dcefa4b524e0c",
+    "centroid": 1419,
+    "body_hz": 236,
+    "tail_ms": 65,
+    "crest": 10.020000457763672,
+    "attack_ms": 43.99
+  },
+  {
+    "name": "snare-18.flac",
+    "role": "snare",
+    "sha256": "41d56f703d7e35d05a6ed2b19730be526c71d146643e95577dfbd0d52b37bd3d",
+    "centroid": 3409,
+    "body_hz": 1117,
+    "tail_ms": 43,
+    "crest": 12.109999656677246,
+    "attack_ms": 13.97
+  },
+  {
+    "name": "snare-19.flac",
+    "role": "snare",
+    "sha256": "746de245763c1d5645627117393a03962975e21a4c55339c0c041091c3a5cf22",
+    "centroid": 1287,
+    "body_hz": 341,
+    "tail_ms": 67,
+    "crest": 11.369999885559082,
+    "attack_ms": 27.91
+  },
+  {
+    "name": "snare-20.flac",
+    "role": "snare",
+    "sha256": "ec48a5aaf83bd3057fb1784740992dfd15c51ba06e168c673af10627cfb0f869",
+    "centroid": 1949,
+    "body_hz": 1206,
+    "tail_ms": 29,
+    "crest": 7.650000095367432,
+    "attack_ms": 2.95
+  },
+  {
+    "name": "snare-21.flac",
+    "role": "snare",
+    "sha256": "9c996c8ae2bcb09e0401ba6fdc2b7f711c61d3f1a0880da8d30c125291120aa7",
+    "centroid": 2680,
+    "body_hz": 2285,
+    "tail_ms": 68,
+    "crest": 9.319999694824219,
+    "attack_ms": 1.0
+  },
+  {
+    "name": "snare-22.flac",
+    "role": "snare",
+    "sha256": "a05eaa9897f8db04465d8f61c2ef17b2f96b64ba260497b19dfc138c6e71ebb3",
+    "centroid": 1706,
+    "body_hz": 185,
+    "tail_ms": 49,
+    "crest": 7.840000152587891,
+    "attack_ms": 1.13
+  },
+  {
+    "name": "snare-23.flac",
+    "role": "snare",
+    "sha256": "0d96d151641c71cc95edcf593dbce8ec5e3a8df05c2ef4da360d71ecf78d408f",
+    "centroid": 1267,
+    "body_hz": 221,
+    "tail_ms": 60,
+    "crest": 9.34000015258789,
+    "attack_ms": 0.95
+  },
+  {
+    "name": "hat-00.flac",
+    "role": "hat",
+    "sha256": "d89034f43055a31e7c6c98d335a48a3020cd4735a73435cf9f33a0d6667d3b7b",
+    "centroid": 9527,
+    "body_hz": 7171,
+    "tail_ms": 15,
+    "crest": 12.619999885559082,
+    "attack_ms": 0.57
+  },
+  {
+    "name": "hat-01.flac",
+    "role": "hat",
+    "sha256": "754df6ac4e24753af4a4ecb8d57d06a1476198f1e471d259d88290cc2f82243e",
+    "centroid": 8206,
+    "body_hz": 5464,
+    "tail_ms": 21,
+    "crest": 11.0,
+    "attack_ms": 0.66
+  },
+  {
+    "name": "hat-02.flac",
+    "role": "hat",
+    "sha256": "39a58a903eba640759b0f6823ed00ee840eb1b7eb9745e57740b39060b1e6e5a",
+    "centroid": 8361,
+    "body_hz": 7146,
+    "tail_ms": 23,
+    "crest": 13.300000190734863,
+    "attack_ms": 1.25
+  },
+  {
+    "name": "hat-03.flac",
+    "role": "hat",
+    "sha256": "62b67fc6d88d2fd15e933d85f3a8451648aee5ddf624bf1b138235687804c975",
+    "centroid": 6389,
+    "body_hz": 5771,
+    "tail_ms": 24,
+    "crest": 9.829999923706055,
+    "attack_ms": 6.94
+  },
+  {
+    "name": "hat-04.flac",
+    "role": "hat",
+    "sha256": "a322b0c1ec806802d061c03f89d759801512e8aedf56bb7e011f902a9e37ab13",
+    "centroid": 7410,
+    "body_hz": 7111,
+    "tail_ms": 15,
+    "crest": 9.319999694824219,
+    "attack_ms": 5.83
+  },
+  {
+    "name": "hat-05.flac",
+    "role": "hat",
+    "sha256": "a4444126c95701981fe7ec2da391499ecaf018f10bbc0f4a5fec8f028e83c01a",
+    "centroid": 6425,
+    "body_hz": 6600,
+    "tail_ms": 15,
+    "crest": 11.140000343322754,
+    "attack_ms": 2.31
+  },
+  {
+    "name": "hat-06.flac",
+    "role": "hat",
+    "sha256": "65d8c57324b45f353c7e83f8af954c74da1d50f648f808e52af0e1ed880d4b46",
+    "centroid": 8677,
+    "body_hz": 7036,
+    "tail_ms": 29,
+    "crest": 9.479999542236328,
+    "attack_ms": 9.14
+  },
+  {
+    "name": "hat-07.flac",
+    "role": "hat",
+    "sha256": "4e3021a6260062e811bb1e0920b3de367904bc24a9d7f9e39b89c10ebf494b55",
+    "centroid": 4955,
+    "body_hz": 3987,
+    "tail_ms": 31,
+    "crest": 11.279999732971191,
+    "attack_ms": 2.7
+  },
+  {
+    "name": "hat-08.flac",
+    "role": "hat",
+    "sha256": "4cf1b6d5c2988e646d00dd968fb7ed9eefa63d3d1c823fe1f7459ec461d87cf5",
+    "centroid": 6289,
+    "body_hz": 4773,
+    "tail_ms": 19,
+    "crest": 12.470000267028809,
+    "attack_ms": 0.93
+  },
+  {
+    "name": "hat-09.flac",
+    "role": "hat",
+    "sha256": "cb9e25edddb3dba234dbec4d45d81ede3718d3d382a957e6a7cf63809cd538d6",
+    "centroid": 6270,
+    "body_hz": 6125,
+    "tail_ms": 14,
+    "crest": 12.180000305175781,
+    "attack_ms": 3.95
+  },
+  {
+    "name": "hat-10.flac",
+    "role": "hat",
+    "sha256": "fcd16edf77600b342c3a110f9cb91c99fbcb864792d05bfef15c66a58b0d3a1a",
+    "centroid": 8617,
+    "body_hz": 6563,
+    "tail_ms": 35,
+    "crest": 12.609999656677246,
+    "attack_ms": 2.54
+  },
+  {
+    "name": "hat-11.flac",
+    "role": "hat",
+    "sha256": "35241293be22da86013aec56ba541ebfc1c8df2ef9d5ecd9a1606d363d35ca67",
+    "centroid": 7705,
+    "body_hz": 6593,
+    "tail_ms": 17,
+    "crest": 10.3100004196167,
+    "attack_ms": 4.1
+  },
+  {
+    "name": "hat-12.flac",
+    "role": "hat",
+    "sha256": "7240b15aaf1a3a16432463647abc3b2028bdc67689663fa1ae58e819e6bdc536",
+    "centroid": 8823,
+    "body_hz": 8051,
+    "tail_ms": 37,
+    "crest": 12.609999656677246,
+    "attack_ms": 3.06
+  },
+  {
+    "name": "hat-13.flac",
+    "role": "hat",
+    "sha256": "3c2d7c23d48c170a16f3d087bdbf5e3fafc68a4b42f9120e35f4e54b8c44512f",
+    "centroid": 5143,
+    "body_hz": 5043,
+    "tail_ms": 96,
+    "crest": 16.170000076293945,
+    "attack_ms": 2.97
+  },
+  {
+    "name": "hat-14.flac",
+    "role": "hat",
+    "sha256": "02334e2d556af7f67a0d8699b7091346c1051827115e2553f63dbfd7a2ed2041",
+    "centroid": 9928,
+    "body_hz": 14368,
+    "tail_ms": 18,
+    "crest": 11.029999732971191,
+    "attack_ms": 14.94
+  },
+  {
+    "name": "hat-15.flac",
+    "role": "hat",
+    "sha256": "2f9976ed639318ba09d203bb389337524455f2588e28d206bdcc2db0faf46e91",
+    "centroid": 7323,
+    "body_hz": 6895,
+    "tail_ms": 19,
+    "crest": 9.930000305175781,
+    "attack_ms": 2.72
+  },
+  {
+    "name": "hat-16.flac",
+    "role": "hat",
+    "sha256": "136365da56b0117de548da1643d284e35cb0d8bc3104e03c02583d3f98888fa2",
+    "centroid": 9546,
+    "body_hz": 10150,
+    "tail_ms": 21,
+    "crest": 10.579999923706055,
+    "attack_ms": 0.27
+  },
+  {
+    "name": "hat-17.flac",
+    "role": "hat",
+    "sha256": "b79cfb36cdedb18988499f8aaf1338b302297a005a1d1269576d0fd907b979c9",
+    "centroid": 5863,
+    "body_hz": 6214,
+    "tail_ms": 67,
+    "crest": 12.460000038146973,
+    "attack_ms": 11.68
+  },
+  {
+    "name": "hat-18.flac",
+    "role": "hat",
+    "sha256": "ff0795d5d6beb91ac7e10f619d2941fa74aa23ccc097ccfaa9f67b233668cdd7",
+    "centroid": 7677,
+    "body_hz": 5999,
+    "tail_ms": 30,
+    "crest": 11.25,
+    "attack_ms": 10.45
+  },
+  {
+    "name": "hat-19.flac",
+    "role": "hat",
+    "sha256": "f7bf3dafd9a5bc1bb00c5623fc2bd6e2f7d552e4b4ee6d85c5dda722436f88a6",
+    "centroid": 8409,
+    "body_hz": 6807,
+    "tail_ms": 40,
+    "crest": 10.930000305175781,
+    "attack_ms": 9.8
+  },
+  {
+    "name": "hat-20.flac",
+    "role": "hat",
+    "sha256": "f7b4ea0ec569ef9d38fa2362e5c7b051f6181c3733f61cadbafd266f0e36c011",
+    "centroid": 7986,
+    "body_hz": 5696,
+    "tail_ms": 48,
+    "crest": 11.600000381469727,
+    "attack_ms": 19.27
+  },
+  {
+    "name": "hat-21.flac",
+    "role": "hat",
+    "sha256": "117d30a116e3d8fccb655ef8b13d2b1852a87342e6106fd5c60a6fdc3e645a9e",
+    "centroid": 9572,
+    "body_hz": 6042,
+    "tail_ms": 12,
+    "crest": 14.140000343322754,
+    "attack_ms": 2.49
+  },
+  {
+    "name": "hat-22.flac",
+    "role": "hat",
+    "sha256": "dc92772bcab4c0b78c839d19659960f1a114ad1ec8271b6a4fb9ac7046e67d6e",
+    "centroid": 10217,
+    "body_hz": 9956,
+    "tail_ms": 89,
+    "crest": 15.510000228881836,
+    "attack_ms": 5.74
+  },
+  {
+    "name": "hat-23.flac",
+    "role": "hat",
+    "sha256": "2f9ab8fa8467b6f12a3baa9f97b109112b270f29c5b2d17240ca46a220916df2",
+    "centroid": 7899,
+    "body_hz": 6578,
+    "tail_ms": 14,
+    "crest": 9.720000267028809,
+    "attack_ms": 0.48
+  }
+]

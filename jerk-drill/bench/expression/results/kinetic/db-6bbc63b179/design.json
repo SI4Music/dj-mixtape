@@ -1,0 +1,290 @@
+{
+  "sections": [
+    [
+      0,
+      "rest"
+    ],
+    [
+      28,
+      "air"
+    ],
+    [
+      32,
+      "verse"
+    ],
+    [
+      40,
+      "space"
+    ],
+    [
+      44,
+      "verse"
+    ],
+    [
+      46,
+      "rise"
+    ],
+    [
+      48,
+      "call"
+    ],
+    [
+      52,
+      "drive"
+    ],
+    [
+      56,
+      "verse"
+    ],
+    [
+      62,
+      "rise"
+    ],
+    [
+      64,
+      "answer"
+    ],
+    [
+      70,
+      "rise"
+    ],
+    [
+      72,
+      "call"
+    ],
+    [
+      80,
+      "verse"
+    ],
+    [
+      100,
+      "space"
+    ],
+    [
+      104,
+      "verse"
+    ],
+    [
+      110,
+      "rise"
+    ],
+    [
+      112,
+      "answer"
+    ],
+    [
+      116,
+      "crest"
+    ],
+    [
+      120,
+      "verse"
+    ],
+    [
+      126,
+      "rise"
+    ],
+    [
+      128,
+      "call"
+    ],
+    [
+      134,
+      "rise"
+    ],
+    [
+      136,
+      "answer"
+    ],
+    [
+      140,
+      "crest"
+    ],
+    [
+      144,
+      "verse"
+    ],
+    [
+      145,
+      "rest"
+    ],
+    [
+      149,
+      "air"
+    ],
+    [
+      152,
+      "verse"
+    ],
+    [
+      154,
+      "rest"
+    ],
+    [
+      157,
+      "verse"
+    ],
+    [
+      158,
+      "rise"
+    ],
+    [
+      160,
+      "crest"
+    ],
+    [
+      164,
+      "drive"
+    ],
+    [
+      168,
+      "crest"
+    ],
+    [
+      176,
+      "verse"
+    ],
+    [
+      177,
+      "rest"
+    ]
+  ],
+  "cuts": [
+    [
+      31,
+      12
+    ],
+    [
+      47,
+      11.75
+    ],
+    [
+      63,
+      11.75
+    ],
+    [
+      71,
+      11.75
+    ],
+    [
+      111,
+      11.75
+    ],
+    [
+      127,
+      11.75
+    ],
+    [
+      135,
+      11.75
+    ],
+    [
+      151,
+      12
+    ],
+    [
+      159,
+      11.75
+    ],
+    [
+      167,
+      12
+    ]
+  ],
+  "statements": [
+    {
+      "lane": "pluck",
+      "bar": 9,
+      "slots": [
+        0.0,
+        5.25,
+        7.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.66,
+      "end": 3.25,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "pluck",
+      "bar": 34,
+      "slots": [
+        4.0,
+        9.25,
+        11.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": 1,
+      "gain": 0.83,
+      "end": 3.25,
+      "reason": "Answer with the start of the sung cell and its spacing"
+    },
+    {
+      "lane": "sub",
+      "bar": 79,
+      "slots": [
+        0.0,
+        4.5,
+        6.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": -2,
+      "gain": 0.86,
+      "end": 3.25,
+      "reason": "Let the 808 carry the cell in place of its stock notes"
+    },
+    {
+      "lane": "sub",
+      "bar": 95,
+      "slots": [
+        5.0,
+        9.5,
+        11.0
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "shift": 0,
+      "octave": -2,
+      "gain": 0.86,
+      "end": 3.25,
+      "reason": "Let the 808 carry the cell in place of its stock notes"
+    }
+  ],
+  "strings": [
+    [
+      48,
+      52,
+      0.53
+    ],
+    [
+      112,
+      116,
+      0.53
+    ],
+    [
+      168,
+      172,
+      0.72
+    ]
+  ],
+  "brief": "b386cb338cc2989d19291effc12e2757a450df02292869930ecf6609489f913f"
+}

@@ -1,0 +1,68 @@
+{
+  "vocal/reverb persistence_db": {
+    "eligible_directional_tags": 346,
+    "works": 11,
+    "artists": 8,
+    "pairs": 81,
+    "song_mean": 0.49657,
+    "artist_95": [
+      0.30339,
+      0.70312
+    ]
+  },
+  "vocal/reverb side_pct": {
+    "eligible_directional_tags": 346,
+    "works": 11,
+    "artists": 8,
+    "pairs": 81,
+    "song_mean": 0.69859,
+    "artist_95": [
+      0.47751,
+      0.85748
+    ]
+  },
+  "general/reverb persistence_db": {
+    "eligible_directional_tags": 455,
+    "works": 10,
+    "artists": 8,
+    "pairs": 122,
+    "song_mean": 0.65117,
+    "artist_95": [
+      0.5096,
+      0.78276
+    ]
+  },
+  "general/reverb side_pct": {
+    "eligible_directional_tags": 455,
+    "works": 10,
+    "artists": 8,
+    "pairs": 122,
+    "song_mean": 0.76454,
+    "artist_95": [
+      0.62968,
+      0.89062
+    ]
+  },
+  "vocal/level presence_db": {
+    "eligible_directional_tags": 738,
+    "works": 15,
+    "artists": 11,
+    "pairs": 176,
+    "song_mean": 0.67257,
+    "artist_95": [
+      0.47833,
+      0.82461
+    ]
+  },
+  "vocal/level mid_pct": {
+    "eligible_directional_tags": 738,
+    "works": 15,
+    "artists": 11,
+    "pairs": 176,
+    "song_mean": 0.54937,
+    "artist_95": [
+      0.39463,
+      0.70251
+    ]
+  }
+}

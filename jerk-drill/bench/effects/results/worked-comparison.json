@@ -1,0 +1,148 @@
+{
+  "before": {
+    "sha256": "05a844ede140b42d3aed176ed78a4cd57992e0a84433394740d3ebd9931c98cc",
+    "duration_s": 277.56224,
+    "mid_pct": 88.0543,
+    "dyn_db": 5.99182,
+    "crest_db": 13.05952,
+    "low_db": -5.21069,
+    "mud_db": -5.88644,
+    "presence_db": -10.49308,
+    "high_db": -21.45632,
+    "lufs_i": -15.0,
+    "true_peak_dbtp": -4.3,
+    "lra_lu": 5.3,
+    "bass_motion": 3.57685,
+    "top_motion": 3.81411,
+    "active_transitions": 135
+  },
+  "candidate": {
+    "sha256": "c61ccbb6210230531fb577e69d67f0b3b488b08a06173b219f05d87509b15a5a",
+    "duration_s": 277.56224,
+    "mid_pct": 92.17578,
+    "dyn_db": 6.97967,
+    "crest_db": 12.46757,
+    "low_db": -3.51692,
+    "mud_db": -7.23085,
+    "presence_db": -11.20588,
+    "high_db": -21.03306,
+    "lufs_i": -15.0,
+    "true_peak_dbtp": -4.4,
+    "lra_lu": 5.5,
+    "bass_motion": 3.15837,
+    "top_motion": 4.05249,
+    "active_transitions": 135
+  },
+  "editions": [
+    {
+      "sha256": "e75bfddef8711d1db7a1d02b3dc843b44c9d8e8550641e4ebf3312d0d272f800",
+      "duration_s": 180.75,
+      "mid_pct": 93.57524,
+      "dyn_db": 8.85088,
+      "crest_db": 9.77018,
+      "low_db": -1.31669,
+      "mud_db": -10.06379,
+      "presence_db": -15.01923,
+      "high_db": -21.30192,
+      "lufs_i": -8.5,
+      "true_peak_dbtp": 1.3,
+      "lra_lu": 4.7,
+      "bass_motion": 2.6811,
+      "top_motion": 4.07836,
+      "active_transitions": 89
+    },
+    {
+      "sha256": "4851b9345d54ffbba6fe68d72359e1d7fc9b8ea57aa03087b68dd1a144cecf4e",
+      "duration_s": 156.36317,
+      "mid_pct": 89.19701,
+      "dyn_db": 8.49005,
+      "crest_db": 14.82341,
+      "low_db": -3.85557,
+      "mud_db": -8.44306,
+      "presence_db": -8.9241,
+      "high_db": -18.607,
+      "lufs_i": -10.9,
+      "true_peak_dbtp": 1.6,
+      "lra_lu": 5.9,
+      "bass_motion": 5.46629,
+      "top_motion": 4.10022,
+      "active_transitions": 72
+    }
+  ],
+  "comparison": {
+    "low_db": {
+      "minimum": -3.85557,
+      "median": -2.58613,
+      "maximum": -1.31669,
+      "prior_gap": -2.62456,
+      "new_gap": -0.93079,
+      "error_change": -1.69377
+    },
+    "mud_db": {
+      "minimum": -10.06379,
+      "median": -9.253425,
+      "maximum": -8.44306,
+      "prior_gap": 3.366985,
+      "new_gap": 2.022575,
+      "error_change": -1.34441
+    },
+    "presence_db": {
+      "minimum": -15.01923,
+      "median": -11.971665,
+      "maximum": -8.9241,
+      "prior_gap": 1.478585,
+      "new_gap": 0.765785,
+      "error_change": -0.7128
+    },
+    "high_db": {
+      "minimum": -21.30192,
+      "median": -19.954459999999997,
+      "maximum": -18.607,
+      "prior_gap": -1.50186,
+      "new_gap": -1.0786,
+      "error_change": -0.42326
+    },
+    "mid_pct": {
+      "minimum": 89.19701,
+      "median": 91.38612499999999,
+      "maximum": 93.57524,
+      "prior_gap": -3.331825,
+      "new_gap": 0.789655,
+      "error_change": -2.54217
+    },
+    "dyn_db": {
+      "minimum": 8.49005,
+      "median": 8.670465,
+      "maximum": 8.85088,
+      "prior_gap": -2.678645,
+      "new_gap": -1.690795,
+      "error_change": -0.98785
+    },
+    "crest_db": {
+      "minimum": 9.77018,
+      "median": 12.296795,
+      "maximum": 14.82341,
+      "prior_gap": 0.762725,
+      "new_gap": 0.170775,
+      "error_change": -0.59195
+    },
+    "bass_motion": {
+      "minimum": 2.6811,
+      "median": 4.073695,
+      "maximum": 5.46629,
+      "prior_gap": -0.496845,
+      "new_gap": -0.915325,
+      "error_change": 0.41848
+    },
+    "top_motion": {
+      "minimum": 4.07836,
+      "median": 4.08929,
+      "maximum": 4.10022,
+      "prior_gap": -0.27518,
+      "new_gap": -0.0368,
+      "error_change": -0.23838
+    }
+  },
+  "listener_status": "unrated",
+  "scope": "Whole-record descriptors only. Confirm work identity, arrangement and phrasing separately. Negative error change indicates a smaller absolute distance to the edition median."
+}

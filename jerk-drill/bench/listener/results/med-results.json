@@ -1,0 +1,64 @@
+{
+  "selective": {
+    "n": 11721,
+    "songs": 20,
+    "coverage": 0.58846,
+    "accuracy": 0.62969,
+    "interval": [
+      0.56382,
+      0.70044
+    ]
+  },
+  "n": 20221,
+  "songs": 20,
+  "artists": 16,
+  "CE": {
+    "accuracy": 0.57517,
+    "interval": [
+      0.53756,
+      0.61708
+    ]
+  },
+  "PQ": {
+    "accuracy": 0.57586,
+    "interval": [
+      0.51485,
+      0.63626
+    ]
+  },
+  "PC": {
+    "accuracy": 0.58114,
+    "interval": [
+      0.53627,
+      0.63628
+    ]
+  },
+  "CU": {
+    "accuracy": 0.57175,
+    "interval": [
+      0.52596,
+      0.62489
+    ]
+  },
+  "meta": {
+    "accuracy": 0.58353,
+    "interval": [
+      0.53092,
+      0.63628
+    ]
+  },
+  "laion": {
+    "accuracy": 0.55977,
+    "interval": [
+      0.50615,
+      0.61883
+    ]
+  },
+  "joint": {
+    "accuracy": 0.5879,
+    "interval": [
+      0.53841,
+      0.64133
+    ]
+  }
+}

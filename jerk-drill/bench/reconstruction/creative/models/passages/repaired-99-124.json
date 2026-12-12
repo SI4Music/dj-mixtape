@@ -1,0 +1,66 @@
+{
+  "start_s": 99.0,
+  "end_exclusive_s": 124.0,
+  "duration_s": 25.0,
+  "coverage": [
+    {
+      "evidence": "target-99",
+      "vocal_seconds": 13.63,
+      "vocal_note_onsets": 49,
+      "instrumental_melody_seconds": 9.82,
+      "instrumental_note_onsets": 36,
+      "instrumental_onset_midi": {
+        "min": 79,
+        "median": 87.0,
+        "max": 96
+      },
+      "recognized_chord_seconds": 24.74
+    },
+    {
+      "evidence": "score-99",
+      "vocal_seconds": 13.42,
+      "vocal_note_onsets": 47,
+      "instrumental_melody_seconds": 9.82,
+      "instrumental_note_onsets": 36,
+      "instrumental_onset_midi": {
+        "min": 79,
+        "median": 87.0,
+        "max": 96
+      },
+      "recognized_chord_seconds": 24.74
+    }
+  ],
+  "simultaneous_estimates": {
+    "vocal_pitch_class": {
+      "both_annotated_seconds": 13.325,
+      "matching_seconds": 12.86,
+      "agreement_on_both": 0.9651,
+      "same_octave_and_pitch_seconds": 12.86
+    },
+    "chord_root_quality": {
+      "both_annotated_seconds": 24.74,
+      "matching_seconds": 24.72,
+      "agreement_on_both": 0.9992
+    },
+    "instrumental_pitch_class": {
+      "both_annotated_seconds": 9.82,
+      "matching_seconds": 9.78,
+      "agreement_on_both": 0.9959,
+      "same_octave_and_pitch_seconds": 9.78
+    }
+  },
+  "pitch_class_onsets_50ms": {
+    "vocal": {
+      "reference_onsets": 49,
+      "comparison_onsets": 47,
+      "matched_onsets": 47,
+      "f1": 0.9792
+    },
+    "instrumental": {
+      "reference_onsets": 36,
+      "comparison_onsets": 36,
+      "matched_onsets": 36,
+      "f1": 1.0
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "measurements": {
+    "status": "measured",
+    "raw_share": 0.0065509,
+    "wet_share": 0.0004729,
+    "shift_share": 0.5466413,
+    "guard_delta_db": -11.4151,
+    "wet_change_db": -0.1589,
+    "sub_share": 0.0014981,
+    "mono_share": 0.9633322,
+    "active_s": 14.52,
+    "active_cells": 4813
+  },
+  "events": 29,
+  "warnings": [],
+  "levels": {
+    "before": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.3,
+      "lra_lu": 5.3
+    },
+    "mix": {
+      "lufs_i": -15.0,
+      "true_peak_dbtp": -4.4,
+      "lra_lu": 5.5
+    }
+  },
+  "cues": [
+    {
+      "id": "cue-001",
+      "at": 15.56,
+      "kind": "throw",
+      "relative_delta_db": -12.5804,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-002",
+      "at": 23.61,
+      "kind": "chime",
+      "relative_delta_db": -11.0165,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-003",
+      "at": 30.035,
+      "kind": "throw",
+      "relative_delta_db": -11.6435,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-004",
+      "at": 35.89625,
+      "kind": "throw",
+      "relative_delta_db": -10.9284,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-005",
+      "at": 43.04,
+      "kind": "throw",
+      "relative_delta_db": -12.201,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-006",
+      "at": 53.97,
+      "kind": "rake",
+      "relative_delta_db": -8.6062,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-007",
+      "at": 58.94,
+      "kind": "throw",
+      "relative_delta_db": -11.5937,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-008",
+      "at": 70.14,
+      "kind": "throw",
+      "relative_delta_db": -11.0793,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-009",
+      "at": 79.54,
+      "kind": "throw",
+      "relative_delta_db": -13.5319,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-010",
+      "at": 85.05625,
+      "kind": "throw",
+      "relative_delta_db": -12.7417,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-012",
+      "at": 98.79,
+      "kind": "pull",
+      "relative_delta_db": -16.7998,
+      "arrival_delta_db": 2.3208
+    },
+    {
+      "id": "cue-013",
+      "at": 112.69875,
+      "kind": "chime",
+      "relative_delta_db": -11.0365,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-014",
+      "at": 158.78375,
+      "kind": "air",
+      "relative_delta_db": -8.6063,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-016",
+      "at": 159.405,
+      "kind": "pull",
+      "relative_delta_db": -12.2885,
+      "arrival_delta_db": 2.6913
+    },
+    {
+      "id": "cue-017",
+      "at": 172.02,
+      "kind": "throw",
+      "relative_delta_db": -13.5623,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-018",
+      "at": 177.53625,
+      "kind": "throw",
+      "relative_delta_db": -13.0734,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-019",
+      "at": 185.76,
+      "kind": "rake",
+      "relative_delta_db": -11.0142,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-020",
+      "at": 195.24125,
+      "kind": "rake",
+      "relative_delta_db": -9.5607,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-022",
+      "at": 196.78,
+      "kind": "pull",
+      "relative_delta_db": -11.8316,
+      "arrival_delta_db": 2.7166
+    },
+    {
+      "id": "first-reply",
+      "at": 205.18,
+      "kind": "phrase",
+      "relative_delta_db": -9.5129,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-024",
+      "at": 207.53,
+      "kind": "rake",
+      "relative_delta_db": -11.518,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "expanded",
+      "at": 216.57,
+      "kind": "phrase",
+      "relative_delta_db": -10.5746,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-026",
+      "at": 223.72,
+      "kind": "throw",
+      "relative_delta_db": -11.8108,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-028",
+      "at": 236.02,
+      "kind": "pull",
+      "relative_delta_db": -10.2279,
+      "arrival_delta_db": 2.7188
+    },
+    {
+      "id": "new-key",
+      "at": 251.47,
+      "kind": "phrase",
+      "relative_delta_db": -9.9659,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "resolution",
+      "at": 260.88,
+      "kind": "phrase",
+      "relative_delta_db": -10.6715,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "cue-031",
+      "at": 270.34,
+      "kind": "throw",
+      "relative_delta_db": -11.0943,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "last-return",
+      "at": 271.24,
+      "kind": "phrase",
+      "relative_delta_db": -8.8,
+      "arrival_delta_db": null
+    },
+    {
+      "id": "last-echo",
+      "at": 274.12,
+      "kind": "phrase",
+      "relative_delta_db": -1.2899,
+      "arrival_delta_db": null
+    }
+  ],
+  "watch": [],
+  "listener_status": "unrated"
+}

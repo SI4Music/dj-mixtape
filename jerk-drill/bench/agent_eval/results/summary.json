@@ -1,0 +1,176 @@
+{
+  "recall": {
+    "all": {
+      "songs": 112,
+      "episodes": 224,
+      "supported_episodes": 197,
+      "scores": {
+        "no_edit_pass": 28,
+        "one_commit_pass": 111,
+        "agent_pass": 194,
+        "known_inverse_pass": 194
+      },
+      "both_supported_episodes_passed": 82,
+      "songs_with_two_supported_episodes": 85,
+      "outside_scope": 27,
+      "correct_untouched_abstentions": 26,
+      "stop_counts": {
+        "verified": 198,
+        "outside controls": 26
+      },
+      "commits": 282,
+      "inspections": 506,
+      "compute_s_per_episode_median": 0.1424
+    },
+    "development": {
+      "songs": 77,
+      "episodes": 154,
+      "supported_episodes": 135,
+      "scores": {
+        "no_edit_pass": 19,
+        "one_commit_pass": 73,
+        "agent_pass": 133,
+        "known_inverse_pass": 133
+      },
+      "both_supported_episodes_passed": 56,
+      "songs_with_two_supported_episodes": 58,
+      "outside_scope": 19,
+      "correct_untouched_abstentions": 18,
+      "stop_counts": {
+        "verified": 136,
+        "outside controls": 18
+      },
+      "commits": 191,
+      "inspections": 345,
+      "compute_s_per_episode_median": 0.1433
+    },
+    "holdout": {
+      "songs": 35,
+      "episodes": 70,
+      "supported_episodes": 62,
+      "scores": {
+        "no_edit_pass": 9,
+        "one_commit_pass": 38,
+        "agent_pass": 61,
+        "known_inverse_pass": 61
+      },
+      "both_supported_episodes_passed": 26,
+      "songs_with_two_supported_episodes": 27,
+      "outside_scope": 8,
+      "correct_untouched_abstentions": 8,
+      "stop_counts": {
+        "verified": 62,
+        "outside controls": 8
+      },
+      "commits": 91,
+      "inspections": 161,
+      "compute_s_per_episode_median": 0.1396
+    }
+  },
+  "holdout_paired_artist_bootstrap": {
+    "no_edit_pass": {
+      "artist_clusters": 24,
+      "difference_pp": 83.87,
+      "percentile95_pp": [
+        75.0,
+        91.43
+      ]
+    },
+    "one_commit_pass": {
+      "artist_clusters": 24,
+      "difference_pp": 37.1,
+      "percentile95_pp": [
+        24.49,
+        47.62
+      ]
+    }
+  },
+  "decomposition": {
+    "songs": 24,
+    "si_sdr_db_medians": {
+      "vocal": 17.286,
+      "bass": 15.2625,
+      "drums": 8.654
+    },
+    "vocal_p10_signed_bias_db": 1.636,
+    "vocal_p10_median_abs_error_db": 1.879,
+    "vocal_p10_within_2db": 14,
+    "onset_f1_median": 1.0
+  },
+  "cue_checks": {
+    "positive": 24,
+    "localized_within_400ms": 24,
+    "negative": 24,
+    "false_positives": 1
+  },
+  "creative": {
+    "actions": {
+      "bed": 6,
+      "bass_short": 3,
+      "kick": 4,
+      "keep": 1
+    },
+    "verified_outcomes": {
+      "committed": 13,
+      "kept baseline": 1
+    },
+    "provisional_published_pairs": 7,
+    "reference_error": {
+      "low_share_pct": {
+        "closer": 2,
+        "further": 4,
+        "equal_to_table_precision": 1,
+        "median_change_in_absolute_error": 0.03
+      },
+      "vocal_p10_db": {
+        "closer": 1,
+        "further": 4,
+        "equal_to_table_precision": 2,
+        "median_change_in_absolute_error": 0.012
+      },
+      "width_db": {
+        "closer": 1,
+        "further": 2,
+        "equal_to_table_precision": 4,
+        "median_change_in_absolute_error": 0.0
+      }
+    },
+    "kick_choice_control": {
+      "cases_screened": 14,
+      "cases_with_two_placements": 14,
+      "renders": 28,
+      "technically_committed": 28,
+      "committed_at_requested_slot": 14,
+      "committed_at_other_slot": 14,
+      "ambiguous_kick_stems": 0
+    }
+  },
+  "full_duration_replay": {
+    "originally_certified": 198,
+    "routed_to_review": 5,
+    "supported_failure_claims_before": 3,
+    "supported_failure_claims_after": 0,
+    "passing_outputs_flagged": 2
+  },
+  "listening_inputs_sha256": "f48e0a51b62b5aca63f09e04ca901426bba70a308e18c6ea663d4eb2e9c9ff4b",
+  "human_submissions": {
+    "agent-stock": {
+      "sessions": 0,
+      "songs_with_eligible_votes": 0,
+      "exclusions": {},
+      "results": [],
+      "edition": null,
+      "songs_with_overall_preference": 0,
+      "overall_preference_status": "unmeasured"
+    },
+    "agent-release": {
+      "sessions": 0,
+      "songs_with_eligible_votes": 0,
+      "exclusions": {},
+      "results": [],
+      "edition": null,
+      "songs_with_overall_preference": 0,
+      "overall_preference_status": "unmeasured"
+    }
+  }
+}

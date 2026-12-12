@@ -1,0 +1,14 @@
+{
+  "results/audio.json": "e91e472e9196a9c3664dc820fc511e0a680e420b908cd78072ca81ccd50d52d4",
+  "results/drill.csv": "2adeab9b7efa697de0b967451f9da9f41958774c9968c10e196a1d0678cee389",
+  "results/forecast.json": "f91f19bd6a6fdfb425aceddd4b5c646ae80653b5dac99717173f1bf0698bf0f3",
+  "results/order.json": "5622079419d601ca15d17990141552521ba3311d28b015e3aa891a56d2315a43",
+  "results/pleasure.json": "cee8723bdb1df39c5f01760bac2c434f81bee8703f334f1a68ee26d6ff99c2bb",
+  "results/probes.json": "974fa44cc26002e318e4089088aac25f8cd5b61617246b3a986e12622c866fd7",
+  "results/recall.json": "9e44920bb8d9cf80582156334923320b1b1d105523c02e14e2e0f880f5bacba2",
+  "results/return.json": "b1a86e5eef5af7a760cbe3180ea9172213327b26439ef26257f1cc96558a194b",
+  "results/session.json": "9e4f45a4a29a9577c7f2fe7a36e46c5958e05500866a8054339bd5cb91db6de1",
+  "example.json": "b7bf1c148548977bd65a3d6ca1e5cc4a7db5d83656117484ed1afa9b488f09d2",
+  "../../assets/intervals.json": "91d7ce450cc7a6ba572b46b7fa61777f45dd82c2f57b5c67feaa42b4fd32cf3e",
+  "../../assets/section-history.json": "413a30889ae4e5ab0dc378c72c1bddee4a9565cf6d33d46dfcebebda9f086165"
+}

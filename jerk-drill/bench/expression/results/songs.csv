@@ -1,0 +1,11 @@
+case_id,song,group,bars,phrases,close,quiet,loud,shifted_quiet_played,shifted_loud_played,old_first_kick_s,old_quiet_played,old_loud_played,old_bass_s,old_pluck,old_pluck_near,old_sub_phrases,old_collisions,old_slides_over_octave,new_first_kick_s,new_quiet_played,new_loud_played,new_bass_s,new_pluck,new_pluck_near,new_sub_phrases,new_collisions,new_slides_over_octave,flow_first_kick_s,flow_quiet_played,flow_loud_played,flow_bass_s,flow_pluck,flow_pluck_near,flow_sub_phrases,flow_collisions,flow_slides_over_octave,flow_close
+db-ef80c14546,Thành Đô,transfer,215,61,19,70,88,62,42,5.68,65,88,161.411,9,0,0,0,0,69.2,1,87,94.768,36,1,0,0,0,11.3,59,87,185.884,36,1,0,0,0,16
+db-6bbc63b179,Chúc Phúc Cho Em,development,191,51,11,29,109,25,60,6.56,25,109,151.858,21,2,0,0,0,47.02,0,104,99.51,6,0,2,0,0,12.3,22,105,168.652,6,0,2,0,0,9
+db-087f81441a,Viva La Vida,development,139,37,7,28,60,20,52,7.46,20,60,130.962,15,1,0,0,0,14.4,0,58,95.014,20,0,3,0,0,14.4,14,58,140.037,20,0,3,0,0,7
+db-1890ef317b,The Perfect Pair,development,107,30,7,6,79,5,71,6.92,0,79,92.967,6,0,0,0,0,6.92,0,77,84.443,23,0,0,0,0,6.92,0,77,108.854,23,0,0,0,0,8
+db-24c38e8e70,Vết Thương,development,210,60,11,82,83,46,39,5.64,70,83,158.278,15,2,0,0,0,12.7,0,80,92.671,24,1,4,0,0,12.7,61,80,183.359,24,1,4,0,0,5
+db-2b648888e9,Lo Người Ướt Áo,development,233,66,25,90,83,53,42,5.76,81,83,165.195,33,5,0,0,0,21.06,0,80,93.306,41,6,2,0,0,10.86,73,83,194.413,41,6,2,0,0,18
+db-61abc16f7e,LAVIEM,development,163,48,5,21,80,15,61,7.06,20,80,134.454,9,2,0,0,0,7.06,1,78,98.082,15,0,0,0,0,7.06,20,78,158.317,18,0,0,0,0,4
+db-731eb26433,Thương Nhau Đến Thế,development,228,65,11,102,79,57,32,5.88,91,79,178.017,12,1,0,0,0,24.9,0,77,94.641,45,2,2,0,0,11.72,77,78,202.206,48,2,2,0,0,12
+db-9d0201ae31,Sự Thật Đã Bỏ Quên,development,202,59,21,84,49,50,24,5.36413,77,49,148.249,24,8,0,0,0,12.03057,0,44,77.428,24,2,2,0,0,10.69728,71,48,169.561,21,1,2,0,0,10
+db-f6e00ff6f5,Zeehale Muskin,development,247,67,15,3,120,0,108,7.88,0,114,207.083,30,0,0,0,0,11.52,0,114,167.698,37,0,4,0,0,11.52,0,115,216.953,37,0,4,0,0,17
